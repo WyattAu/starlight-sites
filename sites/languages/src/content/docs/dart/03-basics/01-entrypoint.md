@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "03 Basics", "url": "https://languages.wyattau.com/dart/03-basics"}, {"name": "01 Entrypoint", "url": "https://languages.wyattau.com/dart/03-basics/01-entrypoint"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "03 Basics", "url": "https://languages.wyattau.com/dart/03-basics"}, {"name": "01 Entrypoint", "url": "https://languages.wyattau.com/dart/03-basics/entrypoint"}]
 }
 </script>
 
@@ -472,8 +472,8 @@ implementation, and key applications.
 
 ## Cross-References
 
-- **[Variables](/dart/03-basics/02-variables/):** Covers the type specifiers and data types used in `main()`.
-- **[Async and Futures](/dart/05-async/01-async-and-futures/):** Extends `main()` with asynchronous entry points and event loop mechanics.
-- **[Classes and Inheritance](/dart/04-object-oriented/01-classes-and-inheritance/):** Object-oriented patterns used within `main()` function bodies.
-- **[Error Handling](/dart/08-error-handling/):** Try-catch patterns for handling failures in the entry point.
+- **[Variables](/dart/03-basics/variables/):** Covers the type specifiers and data types used in `main()`.
+- **[Async and Futures](/dart/05-async/async-and-futures/):** Extends `main()` with asynchronous entry points and event loop mechanics.
+- **[Classes and Inheritance](/dart/04-object-oriented/classes-and-inheritance/):** Object-oriented patterns used within `main()` function bodies.
+- **[Error Handling](/dart/error-handling/):** Try-catch patterns for handling failures in the entry point.
 :::

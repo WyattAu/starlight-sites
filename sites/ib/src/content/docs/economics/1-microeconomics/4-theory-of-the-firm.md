@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "1 Microeconomics", "url": "https://ib.wyattau.com/economics/1-microeconomics"}, {"name": "4 Theory Of The Firm", "url": "https://ib.wyattau.com/economics/1-microeconomics/4-theory-of-the-firm"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "1 Microeconomics", "url": "https://ib.wyattau.com/economics/1-microeconomics"}, {"name": "4 Theory Of The Firm", "url": "https://ib.wyattau.com/economics/1-microeconomics/theory-of-the-firm"}]
 }
 </script>
 
@@ -1965,13 +1965,13 @@ success in this subject.
 
 ## Cross-References
 
-- [Game Theory and Behavioural Economics](/economics/6-game-theory/1_game-theory-and-behavioural/) -- Oligopoly behaviour is analysed using game-theoretic models of strategic interaction.
-- [Supply-Side Policy](/economics/2-macroeconomics/4-supply-side-policy/) -- Deregulation and competition policy are supply-side measures that affect market structures.
-- [International Trade](/economics/3-international-economics/1-trade/) -- Firms in international markets face trade barriers that affect their competitive strategies.
-- [Descriptive Statistics](/economics/5-quantitative-economics/1-descriptive-statistics/) -- Cost and revenue data require the quantitative analysis techniques covered in this topic.
+- [Game Theory and Behavioural Economics](/economics/6-game-theory/game-theory-and-behavioural/) -- Oligopoly behaviour is analysed using game-theoretic models of strategic interaction.
+- [Supply-Side Policy](/economics/2-macroeconomics/supply-side-policy/) -- Deregulation and competition policy are supply-side measures that affect market structures.
+- [International Trade](/economics/3-international-economics/trade/) -- Firms in international markets face trade barriers that affect their competitive strategies.
+- [Descriptive Statistics](/economics/5-quantitative-economics/descriptive-statistics/) -- Cost and revenue data require the quantitative analysis techniques covered in this topic.
 
 ## Related in this track
 
-- [Elasticity](/economics/1-microeconomics/2_elasticity/)
-- [Market Failure](/economics/1-microeconomics/3-market-failure/)
-- [Supply and Demand](/economics/1-microeconomics/1_supply-and-demand/)
+- [Elasticity](/economics/1-microeconomics/elasticity/)
+- [Market Failure](/economics/1-microeconomics/market-failure/)
+- [Supply and Demand](/economics/1-microeconomics/supply-and-demand/)

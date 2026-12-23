@@ -11,7 +11,7 @@ description: "One small company, one month, every step: transactions to journal 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "2 The Accounting Cycle", "url": "https://accounting.wyattau.com/2-the-accounting-cycle"}, {"name": "A Complete Cycle, Worked",  "url": "https://accounting.wyattau.com/2-the-accounting-cycle/1_full-cycle-worked"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "2 The Accounting Cycle", "url": "https://accounting.wyattau.com/2-the-accounting-cycle"}, {"name": "A Complete Cycle, Worked",  "url": "https://accounting.wyattau.com/2-the-accounting-cycle/full-cycle-worked"}]
 }
 </script>
 

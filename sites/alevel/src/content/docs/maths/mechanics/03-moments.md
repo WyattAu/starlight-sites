@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "03 Moments", "url": "https://alevel.wyattau.com/maths/mechanics/03-moments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "03 Moments", "url": "https://alevel.wyattau.com/maths/mechanics/moments"}]
 }
 </script>
 
@@ -877,7 +877,7 @@ Centre of mass is approximately $4.21\,\mathrm{cm}$ from the flat face.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "03 Moments", "url": "https://alevel.wyattau.com/maths/mechanics/03-moments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "03 Moments", "url": "https://alevel.wyattau.com/maths/mechanics/moments"}]
 }
 </script>
 
@@ -915,14 +915,14 @@ Moments measure the turning effect of a force about a point, like how pushing a 
 
 ## Cross-References
 
-- [Forces and Newton's Laws](/maths/mechanics/02-forces-and-newtons-laws/) -- Moments extend the equilibrium conditions from translational force balance to rotational balance.
+- [Forces and Newton's Laws](/maths/mechanics/forces-and-newtons-laws/) -- Moments extend the equilibrium conditions from translational force balance to rotational balance.
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/) -- Extended dynamics covers force resolution on inclined planes and connected particles, prerequisites for many moment problems.
-- [Kinematics](/maths/mechanics/01-kinematics/) -- Understanding displacement and acceleration provides context for the static equilibrium studied in moments.
-- [Vectors](/maths/pure-mathematics/12-vectors/) -- Vector resolution and the cross product are the mathematical tools behind calculating moments.
+- [Kinematics](/maths/mechanics/kinematics/) -- Understanding displacement and acceleration provides context for the static equilibrium studied in moments.
+- [Vectors](/maths/pure-mathematics/vectors/) -- Vector resolution and the cross product are the mathematical tools behind calculating moments.
 
 ## Related in this track
 
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/)
-- [Energy and Work](/maths/mechanics/04-energy-and-work/)
+- [Energy and Work](/maths/mechanics/energy-and-work/)
 - [Energy and Work (Extended)](/maths/mechanics/energy-and-work-depth/)
-- [Forces and Newton's Laws](/maths/mechanics/02-forces-and-newtons-laws/)
+- [Forces and Newton's Laws](/maths/mechanics/forces-and-newtons-laws/)

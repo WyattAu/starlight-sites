@@ -359,7 +359,7 @@ Coordinate geometry is like GPS navigation. The coordinate plane is your map, an
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - How coordinate geometry uses function concepts for curve analysis
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - How coordinate geometry uses function concepts for curve analysis
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Algebraic vector operations that form the basis of geometric proofs
 - [Organic Chemistry](https://hsc.wyattau.com/chemistry/organic/) - Molecular geometry and spatial reasoning that parallels geometric thinking
 

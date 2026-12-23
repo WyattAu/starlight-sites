@@ -11,7 +11,7 @@ categories: [DSE, Biology]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -182,7 +182,7 @@ Electron microscopy is required to visualise viruses.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -327,7 +327,7 @@ bacterial-specific structures and processes that viruses do not possess.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -491,7 +491,7 @@ _Staphylococcus aureus_)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -790,7 +790,7 @@ Currently not permitted in most countries due to ethical concerns.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -848,7 +848,7 @@ Currently not permitted in most countries due to ethical concerns.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1091,7 +1091,7 @@ Yoghurt is produced using _Lactobacillus bulgaricus_ and _Streptococcus thermoph
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1207,7 +1207,7 @@ Bioremediation is the use of microorganisms to clean up contaminated environment
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1256,7 +1256,7 @@ transfer, much faster than vertical transmission (parent to offspring via binary
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1330,7 +1330,7 @@ These mechanisms allow resistance to spread much more rapidly than vertical tran
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1341,7 +1341,7 @@ These mechanisms allow resistance to spread much more rapidly than vertical tran
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1491,7 +1491,7 @@ each step is necessary.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1539,7 +1539,7 @@ nutrient-rich compost that can be used as fertiliser. Regular turning of the hea
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1590,7 +1590,7 @@ nutrient-rich compost that can be used as fertiliser. Regular turning of the hea
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1629,7 +1629,7 @@ nutrient-rich compost that can be used as fertiliser. Regular turning of the hea
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1668,7 +1668,7 @@ personal test matrix.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1754,7 +1754,7 @@ environmental pollutants.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 
@@ -1827,7 +1827,7 @@ contamination of cultures and protect the operator from potentially pathogenic o
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/2_microorganisms-and-biotechnology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "2_microorganisms And Biotechnology", "url": "https://dse.wyattau.com/biology/5-plant-biology/microorganisms-and-biotechnology"}]
 }
 </script>
 

@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -60,7 +60,7 @@ Type of bond is broken in the gaseous phase, measured in kJ/mol.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -191,7 +191,7 @@ the terminology matters.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -330,7 +330,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -404,7 +404,7 @@ zinc.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -525,7 +525,7 @@ For comparing boiling points of similar molecules:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -690,7 +690,7 @@ Symmetry). CH$_2$Cl$_2$ is polar because the two C-Cl dipoles and two C-H dipole
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -759,7 +759,7 @@ bonds).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -818,7 +818,7 @@ electron delocalisation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1016,7 +1016,7 @@ overall crystal remains electrically neutral.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1040,7 +1040,7 @@ Explain why magnesium oxide has a much higher melting point than sodium chloride
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1074,7 +1074,7 @@ Explain why magnesium oxide has a much higher melting point than sodium chloride
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1097,7 +1097,7 @@ Explain why propan-1-ol (CH$_3$CH$_2$CH$_2$OH) has a higher boiling point than p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1119,7 +1119,7 @@ Reasoning.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1141,7 +1141,7 @@ The carbonate ion, CO$_3^{2-}$Has a measured C-O bond length of 136 pm. Explain 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1190,7 +1190,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1225,7 +1225,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1253,7 +1253,7 @@ Identify the most stable resonance structure and explain your reasoning.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1275,7 +1275,7 @@ Describe the bonding in ethyne, C$_2$H$_2$Including hybridization and the types 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1321,7 +1321,7 @@ expected trend. (3 marks)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "1_chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding"}]
 }
 </script>
 
@@ -1554,8 +1554,8 @@ For the A-Level treatment of this topic, see
 | Topic              | Site    | Link                                                                                                             |
 | ------------------ | ------- | ---------------------------------------------------------------------------------------------------------------- |
 | [Chemical Bonding] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/bonding-and-structure)                          |
-| [Chemical Bonding] | IB      | [View](https://ib.wyattau.com/chemistry/4-chemical-bonding/1_chemical-bonding/)                           |
-| [Chemical Bonding] | DSE     | [View](https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding/) |
+| [Chemical Bonding] | IB      | [View](https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding/)                           |
+| [Chemical Bonding] | DSE     | [View](https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding/) |
 
 </div>
 
@@ -1568,5 +1568,5 @@ linked above.
 ## See Also
 
 - [Chemical Bonding](./)
-- [Chemical Bonding (Advanced)](/chemistry/4-chemical-bonding/2_chemical-bonding-advanced/)
+- [Chemical Bonding (Advanced)](/chemistry/4-chemical-bonding/chemical-bonding-advanced/)
 - [IB Chemistry](/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "07 Macroeconomic Policy Debates", "url": "https://alevel.wyattau.com/economics/macro/07-macroeconomic-policy-debates"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "07 Macroeconomic Policy Debates", "url": "https://alevel.wyattau.com/economics/macro/macroeconomic-policy-debates"}]
 }
 </script>
 
@@ -615,7 +615,7 @@ Are unreliable for policy evaluation? Illustrate your answer with the Phillips c
 
 <details>
 <summary>Hint</summary>
-The Lucas critique: when policy changes, people's expectations and behaviour change, so relationships estimated under the old policy regime are no longer valid. Phillips curve example: the 1958–1969 Phillips curve showed a stable trade-off. Governments tried to exploit it by creating inflation to reduce unemployment. But once agents (workers, firms) learned that inflation was being deliberately created, they built inflation expectations into wage and price setting. The Phillips curve shifted upward, for any given unemployment rate, inflation was now higher. The historical relationship was not a structural law but a function of the low-inflation policy regime. Once the regime changed (higher inflation policy), the relationship broke down. Implication: to evaluate policy, we need models based on deep structural parameters (preferences, technology) that do not change when policy changes, i.e., micro-founded models. *Revision: see [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/) for the Phillips curve derivation.*
+The Lucas critique: when policy changes, people's expectations and behaviour change, so relationships estimated under the old policy regime are no longer valid. Phillips curve example: the 1958–1969 Phillips curve showed a stable trade-off. Governments tried to exploit it by creating inflation to reduce unemployment. But once agents (workers, firms) learned that inflation was being deliberately created, they built inflation expectations into wage and price setting. The Phillips curve shifted upward, for any given unemployment rate, inflation was now higher. The historical relationship was not a structural law but a function of the low-inflation policy regime. Once the regime changed (higher inflation policy), the relationship broke down. Implication: to evaluate policy, we need models based on deep structural parameters (preferences, technology) that do not change when policy changes, i.e., micro-founded models. *Revision: see [Macroeconomic Performance](/economics/macro/macroeconomic-performance/) for the Phillips curve derivation.*
 </details>
 
 **Problem 4.** "Quantitative easing was a necessary and effective response to the 2008 financial
@@ -623,7 +623,7 @@ Crisis, but it has created significant long-term problems." Evaluate this statem
 
 <details>
 <summary>Hint</summary>
-Necessary: (1) Interest rates were at the ZLB, conventional monetary policy was exhausted. (2) QE prevented a deeper recession and deflation. (3) It stabilised financial markets by providing liquidity. (4) Evidence suggests it lowered long-term rates by 1–2 percentage points. Effective: (1) UK GDP returned to pre-crisis levels by 2013. (2) Inflation remained close to target (until 2021). (3) Financial markets stabilised. Long-term problems: (1) Wealth inequality, QE inflated asset prices, benefiting the wealthy (BoE estimated top 5% gained 40% of benefits). (2) Asset bubbles, property prices surged, creating affordability issues. (3) Zombie firms, low rates kept unproductive firms alive. (4) Exit strategy, unwinding QE without disrupting markets is challenging. (5) Distorted incentives, prolonged low rates may have delayed necessary structural reforms. *Revision: see [The Financial Sector](/economics/macro/03-the-financial-sector/) for QE mechanisms.*
+Necessary: (1) Interest rates were at the ZLB, conventional monetary policy was exhausted. (2) QE prevented a deeper recession and deflation. (3) It stabilised financial markets by providing liquidity. (4) Evidence suggests it lowered long-term rates by 1–2 percentage points. Effective: (1) UK GDP returned to pre-crisis levels by 2013. (2) Inflation remained close to target (until 2021). (3) Financial markets stabilised. Long-term problems: (1) Wealth inequality, QE inflated asset prices, benefiting the wealthy (BoE estimated top 5% gained 40% of benefits). (2) Asset bubbles, property prices surged, creating affordability issues. (3) Zombie firms, low rates kept unproductive firms alive. (4) Exit strategy, unwinding QE without disrupting markets is challenging. (5) Distorted incentives, prolonged low rates may have delayed necessary structural reforms. *Revision: see [The Financial Sector](/economics/macro/the-financial-sector/) for QE mechanisms.*
 </details>
 
 **Problem 5.** The economy is experiencing stagflation: inflation is 8% and rising, while GDP growth
@@ -632,7 +632,7 @@ policy dilemma and evaluate possible policy responses.
 
 <details>
 <summary>Hint</summary>
-The dilemma: the economy faces both high inflation (requiring contractionary policy) and low growth (requiring expansionary policy). The AD/AS analysis: SRAS has shifted left (cost-push, e.g., oil prices, supply chain disruption). This raises $P$ and reduces $Y$ simultaneously. Option 1: Do nothing → wait for self-correction (wages fall, SRAS shifts right). But this takes time and causes prolonged unemployment. Option 2: Contractionary monetary policy (raise rates) → AD shifts left → inflation falls but recession deepens. Option 3: Expansionary fiscal policy → AD shifts right → output rises but inflation worsens. Option 4: Supply-side policy → shift SRAS right → both $P$ falls and $Y$ rises (the ideal solution, but takes time). Option 5: Accept higher inflation temporarily → use nominal GDP targeting instead of inflation targeting. Best approach: a combination of tight monetary policy (to anchor expectations), targeted fiscal support (to protect the vulnerable), and aggressive supply-side reform (to address the root cause). *Revision: see [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/).*
+The dilemma: the economy faces both high inflation (requiring contractionary policy) and low growth (requiring expansionary policy). The AD/AS analysis: SRAS has shifted left (cost-push, e.g., oil prices, supply chain disruption). This raises $P$ and reduces $Y$ simultaneously. Option 1: Do nothing → wait for self-correction (wages fall, SRAS shifts right). But this takes time and causes prolonged unemployment. Option 2: Contractionary monetary policy (raise rates) → AD shifts left → inflation falls but recession deepens. Option 3: Expansionary fiscal policy → AD shifts right → output rises but inflation worsens. Option 4: Supply-side policy → shift SRAS right → both $P$ falls and $Y$ rises (the ideal solution, but takes time). Option 5: Accept higher inflation temporarily → use nominal GDP targeting instead of inflation targeting. Best approach: a combination of tight monetary policy (to anchor expectations), targeted fiscal support (to protect the vulnerable), and aggressive supply-side reform (to address the root cause). *Revision: see [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/).*
 </details>
 
 **Problem 6.** "Inflation targeting has been a success and should continue to be the primary
@@ -1452,10 +1452,10 @@ inflation target, triggering a gilt market crisis and forcing a policy reversal.
 
 ## Cross-References
 
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/) -- GDP measurement and economic indicators provide the empirical foundation for evaluating Keynesian and monetarist predictions.
-- [Supply-Side Policy](/economics/macro/05-supply-side-policy/) -- Supply-side reforms represent an alternative to demand management, central to the policy debate.
-- [Labour Markets](/economics/microeconomics/05-labour-markets/) -- Unemployment theory and labour market dynamics are central to macroeconomic policy discussions.
-- [Macroeconomic Policy Debates](/economics/macro/07-macroeconomic-policy-debates/) -- Fiscal and monetary policy effectiveness is the core question in these debates.
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/) -- GDP measurement and economic indicators provide the empirical foundation for evaluating Keynesian and monetarist predictions.
+- [Supply-Side Policy](/economics/macro/supply-side-policy/) -- Supply-side reforms represent an alternative to demand management, central to the policy debate.
+- [Labour Markets](/economics/microeconomics/labour-markets/) -- Unemployment theory and labour market dynamics are central to macroeconomic policy discussions.
+- [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/) -- Fiscal and monetary policy effectiveness is the core question in these debates.
 
 ## Intuition
 
@@ -1468,7 +1468,7 @@ Quantitative easing and the zero lower bound reveal the limits of conventional e
 
 ## Related in this track
 
-- [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/)
-- [Development Economics](/economics/macro/08-development-economics/)
-- [Fiscal Policy](/economics/macro/04-fiscal-policy/)
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/)
+- [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)
+- [Development Economics](/economics/macro/development-economics/)
+- [Fiscal Policy](/economics/macro/fiscal-policy/)
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/)

@@ -1165,14 +1165,14 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 ---
 
 ## Cell Biology
-URL: https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology/
+URL: https://highers.wyattau.com/biology/1-cell-biology/cell-biology/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1350,7 +1350,7 @@ $\psi_s = -(1)(0.2)(0.0083)(293) = -0.486$ kPa.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1437,7 +1437,7 @@ are genetically different (due to crossing over and independent assortment).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1490,7 +1490,7 @@ Magnification = $5000 / 10 = \times 500$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1533,7 +1533,7 @@ Magnification = $5000 / 10 = \times 500$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1976,10 +1976,10 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
 
 ---
 
@@ -2375,14 +2375,14 @@ values.
 ---
 
 ## Evolution
-URL: https://highers.wyattau.com/biology/5-evolution/5_evolution/
+URL: https://highers.wyattau.com/biology/5-evolution/evolution/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/5_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/evolution"}]
 }
 </script>
 
@@ -2556,7 +2556,7 @@ against sand.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/5_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/evolution"}]
 }
 </script>
 
@@ -2657,7 +2657,7 @@ One tree supporting many insects).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/5_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/evolution"}]
 }
 </script>
 
@@ -2703,7 +2703,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/5_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/evolution"}]
 }
 </script>
 
@@ -3170,22 +3170,22 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
 
 ---
 
 ## Genetics Adaptation
-URL: https://highers.wyattau.com/biology/4-genetics-adaptation/4_genetics-adaptation/
+URL: https://highers.wyattau.com/biology/4-genetics-adaptation/genetics-adaptation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/4_genetics-adaptation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/genetics-adaptation"}]
 }
 </script>
 
@@ -3302,7 +3302,7 @@ The **lac operon** in E. Coli controls the metabolism of lactose:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/4_genetics-adaptation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/genetics-adaptation"}]
 }
 </script>
 
@@ -3437,7 +3437,7 @@ The null hypothesis is rejected.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/4_genetics-adaptation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/genetics-adaptation"}]
 }
 </script>
 
@@ -3571,7 +3571,7 @@ Genotype frequencies: $p^2 = 0.36$ (homozygous dominant), $2pq = 0.48$ (heterozy
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/4_genetics-adaptation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/genetics-adaptation"}]
 }
 </script>
 
@@ -3618,7 +3618,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/4_genetics-adaptation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "4 Genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation"}, {"name": "4_genetics Adaptation", "url": "https://highers.wyattau.com/biology/4-genetics-adaptation/genetics-adaptation"}]
 }
 </script>
 
@@ -4034,10 +4034,10 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
 
 ---
 
@@ -4052,7 +4052,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [1_cell Biology](/biology/1-cell-biology/1_cell-biology/)
+- [1_cell Biology](/biology/1-cell-biology/cell-biology/)
 
 ## Learning Objectives
 
@@ -4107,7 +4107,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [2_metabolism](/biology/2-metabolism/2_metabolism/)
+- [2_metabolism](/biology/2-metabolism/metabolism/)
 
 ## Learning Objectives
 
@@ -4162,7 +4162,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [3_multicellular](/biology/3-multicellular/3_multicellular/)
+- [3_multicellular](/biology/3-multicellular/multicellular/)
 
 ## Learning Objectives
 
@@ -4217,7 +4217,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [4_genetics Adaptation](/biology/4-genetics-adaptation/4_genetics-adaptation/)
+- [4_genetics Adaptation](/biology/4-genetics-adaptation/genetics-adaptation/)
 
 ## Learning Objectives
 
@@ -4272,7 +4272,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [5_evolution](/biology/5-evolution/5_evolution/)
+- [5_evolution](/biology/5-evolution/evolution/)
 
 ## Learning Objectives
 
@@ -4395,31 +4395,31 @@ multiple scales.
 
 Cell structure, membrane transport, cell division, DNA replication, and protein synthesis.
 
-→ **[Full notes](https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology/)**
+→ **[Full notes](https://ib.wyattau.com/biology/1-cell-biology/cell-biology/)**
 
 ### Metabolism & Survival
 
 Enzymes, respiration, metabolic pathways, homeostasis, and cellular energy.
 
-→ **[Full notes](/biology/2-metabolism/2_metabolism/)**
+→ **[Full notes](/biology/2-metabolism/metabolism/)**
 
 ### Multicellular Organisms
 
 Tissue organisation, plant and animal physiology, transport systems, and reproduction.
 
-→ **[Full notes](/biology/3-multicellular/3_multicellular/)**
+→ **[Full notes](/biology/3-multicellular/multicellular/)**
 
 ### Genetics & Adaptation
 
 Mendelian genetics, mutations, natural selection, adaptation, and population genetics.
 
-→ **[Full notes](/biology/4-genetics-adaptation/4_genetics-adaptation/)**
+→ **[Full notes](/biology/4-genetics-adaptation/genetics-adaptation/)**
 
 ### Life on Earth
 
 Evolution, biodiversity, classification, ecosystems, and environmental biology.
 
-→ **[Full notes](/biology/5-evolution/5_evolution/)**
+→ **[Full notes](/biology/5-evolution/evolution/)**
 
 ## Study Tips
 
@@ -4546,22 +4546,22 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
 
 ---
 
 ## Metabolism
-URL: https://highers.wyattau.com/biology/2-metabolism/2_metabolism/
+URL: https://highers.wyattau.com/biology/2-metabolism/metabolism/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/metabolism"}]
 }
 </script>
 
@@ -4752,7 +4752,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/metabolism"}]
 }
 </script>
 
@@ -4871,7 +4871,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/metabolism"}]
 }
 </script>
 
@@ -4898,7 +4898,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/metabolism"}]
 }
 </script>
 
@@ -5337,22 +5337,22 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
 
 ---
 
 ## Multicellular
-URL: https://highers.wyattau.com/biology/3-multicellular/3_multicellular/
+URL: https://highers.wyattau.com/biology/3-multicellular/multicellular/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "3 Multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular"}, {"name": "3_multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular/3_multicellular"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "3 Multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular"}, {"name": "3_multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular/multicellular"}]
 }
 </script>
 
@@ -5648,7 +5648,7 @@ lacteal (for fatty acids and glycerol).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "3 Multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular"}, {"name": "3_multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular/3_multicellular"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "3 Multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular"}, {"name": "3_multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular/multicellular"}]
 }
 </script>
 
@@ -5682,7 +5682,7 @@ lacteal (for fatty acids and glycerol).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "3 Multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular"}, {"name": "3_multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular/3_multicellular"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "3 Multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular"}, {"name": "3_multicellular", "url": "https://highers.wyattau.com/biology/3-multicellular/multicellular"}]
 }
 </script>
 
@@ -6145,10 +6145,10 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
 
 ---
 
@@ -6225,14 +6225,14 @@ import PracticeProblem from "@components/PracticeProblem";
 ---
 
 ## Acids Bases
-URL: https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases/
+URL: https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6476,7 +6476,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6601,7 +6601,7 @@ The pH changes by only 0.07 units, demonstrating the buffer"s effectiveness.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6738,7 +6738,7 @@ Acid-weak base titrations (equivalence pH below 7), methyl orange is the correct
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6768,7 +6768,7 @@ Note that $K_{a1} \gg K_{a2}$: the first dissociation is much stronger than the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6794,7 +6794,7 @@ Note that $K_{a1} \gg K_{a2}$: the first dissociation is much stronger than the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6828,7 +6828,7 @@ Note that $K_{a1} \gg K_{a2}$: the first dissociation is much stronger than the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6878,7 +6878,7 @@ Note that $K_{a1} \gg K_{a2}$: the first dissociation is much stronger than the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6962,7 +6962,7 @@ Both ions hydrolyse. The pH depends on the relative strengths of the acid and ba
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -7014,7 +7014,7 @@ $\mathrm{H^+}$ than the weak acid.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -7051,7 +7051,7 @@ Key features:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -7093,7 +7093,7 @@ Dissolution).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -7129,7 +7129,7 @@ Dissolution).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -7197,7 +7197,7 @@ Solution, the pH is calculated using only $K_{a1}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -7239,22 +7239,22 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
 
 ---
 
 ## Analytical
-URL: https://highers.wyattau.com/chemistry/5-analytical/5_analytical/
+URL: https://highers.wyattau.com/chemistry/5-analytical/analytical/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7536,7 +7536,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7607,7 +7607,7 @@ far. Therefore, substance A is more polar than substance B.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7666,7 +7666,7 @@ $\mathrm{CH_2}$ is adjacent to a carbonyl group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7701,7 +7701,7 @@ $\mathrm{CH_2}$ is adjacent to a carbonyl group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7756,7 +7756,7 @@ $\mathrm{CH_2}$ is adjacent to a carbonyl group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7812,7 +7812,7 @@ Carbons. The pattern is consistent with butanoic acid
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7873,7 +7873,7 @@ Checking with molecular mass information).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7925,7 +7925,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7954,7 +7954,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -7985,7 +7985,7 @@ precision of the measurements used.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -8022,7 +8022,7 @@ Identify the compound and assign all spectral features.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -8068,7 +8068,7 @@ Heteroatom.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -8116,7 +8116,7 @@ Where $R_s > 1.5$ indicates baseline separation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -8172,10 +8172,10 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
 
 ---
 
@@ -8565,14 +8565,14 @@ lower temperature than would otherwise be possible, but there is a practical low
 ---
 
 ## Heat Matter
-URL: https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter/
+URL: https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -8741,7 +8741,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -8863,7 +8863,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -8945,7 +8945,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9122,7 +9122,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9176,7 +9176,7 @@ The catalysed pathway has a lower peak ($E_a$ reduced) but the same overall $\De
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9203,7 +9203,7 @@ The catalysed pathway has a lower peak ($E_a$ reduced) but the same overall $\De
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9235,7 +9235,7 @@ The catalysed pathway has a lower peak ($E_a$ reduced) but the same overall $\De
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9306,7 +9306,7 @@ The catalysed pathway has a lower peak ($E_a$ reduced) but the same overall $\De
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9357,7 +9357,7 @@ Where $\Delta n_g$ is the change in moles of gas.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9396,7 +9396,7 @@ Reaction is endothermic (Le Chatelier's principle).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9436,7 +9436,7 @@ rate order cannot be predicted from the stoichiometry.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9462,7 +9462,7 @@ rate order cannot be predicted from the stoichiometry.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9510,7 +9510,7 @@ Determine the rate equation, the value of $k$ with units, and the overall order.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/2_heat-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "2 Heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter"}, {"name": "2_heat Matter", "url": "https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter"}]
 }
 </script>
 
@@ -9600,10 +9600,10 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
 
 ---
 
@@ -9618,7 +9618,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [1_structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
+- [1_structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
 
 ## Learning Objectives
 
@@ -9673,7 +9673,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [2_heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [2_heat Matter](/chemistry/2-heat-matter/heat-matter/)
 
 ## Learning Objectives
 
@@ -9728,7 +9728,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [3_acids Bases](/chemistry/3-acids-bases/3_acids-bases/)
+- [3_acids Bases](/chemistry/3-acids-bases/acids-bases/)
 
 ## Learning Objectives
 
@@ -9783,7 +9783,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [4_organic](/chemistry/4-organic/4_organic/)
+- [4_organic](/chemistry/4-organic/organic/)
 
 ## Learning Objectives
 
@@ -9838,7 +9838,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [5_analytical](/chemistry/5-analytical/5_analytical/)
+- [5_analytical](/chemistry/5-analytical/analytical/)
 
 ## Learning Objectives
 
@@ -9961,31 +9961,31 @@ and mathematical content.
 
 Chemical bonding, intermolecular forces, reaction rates, equilibrium, and enthalpy changes.
 
-→ **[Full notes](/chemistry/1-structure-bonding/1_structure-bonding/)**
+→ **[Full notes](/chemistry/1-structure-bonding/structure-bonding/)**
 
 ### Energy & Matter
 
 Energy changes in reactions, Hess's law, bond enthalpies, and properties of matter.
 
-→ **[Full notes](/chemistry/2-heat-matter/2_heat-matter/)**
+→ **[Full notes](/chemistry/2-heat-matter/heat-matter/)**
 
 ### Acids & Bases
 
 pH calculations, strong and weak acids, buffers, neutralisation, and titration analysis.
 
-→ **[Full notes](/chemistry/3-acids-bases/3_acids-bases/)**
+→ **[Full notes](/chemistry/3-acids-bases/acids-bases/)**
 
 ### Organic Chemistry
 
 Hydrocarbons, functional groups, reaction mechanisms, isomerism, and organic synthesis.
 
-→ **[Full notes](/chemistry/4-organic/4_organic/)**
+→ **[Full notes](/chemistry/4-organic/organic/)**
 
 ### Analytical Chemistry
 
 Chromatography, spectroscopy, volumetric analysis, and instrumental methods.
 
-→ **[Full notes](/chemistry/5-analytical/5_analytical/)**
+→ **[Full notes](/chemistry/5-analytical/analytical/)**
 
 ## Study Tips
 
@@ -10112,22 +10112,22 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
 
 ---
 
 ## Organic
-URL: https://highers.wyattau.com/chemistry/4-organic/4_organic/
+URL: https://highers.wyattau.com/chemistry/4-organic/organic/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10441,7 +10441,7 @@ $\mathrm{CH_3\mathrm{COOCH_2\mathrm{CH_3}}} + \mathrm{NaOH} \to \mathrm{CH_3\mat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10578,7 +10578,7 @@ Images that rotate plane-polarised light in opposite directions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10608,7 +10608,7 @@ Images that rotate plane-polarised light in opposite directions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10667,7 +10667,7 @@ Images that rotate plane-polarised light in opposite directions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10747,7 +10747,7 @@ This example illustrates the limitations of certain synthetic routes at Higher l
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10780,7 +10780,7 @@ This example illustrates the limitations of certain synthetic routes at Higher l
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10818,7 +10818,7 @@ Advantages: renewable, carbon-neutral. Disadvantages: land use competition, lowe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10866,7 +10866,7 @@ For $\mathrm{C_3\mathrm{H_6\mathrm{O}}}$ ($M_r = 58$):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10901,7 +10901,7 @@ Three proton environments:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -10952,7 +10952,7 @@ cancelling dipoles.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -11016,7 +11016,7 @@ carboxylic acid, providing a route to chain-elongated compounds.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -11065,10 +11065,10 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
 
 ---
 
@@ -11296,14 +11296,14 @@ Ensure you have mastered the prerequisite material before attempting this advanc
 ---
 
 ## Structure Bonding
-URL: https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding/
+URL: https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -11585,7 +11585,7 @@ hydrogenation of ethene is $-137 \mathrm{ kJ/mol}$ Showing that the bond enthalp
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -11710,7 +11710,7 @@ Left charge: $-2 + 2 = 0$. Right charge: $2(+3) + 3(-2) = 0$. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -11737,7 +11737,7 @@ Left charge: $-2 + 2 = 0$. Right charge: $2(+3) + 3(-2) = 0$. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -11771,7 +11771,7 @@ Left charge: $-2 + 2 = 0$. Right charge: $2(+3) + 3(-2) = 0$. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -11818,7 +11818,7 @@ Left charge: $-2 + 2 = 0$. Right charge: $2(+3) + 3(-2) = 0$. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -11923,7 +11923,7 @@ Improved properties.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -11958,7 +11958,7 @@ molecules $\mathrm{Al_2\mathrm{Cl_6}}$ in the gas phase.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -11984,7 +11984,7 @@ polar.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -12024,7 +12024,7 @@ polar.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -12076,7 +12076,7 @@ silicon atoms, forming a giant covalent network similar to diamond.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -12121,7 +12121,7 @@ attraction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -12155,7 +12155,7 @@ $\mathrm{CuSO_4}$ (oxidation).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -12193,7 +12193,7 @@ Charge: $-1 + 5(-1) + 6(+1) = 0$ left, $0$ right. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -12250,24 +12250,24 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
 
 ## Computer-Science
 
 ---
 
 ## Algorithms
-URL: https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms/
+URL: https://highers.wyattau.com/computer-science/4-algorithms/algorithms/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -12317,7 +12317,7 @@ Size grows.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -12482,7 +12482,7 @@ def quick_sort(arr):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -12551,7 +12551,7 @@ def binary_search(arr, target):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -12778,7 +12778,7 @@ class HashTable:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -12870,7 +12870,7 @@ def dijkstra(graph, start):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -12970,7 +12970,7 @@ area (Triangle a b c) = let s = (a + b + c) / 2
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -13006,7 +13006,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -13056,87 +13056,14 @@ programming, and requires both theoretical knowledge and hands-on practice.
 ---
 
 ## Databases
-URL: https://highers.wyattau.com/computer-science/3-databases/3-databases/
+URL: https://highers.wyattau.com/computer-science/3-databases/databases/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3-databases"}]
-}
-</script>
-
-## Intuition
-
-A database is a structured collection of data organised for efficient retrieval and manipulation. Think of it as a highly organised filing cabinet where each drawer (table) contains related records, and each folder (row) holds specific information. The power of databases lies in their ability to store, retrieve, and update large amounts of data quickly and reliably, while maintaining relationships between different pieces of information.
-
-## Why This Matters
-
-Databases underpin virtually every digital system, from banking and healthcare to social media and e-commerce. Understanding how data is structured, queried, and protected is essential for any computer scientist. The relational model, SQL, and normalisation concepts taught at Highers level provide the foundation for working with data at any scale.
-
-## Key Concepts
-
-- **Relational model**: Data is organised into tables with rows and columns, linked by keys
-- **Primary and foreign keys**: Unique identifiers that establish relationships between tables
-- **Normalisation**: Reducing data redundancy by splitting data into related tables
-- **SQL**: The standard language for querying and manipulating relational data
-- **ACID properties**: Atomicity, Consistency, Isolation, Durability, guarantees for reliable transactions
-
-## Practical Applications
-
-- **Banking systems:** ACID transactions ensure money transfers are atomic, either the entire transfer succeeds or none of it does, preventing partial updates that could lose money.
-- **Healthcare records:** Normalised databases prevent duplicate patient records while maintaining referential integrity across departments.
-- **E-commerce platforms:** Proper indexing on product catalogs and order tables ensures fast searches even with millions of records.
-
-## Study Tips
-
-- **Draw entity-relationship diagrams:** For every database design question, sketch the ER diagram first. This visual representation prevents missing relationships and helps normalise the schema.
-- **Practise SQL queries against real databases:** Use SQLite or an online SQL editor to test queries. Understanding JOIN types requires seeing actual result sets.
-- **Normalise step by step:** Apply 1NF, 2NF, and 3NF systematically. Write down the functional dependencies, identify partial and transitive dependencies, and split tables accordingly.
-- **Memorise ACID properties:** These four guarantees are fundamental to database theory. Understanding what each property protects against (e.g., durability protects against crashes) builds intuition for system design.
-
-## Cross-References
-
-- **SQL Fundamentals**: Learn the language used to interact with databases
-- **[Networks](https://alevel.wyattau.com/computer-science/diagnostics/diag-networks/)**: How databases are accessed across networks
-- **Data Security**: Protecting database contents from unauthorised access
-
-## Common Mistakes
-
-**Confusing primary key with foreign key:** A primary key uniquely identifies each record in a table. A foreign key references a primary key in another table to create relationships. Using the wrong key type breaks referential integrity.
-
-**Assuming 1NF is sufficient normalisation:** First Normal Form eliminates repeating groups but does not address partial or transitive dependencies. Most practical databases should be in at least 3NF to avoid update anomalies.
-
-**Ignoring NULL behaviour in SQL:** NULL is not equal to NULL (`NULL = NULL` returns UNKNOWN, not TRUE). Use `IS NULL` or `IS NOT NULL` for null checks. Aggregation functions like COUNT ignore NULLs, which can produce unexpected results.
-
-## Summary
-
-Databases store structured data organised into tables with rows and columns,
-linked by primary and foreign keys. The relational model uses SQL for data
-manipulation and supports ACID transactions for reliability. Normalisation
-(1NF through BCNF) reduces redundancy by eliminating partial and transitive
-dependencies. Understanding entity-relationship modelling, SQL queries, and
-normal forms is essential for designing databases that are efficient, consistent,
-and maintainable.
-
-## See also
-
-- [Database Design and Development](/computer-science/3-databases/3_databases/)
-- [Databases](/computer-science/3-databases/)
-- [Computer Systems](/computer-science/1-hardware/1_hardware/)
-
----
-
-## Databases
-URL: https://highers.wyattau.com/computer-science/3-databases/3_databases/
-
-<!-- Breadcrumb Schema for SEO -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -13316,7 +13243,7 @@ delete the enrolments).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -13492,7 +13419,7 @@ CREATE TABLE Product (
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -13564,7 +13491,7 @@ Different format.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -13864,7 +13791,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -13925,9 +13852,9 @@ See the examples integrated throughout the sections above.
 
 ## Cross-References
 
-- [Software](/computer-science/2-software/2_software/) covers the software engineering principles used to design and implement database systems.
-- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware/) explains the storage and processing architecture that determines database performance characteristics.
-- [Algorithms](/computer-science/4-algorithms/4_algorithms/) provides the sorting, searching, and graph algorithms used in database query optimisation.
+- [Software](/computer-science/2-software/software/) covers the software engineering principles used to design and implement database systems.
+- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/) explains the storage and processing architecture that determines database performance characteristics.
+- [Algorithms](/computer-science/4-algorithms/algorithms/) provides the sorting, searching, and graph algorithms used in database query optimisation.
 
 ## Intuition
 
@@ -14310,14 +14237,14 @@ will eventually be slower regardless of constant factors.
 ---
 
 ## Hardware
-URL: https://highers.wyattau.com/computer-science/1-hardware/1_hardware/
+URL: https://highers.wyattau.com/computer-science/1-hardware/hardware/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -14654,7 +14581,7 @@ because the human eye cannot perceive small differences in colour or detail.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -15051,7 +14978,7 @@ Restores the saved state, and resumes the calculation. The user does not notice 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -15104,7 +15031,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -15187,15 +15114,15 @@ implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
 ## Cross-References
 
-- [Software](/computer-science/2-software/2_software/) covers the operating systems and applications that run on the hardware foundations described here.
-- [Algorithms](/computer-science/4-algorithms/4_algorithms/) explains the computational methods that hardware executes through its instruction set architecture.
-- [Networks](/computer-science/5-networks/5_networks/) extends hardware concepts to the communication infrastructure connecting distributed systems.
+- [Software](/computer-science/2-software/software/) covers the operating systems and applications that run on the hardware foundations described here.
+- [Algorithms](/computer-science/4-algorithms/algorithms/) explains the computational methods that hardware executes through its instruction set architecture.
+- [Networks](/computer-science/5-networks/networks/) extends hardware concepts to the communication infrastructure connecting distributed systems.
 
 ---
 
@@ -15210,7 +15137,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [1_hardware](/computer-science/1-hardware/1_hardware/)
+- [1_hardware](/computer-science/1-hardware/hardware/)
 
 ## Learning Objectives
 
@@ -15265,7 +15192,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [2_software](/computer-science/2-software/2_software/)
+- [2_software](/computer-science/2-software/software/)
 
 ## Learning Objectives
 
@@ -15320,8 +15247,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [Databases](/computer-science/3-databases/3-databases/)
-- [3_databases](/computer-science/3-databases/3_databases/)
+- [Databases](/computer-science/3-databases/databases/)
 
 ## Learning Objectives
 
@@ -15376,7 +15302,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [4_algorithms](/computer-science/4-algorithms/4_algorithms/)
+- [4_algorithms](/computer-science/4-algorithms/algorithms/)
 
 ## Learning Objectives
 
@@ -15431,7 +15357,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [5_networks](/computer-science/5-networks/5_networks/)
+- [5_networks](/computer-science/5-networks/networks/)
 
 ## Learning Objectives
 
@@ -15554,31 +15480,31 @@ design skills.
 
 Processor architecture, memory, input/output, operating systems, and system performance.
 
-→ **[Full notes](https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware/)**
+→ **[Full notes](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/)**
 
 ### Software Design & Development
 
 Programming constructs, software development lifecycle, testing, and modular design.
 
-→ **[Full notes](/computer-science/2-software/2_software/)**
+→ **[Full notes](/computer-science/2-software/software/)**
 
 ### Database Design & Development
 
 Relational databases, SQL, normalisation, entity-relationship modelling, and data integrity.
 
-→ **[Full notes](https://leaving-cert.wyattau.com/computer-science/3-databases/3_databases/)**
+→ **[Full notes](https://leaving-cert.wyattau.com/computer-science/3-databases/databases/)**
 
 ### Algorithms & Data Structures
 
 Searching, sorting, complexity analysis, abstract data types, and algorithm design.
 
-→ **[Full notes](/computer-science/4-algorithms/4_algorithms/)**
+→ **[Full notes](/computer-science/4-algorithms/algorithms/)**
 
 ### Web Design & Development
 
 HTML, CSS, JavaScript, web architecture, HTTP, and client-server model.
 
-→ **[Full notes](/computer-science/5-networks/5_networks/)**
+→ **[Full notes](/computer-science/5-networks/networks/)**
 
 ## Study Tips
 
@@ -15705,14 +15631,14 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 ---
 
 ## Networks
-URL: https://highers.wyattau.com/computer-science/5-networks/5_networks/
+URL: https://highers.wyattau.com/computer-science/5-networks/networks/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/5_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/networks"}]
 }
 </script>
 
@@ -16103,7 +16029,7 @@ if (!validateEmail(email)) {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/5_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/networks"}]
 }
 </script>
 
@@ -16383,7 +16309,7 @@ another.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/5_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/networks"}]
 }
 </script>
 
@@ -16425,7 +16351,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/5_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/networks"}]
 }
 </script>
 
@@ -16492,9 +16418,9 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [Hardware](/computer-science/1-hardware/1_hardware/) -- Network interfaces and protocols depend on the physical hardware layer of computing systems.
-- [Software](/computer-science/2-software/2_software/) -- Network protocols are implemented in software, connecting hardware communication to operating system services.
-- [Databases](/computer-science/3-databases/3_databases/) -- Client-server database architectures rely on network protocols for data transmission.
+- [Hardware](/computer-science/1-hardware/hardware/) -- Network interfaces and protocols depend on the physical hardware layer of computing systems.
+- [Software](/computer-science/2-software/software/) -- Network protocols are implemented in software, connecting hardware communication to operating system services.
+- [Databases](/computer-science/3-databases/databases/) -- Client-server database architectures rely on network protocols for data transmission.
 
 ---
 
@@ -16724,14 +16650,14 @@ Ensure you have mastered the prerequisite material before attempting this advanc
 ---
 
 ## Software
-URL: https://highers.wyattau.com/computer-science/2-software/2_software/
+URL: https://highers.wyattau.com/computer-science/2-software/software/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
@@ -16903,7 +16829,7 @@ END FUNCTION
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
@@ -17446,7 +17372,7 @@ def add(a, b):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
@@ -17491,7 +17417,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
@@ -17564,22 +17490,22 @@ practical implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware/) provides the physical platform that software executes on, including processor and memory architecture.
-- [Databases](https://leaving-cert.wyattau.com/computer-science/3-databases/3_databases/) covers data management software that is a key application of software engineering principles.
-- [Algorithms](/computer-science/4-algorithms/4_algorithms/) defines the computational procedures that software implements to solve problems efficiently.
+- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/) provides the physical platform that software executes on, including processor and memory architecture.
+- [Databases](https://leaving-cert.wyattau.com/computer-science/3-databases/databases/) covers data management software that is a key application of software engineering principles.
+- [Algorithms](/computer-science/4-algorithms/algorithms/) defines the computational procedures that software implements to solve problems efficiently.
 
 ## Maths
 
 ---
 
 ## Algebra Functions
-URL: https://highers.wyattau.com/maths/1-algebra-functions/1_algebra-functions/
+URL: https://highers.wyattau.com/maths/1-algebra-functions/algebra-functions/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -18405,21 +18331,21 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Trigonometry](/maths/2-trigonometry/2_trigonometry/) -- Trigonometric functions extend the function concept and are used in solving equations and modelling periodic phenomena.
-- [Calculus](/maths/3-calculus/3_calculus/) -- Differentiation and integration of functions are core techniques that build on algebraic manipulation.
-- [Vectors](/maths/4-vectors/4_vectors/) -- Vector algebra uses function concepts to describe displacement, velocity, and force in multiple dimensions.
+- [Trigonometry](/maths/2-trigonometry/trigonometry/) -- Trigonometric functions extend the function concept and are used in solving equations and modelling periodic phenomena.
+- [Calculus](/maths/3-calculus/calculus/) -- Differentiation and integration of functions are core techniques that build on algebraic manipulation.
+- [Vectors](/maths/4-vectors/vectors/) -- Vector algebra uses function concepts to describe displacement, velocity, and force in multiple dimensions.
 
 ---
 
 ## Calculus
-URL: https://highers.wyattau.com/maths/3-calculus/3_calculus/
+URL: https://highers.wyattau.com/maths/3-calculus/calculus/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -18620,7 +18546,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -18810,7 +18736,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -19008,7 +18934,7 @@ General solution: $y = Ae^x + Be^{2x} + 2e^{3x}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -19097,7 +19023,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -19138,7 +19064,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -19635,7 +19561,7 @@ Functions, notation, domain/range, quadratic functions, composite and inverse fu
 transformations, and polynomial algebra. Algebra carries the largest mark share in the exam
 (30 to 45 percent across the papers).
 
-→ **[Full notes](/maths/1-algebra-functions/1_algebra-functions/)**
+→ **[Full notes](/maths/1-algebra-functions/algebra-functions/)**
 
 ### Trigonometry & Geometry
 
@@ -19643,7 +19569,7 @@ Trigonometric functions, identities, equations, addition formulae, wave function
 applications. Geometry contributes roughly 15 to 35 percent of marks, trigonometry 10 to 25
 percent.
 
-→ **[Full notes](/maths/2-trigonometry/2_trigonometry/)**
+→ **[Full notes](/maths/2-trigonometry/trigonometry/)**
 
 ### Calculus
 
@@ -19651,19 +19577,19 @@ Differentiation and integration of polynomial, trigonometric, and exponential fu
 applications to rates of change and areas. Calculus contributes roughly 15 to 40 percent of marks
 and is usually the discriminator between grades.
 
-→ **[Full notes](/maths/3-calculus/3_calculus/)**
+→ **[Full notes](/maths/3-calculus/calculus/)**
 
 ### Vectors & Matrices
 
 Vector components, scalar product, angle between vectors, vector geometry, and matrix operations.
 
-→ **[Full notes](/maths/4-vectors/4_vectors/)**
+→ **[Full notes](/maths/4-vectors/vectors/)**
 
 ### Statistics & Probability
 
 Probability distributions, statistical analysis, data interpretation, and hypothesis testing.
 
-→ **[Full notes](/maths/5-statistics/5_statistics/)**
+→ **[Full notes](/maths/5-statistics/statistics/)**
 
 ## Does Higher Maths include mechanics?
 
@@ -19794,14 +19720,14 @@ import PracticeProblem from "@components/PracticeProblem";
 ---
 
 ## Statistics
-URL: https://highers.wyattau.com/maths/5-statistics/5_statistics/
+URL: https://highers.wyattau.com/maths/5-statistics/statistics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/5_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/statistics"}]
 }
 </script>
 
@@ -20211,7 +20137,7 @@ There is a very strong positive linear correlation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/5_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/statistics"}]
 }
 </script>
 
@@ -20468,7 +20394,7 @@ Regression on $x$. The remaining 15% is due to other factors or random variation
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/5_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/statistics"}]
 }
 </script>
 
@@ -20527,7 +20453,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/5_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/statistics"}]
 }
 </script>
 
@@ -20610,21 +20536,21 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Algebra and Functions](/maths/1-algebra-functions/1_algebra-functions/) -- Statistical distributions are defined using algebraic functions, connecting probability to function theory.
-- [Calculus](/maths/3-calculus/3_calculus/) -- Continuous probability distributions require integration to calculate probabilities.
-- [Dynamics and Space](/physics/2-dynamics-space/2_dynamics-space/) -- Statistical methods are used to analyse experimental data in physics investigations.
+- [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Statistical distributions are defined using algebraic functions, connecting probability to function theory.
+- [Calculus](/maths/3-calculus/calculus/) -- Continuous probability distributions require integration to calculate probabilities.
+- [Dynamics and Space](/physics/2-dynamics-space/dynamics-space/) -- Statistical methods are used to analyse experimental data in physics investigations.
 
 ---
 
 ## Trigonometry
-URL: https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry/
+URL: https://highers.wyattau.com/maths/2-trigonometry/trigonometry/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -21070,7 +20996,7 @@ $a\sin x + b\cos x$ is $R$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -21229,7 +21155,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -21356,7 +21282,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -21406,7 +21332,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -21472,21 +21398,21 @@ applying these mathematical techniques.
 
 ## Cross-References
 
-- [Algebra and Functions](/maths/1-algebra-functions/1_algebra-functions/) -- Trigonometric functions are transcendental functions that extend the concept of function beyond polynomials.
-- [Calculus](/maths/3-calculus/3_calculus/) -- Differentiation and integration of trigonometric functions are essential techniques in calculus.
-- [Vectors](/maths/4-vectors/4_vectors/) -- Trigonometry is used to resolve vectors into components and find angles between vectors.
+- [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Trigonometric functions are transcendental functions that extend the concept of function beyond polynomials.
+- [Calculus](/maths/3-calculus/calculus/) -- Differentiation and integration of trigonometric functions are essential techniques in calculus.
+- [Vectors](/maths/4-vectors/vectors/) -- Trigonometry is used to resolve vectors into components and find angles between vectors.
 
 ---
 
 ## Vectors
-URL: https://highers.wyattau.com/maths/4-vectors/4_vectors/
+URL: https://highers.wyattau.com/maths/4-vectors/vectors/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -21687,7 +21613,7 @@ $AC$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -21830,7 +21756,7 @@ this matrix represents an enlargement by scale factor 1 (i.e., the identity/no t
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -22003,7 +21929,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -22150,7 +22076,7 @@ as columns.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -22205,7 +22131,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -22270,9 +22196,9 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Algebra and Functions](/maths/1-algebra-functions/1_algebra-functions/) -- Vector operations use algebraic techniques including dot product and cross product.
-- [Trigonometry](/maths/2-trigonometry/2_trigonometry/) -- Angles between vectors are calculated using trigonometric relationships and the dot product formula.
-- [Mechanics](/physics/1-mechanics/1_mechanics/) -- Forces, displacement, and velocity are vector quantities analysed using vector algebra.
+- [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Vector operations use algebraic techniques including dot product and cross product.
+- [Trigonometry](/maths/2-trigonometry/trigonometry/) -- Angles between vectors are calculated using trigonometric relationships and the dot product formula.
+- [Mechanics](/physics/1-mechanics/mechanics/) -- Forces, displacement, and velocity are vector quantities analysed using vector algebra.
 
 ## Physics
 
@@ -22678,7 +22604,7 @@ friction in the cord reduce the total mechanical energy, producing heat.
 ---
 
 ## Dynamics Space
-URL: https://highers.wyattau.com/physics/2-dynamics-space/2_dynamics-space/
+URL: https://highers.wyattau.com/physics/2-dynamics-space/dynamics-space/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -22693,7 +22619,7 @@ import PhetSimulation from "@components/PhetSimulation";
 ### Motion in a Straight Line
 
 Displacement, velocity, and acceleration are related through the kinematic equations (covered in
-[Mechanics](/physics/1-mechanics/1_mechanics/)).
+[Mechanics](/physics/1-mechanics/mechanics/)).
 
 ### Graphical Analysis
 
@@ -23605,9 +23531,9 @@ The potential difference: $\Delta V = (-5.97 + 6.25) \times 10^7 = 2.8 \times 10
 
 ## Cross-References
 
-- [Mechanics](/physics/1-mechanics/1_mechanics/) -- Dynamics extends kinematics by introducing forces that cause the motion described in mechanics.
-- [Electricity](/physics/3-electricity/3_electricity/) -- Gravitational and electric fields share mathematical similarities, connecting dynamics to electrostatics.
-- [Particles and Waves](/physics/4-particles-waves/4_particles-waves/) -- Momentum conservation in particle physics applies the same dynamic principles at the quantum scale.
+- [Mechanics](/physics/1-mechanics/mechanics/) -- Dynamics extends kinematics by introducing forces that cause the motion described in mechanics.
+- [Electricity](/physics/3-electricity/electricity/) -- Gravitational and electric fields share mathematical similarities, connecting dynamics to electrostatics.
+- [Particles and Waves](/physics/4-particles-waves/particles-waves/) -- Momentum conservation in particle physics applies the same dynamic principles at the quantum scale.
 
 ## Intuition
 
@@ -23620,7 +23546,7 @@ Stellar physics and cosmology apply these same dynamic principles to understand 
 ---
 
 ## Electricity
-URL: https://highers.wyattau.com/physics/3-electricity/3_electricity/
+URL: https://highers.wyattau.com/physics/3-electricity/electricity/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -24587,9 +24513,9 @@ the speed of light.
 
 ## Cross-References
 
-- [Mechanics](/physics/1-mechanics/1_mechanics/) -- Electric circuits involve energy transfer, connecting electrical power to mechanical work and energy conservation.
-- [Waves and Radiation](/physics/5-waves-radiation/5_waves-radiation/) -- Electromagnetic waves are produced by accelerating charges, linking electricity to wave phenomena.
-- [Dynamics and Space](/physics/2-dynamics-space/2_dynamics-space/) -- Electric and magnetic fields affect the motion of charged particles, connecting electricity to dynamics.
+- [Mechanics](/physics/1-mechanics/mechanics/) -- Electric circuits involve energy transfer, connecting electrical power to mechanical work and energy conservation.
+- [Waves and Radiation](/physics/5-waves-radiation/waves-radiation/) -- Electromagnetic waves are produced by accelerating charges, linking electricity to wave phenomena.
+- [Dynamics and Space](/physics/2-dynamics-space/dynamics-space/) -- Electric and magnetic fields affect the motion of charged particles, connecting electricity to dynamics.
 
 ## Intuition
 
@@ -24612,7 +24538,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [1_mechanics](/physics/1-mechanics/1_mechanics/)
+- [1_mechanics](/physics/1-mechanics/mechanics/)
 
 ## Learning Objectives
 
@@ -24667,7 +24593,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [2_dynamics Space](/physics/2-dynamics-space/2_dynamics-space/)
+- [2_dynamics Space](/physics/2-dynamics-space/dynamics-space/)
 
 ## Learning Objectives
 
@@ -24722,7 +24648,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [3_electricity](/physics/3-electricity/3_electricity/)
+- [3_electricity](/physics/3-electricity/electricity/)
 
 ## Learning Objectives
 
@@ -24777,7 +24703,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [4_particles Waves](/physics/4-particles-waves/4_particles-waves/)
+- [4_particles Waves](/physics/4-particles-waves/particles-waves/)
 
 ## Learning Objectives
 
@@ -24832,7 +24758,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [5_waves Radiation](/physics/5-waves-radiation/5_waves-radiation/)
+- [5_waves Radiation](/physics/5-waves-radiation/waves-radiation/)
 
 ## Learning Objectives
 
@@ -24955,32 +24881,32 @@ science degrees.
 
 Kinematics, forces, energy, power, projectiles, and Newton's laws of motion.
 
-→ **[Full notes](https://leaving-cert.wyattau.com/physics/1-mechanics/1_mechanics/)**
+→ **[Full notes](https://leaving-cert.wyattau.com/physics/1-mechanics/mechanics/)**
 
 ### Dynamics & Space
 
 Momentum, impulse, collisions, gravitation, orbital mechanics, and space physics.
 
-→ **[Full notes](/physics/2-dynamics-space/2_dynamics-space/)**
+→ **[Full notes](/physics/2-dynamics-space/dynamics-space/)**
 
 ### Electricity
 
 Circuit analysis, Ohm's law, power, internal resistance, AC circuits, and semiconductor behaviour.
 
-→ **[Full notes](https://leaving-cert.wyattau.com/physics/3-electricity/3_electricity/)**
+→ **[Full notes](https://leaving-cert.wyattau.com/physics/3-electricity/electricity/)**
 
 ### Particles & Waves
 
 Wave properties, refraction, diffraction, interference, the photoelectric effect, and particle
 physics.
 
-→ **[Full notes](/physics/4-particles-waves/4_particles-waves/)**
+→ **[Full notes](/physics/4-particles-waves/particles-waves/)**
 
 ### Waves & Radiation
 
 Electromagnetic spectrum, nuclear radiation, half-life, nuclear reactions, and dosimetry.
 
-→ **[Full notes](/physics/5-waves-radiation/5_waves-radiation/)**
+→ **[Full notes](/physics/5-waves-radiation/waves-radiation/)**
 
 ## Study Tips
 
@@ -25111,7 +25037,7 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 ---
 
 ## Mechanics
-URL: https://highers.wyattau.com/physics/1-mechanics/1_mechanics/
+URL: https://highers.wyattau.com/physics/1-mechanics/mechanics/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -25988,9 +25914,9 @@ Surface with no vertical acceleration.
 
 ## Cross-References
 
-- [Dynamics and Space](/physics/2-dynamics-space/2_dynamics-space/) -- Forces cause acceleration, connecting the kinematic description of motion to the dynamic explanation.
-- [Waves and Radiation](/physics/5-waves-radiation/5_waves-radiation/) -- Simple harmonic motion in mechanics shares mathematical treatment with wave phenomena.
-- [Algebra and Functions](/maths/1-algebra-functions/1_algebra-functions/) -- Kinematic equations are algebraic relationships between displacement, velocity, and time.
+- [Dynamics and Space](/physics/2-dynamics-space/dynamics-space/) -- Forces cause acceleration, connecting the kinematic description of motion to the dynamic explanation.
+- [Waves and Radiation](/physics/5-waves-radiation/waves-radiation/) -- Simple harmonic motion in mechanics shares mathematical treatment with wave phenomena.
+- [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Kinematic equations are algebraic relationships between displacement, velocity, and time.
 
 ## Intuition
 
@@ -26003,14 +25929,14 @@ The intuition for circular motion is that **something must constantly pull the o
 ---
 
 ## Particles Waves
-URL: https://highers.wyattau.com/physics/4-particles-waves/4_particles-waves/
+URL: https://highers.wyattau.com/physics/4-particles-waves/particles-waves/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/4_particles-waves"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/particles-waves"}]
 }
 </script>
 
@@ -26160,7 +26086,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/4_particles-waves"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/particles-waves"}]
 }
 </script>
 
@@ -26260,7 +26186,7 @@ The total energy of the photons equals $2m_e c^2$ plus any kinetic energy.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/4_particles-waves"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/particles-waves"}]
 }
 </script>
 
@@ -26350,7 +26276,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/4_particles-waves"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/particles-waves"}]
 }
 </script>
 
@@ -26390,7 +26316,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/4_particles-waves"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "4 Particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves"}, {"name": "4_particles Waves", "url": "https://highers.wyattau.com/physics/4-particles-waves/particles-waves"}]
 }
 </script>
 
@@ -26905,14 +26831,14 @@ Ensure you have mastered the prerequisite material before attempting this advanc
 ---
 
 ## Waves Radiation
-URL: https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation/
+URL: https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation"}]
 }
 </script>
 
@@ -27138,7 +27064,7 @@ require numbers ranging from 1 to a trillion. The logarithmic decibel scale comp
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation"}]
 }
 </script>
 
@@ -27265,7 +27191,7 @@ Background radiation comes from:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation"}]
 }
 </script>
 
@@ -27305,7 +27231,7 @@ Background radiation comes from:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation"}]
 }
 </script>
 
@@ -27807,6 +27733,6 @@ Where $\tau$ is the dead time.
 
 ## Cross-References
 
-- [Electricity](/physics/3-electricity/3_electricity/) -- Electromagnetic waves are produced by oscillating charges, connecting wave theory to electricity.
-- [Particles and Waves](/physics/4-particles-waves/4_particles-waves/) -- Wave-particle duality shows that particles exhibit wave properties, bridging classical and quantum physics.
-- [Trigonometry](/maths/2-trigonometry/2_trigonometry/) -- Wave equations use trigonometric functions to describe amplitude, wavelength, and phase.
+- [Electricity](/physics/3-electricity/electricity/) -- Electromagnetic waves are produced by oscillating charges, connecting wave theory to electricity.
+- [Particles and Waves](/physics/4-particles-waves/particles-waves/) -- Wave-particle duality shows that particles exhibit wave properties, bridging classical and quantum physics.
+- [Trigonometry](/maths/2-trigonometry/trigonometry/) -- Wave equations use trigonometric functions to describe amplitude, wavelength, and phase.

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "03 The Financial Sector", "url": "https://alevel.wyattau.com/economics/macro/03-the-financial-sector"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "03 The Financial Sector", "url": "https://alevel.wyattau.com/economics/macro/the-financial-sector"}]
 }
 </script>
 
@@ -1268,15 +1268,15 @@ largest component of household wealth.
 
 ## Cross-References
 
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/) defines GDP, inflation, and unemployment metrics that monetary policy aims to stabilise.
-- [Fiscal Policy](/economics/macro/04-fiscal-policy/) explains how government borrowing, taxation, and spending interact with financial markets and interest rates.
-- [Aggregate Demand and Supply](/economics/macro/02-aggregate-demand-and-supply/) shows how changes in the money supply and interest rates shift AD through the monetary policy transmission mechanism.
-- [Market Failure](/economics/microeconomics/03-market-failure/) provides the theoretical framework for understanding information asymmetry, adverse selection, and moral hazard in banking.
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/) defines GDP, inflation, and unemployment metrics that monetary policy aims to stabilise.
+- [Fiscal Policy](/economics/macro/fiscal-policy/) explains how government borrowing, taxation, and spending interact with financial markets and interest rates.
+- [Aggregate Demand and Supply](/economics/macro/aggregate-demand-and-supply/) shows how changes in the money supply and interest rates shift AD through the monetary policy transmission mechanism.
+- [Market Failure](/economics/microeconomics/market-failure/) provides the theoretical framework for understanding information asymmetry, adverse selection, and moral hazard in banking.
 :::
 
 ## Related in this track
 
-- [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/)
-- [Development Economics](/economics/macro/08-development-economics/)
-- [Fiscal Policy](/economics/macro/04-fiscal-policy/)
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/)
+- [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)
+- [Development Economics](/economics/macro/development-economics/)
+- [Fiscal Policy](/economics/macro/fiscal-policy/)
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/)

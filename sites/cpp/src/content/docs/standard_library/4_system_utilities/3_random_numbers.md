@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "4_system_utilities", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities"}, {"name": "3_random_numbers", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities/3_random_numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "4_system_utilities", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities"}, {"name": "3_random_numbers", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities/random_numbers"}]
 }
 </script>
 
@@ -302,9 +302,9 @@ Values in pairs, so the distribution object may cache one value internally for e
 
 ## See Also
 
-- [Filesystem Library](/standard_library/4_system_utilities/1_filesystem/)
-- [Chrono Library](/standard_library/4_system_utilities/2_chrono/)
-- [Regular Expressions](/standard_library/4_system_utilities/4_regular_expressions/)
+- [Filesystem Library](/standard_library/4_system_utilities/filesystem/)
+- [Chrono Library](/standard_library/4_system_utilities/chrono/)
+- [Regular Expressions](/standard_library/4_system_utilities/regular_expressions/)
 
 ### Engine State, Serialization, and Reproducibility
 
@@ -629,6 +629,6 @@ PRNG.
 
 ## Related in this track
 
-- [Chrono Library](/standard_library/4_system_utilities/2_chrono/)
-- [Filesystem Library](/standard_library/4_system_utilities/1_filesystem/)
-- [Regular Expressions](/standard_library/4_system_utilities/4_regular_expressions/)
+- [Chrono Library](/standard_library/4_system_utilities/chrono/)
+- [Filesystem Library](/standard_library/4_system_utilities/filesystem/)
+- [Regular Expressions](/standard_library/4_system_utilities/regular_expressions/)

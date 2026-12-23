@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "3 Probability", "url": "https://ap.wyattau.com/statistics/3-probability"}, {"name": "3_probability", "url": "https://ap.wyattau.com/statistics/3-probability/3_probability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "3 Probability", "url": "https://ap.wyattau.com/statistics/3-probability"}, {"name": "3_probability", "url": "https://ap.wyattau.com/statistics/3-probability/probability"}]
 }
 </script>
 

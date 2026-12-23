@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -113,7 +113,7 @@ Methyl propanoate, ethyl ethanoate, etc.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -194,7 +194,7 @@ Cycloalkanes.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -271,7 +271,7 @@ Poly(chloroethene), PVC.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -295,7 +295,7 @@ Similar to alkenes but can undergo two successive addition reactions due to two 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -349,7 +349,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -444,7 +444,7 @@ Catalysed by concentrated H$_2$SO$_4$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -545,7 +545,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -622,7 +622,7 @@ For condensation polymers, identify the repeating unit and add back the eliminat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -705,7 +705,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -750,7 +750,7 @@ Versa.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -800,7 +800,7 @@ Cycloalkanes can have cis-trans isomerism when substituents are on different sid
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -843,7 +843,7 @@ Identifies functional groups by absorption of IR radiation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -907,7 +907,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -1153,7 +1153,7 @@ $-\mathrm{OH}$ group. No reaction occurs (the orange solution remains orange).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -1190,8 +1190,8 @@ $-\mathrm{OH}$ group. No reaction occurs (the orange solution remains orange).
 | Topic               | Site    | Link                                                                                             |
 | ------------------- | ------- | ------------------------------------------------------------------------------------------------ |
 | [Organic Chemistry] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/organic-chemistry/introduction) |
-| [Organic Chemistry] | IB      | [View](https://ib.wyattau.com/chemistry/10-organic-chemistry/1_organic-chemistry/)        |
-| [Organic Chemistry] | DSE     | [View](https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry/)       |
+| [Organic Chemistry] | IB      | [View](https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry/)        |
+| [Organic Chemistry] | DSE     | [View](https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry/)       |
 
 </div>
 
@@ -1204,5 +1204,5 @@ linked above.
 ## See Also
 
 - [Organic Chemistry](./)
-- [Organic Chemistry (Advanced)](/chemistry/10-organic-chemistry/2_organic-chemistry-advanced/)
+- [Organic Chemistry (Advanced)](/chemistry/10-organic-chemistry/organic-chemistry-advanced/)
 - [IB Chemistry](/)

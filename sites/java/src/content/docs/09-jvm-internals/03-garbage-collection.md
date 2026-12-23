@@ -11,7 +11,7 @@ description: "An object is garbage when it is no longer reachable from any live 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "03 Garbage Collection", "url": "https://java.wyattau.com/09-jvm-internals/03-garbage-collection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "03 Garbage Collection", "url": "https://java.wyattau.com/09-jvm-internals/garbage-collection"}]
 }
 </script>
 
@@ -842,10 +842,10 @@ Garbage collection is the JVM's automatic memory manager. It traces from GC root
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ## Related in this track
 
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/)
-- [JIT Compilation and Deoptimization](/09-jvm-internals/02-jit-compilation/)
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/)
+- [JIT Compilation and Deoptimization](/09-jvm-internals/jit-compilation/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "5 Modern Physics", "url": "https://leaving-cert.wyattau.com/physics/5-modern-physics"}, {"name": "5_modern Physics", "url": "https://leaving-cert.wyattau.com/physics/5-modern-physics/5_modern-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "5 Modern Physics", "url": "https://leaving-cert.wyattau.com/physics/5-modern-physics"}, {"name": "5_modern Physics", "url": "https://leaving-cert.wyattau.com/physics/5-modern-physics/modern-physics"}]
 }
 </script>
 
@@ -900,9 +900,9 @@ and past paper questions, is essential for success in examinations.
 
 ## Cross-References
 
-- **[Light and Waves](/physics/2-waves/2_waves/):** Covers wave properties and the electromagnetic spectrum, connecting to wave-particle duality and the photoelectric effect.
-- **[Heat and Thermodynamics](/physics/4-heat/4_heat/):** Explores kinetic theory and temperature concepts that relate to atomic and nuclear physics.
-- **[Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/):** Chemistry notes on electronic configuration and periodic trends that complement the atomic models covered here.
+- **[Light and Waves](/physics/2-waves/waves/):** Covers wave properties and the electromagnetic spectrum, connecting to wave-particle duality and the photoelectric effect.
+- **[Heat and Thermodynamics](/physics/4-heat/heat/):** Explores kinetic theory and temperature concepts that relate to atomic and nuclear physics.
+- **[Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/):** Chemistry notes on electronic configuration and periodic trends that complement the atomic models covered here.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering modern physics, mechanics, and other topics.
 
 ## Common Mistakes

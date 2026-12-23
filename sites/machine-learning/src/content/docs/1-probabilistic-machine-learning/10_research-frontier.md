@@ -12,7 +12,7 @@ description: "The research frontier of probabilistic machine learning: posterior
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "10_research-frontier", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/10_research-frontier"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "10_research-frontier", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/research-frontier"}]
 }
 </script>
 
@@ -41,7 +41,7 @@ conformal prediction each become the subject.
 The deep-learning question is the frontier of frontiers: networks with more
 parameters than data points interpolate their training set and generalise well,
 which contradicts the classical capacity theory of
-[page 7](/1-probabilistic-machine-learning/7_statistical-learning-theory/); and
+[page 7](/1-probabilistic-machine-learning/statistical-learning-theory/); and
 nobody has a complete account of why.
 
 ## 1. Posterior contraction in nonparametric Bayes
@@ -80,7 +80,7 @@ boundary is still being mapped.
 
 ## 2. The deep learning theory problem
 
-Classical theory [page 7](/1-probabilistic-machine-learning/7_statistical-learning-theory/)
+Classical theory [page 7](/1-probabilistic-machine-learning/statistical-learning-theory/)
 bounds the generalisation gap by capacity: a class with VC dimension $d$ needs
 $n \gg d$ samples. Deep networks routinely have parameters outnumbering samples
 by orders of magnitude, fit the training set to zero error; *interpolate*; and
@@ -186,14 +186,14 @@ nuisance functions without contaminating the causal parameter).
 ## Cross-References
 
 - **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the finite-dimensional result whose infinite-dimensional failure opens §1.
-- **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; the capacity theory the deep-learning problem stress-tests.
+- **[Statistical Learning Theory](/1-probabilistic-machine-learning/statistical-learning-theory/)**; the capacity theory the deep-learning problem stress-tests.
 - **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/sobolev-spaces/)**; the smoothness scale in which contraction rates are stated.
-- **[Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)**; the permutation argument, of which conformal validity is a corollary.
-- **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; scalable approximate inference, the enabling technology for nonparametric Bayes.
+- **[Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)**; the permutation argument, of which conformal validity is a corollary.
+- **[Variational Inference](/1-probabilistic-machine-learning/variational-inference/)**; scalable approximate inference, the enabling technology for nonparametric Bayes.
 
 ## Related in this track
 
-- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)
-- [Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)
-- [Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)
-- [Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)
+- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)
+- [Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)
+- [Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)
+- [Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)

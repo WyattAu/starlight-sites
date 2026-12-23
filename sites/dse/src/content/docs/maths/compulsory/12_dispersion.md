@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/12_dispersion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/dispersion"}]
 }
 </script>
 
@@ -23,7 +23,7 @@ interpretation of data. In the DSE compulsory syllabus, we focus on **descriptiv
 ./4-statistics-and-probability/2_statistics** -- Summarising a dataset through measures of central
 tendency and measures of dispersion. This page Also covers grouped data techniques and graphical
 representations such as box-and-whisker plots. These tools are frequently combined with
-[probability](/maths/compulsory/11_probability/) concepts in exam questions.
+[probability](/maths/compulsory/probability/) concepts in exam questions.
 
 ## Measures of Central Tendency
 
@@ -412,7 +412,7 @@ While not computed algebraically in the compulsory syllabus, students should rec
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/12_dispersion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/dispersion"}]
 }
 </script>
 
@@ -627,7 +627,7 @@ For the A-Level treatment of this topic, see
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/12_dispersion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/dispersion"}]
 }
 </script>
 
@@ -644,7 +644,7 @@ with other DSE mathematics topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/12_dispersion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/dispersion"}]
 }
 </script>
 
@@ -681,7 +681,7 @@ otherwise. Exact fractions are preferred when they arise .
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/12_dispersion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/dispersion"}]
 }
 </script>
 
@@ -821,7 +821,7 @@ $\sigma = \sqrt{\dfrac{269}{9}} = \dfrac{\sqrt{269}}{3} \approx 5.47$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/12_dispersion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "12_dispersion", "url": "https://dse.wyattau.com/maths/compulsory/dispersion"}]
 }
 </script>
 
@@ -1033,8 +1033,8 @@ $\blacksquare$
 
 | Topic        | Site | Link                                                                                   |
 | ------------ | ---- | -------------------------------------------------------------------------------------- |
-| [Statistics] | IB   | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics/) |
-| [Statistics] | DSE  | [View](https://dse.wyattau.com/maths/compulsory/12_dispersion/)                |
+| [Statistics] | IB   | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/statistics/) |
+| [Statistics] | DSE  | [View](https://dse.wyattau.com/maths/compulsory/dispersion/)                |
 
 </div>
 :::
@@ -1045,7 +1045,7 @@ Mathematics is the study of structure, quantity, and change. Algebra provides sy
 
 ## Related in this track
 
-- [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/)
-- [Functions (Advanced)](/maths/compulsory/2_functions-advanced/)
-- [Geometries](/maths/compulsory/8_geometries/)
-- [Inequalities](/maths/compulsory/5_inequalities/)
+- [Coordinate Geometry](/maths/compulsory/coordinate-geometry/)
+- [Functions (Advanced)](/maths/compulsory/functions-advanced/)
+- [Geometries](/maths/compulsory/geometries/)
+- [Inequalities](/maths/compulsory/inequalities/)

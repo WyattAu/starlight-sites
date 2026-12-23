@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "2 Cell Structure And Function", "url": "https://ap.wyattau.com/biology/2-cell-structure-and-function"}, {"name": "2_cell Structure And Function", "url": "https://ap.wyattau.com/biology/2-cell-structure-and-function/2_cell-structure-and-function"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "2 Cell Structure And Function", "url": "https://ap.wyattau.com/biology/2-cell-structure-and-function"}, {"name": "2_cell Structure And Function", "url": "https://ap.wyattau.com/biology/2-cell-structure-and-function/cell-structure-and-function"}]
 }
 </script>
 
@@ -911,4 +911,4 @@ Behind every scientific discovery and technological innovation lies mathematics.
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](https://alevel.wyattau.com/further-maths/flashcards-further-statistics/)
-- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/trigonometry/)

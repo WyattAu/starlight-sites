@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "02 Widgets And Lifecycle", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/02-widgets-and-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "02 Widgets And Lifecycle", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/widgets-and-lifecycle"}]
 }
 </script>
 
@@ -964,5 +964,5 @@ implementation, and key applications.
 ## See Also
 
 - [Flutter Fundamentals](./)
-- [Navigation](/dart/09-flutter-fundamentals/01-navigation/)
+- [Navigation](/dart/09-flutter-fundamentals/navigation/)
 - [Dart](/)

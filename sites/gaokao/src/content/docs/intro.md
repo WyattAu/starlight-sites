@@ -280,7 +280,7 @@ Strategy is like a game plan in sports. You would not enter a basketball game wi
 ## Cross-References
 
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Core algebraic concepts including sets, logic, and inequalities tested in gaokao
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - Fundamental function types and transformations that underpin many exam problems
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Fundamental function types and transformations that underpin many exam problems
 - [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Essential inorganic chemistry topics including equilibrium and electrochemistry
 
 ## Related in this track

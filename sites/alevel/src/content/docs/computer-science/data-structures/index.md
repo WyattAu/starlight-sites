@@ -187,8 +187,8 @@ This page includes:
 ## See Also
 
 - [Computer Science](..)
-- [Arrays and Records](/computer-science/data-structures/01-arrays-and-records/)
-- [Linked Lists](/computer-science/data-structures/02-linked-lists/)
+- [Arrays and Records](/computer-science/data-structures/arrays-and-records/)
+- [Linked Lists](/computer-science/data-structures/linked-lists/)
 
 ```mermaid
 graph TD

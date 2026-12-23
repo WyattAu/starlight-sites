@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -369,7 +369,7 @@ This element is chromium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -395,7 +395,7 @@ This element is chromium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -440,7 +440,7 @@ This element is chromium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -495,7 +495,7 @@ Electron configuration $2, 8, 2$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -534,7 +534,7 @@ Electron positions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -565,7 +565,7 @@ distance.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -618,7 +618,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -680,7 +680,7 @@ The first ionisation energy increases across a period with two notable dips:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -729,7 +729,7 @@ Radius.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -752,7 +752,7 @@ fundamental property that determines an element's identity, leading to the moder
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -789,7 +789,7 @@ And scanning electron microscopy (SEM) are two common types.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -816,7 +816,7 @@ And scanning electron microscopy (SEM) are two common types.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -854,7 +854,7 @@ And scanning electron microscopy (SEM) are two common types.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -923,7 +923,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)

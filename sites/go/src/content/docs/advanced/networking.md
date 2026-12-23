@@ -458,7 +458,7 @@ Networking in Go is built on the net package which provides low-level TCP and UD
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- first-class functions and closures used in middleware
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- first-class functions and closures used in middleware
 - [Goroutines and Synchronization](/concurrency/goroutines/) -- lightweight threads for handling connections
 - [Channels and Concurrency Patterns](/concurrency/channels/) -- fan-out, fan-in, and pipelines
 

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/python/02-fundamentals"}, {"name": "03 Functions", "url": "https://languages.wyattau.com/python/02-fundamentals/03-functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/python/02-fundamentals"}, {"name": "03 Functions", "url": "https://languages.wyattau.com/python/02-fundamentals/functions"}]
 }
 </script>
 
@@ -1499,9 +1499,9 @@ decorators, including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Generators and Iterators](/python/02-fundamentals/04-generators-and-iterators/) -- Generator functions are a specialised form of closures that produce sequences lazily.
-- [Advanced Type System](/python/08-advanced-topics/01-advanced-typing/) -- Type annotations on functions and closures enable static type checking with mypy.
-- [Decorators and Closures](/python/02-fundamentals/03-functions/) -- Decorators are functions that modify other functions, using the closure mechanics covered here.
+- [Generators and Iterators](/python/02-fundamentals/generators-and-iterators/) -- Generator functions are a specialised form of closures that produce sequences lazily.
+- [Advanced Type System](/python/08-advanced-topics/advanced-typing/) -- Type annotations on functions and closures enable static type checking with mypy.
+- [Decorators and Closures](/python/02-fundamentals/functions/) -- Decorators are functions that modify other functions, using the closure mechanics covered here.
 - [List Comprehensions](https://computer-science.wyattau.com/1-algorithms/data-structures/) -- List comprehensions provide concise syntax for creating lists, while generators extend this to lazy evaluation.
 
 ## Worked Examples
@@ -1516,7 +1516,7 @@ Closures solve the problem of carrying state between function calls without usin
 
 ## Related in this track
 
-- [Control Flow](/python/02-fundamentals/02-control-flow/)
-- [Generators and Iterators](/python/02-fundamentals/04-generators-and-iterators/)
-- [Modules and Packages](/python/02-fundamentals/06-modules-and-packages/)
-- [Python Internals](/python/02-fundamentals/05-python-internals/)
+- [Control Flow](/python/02-fundamentals/control-flow/)
+- [Generators and Iterators](/python/02-fundamentals/generators-and-iterators/)
+- [Modules and Packages](/python/02-fundamentals/modules-and-packages/)
+- [Python Internals](/python/02-fundamentals/python-internals/)

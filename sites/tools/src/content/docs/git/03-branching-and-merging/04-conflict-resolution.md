@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "04 Conflict Resolution", "url": "https://tools.wyattau.com/git/03-branching-and-merging/04-conflict-resolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "04 Conflict Resolution", "url": "https://tools.wyattau.com/git/03-branching-and-merging/conflict-resolution"}]
 }
 </script>
 
@@ -365,12 +365,12 @@ linked above.
 
 ## Cross-References
 
-- **[Merging](/git/03-branching-and-merging/02-merging/):** Integration strategy that can produce conflicts requiring resolution.
-- **[Rebasing](/git/03-branching-and-merging/03-rebasing/):** Alternative integration strategy that avoids merge commits but replays commits.
-- **[Branching](/git/03-branching-and-merging/01-branching/):** Branch creation and management fundamentals that lead to parallel development.
+- **[Merging](/git/03-branching-and-merging/merging/):** Integration strategy that can produce conflicts requiring resolution.
+- **[Rebasing](/git/03-branching-and-merging/rebasing/):** Alternative integration strategy that avoids merge commits but replays commits.
+- **[Branching](/git/03-branching-and-merging/branching/):** Branch creation and management fundamentals that lead to parallel development.
 
 ## Related in this track
 
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [Merging](/git/03-branching-and-merging/02-merging/)
-- [Rebasing](/git/03-branching-and-merging/03-rebasing/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [Merging](/git/03-branching-and-merging/merging/)
+- [Rebasing](/git/03-branching-and-merging/rebasing/)

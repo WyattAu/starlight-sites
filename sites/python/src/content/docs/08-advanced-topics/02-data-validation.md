@@ -1179,9 +1179,9 @@ Data validation ensures that input data conforms to expected shapes and types. P
 
 ## Cross-References
 
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
-- [Advanced Typing](https://languages.wyattau.com/python/08-advanced-topics/01-advanced-typing/)
-- [Serialization](https://languages.wyattau.com/python/05-standard-library/04-serialization/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
+- [Advanced Typing](https://languages.wyattau.com/python/08-advanced-topics/advanced-typing/)
+- [Serialization](https://languages.wyattau.com/python/05-standard-library/serialization/)
 
 ## Related in this track
 

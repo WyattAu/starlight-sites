@@ -193,7 +193,7 @@ $\text{KE} = \frac{1}{2} \times 2 \times (16+4+1) = 21$ J.
 ## Cross-References
 
 - **[3D Vectors](/further-maths/diagnostics/diag-vectors-3d/):** 3D vectors extend 2D vector concepts
-- **[Further Calculus](/further-maths/pure-mathematics/04-further-calculus/):** Calculus underpins further mathematics
+- **[Further Calculus](/further-maths/pure-mathematics/further-calculus/):** Calculus underpins further mathematics
 - **[Pure Mathematics](/further-maths/further-maths/):** Further maths extends A-level mathematics
 
 ## Related in this track

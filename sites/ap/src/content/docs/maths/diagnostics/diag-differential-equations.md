@@ -446,8 +446,8 @@ Differential equation diagnostics test whether you can **identify the type of DE
 
 ## Cross-References
 
-- **[Differential Equations](/maths/4-differential-equations/4_differential-equations/):** The full topic page covering separation of variables, exponential models, and Euler's method.
-- **[Integrals](/maths/3-integrals/3_integrals/):** Integration is the essential tool for solving differential equations.
+- **[Differential Equations](/maths/4-differential-equations/differential-equations/):** The full topic page covering separation of variables, exponential models, and Euler's method.
+- **[Integrals](/maths/3-integrals/integrals/):** Integration is the essential tool for solving differential equations.
 
 ## Related in this track
 

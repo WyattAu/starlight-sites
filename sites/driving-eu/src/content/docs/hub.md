@@ -144,7 +144,7 @@ Each EU member state has its own driving test system. The theory test format, nu
 
 ### Topic Notes
 
-- [Germany](https://alevel.wyattau.com/history/3-weimar-and-nazi-germany/1_weimar-nazi-germany/) -- the driving school (Fahrschule) system, theory test, and practical exam
+- [Germany](https://alevel.wyattau.com/history/3-weimar-and-nazi-germany/weimar-nazi-germany/) -- the driving school (Fahrschule) system, theory test, and practical exam
 - France -- the CODE de la Route theory test and the French practical test
 - Spain -- the permiso de conducir test system and the DGT examination
 - [Italy](https://ib.wyattau.com/history/fascism-italy/) -- the patente di guida theory test and practical exam

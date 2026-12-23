@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Object_oriented", "url": "https://cpp.wyattau.com/object_oriented"}, {"name": "2_runtime_polymorphism", "url": "https://cpp.wyattau.com/object_oriented/2_runtime_polymorphism"}, {"name": "5_deducing_this_crtp", "url": "https://cpp.wyattau.com/object_oriented/2_runtime_polymorphism/5_deducing_this_crtp"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Object_oriented", "url": "https://cpp.wyattau.com/object_oriented"}, {"name": "2_runtime_polymorphism", "url": "https://cpp.wyattau.com/object_oriented/2_runtime_polymorphism"}, {"name": "5_deducing_this_crtp", "url": "https://cpp.wyattau.com/object_oriented/2_runtime_polymorphism/deducing_this_crtp"}]
 }
 </script>
 
@@ -735,9 +735,9 @@ CRTP is a compile-time trick where a derived class passes itself as a template p
 
 ## See Also
 
-- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/1_vtables/)
-- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
-- [Access Control and Friendship](/object_oriented/1_class_design/2_access_control/)
+- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/vtables/)
+- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/devirtualization/)
+- [Access Control and Friendship](/object_oriented/1_class_design/access_control/)
 
 ## Worked Examples
 
@@ -753,7 +753,7 @@ When working with deducing this and crtp, follow these steps:
 
 ## Related in this track
 
-- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
-- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/2_inheritance_slicing/)
-- [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/4_rtti_dynamic_cast/)
-- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/1_vtables/)
+- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/devirtualization/)
+- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/inheritance_slicing/)
+- [RTTI, dynamic_cast, and typeid](/object_oriented/2_runtime_polymorphism/rtti_dynamic_cast/)
+- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/vtables/)

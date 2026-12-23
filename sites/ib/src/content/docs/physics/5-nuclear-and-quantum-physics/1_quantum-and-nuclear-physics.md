@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -98,7 +98,7 @@ Since $E_k \lt 0$ No photoelectrons are emitted. The photon energy is below the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -172,7 +172,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -229,7 +229,7 @@ Broglie wavelength is far too small to detect.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -340,7 +340,7 @@ To a lower one ($n = 2$), so this is de-excitation and a photon is emitted.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -439,7 +439,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -490,7 +490,7 @@ Fusion requires extremely high temperatures ($\sim 10^7\,\mathrm{K}$) to overcom
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -617,7 +617,7 @@ Structure).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -678,7 +678,7 @@ Nature of electron behaviour in atoms.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -715,7 +715,7 @@ Emitted in opposite directions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -764,7 +764,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -831,7 +831,7 @@ Quantum tunneling is responsible for alpha decay, tunnel diodes, and scanning tu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -871,7 +871,7 @@ Quantum tunneling is responsible for alpha decay, tunnel diodes, and scanning tu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -909,7 +909,7 @@ Absorbs energy; the actual threshold depends on the specific reaction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "1_quantum And Nuclear Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics"}]
 }
 </script>
 
@@ -1336,10 +1336,10 @@ Approximately $3.2\,\mathrm{kg}$ of $^{235}\mathrm{U}$ is consumed per day.
 | Topic             | Site       | Link                                                                                                       |
 | ----------------- | ---------- | ---------------------------------------------------------------------------------------------------------- |
 | [Nuclear Physics] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/nuclear-physics/01-radioactivity)      |
-| [Nuclear Physics] | IB         | [View](https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics/) |
-| [Nuclear Physics] | DSE        | [View](https://dse.wyattau.com/physics/5-nuclear-physics/1_nuclear-physics/)                       |
+| [Nuclear Physics] | IB         | [View](https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics/) |
+| [Nuclear Physics] | DSE        | [View](https://dse.wyattau.com/physics/5-nuclear-physics/nuclear-physics/)                       |
 | [Quantum Physics] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/nuclear-physics/03-quantum-physics)    |
-| [Quantum Physics] | IB         | [View](https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics/) |
+| [Quantum Physics] | IB         | [View](https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics/) |
 | [Quantum Physics] | University | [View](https://physics.wyattau.com/)                |
 
 </div>
@@ -1359,5 +1359,5 @@ From Newton's apple to quantum particles, physics explains how the world works t
 ## See Also
 
 - [Nuclear And Quantum Physics](./)
-- [Wrap Up](/physics/5-nuclear-and-quantum-physics/9_wrap-up/)
+- [Wrap Up](/physics/5-nuclear-and-quantum-physics/wrap-up/)
 - [IB Physics](/)

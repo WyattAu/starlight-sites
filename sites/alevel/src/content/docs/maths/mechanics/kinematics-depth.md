@@ -683,13 +683,13 @@ Kinematics is the language of motion stripped bare of its causes. Imagine filmin
 
 ## Cross-References
 
-- **[Momentum](/maths/mechanics/05-momentum/):** Kinematics describes motion
+- **[Momentum](/maths/mechanics/momentum/):** Kinematics describes motion
 - **[Energy and Work](/maths/mechanics/energy-and-work-depth/):** Kinematic equations relate to energy
 - **[Forces](/maths/mechanics/statics-depth/):** Forces cause acceleration
 
 ## Related in this track
 
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/)
-- [Energy and Work](/maths/mechanics/04-energy-and-work/)
+- [Energy and Work](/maths/mechanics/energy-and-work/)
 - [Energy and Work (Extended)](/maths/mechanics/energy-and-work-depth/)
-- [Forces and Newton's Laws](/maths/mechanics/02-forces-and-newtons-laws/)
+- [Forces and Newton's Laws](/maths/mechanics/forces-and-newtons-laws/)

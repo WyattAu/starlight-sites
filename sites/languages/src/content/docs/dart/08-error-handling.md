@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "08 Error Handling", "url": "https://languages.wyattau.com/dart/08-error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "08 Error Handling", "url": "https://languages.wyattau.com/dart/error-handling"}]
 }
 </script>
 
@@ -1112,14 +1112,14 @@ implementation, and key applications.
 
 ## Cross-References
 
-- **[Async and Futures](/dart/05-async/01-async-and-futures/):** Error handling in Futures, Streams, and zone error handlers.
-- **[Class Modifiers](/dart/07-dart3-features/03-class-modifiers/):** Sealed class hierarchies for exhaustive pattern matching on error types.
-- **[Classes and Inheritance](/dart/04-object-oriented/01-classes-and-inheritance/):** Custom exception class design using inheritance and abstract classes.
-- **[Best Practices](/dart/04-best-practices/):** Error handling best practices including specific exception catching.
+- **[Async and Futures](/dart/05-async/async-and-futures/):** Error handling in Futures, Streams, and zone error handlers.
+- **[Class Modifiers](/dart/07-dart3-features/class-modifiers/):** Sealed class hierarchies for exhaustive pattern matching on error types.
+- **[Classes and Inheritance](/dart/04-object-oriented/classes-and-inheritance/):** Custom exception class design using inheritance and abstract classes.
+- **[Best Practices](/dart/best-practices/):** Error handling best practices including specific exception catching.
 
 ## Related in this track
 
-- [Best Practices](/dart/04-best-practices/)
-- [Code Generation](/dart/13-code-generation/)
-- [Dependency Injection](/dart/12-dependency-injection/)
-- [FFI and Advanced Topics](/dart/09-ffi-and-advanced/)
+- [Best Practices](/dart/best-practices/)
+- [Code Generation](/dart/code-generation/)
+- [Dependency Injection](/dart/dependency-injection/)
+- [FFI and Advanced Topics](/dart/ffi-and-advanced/)

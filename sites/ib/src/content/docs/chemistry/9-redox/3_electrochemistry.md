@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -151,7 +151,7 @@ Separately before combining them. Showing working is essential for full marks.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -244,7 +244,7 @@ electrons transferred.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -377,7 +377,7 @@ When asked to predict whether a reaction is spontaneous, always:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -490,7 +490,7 @@ For IB exams, use the simplified rules:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -599,7 +599,7 @@ each electrode and the purpose of the membrane.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -729,7 +729,7 @@ the oxidized form is in the denominator. Reversing this will give the wrong answ
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -830,7 +830,7 @@ $2\mathrm{Ag}^+ + \mathrm{Cu} \to 2\mathrm{Ag} + \mathrm{Cu}^{2+}$ Then $n = 2$ 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -963,7 +963,7 @@ Side reactions (e.g., water electrolysis) and impurities reduce current efficien
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1058,7 +1058,7 @@ as combustion of hydrogen, but the energy conversion pathway is different.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1183,7 +1183,7 @@ principle as sacrificial anodes.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1297,7 +1297,7 @@ reversibility is what makes the battery rechargeable.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1344,7 +1344,7 @@ Agent is $\mathrm{Mg}$ (it is oxidized, losing electrons).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1390,7 +1390,7 @@ $V(\mathrm{O}_2) = 0.00233 \times 24.0 = 0.0560\mathrm{ dm}^3$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1437,7 +1437,7 @@ $\Delta G^\circ = -nFE^\circ_{\mathrm{cell}} = -2 \times 96500 \times 1.05 = -20
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1482,7 +1482,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1529,7 +1529,7 @@ $\mathrm{Efficiency} = \frac{\Delta G^\circ}{\Delta H^\circ} \times 100\% = \fra
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1563,7 +1563,7 @@ Block must be replaced periodically as it is consumed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1596,7 +1596,7 @@ toward the products.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1855,8 +1855,8 @@ $$
 | Topic              | Site    | Link                                                                                                         |
 | ------------------ | ------- | ------------------------------------------------------------------------------------------------------------ |
 | [Electrochemistry] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/electrochemistry)                           |
-| [Electrochemistry] | IB      | [View](https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry/)                                  |
-| [Electrochemistry] | DSE     | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry/) |
+| [Electrochemistry] | IB      | [View](https://ib.wyattau.com/chemistry/9-redox/electrochemistry/)                                  |
+| [Electrochemistry] | DSE     | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry/) |
 
 </div>
 
@@ -1873,7 +1873,7 @@ linked above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "3_electrochemistry", "url": "https://ib.wyattau.com/chemistry/9-redox/electrochemistry"}]
 }
 </script>
 
@@ -1898,10 +1898,10 @@ Think of standard electrode potentials as a "tendency to gain electrons." A more
 ## See Also
 
 - [Redox](./)
-- [Redox Reactions](/chemistry/9-redox/1_redox-reactions/)
-- [Redox Reactions (Advanced)](/chemistry/9-redox/2_redox-advanced/)
+- [Redox Reactions](/chemistry/9-redox/redox-reactions/)
+- [Redox Reactions (Advanced)](/chemistry/9-redox/redox-advanced/)
 
 ## Related in this track
 
-- [Redox Reactions](/chemistry/9-redox/1_redox-reactions/)
-- [Redox Reactions (Advanced)](/chemistry/9-redox/2_redox-advanced/)
+- [Redox Reactions](/chemistry/9-redox/redox-reactions/)
+- [Redox Reactions (Advanced)](/chemistry/9-redox/redox-advanced/)

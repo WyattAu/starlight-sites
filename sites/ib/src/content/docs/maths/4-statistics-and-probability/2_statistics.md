@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -76,7 +76,7 @@ The mean (12.1) is significantly higher than the median (8) due to the outlier $
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -158,7 +158,7 @@ by default.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -221,7 +221,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -260,7 +260,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -303,7 +303,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -365,7 +365,7 @@ the other (they may both be influenced by a third variable).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -465,7 +465,7 @@ Often ask you to comment on the reliability of a prediction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -615,7 +615,7 @@ $E_i \lt 5$ Combine categories or note the limitation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -710,7 +710,7 @@ $170\mathrm{ cm}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -743,7 +743,7 @@ means.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -791,7 +791,7 @@ The student scored 2 standard deviations above the mean.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -846,7 +846,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -934,7 +934,7 @@ between study hours and exam scores.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -981,7 +981,7 @@ Kurtosis measures the "tailedness" of the distribution compared to a normal dist
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -1028,7 +1028,7 @@ A score of 82.26 is at the 90th percentile.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -1074,7 +1074,7 @@ A score of 82.26 is at the 90th percentile.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "2_statistics", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/statistics"}]
 }
 </script>
 
@@ -1109,8 +1109,8 @@ Statistics is the science of making decisions under uncertainty. The mean tells 
 
 | Topic        | Site | Link                                                                                   |
 | ------------ | ---- | -------------------------------------------------------------------------------------- |
-| [Statistics] | IB   | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/2_statistics/) |
-| [Statistics] | DSE  | [View](https://dse.wyattau.com/maths/compulsory/12_dispersion/)                |
+| [Statistics] | IB   | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/statistics/) |
+| [Statistics] | DSE  | [View](https://dse.wyattau.com/maths/compulsory/dispersion/)                |
 
 </div>
 
@@ -1123,10 +1123,10 @@ linked above.
 ## See Also
 
 - [Statistics And Probability](./)
-- [Probability](/maths/4-statistics-and-probability/1_probability/)
-- [Probability Distributions](/maths/4-statistics-and-probability/3_probability-distributions/)
+- [Probability](/maths/4-statistics-and-probability/probability/)
+- [Probability Distributions](/maths/4-statistics-and-probability/probability-distributions/)
 
 ## Related in this track
 
-- [Probability](/maths/4-statistics-and-probability/1_probability/)
-- [Probability Distributions](/maths/4-statistics-and-probability/3_probability-distributions/)
+- [Probability](/maths/4-statistics-and-probability/probability/)
+- [Probability Distributions](/maths/4-statistics-and-probability/probability-distributions/)

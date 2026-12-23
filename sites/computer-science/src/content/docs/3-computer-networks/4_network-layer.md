@@ -13,7 +13,7 @@ description: "An IPv4 address is a 32-bit number in dotted-decimal: . Comprehens
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "4_network Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/4_network-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "4_network Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/network-layer"}]
 }
 </script>
 
@@ -426,15 +426,15 @@ single host route. The Formula $2^n - 2$ usable hosts applies only for prefixes 
 
 ## Cross-References
 
-- **[Data Link Layer](/3-computer-networks/3_data-link-layer/):** MAC addressing and Ethernet protocols.
-- **[Transport Layer](/3-computer-networks/5_transport-layer/):** TCP and UDP protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** IPsec and network security protocols.
+- **[Data Link Layer](/3-computer-networks/data-link-layer/):** MAC addressing and Ethernet protocols.
+- **[Transport Layer](/3-computer-networks/transport-layer/):** TCP and UDP protocols.
+- **[Network Security](/3-computer-networks/network-security/):** IPsec and network security protocols.
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Models](/3-computer-networks/1_network-models/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Models](/3-computer-networks/network-models/)

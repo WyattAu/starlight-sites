@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/1_error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/error-handling"}]
 }
 </script>
 
@@ -653,7 +653,7 @@ case .failure(let error):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/1_error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/error-handling"}]
 }
 </script>
 
@@ -698,7 +698,7 @@ func applyConfiguration(from path: String) throws -> Config {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/1_error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/error-handling"}]
 }
 </script>
 
@@ -772,6 +772,6 @@ languages.
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/1_variables-and-types/) - How optionals relate to error handling with try? and optional chaining
-- [Functions](/02-functions-closures/1_functions/) - How throwing functions and rethrows extend the function type system
-- [Concurrency](/04-advanced/2_concurrency/) - How async/await integrates with try/catch for concurrent error handling
+- [Variables and Types](/01-basics/variables-and-types/) - How optionals relate to error handling with try? and optional chaining
+- [Functions](/02-functions-closures/functions/) - How throwing functions and rethrows extend the function type system
+- [Concurrency](/04-advanced/concurrency/) - How async/await integrates with try/catch for concurrent error handling

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Biology", "url": "https://gcse.wyattau.com/biology"}, {"name": "7 Ecology", "url": "https://gcse.wyattau.com/biology/7-ecology"}, {"name": "7_ecology", "url": "https://gcse.wyattau.com/biology/7-ecology/7_ecology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Biology", "url": "https://gcse.wyattau.com/biology"}, {"name": "7 Ecology", "url": "https://gcse.wyattau.com/biology/7-ecology"}, {"name": "7_ecology", "url": "https://gcse.wyattau.com/biology/7-ecology/ecology"}]
 }
 </script>
 
@@ -1004,6 +1004,6 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 ## Cross-References
 
 - [Biology](/biology/)
-- [2 Organisation](/biology/2-organisation/2_organisation/)
+- [2 Organisation](/biology/2-organisation/organisation/)
 - [Chemistry](/chemistry/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)

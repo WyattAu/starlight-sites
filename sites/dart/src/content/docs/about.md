@@ -91,8 +91,8 @@ For questions, corrections, or suggestions, visit [wyattsnotes.wyattau.com](http
 ## See Also
 
 - [Dart](./)
-- [Introduction to Dart & Flutter](/01-intro/)
-- [Best Practices](/04-best-practices/)
+- [Introduction to Dart & Flutter](/intro/)
+- [Best Practices](/best-practices/)
 
 ## Detailed Content
 
@@ -110,7 +110,7 @@ For questions, corrections, or suggestions, visit [wyattsnotes.wyattau.com](http
 
 ## Related in this track
 
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 - [Dart Glossary, Key Terms and Definitions](/glossary/)

@@ -11,7 +11,7 @@ categories: ['java']
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/java/02-fundamentals"}, {"name": "02 Control Flow", "url": "https://languages.wyattau.com/java/02-fundamentals/02-control-flow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/java/02-fundamentals"}, {"name": "02 Control Flow", "url": "https://languages.wyattau.com/java/02-fundamentals/control-flow"}]
 }
 </script>
 
@@ -1078,11 +1078,11 @@ convenience -- they do not introduce a new type.
 
 ## Cross-References
 
-- **[Types and Variables](/java/02-fundamentals/01-types-and-variables/):** Primitive and reference types used in control flow expressions.
-- **[Garbage Collection](https://java.wyattau.com/09-jvm-internals/03-garbage-collection/):** JVM memory management affecting loop and object lifecycle.
+- **[Types and Variables](/java/02-fundamentals/types-and-variables/):** Primitive and reference types used in control flow expressions.
+- **[Garbage Collection](https://java.wyattau.com/09-jvm-internals/garbage-collection/):** JVM memory management affecting loop and object lifecycle.
 - **[Generics](https://kotlin.wyattau.com/intermediate/generics/):** Type-safe iteration and switch expressions with sealed classes.
 
 ## Related in this track
 
-- [Strings and Text Processing](/java/02-fundamentals/03-strings/)
-- [Types and Variables](/java/02-fundamentals/01-types-and-variables/)
+- [Strings and Text Processing](/java/02-fundamentals/strings/)
+- [Types and Variables](/java/02-fundamentals/types-and-variables/)

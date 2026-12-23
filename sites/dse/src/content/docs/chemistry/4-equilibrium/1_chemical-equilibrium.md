@@ -11,7 +11,7 @@ date: 2026-04-08T00:00:00.000Z
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -49,7 +49,7 @@ Dynamic equilibrium is established when:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -166,7 +166,7 @@ position of equilibrium or the equilibrium yield. It only helps the system reach
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -241,7 +241,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -406,7 +406,7 @@ $Q_c = 0.250 \lt K_c = 0.500$ So the forward reaction is favoured. More $\mathrm
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -457,7 +457,7 @@ Reaches about 98%.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -528,7 +528,7 @@ condense.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -561,7 +561,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -707,7 +707,7 @@ Close enough. Percentage conversion of $\mathrm{N}_2$ = $0.02054 / 0.500 \times 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -758,7 +758,7 @@ When $\Delta n = 0$, $K_p = K_c$ with no units.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -803,7 +803,7 @@ When $\Delta n = 0$, $K_p = K_c$ with no units.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -1110,7 +1110,7 @@ practice, all real equilibria have non-zero concentrations of all species.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -1187,7 +1187,7 @@ Reversing it.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -1251,7 +1251,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "4 Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium"}, {"name": "1_chemical Equilibrium", "url": "https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium"}]
 }
 </script>
 
@@ -1304,4 +1304,4 @@ $$
 
 - [Equilibrium](./)
 - [DSE Chemistry](/)
-- [Chemistry - Chemical Kinetics](/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics/)
+- [Chemistry - Chemical Kinetics](/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics/)

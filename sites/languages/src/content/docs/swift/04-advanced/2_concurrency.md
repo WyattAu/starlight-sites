@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "04 Advanced", "url": "https://languages.wyattau.com/swift/04-advanced"}, {"name": "2_concurrency", "url": "https://languages.wyattau.com/swift/04-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "04 Advanced", "url": "https://languages.wyattau.com/swift/04-advanced"}, {"name": "2_concurrency", "url": "https://languages.wyattau.com/swift/04-advanced/concurrency"}]
 }
 </script>
 
@@ -738,5 +738,5 @@ Swift's concurrency model provides structured concurrency where tasks form a hie
 ## See Also
 
 - [Advanced](./)
-- [Error Handling](/swift/04-advanced/1_error-handling/)
+- [Error Handling](/swift/04-advanced/error-handling/)
 - [Swift](/)

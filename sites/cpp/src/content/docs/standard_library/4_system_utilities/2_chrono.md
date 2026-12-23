@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "4_system_utilities", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities"}, {"name": "2_chrono", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities/2_chrono"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "4_system_utilities", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities"}, {"name": "2_chrono", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities/chrono"}]
 }
 </script>
 
@@ -308,9 +308,9 @@ A system update.
 
 ## See Also
 
-- [Filesystem Library](/standard_library/4_system_utilities/1_filesystem/)
-- [Random Number Generation](/standard_library/4_system_utilities/3_random_numbers/)
-- [Regular Expressions](/standard_library/4_system_utilities/4_regular_expressions/)
+- [Filesystem Library](/standard_library/4_system_utilities/filesystem/)
+- [Random Number Generation](/standard_library/4_system_utilities/random_numbers/)
+- [Regular Expressions](/standard_library/4_system_utilities/regular_expressions/)
 
 ### Clock Precision and `is_steady`
 
@@ -637,6 +637,6 @@ Busy-waiting with `std::chrono::steady_clock` or OS-specific spin loops.
 
 ## Related in this track
 
-- [Filesystem Library](/standard_library/4_system_utilities/1_filesystem/)
-- [Random Number Generation](/standard_library/4_system_utilities/3_random_numbers/)
-- [Regular Expressions](/standard_library/4_system_utilities/4_regular_expressions/)
+- [Filesystem Library](/standard_library/4_system_utilities/filesystem/)
+- [Random Number Generation](/standard_library/4_system_utilities/random_numbers/)
+- [Regular Expressions](/standard_library/4_system_utilities/regular_expressions/)

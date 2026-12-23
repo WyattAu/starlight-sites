@@ -13,7 +13,7 @@ description: "List all possible state transitions for a process and identify whi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "10_problem Set", "url": "https://computer-science.wyattau.com/5-operating-systems/10_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "10_problem Set", "url": "https://computer-science.wyattau.com/5-operating-systems/problem-set"}]
 }
 </script>
 
@@ -632,12 +632,12 @@ $\blacksquare$
 ## See Also
 
 - [Operating Systems](./)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-- [Operating Systems (Advanced)](/5-operating-systems/11_operating-systems-advanced/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+- [Operating Systems (Advanced)](/5-operating-systems/operating-systems-advanced/)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)

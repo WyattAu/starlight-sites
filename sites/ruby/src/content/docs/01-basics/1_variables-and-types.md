@@ -16,7 +16,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "01 Basics", "url": "https://ruby.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://ruby.wyattau.com/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "01 Basics", "url": "https://ruby.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://ruby.wyattau.com/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -894,6 +894,6 @@ Symbols in Ruby are like permanent labels. Unlike strings, which can be modified
 
 ## Cross-References
 
-- [Control Flow](https://languages.wyattau.com/ruby/02-control-flow/1_control-flow/) - How conditionals and loops use Ruby's truthy/falsy evaluation
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How blocks interact with method arguments and variable scope
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - How every value in Ruby is an object with methods and class hierarchy
+- [Control Flow](https://languages.wyattau.com/ruby/02-control-flow/control-flow/) - How conditionals and loops use Ruby's truthy/falsy evaluation
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks interact with method arguments and variable scope
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How every value in Ruby is an object with methods and class hierarchy

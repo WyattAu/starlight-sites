@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Chemistry", "url": "https://gcse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://gcse.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://gcse.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Chemistry", "url": "https://gcse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://gcse.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://gcse.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -992,7 +992,7 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 
 ## Cross-References
 
-- [Cell Biology](https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology/) -- Atomic structure underlies the molecular composition of cells and organelles.
-- [Energy](/physics/1-energy/1_energy/) -- Electron energy levels and ionisation energy connect atomic structure to energy concepts.
-- [Algebra](/maths/2-algebra/2_algebra/) -- Chemical calculations require solving equations and rearranging formulas.
-- [Data Representation](/computer-science/1-fundamentals/1_fundamentals/) -- Isotopes and radioactive decay involve numerical data analysis.
+- [Cell Biology](https://ib.wyattau.com/biology/1-cell-biology/cell-biology/) -- Atomic structure underlies the molecular composition of cells and organelles.
+- [Energy](/physics/1-energy/energy/) -- Electron energy levels and ionisation energy connect atomic structure to energy concepts.
+- [Algebra](/maths/2-algebra/algebra/) -- Chemical calculations require solving equations and rearranging formulas.
+- [Data Representation](/computer-science/1-fundamentals/fundamentals/) -- Isotopes and radioactive decay involve numerical data analysis.

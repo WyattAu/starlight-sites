@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "4 Statistical Inference", "url": "https://ap.wyattau.com/statistics/4-statistical-inference"}, {"name": "4_statistical Inference", "url": "https://ap.wyattau.com/statistics/4-statistical-inference/4_statistical-inference"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "4 Statistical Inference", "url": "https://ap.wyattau.com/statistics/4-statistical-inference"}, {"name": "4_statistical Inference", "url": "https://ap.wyattau.com/statistics/4-statistical-inference/statistical-inference"}]
 }
 </script>
 
@@ -252,6 +252,6 @@ Statistical inference is about **drawing conclusions about a population from a s
 
 ## Cross-References
 
-- **[Probability](/statistics/3-probability/3_probability/):** The Central Limit Theorem and normal distributions provide the mathematical foundation for all inference procedures.
+- **[Probability](/statistics/3-probability/probability/):** The Central Limit Theorem and normal distributions provide the mathematical foundation for all inference procedures.
 - **Exploring Data:** Understanding your data's shape and spread is essential before choosing the right inference procedure.
-- **[Regression](/statistics/5-regression/5_regression/):** Confidence intervals and hypothesis tests for slope use the same inference framework.
+- **[Regression](/statistics/5-regression/regression/):** Confidence intervals and hypothesis tests for slope use the same inference framework.

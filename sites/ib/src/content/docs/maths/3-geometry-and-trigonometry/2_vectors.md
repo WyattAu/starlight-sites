@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/2_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/vectors"}]
 }
 </script>
 
@@ -454,7 +454,7 @@ in the cross product and forgetting to take the absolute value in distance formu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/2_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/vectors"}]
 }
 </script>
 
@@ -497,7 +497,7 @@ $3(0) + 5(1) + 2(3) = 0 + 5 + 6 = 11$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/2_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/vectors"}]
 }
 </script>
 
@@ -537,7 +537,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/2_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/vectors"}]
 }
 </script>
 
@@ -565,7 +565,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/2_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/vectors"}]
 }
 </script>
 
@@ -604,7 +604,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/2_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/vectors"}]
 }
 </script>
 
@@ -643,7 +643,7 @@ Vectors are arrows in space, they have both direction and magnitude. The dot pro
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/2_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "2_vectors", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/vectors"}]
 }
 </script>
 
@@ -819,7 +819,7 @@ theorems, methods, and problem-solving approaches.
 | Topic     | Site    | Link                                                                                           |
 | --------- | ------- | ---------------------------------------------------------------------------------------------- |
 | [Vectors] | A-Level | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/maths/pure-mathematics/12-vectors) |
-| [Vectors] | IB      | [View](https://ib.wyattau.com/maths/3-geometry-and-trigonometry/2_vectors/)             |
+| [Vectors] | IB      | [View](https://ib.wyattau.com/maths/3-geometry-and-trigonometry/vectors/)             |
 
 </div>
 
@@ -828,5 +828,5 @@ theorems, methods, and problem-solving approaches.
 ## See Also
 
 - [Geometry And Trigonometry](./)
-- [Trigonometry](/maths/3-geometry-and-trigonometry/1_trigonometry/)
-- [Matrices and Transformations](/maths/3-geometry-and-trigonometry/3_matrices-and-transformations/)
+- [Trigonometry](/maths/3-geometry-and-trigonometry/trigonometry/)
+- [Matrices and Transformations](/maths/3-geometry-and-trigonometry/matrices-and-transformations/)

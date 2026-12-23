@@ -13,7 +13,7 @@ categories: "- DSE - Biology"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -135,7 +135,7 @@ If instead the observed numbers were 100 RR, 500 Rr, 400 rr:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -253,7 +253,7 @@ Non-random mating changes genotype frequencies (but not allele frequencies) in a
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -362,7 +362,7 @@ area with many unoccupied niches.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -450,7 +450,7 @@ similar environmental pressures.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -559,7 +559,7 @@ organisms.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -630,7 +630,7 @@ that does not bind methicillin. MRSA is a major cause of hospital-acquired infec
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -704,7 +704,7 @@ Hardy-Weinberg equilibrium, and there is no evidence of evolutionary change for 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -773,7 +773,7 @@ specialised for the interaction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -816,7 +816,7 @@ specialised for the interaction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -880,7 +880,7 @@ specialised for the interaction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -984,7 +984,7 @@ vertical transmission alone would achieve.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -995,7 +995,7 @@ vertical transmission alone would achieve.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -1060,7 +1060,7 @@ defences.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -1103,7 +1103,7 @@ defences.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -1201,7 +1201,7 @@ has a greater effect in small populations.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -1249,7 +1249,7 @@ covers evolution topics within the DSE specification.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 
@@ -1379,7 +1379,7 @@ convergent evolution.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "6 Evolution", "url": "https://dse.wyattau.com/biology/6-evolution"}, {"name": "1_evolution", "url": "https://dse.wyattau.com/biology/6-evolution/evolution"}]
 }
 </script>
 

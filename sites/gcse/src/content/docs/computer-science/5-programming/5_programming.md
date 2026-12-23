@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Computer Science", "url": "https://gcse.wyattau.com/computer-science"}, {"name": "5 Programming", "url": "https://gcse.wyattau.com/computer-science/5-programming"}, {"name": "5_programming", "url": "https://gcse.wyattau.com/computer-science/5-programming/5_programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Computer Science", "url": "https://gcse.wyattau.com/computer-science"}, {"name": "5 Programming", "url": "https://gcse.wyattau.com/computer-science/5-programming"}, {"name": "5_programming", "url": "https://gcse.wyattau.com/computer-science/5-programming/programming"}]
 }
 </script>
 
@@ -769,7 +769,7 @@ Computer science is about solving problems through computation. Hardware provide
 
 ## Cross-References
 
-- [2 Hardware](/computer-science/2-hardware/2_hardware/)
-- [3 Networks](/computer-science/3-networks/3_networks/)
+- [2 Hardware](/computer-science/2-hardware/hardware/)
+- [3 Networks](/computer-science/3-networks/networks/)
 - [Biology](/biology/)
-- [2 Organisation](/biology/2-organisation/2_organisation/)
+- [2 Organisation](/biology/2-organisation/organisation/)

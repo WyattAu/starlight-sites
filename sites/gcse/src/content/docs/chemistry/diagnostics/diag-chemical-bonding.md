@@ -302,6 +302,6 @@ layers structural integrity) and weak inter-layer forces (which allow the layers
 
 ## Cross-References
 
-- **[Chemical Bonding](/chemistry/2-bonding/2_bonding/):** Detailed notes on ionic, covalent, and metallic bonding.
-- **[Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/):** Covers electron configuration that determines bonding behaviour.
+- **[Chemical Bonding](/chemistry/2-bonding/bonding/):** Detailed notes on ionic, covalent, and metallic bonding.
+- **[Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/):** Covers electron configuration that determines bonding behaviour.
 - **[Practice Chemistry](/chemistry/practice-chemistry/):** Interactive practice problems covering bonding and atomic structure.

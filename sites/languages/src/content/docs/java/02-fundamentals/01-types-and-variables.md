@@ -11,7 +11,7 @@ categories: ['java']
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/java/02-fundamentals"}, {"name": "01 Types And Variables", "url": "https://languages.wyattau.com/java/02-fundamentals/01-types-and-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/java/02-fundamentals"}, {"name": "01 Types And Variables", "url": "https://languages.wyattau.com/java/02-fundamentals/types-and-variables"}]
 }
 </script>
 
@@ -943,12 +943,12 @@ The Java type system reflects a series of deliberate tradeoffs:
 
 ## Cross-References
 
-- **[Control Flow](/java/02-fundamentals/02-control-flow/):** If-else, switch, and loop constructs that use the types defined here.
-- **[Concurrency Deep Dive](https://java.wyattau.com/06-concurrency/02-concurrency-deep-dive/):** Thread-safe variable access and synchronization patterns.
+- **[Control Flow](/java/02-fundamentals/control-flow/):** If-else, switch, and loop constructs that use the types defined here.
+- **[Concurrency Deep Dive](https://java.wyattau.com/06-concurrency/concurrency-deep-dive/):** Thread-safe variable access and synchronization patterns.
 - **[Generics](https://kotlin.wyattau.com/intermediate/generics/):** Type parameterization extending the basic type system.
 :::
 
 ## Related in this track
 
-- [Control Flow](/java/02-fundamentals/02-control-flow/)
-- [Strings and Text Processing](/java/02-fundamentals/03-strings/)
+- [Control Flow](/java/02-fundamentals/control-flow/)
+- [Strings and Text Processing](/java/02-fundamentals/strings/)

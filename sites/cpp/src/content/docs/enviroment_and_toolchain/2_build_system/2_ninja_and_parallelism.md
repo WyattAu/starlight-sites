@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "2_ninja_and_parallelism", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system/2_ninja_and_parallelism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "2_ninja_and_parallelism", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system/ninja_and_parallelism"}]
 }
 </script>
 
@@ -735,10 +735,10 @@ each CMake target to have its own set of rules and variables without polluting t
 
 ## See Also
 
-- [CMake Targets, Properties, and Generators](/enviroment_and_toolchain/2_build_system/1_cmake_targets_properties_generator/)
-- [CMake Presets and Toolchain Files](/enviroment_and_toolchain/2_build_system/3_cmake_presets_and_toolchain_files/)
-- [Build Caching](/enviroment_and_toolchain/2_build_system/4_build_caching/)
-- [Unit Tests](/enviroment_and_toolchain/2_build_system/5_unit_tests/)
+- [CMake Targets, Properties, and Generators](/enviroment_and_toolchain/2_build_system/cmake_targets_properties_generator/)
+- [CMake Presets and Toolchain Files](/enviroment_and_toolchain/2_build_system/cmake_presets_and_toolchain_files/)
+- [Build Caching](/enviroment_and_toolchain/2_build_system/build_caching/)
+- [Unit Tests](/enviroment_and_toolchain/2_build_system/unit_tests/)
 
 ## Summary
 
@@ -778,5 +778,5 @@ build performance wins available.
 
 ## Related in this track
 
-- [CMake Presets and Toolchain Files](/enviroment_and_toolchain/2_build_system/3_cmake_presets_and_toolchain_files/)
-- [CMake Targets Properties and Generator Expressions](/enviroment_and_toolchain/2_build_system/1_cmake_targets_properties_generator/)
+- [CMake Presets and Toolchain Files](/enviroment_and_toolchain/2_build_system/cmake_presets_and_toolchain_files/)
+- [CMake Targets Properties and Generator Expressions](/enviroment_and_toolchain/2_build_system/cmake_targets_properties_generator/)

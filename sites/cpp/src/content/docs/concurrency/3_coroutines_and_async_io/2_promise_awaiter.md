@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "3_coroutines_and_async_io", "url": "https://cpp.wyattau.com/concurrency/3_coroutines_and_async_io"}, {"name": "2_promise_awaiter", "url": "https://cpp.wyattau.com/concurrency/3_coroutines_and_async_io/2_promise_awaiter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "3_coroutines_and_async_io", "url": "https://cpp.wyattau.com/concurrency/3_coroutines_and_async_io"}, {"name": "2_promise_awaiter", "url": "https://cpp.wyattau.com/concurrency/3_coroutines_and_async_io/promise_awaiter"}]
 }
 </script>
 
@@ -453,7 +453,7 @@ int main() {
 
 ## Related in this track
 
-- [Futures, Promises, and Async Flows](/concurrency/3_coroutines_and_async_io/5_futures_promises/)
-- [Generators (std::generator)](/concurrency/3_coroutines_and_async_io/3_generators/)
-- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/1_coroutine_frames/)
-- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/4_task_scheduling/)
+- [Futures, Promises, and Async Flows](/concurrency/3_coroutines_and_async_io/futures_promises/)
+- [Generators (std::generator)](/concurrency/3_coroutines_and_async_io/generators/)
+- [Stackless Coroutine Frames and Heap Allocation](/concurrency/3_coroutines_and_async_io/coroutine_frames/)
+- [Task Scheduling and Executors](/concurrency/3_coroutines_and_async_io/task_scheduling/)

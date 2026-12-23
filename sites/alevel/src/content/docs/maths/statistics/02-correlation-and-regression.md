@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "02 Correlation And Regression", "url": "https://alevel.wyattau.com/maths/statistics/02-correlation-and-regression"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "02 Correlation And Regression", "url": "https://alevel.wyattau.com/maths/statistics/correlation-and-regression"}]
 }
 </script>
 
@@ -664,7 +664,7 @@ A large amount.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "02 Correlation And Regression", "url": "https://alevel.wyattau.com/maths/statistics/02-correlation-and-regression"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "02 Correlation And Regression", "url": "https://alevel.wyattau.com/maths/statistics/correlation-and-regression"}]
 }
 </script>
 
@@ -693,14 +693,14 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Data Representation](/maths/statistics/01-data-representation/), The mean, standard deviation, and quartiles used here are defined in the data representation topic.
-- [Probability](/maths/statistics/03-probability/), Understanding probability distributions is essential for interpreting correlation in a statistical context.
-- [Hypothesis Testing](/maths/statistics/05-hypothesis-testing/), Regression residuals and PMCC values are tested for significance using hypothesis testing methods.
+- [Data Representation](/maths/statistics/data-representation/), The mean, standard deviation, and quartiles used here are defined in the data representation topic.
+- [Probability](/maths/statistics/probability/), Understanding probability distributions is essential for interpreting correlation in a statistical context.
+- [Hypothesis Testing](/maths/statistics/hypothesis-testing/), Regression residuals and PMCC values are tested for significance using hypothesis testing methods.
 :::
 
 ## Related in this track
 
 - [Correlation and Regression (Extended)](/maths/statistics/correlation-and-regression-depth/)
-- [Data Representation](/maths/statistics/01-data-representation/)
-- [Hypothesis Testing](/maths/statistics/05-hypothesis-testing/)
+- [Data Representation](/maths/statistics/data-representation/)
+- [Hypothesis Testing](/maths/statistics/hypothesis-testing/)
 - [Hypothesis Testing (Extended)](/maths/statistics/hypothesis-testing-depth/)

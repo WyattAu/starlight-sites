@@ -336,7 +336,7 @@ Control flow in Kotlin is expression-oriented -- if, when, try/catch, and even l
 ## Cross-References
 
 - [Types and Variables](/basics/types-and-variables/) -- nullable types and smart casts
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- lambdas and higher-order functions
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- lambdas and higher-order functions
 - [Classes and Objects](/basics/classes-and-objects/) -- sealed classes and exhaustive when
 
 ## Related in this track

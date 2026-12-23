@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -948,7 +948,7 @@ Banking the curve dramatically reduces the required friction coefficient from 0.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1066,7 +1066,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1090,7 +1090,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1157,7 +1157,7 @@ particle leaves the circular path. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1166,12 +1166,12 @@ particle leaves the circular path. $\blacksquare$
 ### 11.1 Circular motion and projectiles
 
 Both involve resolving forces in 2D and applying Newton's second law. See
-[Projectile Motion](/further-maths/further-mechanics/01-projectile-motion/).
+[Projectile Motion](/further-maths/further-mechanics/projectile-motion/).
 
 ### 11.2 Circular motion and differential equations
 
 Angular motion with non-constant angular acceleration leads to ODEs. See
-[Differential Equations](/further-maths/pure-mathematics/07-differential-equations/).
+[Differential Equations](/further-maths/pure-mathematics/differential-equations/).
 
 ### 11.3 Energy conservation in circular motion
 
@@ -1184,7 +1184,7 @@ Vertical circular motion problems often require energy methods combined with for
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1213,7 +1213,7 @@ Vertical circular motion problems often require energy methods combined with for
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1259,7 +1259,7 @@ Constant. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1326,7 +1326,7 @@ $u_{\min} = \sqrt{5gr}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1391,7 +1391,7 @@ The particle leaves the sphere at $\theta = \arccos(2/3) \approx 48.2°$ from th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1453,7 +1453,7 @@ $-mr\dot{\theta}^2 = F_r$ (centripetal) and $mr\ddot{\theta} = F_\theta$ (tangen
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
@@ -1501,18 +1501,18 @@ $T = \dfrac{2\pi}{\omega} = \boxed{2\pi\sqrt{l/g}}$. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/02-circular-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "02 Circular Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/circular-motion"}]
 }
 </script>
 
 ## Cross-References
 
-- [Projectile Motion](/further-maths/further-mechanics/01-projectile-motion/) uses the same energy conservation and Newton's second law techniques applied to parabolic rather than circular trajectories.
-- [Centres of Mass and Elastic Collisions](/further-maths/further-mechanics/03-centres-of-mass-and-elastic-collisions/) extends particle dynamics to systems of particles, using momentum conservation alongside force analysis.
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/) provides the differentiation and integration methods required for angular velocity, angular acceleration, and energy derivations in circular motion.
-- [Vectors in 3D](/further-maths/pure-mathematics/09-vectors-in-3d/) supplies the vector notation and resolution techniques used to analyse forces in vertical and horizontal circles.
+- [Projectile Motion](/further-maths/further-mechanics/projectile-motion/) uses the same energy conservation and Newton's second law techniques applied to parabolic rather than circular trajectories.
+- [Centres of Mass and Elastic Collisions](/further-maths/further-mechanics/centres-of-mass-and-elastic-collisions/) extends particle dynamics to systems of particles, using momentum conservation alongside force analysis.
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/) provides the differentiation and integration methods required for angular velocity, angular acceleration, and energy derivations in circular motion.
+- [Vectors in 3D](/further-maths/pure-mathematics/vectors-in-3d/) supplies the vector notation and resolution techniques used to analyse forces in vertical and horizontal circles.
 
 ## Related in this track
 
-- [Centres of Mass and Elastic Collisions](/further-maths/further-mechanics/03-centres-of-mass-and-elastic-collisions/)
-- [Projectile Motion](/further-maths/further-mechanics/01-projectile-motion/)
+- [Centres of Mass and Elastic Collisions](/further-maths/further-mechanics/centres-of-mass-and-elastic-collisions/)
+- [Projectile Motion](/further-maths/further-mechanics/projectile-motion/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "02 Forces And Newtons Laws", "url": "https://alevel.wyattau.com/maths/mechanics/02-forces-and-newtons-laws"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "02 Forces And Newtons Laws", "url": "https://alevel.wyattau.com/maths/mechanics/forces-and-newtons-laws"}]
 }
 </script>
 
@@ -1122,7 +1122,7 @@ $\lt \mu R = 16.99\,\mathrm{N}$ Confirming equilibrium).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "02 Forces And Newtons Laws", "url": "https://alevel.wyattau.com/maths/mechanics/02-forces-and-newtons-laws"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "02 Forces And Newtons Laws", "url": "https://alevel.wyattau.com/maths/mechanics/forces-and-newtons-laws"}]
 }
 </script>
 
@@ -1160,14 +1160,14 @@ Forces are pushes and pulls that change motion. Free body diagrams are like dete
 
 ## Cross-References
 
-- [Kinematics](/maths/mechanics/01-kinematics/) -- Forces cause the accelerations described by kinematic equations; Newton's second law connects the two topics.
+- [Kinematics](/maths/mechanics/kinematics/) -- Forces cause the accelerations described by kinematic equations; Newton's second law connects the two topics.
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/) -- The extended dynamics treatment provides deeper analysis of connected particles, pulleys, and friction on inclined planes.
-- [Moments](/maths/mechanics/03-moments/) -- Moments extend Newton's laws to rotational equilibrium, complementing the translational equilibrium covered here.
-- [Energy and Work](/maths/mechanics/04-energy-and-work/) -- The work-energy principle provides an alternative formulation of Newton's second law in terms of energy.
+- [Moments](/maths/mechanics/moments/) -- Moments extend Newton's laws to rotational equilibrium, complementing the translational equilibrium covered here.
+- [Energy and Work](/maths/mechanics/energy-and-work/) -- The work-energy principle provides an alternative formulation of Newton's second law in terms of energy.
 
 ## Related in this track
 
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/)
-- [Energy and Work](/maths/mechanics/04-energy-and-work/)
+- [Energy and Work](/maths/mechanics/energy-and-work/)
 - [Energy and Work (Extended)](/maths/mechanics/energy-and-work-depth/)
-- [Kinematics](/maths/mechanics/01-kinematics/)
+- [Kinematics](/maths/mechanics/kinematics/)

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/concurrency"}]
 }
 </script>
 
@@ -776,7 +776,7 @@ Task {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/concurrency"}]
 }
 </script>
 
@@ -825,7 +825,7 @@ Task {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/concurrency"}]
 }
 </script>
 
@@ -914,6 +914,6 @@ struct ItemListView: View {
 
 ## Cross-References
 
-- [Classes and Structs](/03-oop/1_classes-and-structs/) - How actors extend the class model for safe concurrent access
-- [Error Handling](/04-advanced/1_error-handling/) - How async functions use try/catch for error propagation
-- [Functions](/02-functions-closures/1_functions/) - How async/await changes function signatures and closure patterns
+- [Classes and Structs](/03-oop/classes-and-structs/) - How actors extend the class model for safe concurrent access
+- [Error Handling](/04-advanced/error-handling/) - How async functions use try/catch for error propagation
+- [Functions](/02-functions-closures/functions/) - How async/await changes function signatures and closure patterns

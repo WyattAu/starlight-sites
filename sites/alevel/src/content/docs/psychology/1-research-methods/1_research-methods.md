@@ -16,7 +16,7 @@ description: "A-Level Psychology Research Methods notes covering key definitions
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "1 Research Methods", "url": "https://alevel.wyattau.com/psychology/1-research-methods"}, {"name": "1_research Methods", "url": "https://alevel.wyattau.com/psychology/1-research-methods/1_research-methods"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "1 Research Methods", "url": "https://alevel.wyattau.com/psychology/1-research-methods"}, {"name": "1_research Methods", "url": "https://alevel.wyattau.com/psychology/1-research-methods/research-methods"}]
 }
 </script>
 
@@ -469,5 +469,5 @@ Human behaviour emerges from the interaction of biological, cognitive, and socia
 
 ## Cross-References
 
-- [Approaches in Psychology](/psychology/6-approaches/1_approaches-in-psychology/)
-- [Biopsychology](/psychology/7-biopsychology/1_biopsychology/)
+- [Approaches in Psychology](/psychology/6-approaches/approaches-in-psychology/)
+- [Biopsychology](/psychology/7-biopsychology/biopsychology/)

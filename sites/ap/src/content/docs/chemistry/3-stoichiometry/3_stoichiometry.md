@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://ap.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://ap.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://ap.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://ap.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 

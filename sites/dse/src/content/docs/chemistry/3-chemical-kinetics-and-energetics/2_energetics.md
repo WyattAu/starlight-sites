@@ -11,7 +11,7 @@ date: 2026-04-08T00:00:00.000Z
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -58,7 +58,7 @@ The standard state is the pure substance at 1 atm and the specified temperature.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -141,7 +141,7 @@ This is always endothermic (bonds must be broken).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -276,7 +276,7 @@ $-103.8 \mathrm{ kJ/mol}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -386,7 +386,7 @@ $\Delta H = 2 \times (-46.0) = -92.0 \mathrm{ kJ/mol}$. The estimate is close.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -493,7 +493,7 @@ to heat losses to the surroundings and incomplete combustion.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -582,7 +582,7 @@ The large magnitude reflects the high charges on $\mathrm{Mg}^{2+}$ and $\mathrm
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -642,7 +642,7 @@ Typical values (J mol$^{-1}$ K$^{-1}$):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -750,7 +750,7 @@ A catalyst and continuous removal of $\mathrm{NH}_3$ to shift equilibrium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -795,7 +795,7 @@ A catalyst and continuous removal of $\mathrm{NH}_3$ to shift equilibrium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -991,7 +991,7 @@ Improvements:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -1070,7 +1070,7 @@ This is slightly endothermic, consistent with the accepted value of $+3.9 \mathr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -1123,7 +1123,7 @@ $\Delta H = -5.936 / 0.100 = -59.4 \mathrm{ kJ/mol}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "2_energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics"}]
 }
 </script>
 
@@ -1164,5 +1164,5 @@ $$
 ## See Also
 
 - [Chemical Kinetics And Energetics](./)
-- [Chemistry - Chemical Kinetics](/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics/)
+- [Chemistry - Chemical Kinetics](/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics/)
 - [DSE Chemistry](/)

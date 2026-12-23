@@ -479,7 +479,7 @@ Complex analysis is the study of functions that respect the geometry of the comp
 | Topic             | Site       | Link                                                                                                           |
 | ----------------- | ---------- | -------------------------------------------------------------------------------------------------------------- |
 | [Complex Numbers] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/further-maths/pure-mathematics/01-complex-numbers) |
-| [Complex Numbers] | IB         | [View](https://ib.wyattau.com/maths/1-number-and-algebra/2_complex-numbers/)                            |
+| [Complex Numbers] | IB         | [View](https://ib.wyattau.com/maths/1-number-and-algebra/complex-numbers/)                            |
 | [Complex Numbers] | University | [View](https://mathematics.wyattau.com/)                  |
 
 </div>

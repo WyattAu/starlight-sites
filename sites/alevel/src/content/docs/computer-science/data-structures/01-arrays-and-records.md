@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "01 Arrays And Records", "url": "https://alevel.wyattau.com/computer-science/data-structures/01-arrays-and-records"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "01 Arrays And Records", "url": "https://alevel.wyattau.com/computer-science/data-structures/arrays-and-records"}]
 }
 </script>
 
@@ -455,7 +455,7 @@ value 9 and count the number of comparisons made.
 Total comparisons: 6. The value 9 is at index 5.
 
 For revision on searching, see
-[Searching Algorithms](/computer-science/algorithms/01-searching-algorithms/).
+[Searching Algorithms](/computer-science/algorithms/searching-algorithms/).
 
 </details>
 
@@ -829,7 +829,7 @@ the optimal choice.
 
 ## Related in this track
 
-- [Graphs | A-Level - Wyatt's Notes](/computer-science/data-structures/05-graphs/)
-- [Hash Tables](/computer-science/data-structures/06-hash-tables/)
-- [Linked Lists](/computer-science/data-structures/02-linked-lists/)
-- [Stacks and Queues](/computer-science/data-structures/03-stacks-and-queues/)
+- [Graphs | A-Level - Wyatt's Notes](/computer-science/data-structures/graphs/)
+- [Hash Tables](/computer-science/data-structures/hash-tables/)
+- [Linked Lists](/computer-science/data-structures/linked-lists/)
+- [Stacks and Queues](/computer-science/data-structures/stacks-and-queues/)

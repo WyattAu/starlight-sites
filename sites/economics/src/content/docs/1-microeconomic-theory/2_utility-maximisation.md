@@ -12,7 +12,7 @@ description: "The consumer problem solved: Marshallian demand, indirect utility,
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Utility Maximisation", "url": "https://economics.wyattau.com/1-microeconomic-theory/2_utility-maximisation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Utility Maximisation", "url": "https://economics.wyattau.com/1-microeconomic-theory/utility-maximisation"}]
 }
 </script>
 
@@ -158,7 +158,7 @@ of this theorem.
 
 ## Related in this track
 
-- [General Equilibrium](/1-microeconomic-theory/4_general-equilibrium/)
-- [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/)
-- [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/)
-- [The Welfare Theorems](/1-microeconomic-theory/3_welfare-theorems/)
+- [General Equilibrium](/1-microeconomic-theory/general-equilibrium/)
+- [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/)
+- [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/)
+- [The Welfare Theorems](/1-microeconomic-theory/welfare-theorems/)

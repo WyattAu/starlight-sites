@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "3_input_output_formatting", "url": "https://cpp.wyattau.com/standard_library/3_input_output_formatting"}, {"name": "2_type_safe_formatting", "url": "https://cpp.wyattau.com/standard_library/3_input_output_formatting/2_type_safe_formatting"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "3_input_output_formatting", "url": "https://cpp.wyattau.com/standard_library/3_input_output_formatting"}, {"name": "2_type_safe_formatting", "url": "https://cpp.wyattau.com/standard_library/3_input_output_formatting/type_safe_formatting"}]
 }
 </script>
 
@@ -733,8 +733,8 @@ int main() {
 
 ## See Also
 
-- [Stream Buffers and Locale Facets](/standard_library/3_input_output_formatting/1_stream_buffers/)
-- [Unicode Support](/standard_library/3_input_output_formatting/3_unicode_support/)
+- [Stream Buffers and Locale Facets](/standard_library/3_input_output_formatting/stream_buffers/)
+- [Unicode Support](/standard_library/3_input_output_formatting/unicode_support/)
 
 ## Common Pitfalls
 
@@ -755,5 +755,5 @@ int main() {
 
 ## Related in this track
 
-- [Stream Buffers and Locale Facets](/standard_library/3_input_output_formatting/1_stream_buffers/)
-- [Unicode Support](/standard_library/3_input_output_formatting/3_unicode_support/)
+- [Stream Buffers and Locale Facets](/standard_library/3_input_output_formatting/stream_buffers/)
+- [Unicode Support](/standard_library/3_input_output_formatting/unicode_support/)

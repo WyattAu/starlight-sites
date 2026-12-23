@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "02 Packing And Garbage Collection", "url": "https://tools.wyattau.com/git/06-internals/02-packing-and-garbage-collection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "02 Packing And Garbage Collection", "url": "https://tools.wyattau.com/git/06-internals/packing-and-garbage-collection"}]
 }
 </script>
 
@@ -143,5 +143,5 @@ $ git gc --prune=now
 
 ## Related in this track
 
-- [Git Directory Structure](/git/06-internals/01-git-directory-structure/)
-- [Hash Algorithm](/git/06-internals/03-hash-algorithm/)
+- [Git Directory Structure](/git/06-internals/git-directory-structure/)
+- [Hash Algorithm](/git/06-internals/hash-algorithm/)

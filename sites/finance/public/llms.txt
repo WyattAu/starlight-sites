@@ -6,25 +6,25 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Principles
 
-- [Bond Pricing](https://finance.wyattau.com/1-principles/2_bond-pricing/)
+- [Bond Pricing](https://finance.wyattau.com/1-principles/bond-pricing/)
 - [Index](https://finance.wyattau.com/1-principles/)
-- [No Arbitrage](https://finance.wyattau.com/1-principles/1_no-arbitrage/)
+- [No Arbitrage](https://finance.wyattau.com/1-principles/no-arbitrage/)
 
 ## Portfolio-Theory
 
 - [Index](https://finance.wyattau.com/2-portfolio-theory/)
-- [Mean Variance And Capm](https://finance.wyattau.com/2-portfolio-theory/1_mean-variance-and-capm/)
+- [Mean Variance And Capm](https://finance.wyattau.com/2-portfolio-theory/mean-variance-and-capm/)
 
 ## Derivatives
 
-- [Binomial Model](https://finance.wyattau.com/3-derivatives/1_binomial-model/)
+- [Binomial Model](https://finance.wyattau.com/3-derivatives/binomial-model/)
 - [Index](https://finance.wyattau.com/3-derivatives/)
 
 ## Econometrics
 
-- [Duality Lemmas](https://finance.wyattau.com/4-econometrics/02-duality-lemmas/)
+- [Duality Lemmas](https://finance.wyattau.com/4-econometrics/duality-lemmas/)
 - [Index](https://finance.wyattau.com/4-econometrics/)
-- [Ols And Gauss Markov](https://finance.wyattau.com/4-econometrics/01-ols-and-gauss-markov/)
+- [Ols And Gauss Markov](https://finance.wyattau.com/4-econometrics/ols-and-gauss-markov/)
 
 ## Overview
 

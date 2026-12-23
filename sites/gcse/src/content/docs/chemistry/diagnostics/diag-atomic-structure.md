@@ -326,6 +326,6 @@ abundances.
 
 ## Cross-References
 
-- **[Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/):** Detailed notes on atomic structure and the periodic table.
-- **[Chemical Bonding](/chemistry/2-bonding/2_bonding/):** Covers ionic, covalent, and metallic bonding that builds on atomic structure.
+- **[Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/):** Detailed notes on atomic structure and the periodic table.
+- **[Chemical Bonding](/chemistry/2-bonding/bonding/):** Covers ionic, covalent, and metallic bonding that builds on atomic structure.
 - **[Practice Chemistry](/chemistry/practice-chemistry/):** Interactive practice problems covering atomic structure and bonding.

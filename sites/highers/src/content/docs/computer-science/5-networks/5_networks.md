@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/5_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/networks"}]
 }
 </script>
 
@@ -407,7 +407,7 @@ if (!validateEmail(email)) {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/5_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/networks"}]
 }
 </script>
 
@@ -687,7 +687,7 @@ another.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/5_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/networks"}]
 }
 </script>
 
@@ -729,7 +729,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/5_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "5 Networks", "url": "https://highers.wyattau.com/computer-science/5-networks"}, {"name": "5_networks", "url": "https://highers.wyattau.com/computer-science/5-networks/networks"}]
 }
 </script>
 
@@ -796,6 +796,6 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [Hardware](/computer-science/1-hardware/1_hardware/) -- Network interfaces and protocols depend on the physical hardware layer of computing systems.
-- [Software](/computer-science/2-software/2_software/) -- Network protocols are implemented in software, connecting hardware communication to operating system services.
-- [Databases](/computer-science/3-databases/3_databases/) -- Client-server database architectures rely on network protocols for data transmission.
+- [Hardware](/computer-science/1-hardware/hardware/) -- Network interfaces and protocols depend on the physical hardware layer of computing systems.
+- [Software](/computer-science/2-software/software/) -- Network protocols are implemented in software, connecting hardware communication to operating system services.
+- [Databases](/computer-science/3-databases/databases/) -- Client-server database architectures rely on network protocols for data transmission.

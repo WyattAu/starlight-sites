@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "02 Setup", "url": "https://dart.wyattau.com/02-setup"}, {"name": "02 Dev Enviroment", "url": "https://dart.wyattau.com/02-setup/02-dev-enviroment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "02 Setup", "url": "https://dart.wyattau.com/02-setup"}, {"name": "02 Dev Enviroment", "url": "https://dart.wyattau.com/02-setup/dev-enviroment"}]
 }
 </script>
 
@@ -113,6 +113,6 @@ get` to manage dependencies and `dart analyze` to catch issues early.
 
 ## Cross-References
 
-- [Introduction to Dart](/01-intro/) - Language overview
-- [Entry Point](/03-basics/01-entrypoint/) - The main() function
-- [Variables and Types](/03-basics/02-variables/) - Type system
+- [Introduction to Dart](/intro/) - Language overview
+- [Entry Point](/03-basics/entrypoint/) - The main() function
+- [Variables and Types](/03-basics/variables/) - Type system

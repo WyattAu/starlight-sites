@@ -8,14 +8,14 @@
 ---
 
 ## Dev Enviroment
-URL: https://dart.wyattau.com/02-setup/02-dev-enviroment/
+URL: https://dart.wyattau.com/02-setup/dev-enviroment/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "02 Setup", "url": "https://dart.wyattau.com/02-setup"}, {"name": "02 Dev Enviroment", "url": "https://dart.wyattau.com/02-setup/02-dev-enviroment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "02 Setup", "url": "https://dart.wyattau.com/02-setup"}, {"name": "02 Dev Enviroment", "url": "https://dart.wyattau.com/02-setup/dev-enviroment"}]
 }
 </script>
 
@@ -113,21 +113,21 @@ get` to manage dependencies and `dart analyze` to catch issues early.
 
 ## Cross-References
 
-- [Introduction to Dart](/01-intro/) - Language overview
-- [Entry Point](/03-basics/01-entrypoint/) - The main() function
-- [Variables and Types](/03-basics/02-variables/) - Type system
+- [Introduction to Dart](/intro/) - Language overview
+- [Entry Point](/03-basics/entrypoint/) - The main() function
+- [Variables and Types](/03-basics/variables/) - Type system
 
 ---
 
 ## Installation
-URL: https://dart.wyattau.com/02-setup/01-installation/
+URL: https://dart.wyattau.com/02-setup/installation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "02 Setup", "url": "https://dart.wyattau.com/02-setup"}, {"name": "01 Installation", "url": "https://dart.wyattau.com/02-setup/01-installation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "02 Setup", "url": "https://dart.wyattau.com/02-setup"}, {"name": "01 Installation", "url": "https://dart.wyattau.com/02-setup/installation"}]
 }
 </script>
 
@@ -585,8 +585,8 @@ Setting up Dart involves choosing between the standalone Dart SDK (for server-si
 
 ## Cross-References
 
-- [Development Environment](/02-setup/02-dev-enviroment/) -- IDE setup and debugging
-- [Entry Point](/03-basics/01-entrypoint/) -- first Dart program
+- [Development Environment](/02-setup/dev-enviroment/) -- IDE setup and debugging
+- [Entry Point](/03-basics/entrypoint/) -- first Dart program
 - [Introduction to Dart](https://typescript.wyattau.com/intro/) -- language overview and compilation targets
 :::
 
@@ -595,7 +595,7 @@ Setting up Dart involves choosing between the standalone Dart SDK (for server-si
 ---
 
 ## Entrypoint
-URL: https://dart.wyattau.com/03-basics/01-entrypoint/
+URL: https://dart.wyattau.com/03-basics/entrypoint/
 
 import Citations from '@components/Citations.astro'
 
@@ -604,7 +604,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "03 Basics", "url": "https://dart.wyattau.com/03-basics"}, {"name": "01 Entrypoint", "url": "https://dart.wyattau.com/03-basics/01-entrypoint"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "03 Basics", "url": "https://dart.wyattau.com/03-basics"}, {"name": "01 Entrypoint", "url": "https://dart.wyattau.com/03-basics/entrypoint"}]
 }
 </script>
 
@@ -723,21 +723,21 @@ the `args` parameter, and should contain the primary application logic.
 
 ## Cross-References
 
-- [Introduction to Dart](/01-intro/) - Language overview
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - Function syntax and closures
-- [Variables and Types](/03-basics/02-variables/) - Type system deep dive
+- [Introduction to Dart](/intro/) - Language overview
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Function syntax and closures
+- [Variables and Types](/03-basics/variables/) - Type system deep dive
 
 ---
 
 ## Variables
-URL: https://dart.wyattau.com/03-basics/02-variables/
+URL: https://dart.wyattau.com/03-basics/variables/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "03 Basics", "url": "https://dart.wyattau.com/03-basics"}, {"name": "02 Variables", "url": "https://dart.wyattau.com/03-basics/02-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "03 Basics", "url": "https://dart.wyattau.com/03-basics"}, {"name": "02 Variables", "url": "https://dart.wyattau.com/03-basics/variables"}]
 }
 </script>
 
@@ -1023,7 +1023,7 @@ cannot be extended.
 #### Functions
 
 Functions in Dart are first-class objects, they can be assigned to variables, passed as arguments,
-And returned from other functions. See [Function Mechanics](/03-basics/01-entrypoint/) for the entry point
+And returned from other functions. See [Function Mechanics](/03-basics/entrypoint/) for the entry point
 Discussion.
 
 ```dart
@@ -1232,14 +1232,14 @@ import 'dart:mirrors';
 ---
 
 ## Classes And Inheritance
-URL: https://dart.wyattau.com/04-object-oriented/01-classes-and-inheritance/
+URL: https://dart.wyattau.com/04-object-oriented/classes-and-inheritance/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "04 Object Oriented", "url": "https://dart.wyattau.com/04-object-oriented"}, {"name": "01 Classes And Inheritance", "url": "https://dart.wyattau.com/04-object-oriented/01-classes-and-inheritance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "04 Object Oriented", "url": "https://dart.wyattau.com/04-object-oriented"}, {"name": "01 Classes And Inheritance", "url": "https://dart.wyattau.com/04-object-oriented/classes-and-inheritance"}]
 }
 </script>
 
@@ -1603,14 +1603,14 @@ extension ListX<T> on List<T> {
 ---
 
 ## Async And Futures
-URL: https://dart.wyattau.com/05-async/01-async-and-futures/
+URL: https://dart.wyattau.com/05-async/async-and-futures/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "05 Async", "url": "https://dart.wyattau.com/05-async"}, {"name": "01 Async And Futures", "url": "https://dart.wyattau.com/05-async/01-async-and-futures"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "05 Async", "url": "https://dart.wyattau.com/05-async"}, {"name": "01 Async And Futures", "url": "https://dart.wyattau.com/05-async/async-and-futures"}]
 }
 </script>
 
@@ -1988,14 +1988,14 @@ void main() {
 ---
 
 ## Collections Deep Dive
-URL: https://dart.wyattau.com/06-collections/01-collections-deep-dive/
+URL: https://dart.wyattau.com/06-collections/collections-deep-dive/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "06 Collections", "url": "https://dart.wyattau.com/06-collections"}, {"name": "01 Collections Deep Dive", "url": "https://dart.wyattau.com/06-collections/01-collections-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "06 Collections", "url": "https://dart.wyattau.com/06-collections"}, {"name": "01 Collections Deep Dive", "url": "https://dart.wyattau.com/06-collections/collections-deep-dive"}]
 }
 </script>
 
@@ -3065,23 +3065,23 @@ Dart collections are built on three core types: List for ordered indexed access,
 
 ## Cross-References
 
-- [Variables](/03-basics/02-variables/) -- List, Set, and Map literals
-- [Async and Futures](/05-async/01-async-and-futures/) -- Stream as an async collection
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- list and map pattern destructuring
+- [Variables](/03-basics/variables/) -- List, Set, and Map literals
+- [Async and Futures](/05-async/async-and-futures/) -- Stream as an async collection
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- list and map pattern destructuring
 
 ## Dart3-Features
 
 ---
 
 ## Class Modifiers
-URL: https://dart.wyattau.com/07-dart3-features/03-class-modifiers/
+URL: https://dart.wyattau.com/07-dart3-features/class-modifiers/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "03 Class Modifiers", "url": "https://dart.wyattau.com/07-dart3-features/03-class-modifiers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "03 Class Modifiers", "url": "https://dart.wyattau.com/07-dart3-features/class-modifiers"}]
 }
 </script>
 
@@ -3161,7 +3161,7 @@ class MyListenable implements Listenable {
 ## `sealed`
 
 Restricts all subtyping (extend, implement, mixin) to the same library. This is covered in detail in
-[sealed-classes.md](/07-dart3-features/02-sealed-classes/).
+[sealed-classes.md](/07-dart3-features/sealed-classes/).
 
 ### Brief Recap
 
@@ -4035,26 +4035,26 @@ Class modifiers are like traffic signs on a highway -- they tell other drivers (
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Class modifiers like final, sealed, and abstract control inheritance and instantiation.
-- [Sealed Classes](/07-dart3-features/02-sealed-classes/) -- The sealed modifier restricts which classes can extend a class, enabling exhaustive pattern matching.
-- [Error Handling](/08-error-handling/) -- Abstract classes define error hierarchies that concrete error types implement.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Class modifiers like final, sealed, and abstract control inheritance and instantiation.
+- [Sealed Classes](/07-dart3-features/sealed-classes/) -- The sealed modifier restricts which classes can extend a class, enabling exhaustive pattern matching.
+- [Error Handling](/error-handling/) -- Abstract classes define error hierarchies that concrete error types implement.
 
 ## Related in this track
 
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/)
-- [Sealed Classes](/07-dart3-features/02-sealed-classes/)
+- [Pattern Matching](/07-dart3-features/pattern-matching/)
+- [Sealed Classes](/07-dart3-features/sealed-classes/)
 
 ---
 
 ## Pattern Matching
-URL: https://dart.wyattau.com/07-dart3-features/01-pattern-matching/
+URL: https://dart.wyattau.com/07-dart3-features/pattern-matching/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "01 Pattern Matching", "url": "https://dart.wyattau.com/07-dart3-features/01-pattern-matching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "01 Pattern Matching", "url": "https://dart.wyattau.com/07-dart3-features/pattern-matching"}]
 }
 </script>
 
@@ -5234,26 +5234,26 @@ Pattern matching in Dart 3 is a compile-time mechanism for decomposing and inspe
 
 ## Cross-References
 
-- [Classes and Inheritance](/04-object-oriented/01-classes-and-inheritance/) -- sealed classes and class hierarchies
-- [Variables](/03-basics/02-variables/) -- records and destructuring
-- [Error Handling](/08-error-handling/) -- sealed exception hierarchies and pattern matching
+- [Classes and Inheritance](/04-object-oriented/classes-and-inheritance/) -- sealed classes and class hierarchies
+- [Variables](/03-basics/variables/) -- records and destructuring
+- [Error Handling](/error-handling/) -- sealed exception hierarchies and pattern matching
 
 ## Related in this track
 
-- [Class Modifiers](/07-dart3-features/03-class-modifiers/)
-- [Sealed Classes](/07-dart3-features/02-sealed-classes/)
+- [Class Modifiers](/07-dart3-features/class-modifiers/)
+- [Sealed Classes](/07-dart3-features/sealed-classes/)
 
 ---
 
 ## Sealed Classes
-URL: https://dart.wyattau.com/07-dart3-features/02-sealed-classes/
+URL: https://dart.wyattau.com/07-dart3-features/sealed-classes/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "02 Sealed Classes", "url": "https://dart.wyattau.com/07-dart3-features/02-sealed-classes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "02 Sealed Classes", "url": "https://dart.wyattau.com/07-dart3-features/sealed-classes"}]
 }
 </script>
 
@@ -6355,28 +6355,28 @@ Sealed classes are like a locked menu at a restaurant -- you know exactly what d
 
 ## Cross-References
 
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- Sealed classes are designed to be used with pattern matching for exhaustive switch expressions.
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Sealed classes extend the class hierarchy with restricted inheritance for algebraic data types.
-- [Error Handling](/08-error-handling/) -- Sealed classes model error states as typed variants, improving on untyped exception handling.
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- Sealed classes are designed to be used with pattern matching for exhaustive switch expressions.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Sealed classes extend the class hierarchy with restricted inheritance for algebraic data types.
+- [Error Handling](/error-handling/) -- Sealed classes model error states as typed variants, improving on untyped exception handling.
 
 ## Related in this track
 
-- [Class Modifiers](/07-dart3-features/03-class-modifiers/)
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/)
+- [Class Modifiers](/07-dart3-features/class-modifiers/)
+- [Pattern Matching](/07-dart3-features/pattern-matching/)
 
 ## Flutter-Fundamentals
 
 ---
 
 ## Navigation
-URL: https://dart.wyattau.com/09-flutter-fundamentals/01-navigation/
+URL: https://dart.wyattau.com/09-flutter-fundamentals/navigation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -6470,7 +6470,7 @@ Flutter has evolved through several navigation APIs to arrive at the current bes
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -6651,7 +6651,7 @@ Navigator 1.0 works well for simple apps but has serious limitations at scale:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -6798,7 +6798,7 @@ Building custom routing solutions that GoRouter cannot express.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -6926,7 +6926,7 @@ Call in your codebase.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -7028,7 +7028,7 @@ with `filepath` equal to `docs/report.pdf`.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -7113,7 +7113,7 @@ BLoC) rather than relying on query parameters.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -7240,7 +7240,7 @@ authService.addListener(() {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -7349,7 +7349,7 @@ Originally intended content. This requires a third-party service like Firebase D
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -7521,7 +7521,7 @@ class TabPage extends StatelessWidget {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -7665,7 +7665,7 @@ GoRoute(
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://dart.wyattau.com/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -7759,21 +7759,21 @@ Navigation in Flutter is like a stack of plates -- each push adds a new plate on
 
 ## Cross-References
 
-- [Widgets and Lifecycle](/09-flutter-fundamentals/02-widgets-and-lifecycle/) -- Navigation pushes and pops widget trees, connecting route management to the widget lifecycle.
-- [State Management](/10-state-management/01-state-management/) -- Navigation state must be preserved across routes, linking route management to application state.
-- [Async and Futures](/05-async/01-async-and-futures/) -- Named routes and asynchronous route loading use Futures for lazy initialization.
+- [Widgets and Lifecycle](/09-flutter-fundamentals/widgets-and-lifecycle/) -- Navigation pushes and pops widget trees, connecting route management to the widget lifecycle.
+- [State Management](/10-state-management/state-management/) -- Navigation state must be preserved across routes, linking route management to application state.
+- [Async and Futures](/05-async/async-and-futures/) -- Named routes and asynchronous route loading use Futures for lazy initialization.
 
 ---
 
 ## Widgets And Lifecycle
-URL: https://dart.wyattau.com/09-flutter-fundamentals/02-widgets-and-lifecycle/
+URL: https://dart.wyattau.com/09-flutter-fundamentals/widgets-and-lifecycle/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "02 Widgets And Lifecycle", "url": "https://dart.wyattau.com/09-flutter-fundamentals/02-widgets-and-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "02 Widgets And Lifecycle", "url": "https://dart.wyattau.com/09-flutter-fundamentals/widgets-and-lifecycle"}]
 }
 </script>
 
@@ -8722,23 +8722,23 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [State Management](/10-state-management/01-state-management/) -- Widget lifecycle methods manage state creation and disposal, connecting widget building to state patterns.
-- [Navigation](/09-flutter-fundamentals/01-navigation/) -- Widget trees are pushed and popped during navigation, linking the lifecycle to route management.
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Widgets use inheritance and mixins to compose reusable UI components.
+- [State Management](/10-state-management/state-management/) -- Widget lifecycle methods manage state creation and disposal, connecting widget building to state patterns.
+- [Navigation](/09-flutter-fundamentals/navigation/) -- Widget trees are pushed and popped during navigation, linking the lifecycle to route management.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Widgets use inheritance and mixins to compose reusable UI components.
 
 ## State-Management
 
 ---
 
 ## State Management
-URL: https://dart.wyattau.com/10-state-management/01-state-management/
+URL: https://dart.wyattau.com/10-state-management/state-management/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "10 State Management", "url": "https://dart.wyattau.com/10-state-management"}, {"name": "01 State Management", "url": "https://dart.wyattau.com/10-state-management/01-state-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "10 State Management", "url": "https://dart.wyattau.com/10-state-management"}, {"name": "01 State Management", "url": "https://dart.wyattau.com/10-state-management/state-management"}]
 }
 </script>
 
@@ -10049,9 +10049,9 @@ State management is like the nervous system of a Flutter app -- it senses change
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- State management patterns use classes and inheritance to encapsulate and expose application state.
-- [Async and Futures](/05-async/01-async-and-futures/) -- State changes often trigger asynchronous operations that update the UI through streams and futures.
-- [Widgets and Lifecycle](/09-flutter-fundamentals/02-widgets-and-lifecycle/) -- Stateful widgets have lifecycle methods that manage state creation, update, and disposal.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- State management patterns use classes and inheritance to encapsulate and expose application state.
+- [Async and Futures](/05-async/async-and-futures/) -- State changes often trigger asynchronous operations that update the UI through streams and futures.
+- [Widgets and Lifecycle](/09-flutter-fundamentals/widgets-and-lifecycle/) -- Stateful widgets have lifecycle methods that manage state creation, update, and disposal.
 
 ## Networking-And-Data
 
@@ -10068,7 +10068,7 @@ This section covers computer networking fundamentals, from protocol layers to ne
 
 ## Topics
 
-- [Platform Integration](/11-networking-and-data/01-platform-integration/)
+- [Platform Integration](/11-networking-and-data/platform-integration/)
 
 ## Learning Objectives
 
@@ -10119,14 +10119,14 @@ Keep practising and reviewing to master this topic.
 ---
 
 ## Platform Integration
-URL: https://dart.wyattau.com/11-networking-and-data/01-platform-integration/
+URL: https://dart.wyattau.com/11-networking-and-data/platform-integration/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -10164,7 +10164,7 @@ Most common use cases are covered by existing Flutter packages (`camera`, `geolo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -10274,7 +10274,7 @@ export 'platform_info_mobile.dart' if (dart.library.html) 'platform_info_web.dar
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -10463,7 +10463,7 @@ desktop) or when the plugin registration is missing.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -10636,7 +10636,7 @@ Error event through the stream. On the Dart side, this triggers the stream's `on
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -10710,7 +10710,7 @@ Plugins that need a simple bidirectional pipe.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -10877,7 +10877,7 @@ class SearchApiImpl: SearchApi {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -10997,7 +10997,7 @@ Frames), use `EventChannel` instead, which is designed for streaming.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -11144,7 +11144,7 @@ In practice, use the `share_plus` package for sharing, which handles all platfor
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -11325,7 +11325,7 @@ class PigeonSearchDataSource implements SearchDataSource {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "11 Networking And Data", "url": "https://dart.wyattau.com/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://dart.wyattau.com/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -11447,23 +11447,23 @@ Platform channels are like a telephone line between Dart and native code -- Meth
 
 ## Cross-References
 
-- [Async and Futures](/05-async/01-async-and-futures/) -- Network requests return Futures, making asynchronous programming essential for HTTP calls.
-- [Error Handling](/08-error-handling/) -- Network errors require proper exception handling to manage timeouts, connection failures, and invalid responses.
-- [FFI and Advanced](/09-ffi-and-advanced/) -- Platform channels can use FFI for direct native code integration alongside HTTP-based communication.
+- [Async and Futures](/05-async/async-and-futures/) -- Network requests return Futures, making asynchronous programming essential for HTTP calls.
+- [Error Handling](/error-handling/) -- Network errors require proper exception handling to manage timeouts, connection failures, and invalid responses.
+- [FFI and Advanced](/ffi-and-advanced/) -- Platform channels can use FFI for direct native code integration alongside HTTP-based communication.
 
 ## Testing
 
 ---
 
 ## Testing Fundamentals
-URL: https://dart.wyattau.com/14-testing/01-testing-fundamentals/
+URL: https://dart.wyattau.com/14-testing/testing-fundamentals/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "14 Testing", "url": "https://dart.wyattau.com/14-testing"}, {"name": "01 Testing Fundamentals", "url": "https://dart.wyattau.com/14-testing/01-testing-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "14 Testing", "url": "https://dart.wyattau.com/14-testing"}, {"name": "01 Testing Fundamentals", "url": "https://dart.wyattau.com/14-testing/testing-fundamentals"}]
 }
 </script>
 
@@ -12879,9 +12879,9 @@ Testing is like a safety net under a trapeze artist -- you hope you never need i
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Test doubles and mocks use inheritance and interfaces to simulate dependencies.
-- [Async and Futures](/05-async/01-async-and-futures/) -- Testing asynchronous code requires understanding Futures, streams, and the test framework's async support.
-- [Dependency Injection](/12-dependency-injection/) -- Dependency injection makes code testable by allowing mock objects to replace real implementations.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Test doubles and mocks use inheritance and interfaces to simulate dependencies.
+- [Async and Futures](/05-async/async-and-futures/) -- Testing asynchronous code requires understanding Futures, streams, and the test framework's async support.
+- [Dependency Injection](/dependency-injection/) -- Dependency injection makes code testable by allowing mock objects to replace real implementations.
 
 ## Overview
 
@@ -12972,8 +12972,8 @@ For questions, corrections, or suggestions, visit [wyattsnotes.wyattau.com](http
 ## See Also
 
 - [Dart](./)
-- [Introduction to Dart & Flutter](/01-intro/)
-- [Best Practices](/04-best-practices/)
+- [Introduction to Dart & Flutter](/intro/)
+- [Best Practices](/best-practices/)
 
 ## Detailed Content
 
@@ -12991,22 +12991,22 @@ For questions, corrections, or suggestions, visit [wyattsnotes.wyattau.com](http
 
 ## Related in this track
 
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 - [Dart Glossary, Key Terms and Definitions](/glossary/)
 
 ---
 
 ## Best Practices
-URL: https://dart.wyattau.com/04-best-practices/
+URL: https://dart.wyattau.com/best-practices/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "04 Best Practices", "url": "https://dart.wyattau.com/04-best-practices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "04 Best Practices", "url": "https://dart.wyattau.com/best-practices"}]
 }
 </script>
 
@@ -13151,21 +13151,21 @@ URL: https://dart.wyattau.com/04-best-practices/
 ## Related in this track
 
 - [About This Site](/about/)
-- [Code Generation](/13-code-generation/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 - [Dart Glossary, Key Terms and Definitions](/glossary/)
 
 ---
 
 ## Code Generation
-URL: https://dart.wyattau.com/13-code-generation/
+URL: https://dart.wyattau.com/code-generation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -13215,7 +13215,7 @@ Annotations (your code)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -13342,7 +13342,7 @@ global_options:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -13547,7 +13547,7 @@ class Product with _$Product {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -13828,7 +13828,7 @@ class Task {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -13894,7 +13894,7 @@ class User with _$User {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -13991,7 +13991,7 @@ targets:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -14115,7 +14115,7 @@ test: generate
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -14298,28 +14298,28 @@ Code generation is like a photocopy machine for boilerplate -- you write the ori
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Code generation produces boilerplate classes, extensions, and implementations from annotations.
-- [Dependency Injection](/12-dependency-injection/) -- Code generators like injectable automate dependency injection wiring from annotations.
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- Generated code may use pattern matching and sealed classes for type-safe dispatch.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Code generation produces boilerplate classes, extensions, and implementations from annotations.
+- [Dependency Injection](/dependency-injection/) -- Code generators like injectable automate dependency injection wiring from annotations.
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- Generated code may use pattern matching and sealed classes for type-safe dispatch.
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
+- [Best Practices](/best-practices/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 - [Dart Glossary, Key Terms and Definitions](/glossary/)
 
 ---
 
 ## Dependency Injection
-URL: https://dart.wyattau.com/12-dependency-injection/
+URL: https://dart.wyattau.com/dependency-injection/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -14387,7 +14387,7 @@ Clarity.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -14530,7 +14530,7 @@ class NotificationService {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -14602,7 +14602,7 @@ The service locator pattern is commonly accepted in Flutter applications for:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -14738,7 +14738,7 @@ void main() {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -14961,7 +14961,7 @@ abstract class RegisterModule {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -15182,7 +15182,7 @@ void testWidgets('user screen shows data', (tester) async {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -15388,7 +15388,7 @@ class OrderFactory {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -15419,7 +15419,7 @@ class OrderFactory {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -15559,28 +15559,28 @@ Dependency injection is like ordering food delivery instead of cooking -- you sp
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Dependency injection relies on interfaces and abstract classes to decouple implementations.
-- [Testing Fundamentals](/14-testing/01-testing-fundamentals/) -- DI makes unit testing easier by allowing mock dependencies to be injected during testing.
-- [Code Generation](/13-code-generation/) -- Code generation tools like injectable automate the creation of dependency injection wiring.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Dependency injection relies on interfaces and abstract classes to decouple implementations.
+- [Testing Fundamentals](/14-testing/testing-fundamentals/) -- DI makes unit testing easier by allowing mock dependencies to be injected during testing.
+- [Code Generation](/code-generation/) -- Code generation tools like injectable automate the creation of dependency injection wiring.
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 
 ---
 
 ## Error Handling
-URL: https://dart.wyattau.com/08-error-handling/
+URL: https://dart.wyattau.com/error-handling/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "08 Error Handling", "url": "https://dart.wyattau.com/08-error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "08 Error Handling", "url": "https://dart.wyattau.com/error-handling"}]
 }
 </script>
 
@@ -16674,28 +16674,28 @@ Dart distinguishes between Exception (recoverable runtime conditions) and Error 
 
 ## Cross-References
 
-- [Async and Futures](/05-async/01-async-and-futures/) -- error handling in async code
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- sealed classes and exhaustive switch
-- [Classes and Inheritance](/04-object-oriented/01-classes-and-inheritance/) -- custom exception classes
+- [Async and Futures](/05-async/async-and-futures/) -- error handling in async code
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- sealed classes and exhaustive switch
+- [Classes and Inheritance](/04-object-oriented/classes-and-inheritance/) -- custom exception classes
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 
 ---
 
 ## Ffi And Advanced
-URL: https://dart.wyattau.com/09-ffi-and-advanced/
+URL: https://dart.wyattau.com/ffi-and-advanced/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Ffi And Advanced", "url": "https://dart.wyattau.com/09-ffi-and-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Ffi And Advanced", "url": "https://dart.wyattau.com/ffi-and-advanced"}]
 }
 </script>
 
@@ -18485,15 +18485,15 @@ $\blacksquare$
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- FFI interop with native code extends the object model to interact with C libraries and system calls.
-- [Error Handling](/08-error-handling/) -- FFI calls require careful error handling since native code failures may not propagate through Dart's exception system.
-- [Async and Futures](/05-async/01-async-and-futures/) -- Native FFI calls can be wrapped in isolates for asynchronous execution, connecting FFI to Dart's concurrency model.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- FFI interop with native code extends the object model to interact with C libraries and system calls.
+- [Error Handling](/error-handling/) -- FFI calls require careful error handling since native code failures may not propagate through Dart's exception system.
+- [Async and Futures](/05-async/async-and-futures/) -- Native FFI calls can be wrapped in isolates for asynchronous execution, connecting FFI to Dart's concurrency model.
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 
 ---
@@ -18752,8 +18752,8 @@ Future<String> fetchData() async {
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 
 ---
@@ -18816,9 +18816,9 @@ Dart is an object-oriented language with C-style syntax. It supports classes, in
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/), var, final, const, late, and type inference
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), var, final, const, late, and type inference
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, switch, for/while loops, and collections
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), optional parameters, named parameters, arrow functions, and closures
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), optional parameters, named parameters, arrow functions, and closures
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, inheritance, mixins, and abstract classes
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), List, Set, Map, and collection operators
 
@@ -18860,7 +18860,7 @@ Dart provides built-in support for asynchronous programming with Futures, async/
 ### Topic Notes
 
 - [Futures](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/futures_promises/), Future, async/await, and error handling
-- [Streams](https://java.wyattau.com/05-streams/01-streams-api/), Stream, StreamController, and stream operators
+- [Streams](https://java.wyattau.com/05-streams/streams-api/), Stream, StreamController, and stream operators
 - Isolates, concurrent execution without shared memory
 - Async Patterns, parallel requests, debouncing, and throttling
 
@@ -18881,10 +18881,10 @@ Flutter is Google's UI toolkit for building cross-platform applications from a s
 ### Topic Notes
 
 - Flutter Basics, MaterialApp, Scaffold, runApp, and the widget tree
-- [Navigation](/09-flutter-fundamentals/01-navigation/), Navigator, named routes, and push/pop
-- [Platform Integration](/11-networking-and-data/01-platform-integration/), platform channels, plugins, and native code
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), unit tests, widget tests, and integration tests
-- [Performance](https://alevel.wyattau.com/economics/macro/01-macroeconomic-performance/), DevTools, profiling, and optimization
+- [Navigation](/09-flutter-fundamentals/navigation/), Navigator, named routes, and push/pop
+- [Platform Integration](/11-networking-and-data/platform-integration/), platform channels, plugins, and native code
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), unit tests, widget tests, and integration tests
+- [Performance](https://alevel.wyattau.com/economics/macro/macroeconomic-performance/), DevTools, profiling, and optimization
 
 ### Key Concepts
 
@@ -18926,7 +18926,7 @@ State management is one of the most important architectural decisions in a Flutt
 
 - Provider, ChangeNotifier, ProxyProvider, and Consumer
 - Riverpod, Provider, StateProvider, and modern dependency injection
-- [BLoC](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/), Business Logic Component, events, and streams
+- [BLoC](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/), Business Logic Component, events, and streams
 - [Other Approaches](https://ib.wyattau.com/psychology/approaches/), GetX, MobX, and Redux
 
 ### Key Concepts
@@ -19016,17 +19016,17 @@ Use `flutter build` to compile for your target platform. For mobile, use `flutte
 ## Related in this track
 
 - [About This Site](/about/)
-- [Async and Futures](/05-async/01-async-and-futures/)
-- [Best Practices](/04-best-practices/)
-- [Classes and Inheritance](/04-object-oriented/01-classes-and-inheritance/)
-- [Code Generation](/13-code-generation/)
-- [Collections Deep Dive](/06-collections/01-collections-deep-dive/)
+- [Async and Futures](/05-async/async-and-futures/)
+- [Best Practices](/best-practices/)
+- [Classes and Inheritance](/04-object-oriented/classes-and-inheritance/)
+- [Code Generation](/code-generation/)
+- [Collections Deep Dive](/06-collections/collections-deep-dive/)
 - [Dart Glossary, Key Terms and Definitions](/glossary/)
-- [Entry Point](/03-basics/01-entrypoint/)
-- [Installation](/02-setup/01-installation/)
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/)
-- [State Management](/10-state-management/01-state-management/)
-- [Testing Fundamentals](/14-testing/01-testing-fundamentals/)
+- [Entry Point](/03-basics/entrypoint/)
+- [Installation](/02-setup/installation/)
+- [Pattern Matching](/07-dart3-features/pattern-matching/)
+- [State Management](/10-state-management/state-management/)
+- [Testing Fundamentals](/14-testing/testing-fundamentals/)
 
 ---
 
@@ -19044,62 +19044,62 @@ Dart is the language behind Flutter, Google's cross-platform UI framework for bu
 ## Topics
 
 <CardGrid>
-  <a href="/01-intro/" class="landing-card">
+  <a href="/intro/" class="landing-card">
     <Card title="Intro" icon="document">
       Dart intro notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/02-setup/01-installation/" class="landing-card">
+  <a href="/02-setup/installation/" class="landing-card">
     <Card title="Setup" icon="document">
       Dart setup notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/03-basics/01-entrypoint/" class="landing-card">
+  <a href="/03-basics/entrypoint/" class="landing-card">
     <Card title="Basics" icon="document">
       Dart basics notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/04-best-practices/" class="landing-card">
+  <a href="/best-practices/" class="landing-card">
     <Card title="Best practices" icon="document">
       Dart best practices notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/04-object-oriented/01-classes-and-inheritance/" class="landing-card">
+  <a href="/04-object-oriented/classes-and-inheritance/" class="landing-card">
     <Card title="Object oriented" icon="document">
       Dart object oriented notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/05-async/01-async-and-futures/" class="landing-card">
+  <a href="/05-async/async-and-futures/" class="landing-card">
     <Card title="Async" icon="document">
       Dart async notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/06-collections/01-collections-deep-dive/" class="landing-card">
+  <a href="/06-collections/collections-deep-dive/" class="landing-card">
     <Card title="Collections" icon="document">
       Dart collections notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/07-dart3-features/01-pattern-matching/" class="landing-card">
+  <a href="/07-dart3-features/pattern-matching/" class="landing-card">
     <Card title="Dart3 features" icon="document">
       Dart dart3 features notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/08-error-handling/" class="landing-card">
+  <a href="/error-handling/" class="landing-card">
     <Card title="Error handling" icon="document">
       Dart error handling notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/09-ffi-and-advanced/" class="landing-card">
+  <a href="/ffi-and-advanced/" class="landing-card">
     <Card title="Ffi and advanced" icon="document">
       Dart ffi and advanced notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/09-flutter-fundamentals/01-navigation/" class="landing-card">
+  <a href="/09-flutter-fundamentals/navigation/" class="landing-card">
     <Card title="Flutter fundamentals" icon="document">
       Dart flutter fundamentals notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/10-state-management/01-state-management/" class="landing-card">
+  <a href="/10-state-management/state-management/" class="landing-card">
     <Card title="State management" icon="document">
       Dart state management notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
@@ -19130,14 +19130,14 @@ Dart is the language behind Flutter, Google's cross-platform UI framework for bu
 ---
 
 ## Intro
-URL: https://dart.wyattau.com/01-intro/
+URL: https://dart.wyattau.com/intro/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "01 Intro", "url": "https://dart.wyattau.com/01-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "01 Intro", "url": "https://dart.wyattau.com/intro"}]
 }
 </script>
 
@@ -19537,16 +19537,16 @@ Dart is a language designed for building user interfaces, particularly with Flut
 
 ## Cross-References
 
-- [Entry Point](/03-basics/01-entrypoint/) -- main() and basic types
-- [Async and Futures](/05-async/01-async-and-futures/) -- Future, Stream, and async/await
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- Dart 3 pattern matching
+- [Entry Point](/03-basics/entrypoint/) -- main() and basic types
+- [Async and Futures](/05-async/async-and-futures/) -- Future, Stream, and async/await
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- Dart 3 pattern matching
 :::
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 
 ---
@@ -20273,7 +20273,7 @@ class SettingsPage extends StatelessWidget \{
 
 - [Dart](./)
 - [Dart Practice (Fundamentals)](/practice-dart-basics/)
-- [Introduction to Dart & Flutter](/01-intro/)
+- [Introduction to Dart & Flutter](/intro/)
 
 ---
 
@@ -21040,12 +21040,12 @@ Dart testing follows the testing pyramid: many fast unit tests at the base, fewe
 ## See Also
 
 - [Dart](./)
-- [Introduction to Dart & Flutter](/01-intro/)
-- [Best Practices](/04-best-practices/)
+- [Introduction to Dart & Flutter](/intro/)
+- [Best Practices](/best-practices/)
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)

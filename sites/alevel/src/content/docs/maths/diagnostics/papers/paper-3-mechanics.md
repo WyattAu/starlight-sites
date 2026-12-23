@@ -470,7 +470,7 @@ $$
 
 ## Cross-References
 
-- **[Momentum](/maths/mechanics/05-momentum/):** Momentum is a core mechanics topic
+- **[Momentum](/maths/mechanics/momentum/):** Momentum is a core mechanics topic
 - **[Energy and Work](/maths/mechanics/energy-and-work-depth/):** Work-energy is fundamental to mechanics
 - **[Kinematics](/maths/mechanics/kinematics-depth/):** Kinematics describes motion
 

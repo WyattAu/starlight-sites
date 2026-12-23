@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "5 Regression", "url": "https://ap.wyattau.com/statistics/5-regression"}, {"name": "5_regression", "url": "https://ap.wyattau.com/statistics/5-regression/5_regression"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "5 Regression", "url": "https://ap.wyattau.com/statistics/5-regression"}, {"name": "5_regression", "url": "https://ap.wyattau.com/statistics/5-regression/regression"}]
 }
 </script>
 
@@ -235,4 +235,4 @@ Regression analysis is about **quantifying the relationship between two quantita
 
 - **Exploring Data:** Scatterplots and correlation are the starting point for regression analysis.
 - **Statistical Inference:** Confidence intervals and hypothesis tests for regression parameters use the same inferential framework.
-- **[Probability](/statistics/3-probability/3_probability/):** The normal distribution underlies hypothesis tests for regression slope.
+- **[Probability](/statistics/3-probability/probability/):** The normal distribution underlies hypothesis tests for regression slope.

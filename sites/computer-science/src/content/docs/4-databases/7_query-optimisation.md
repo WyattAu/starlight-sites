@@ -13,7 +13,7 @@ description: 'The optimiser estimates the cost of alternative execution plans an
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "7_query Optimisation", "url": "https://computer-science.wyattau.com/4-databases/7_query-optimisation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "7_query Optimisation", "url": "https://computer-science.wyattau.com/4-databases/query-optimisation"}]
 }
 </script>
 
@@ -184,7 +184,7 @@ Query optimisation is the difference between a librarian who checks every shelf 
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)

@@ -13,12 +13,12 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Types And Variables](/python/02-fundamentals/01-types-and-variables/)
-- [Control Flow](/python/02-fundamentals/02-control-flow/)
-- [Functions](/python/02-fundamentals/03-functions/)
-- [Generators And Iterators](/python/02-fundamentals/04-generators-and-iterators/)
-- [Python Internals](/python/02-fundamentals/05-python-internals/)
-- [Modules And Packages](/python/02-fundamentals/06-modules-and-packages/)
+- [Types And Variables](/python/02-fundamentals/types-and-variables/)
+- [Control Flow](/python/02-fundamentals/control-flow/)
+- [Functions](/python/02-fundamentals/functions/)
+- [Generators And Iterators](/python/02-fundamentals/generators-and-iterators/)
+- [Python Internals](/python/02-fundamentals/python-internals/)
+- [Modules And Packages](/python/02-fundamentals/modules-and-packages/)
 
 ## Learning Objectives
 

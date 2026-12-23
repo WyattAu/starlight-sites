@@ -14,7 +14,7 @@ cleanest fixed-point theorem in economics. This track proves it rather than citi
 the proof's hypotheses; compact convex strategy spaces, nonempty convex values, closed graph -
 are exactly the assumptions whose failure defines the interesting research areas.
 
-- **[Nash Equilibrium](/4-game-theory/1_nash-equilibrium/)**; dominance and iterated
+- **[Nash Equilibrium](/4-game-theory/nash-equilibrium/)**; dominance and iterated
   elimination (with the statewise argument for why strict dominance survives and weak dominance
   does not), best responses, the mixed extension, the Cournot worked example, and the Nash
   existence theorem proved via Kakutani.

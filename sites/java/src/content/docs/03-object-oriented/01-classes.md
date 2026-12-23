@@ -12,7 +12,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "03 Object Oriented", "url": "https://java.wyattau.com/03-object-oriented"}, {"name": "01 Classes", "url": "https://java.wyattau.com/03-object-oriented/01-classes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "03 Object Oriented", "url": "https://java.wyattau.com/03-object-oriented"}, {"name": "01 Classes", "url": "https://java.wyattau.com/03-object-oriented/classes"}]
 }
 </script>
 
@@ -1496,7 +1496,7 @@ Classes are blueprints for creating objects. A class defines fields (state) and 
 
 ## Cross-References
 
-- [Inheritance and Polymorphism](/03-object-oriented/02-inheritance-polymorphism/) -- extending classes and overriding methods
-- [Collections Framework](/04-collections/01-collections-framework/) -- equals/hashCode in practice
-- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/01-records-sealed-patterns/) -- records as data carriers
+- [Inheritance and Polymorphism](/03-object-oriented/inheritance-polymorphism/) -- extending classes and overriding methods
+- [Collections Framework](/04-collections/collections-framework/) -- equals/hashCode in practice
+- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- records as data carriers
 :::

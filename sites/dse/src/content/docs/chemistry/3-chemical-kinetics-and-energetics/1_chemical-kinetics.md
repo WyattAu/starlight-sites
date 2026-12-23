@@ -11,7 +11,7 @@ date: 2026-04-08T00:00:00.000Z
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -51,7 +51,7 @@ Rate is expressed in mol dm$^{-3}$ s$^{-1}$ (change in concentration per unit ti
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -104,7 +104,7 @@ a concentration-time graph. It is the fastest rate in the reaction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -154,7 +154,7 @@ Yield.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -201,7 +201,7 @@ The catalysed pathway has a lower energy barrier, so more particles have suffici
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -253,7 +253,7 @@ Shape remains the same at the same temperature.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -305,7 +305,7 @@ Energy levels remain unchanged. $\Delta H$ is the same for both pathways.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -359,7 +359,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -408,7 +408,7 @@ for further catalysis.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -546,7 +546,7 @@ The units of $k$ depend on the overall order of reaction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -655,7 +655,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -724,7 +724,7 @@ Overall order = 2.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -766,7 +766,7 @@ Overall order = 2.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -963,7 +963,7 @@ collision frequency.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -1020,7 +1020,7 @@ A chemical that reacts with a catalyst or reactant.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -1091,7 +1091,7 @@ $k = \dfrac{0.693}{t_{1/2}} = \dfrac{0.693}{60} = 0.01155 \mathrm{ s}^{-1}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -1176,7 +1176,7 @@ $k = 0.0116 \mathrm{ s}^{-1}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 
@@ -1214,7 +1214,7 @@ Powdering the solid increases surface area, further increasing the rate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "3 Chemical Kinetics And Energetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics"}, {"name": "1_chemical Kinetics", "url": "https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics"}]
 }
 </script>
 

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "3_vcpkg", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management/3_vcpkg"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "3_vcpkg", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management/vcpkg"}]
 }
 </script>
 
@@ -735,12 +735,12 @@ export VCPKG_ROOT=/opt/vcpkg
 
 ## See Also
 
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/) -- How vcpkg resolves the dependency
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/) -- How vcpkg resolves the dependency
   graph
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/) -- Lightweight alternative for smaller projects
-- [Conan](/enviroment_and_toolchain/3_dependency_management/4_conan/) -- Alternative package manager with Python-based portfiles
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/) -- Detailed binary caching strategies
-- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/5_property_propagation/) -- How vcpkg-integrated libraries propagate
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/) -- Lightweight alternative for smaller projects
+- [Conan](/enviroment_and_toolchain/3_dependency_management/conan/) -- Alternative package manager with Python-based portfiles
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/) -- Detailed binary caching strategies
+- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/property_propagation/) -- How vcpkg-integrated libraries propagate
   build properties
 
 ## Summary
@@ -760,7 +760,7 @@ and practical applications.
 
 ## Related in this track
 
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/)
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/)
-- [Conan | C++ - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/4_conan/)
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/)
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/)
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/)
+- [Conan | C++ - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/conan/)
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "06 Distribution Of Income", "url": "https://alevel.wyattau.com/economics/microeconomics/06-distribution-of-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "06 Distribution Of Income", "url": "https://alevel.wyattau.com/economics/microeconomics/distribution-of-income"}]
 }
 </script>
 
@@ -1406,10 +1406,10 @@ success in this subject.
 
 ## Cross-References
 
-- [Market Failure](/economics/microeconomics/03-market-failure/) explains how inequality itself can be a form of market failure and how government intervention addresses it.
-- [Labour Markets](/economics/microeconomics/05-labour-markets/) analyses wage determination, the minimum wage, and monopsony power as drivers of income inequality.
-- [Development Economics](/economics/macro/08-development-economics/) examines how inequality interacts with growth, poverty traps, and institutional quality in developing countries.
-- [Fiscal Policy](/economics/macro/04-fiscal-policy/) details how progressive taxation and transfer payments are used to redistribute income.
+- [Market Failure](/economics/microeconomics/market-failure/) explains how inequality itself can be a form of market failure and how government intervention addresses it.
+- [Labour Markets](/economics/microeconomics/labour-markets/) analyses wage determination, the minimum wage, and monopsony power as drivers of income inequality.
+- [Development Economics](/economics/macro/development-economics/) examines how inequality interacts with growth, poverty traps, and institutional quality in developing countries.
+- [Fiscal Policy](/economics/macro/fiscal-policy/) details how progressive taxation and transfer payments are used to redistribute income.
 
 ## Intuition
 
@@ -1421,7 +1421,7 @@ What makes this topic really interesting is the tension between growth and fairn
 
 ## Related in this track
 
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/)
-- [Labour Markets](/economics/microeconomics/05-labour-markets/)
-- [Market Failure](/economics/microeconomics/03-market-failure/)
-- [The Economic Problem](/economics/microeconomics/01-the-economic-problem/)
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)
+- [Labour Markets](/economics/microeconomics/labour-markets/)
+- [Market Failure](/economics/microeconomics/market-failure/)
+- [The Economic Problem](/economics/microeconomics/the-economic-problem/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -462,7 +462,7 @@ $a\sin x + b\cos x$ is $R$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -621,7 +621,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -748,7 +748,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -798,7 +798,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "2 Trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry"}, {"name": "2_trigonometry", "url": "https://highers.wyattau.com/maths/2-trigonometry/trigonometry"}]
 }
 </script>
 
@@ -864,6 +864,6 @@ applying these mathematical techniques.
 
 ## Cross-References
 
-- [Algebra and Functions](/maths/1-algebra-functions/1_algebra-functions/) -- Trigonometric functions are transcendental functions that extend the concept of function beyond polynomials.
-- [Calculus](/maths/3-calculus/3_calculus/) -- Differentiation and integration of trigonometric functions are essential techniques in calculus.
-- [Vectors](/maths/4-vectors/4_vectors/) -- Trigonometry is used to resolve vectors into components and find angles between vectors.
+- [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Trigonometric functions are transcendental functions that extend the concept of function beyond polynomials.
+- [Calculus](/maths/3-calculus/calculus/) -- Differentiation and integration of trigonometric functions are essential techniques in calculus.
+- [Vectors](/maths/4-vectors/vectors/) -- Trigonometry is used to resolve vectors into components and find angles between vectors.

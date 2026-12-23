@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/1_swift-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/swift-intro"}]
 }
 </script>
 
@@ -555,7 +555,7 @@ print("After: \(outside.celsius)°C")   // 25.0 (unchanged)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/1_swift-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/swift-intro"}]
 }
 </script>
 
@@ -607,7 +607,7 @@ for input in testCases {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/1_swift-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/swift-intro"}]
 }
 </script>
 
@@ -666,6 +666,6 @@ for item in items {
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/1_variables-and-types/) - Swift's type inference system and optionals that underpin safe coding
-- [Functions](/02-functions-closures/1_functions/) - How closures and function types enable functional programming patterns
-- [Classes and Structs](/03-oop/1_classes-and-structs/) - Swift's value and reference type system for object-oriented design
+- [Variables and Types](/01-basics/variables-and-types/) - Swift's type inference system and optionals that underpin safe coding
+- [Functions](/02-functions-closures/functions/) - How closures and function types enable functional programming patterns
+- [Classes and Structs](/03-oop/classes-and-structs/) - Swift's value and reference type system for object-oriented design

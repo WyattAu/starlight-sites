@@ -13,7 +13,7 @@ description: "BFS explores the graph level by level from a source vertex. Compre
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "4_graph Algorithms", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/4_graph-algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "4_graph Algorithms", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/graph-algorithms"}]
 }
 </script>
 
@@ -512,16 +512,16 @@ ${A, B, C, D, E}$. Cost: 14.
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/) -- Graph algorithm complexity is analysed using the same Big-O framework as other algorithms.
-- [Data Structures](/2-algorithms-and-data-structures/2_fundamental-data-structures/) -- Adjacency lists and matrices are the data structures that represent graphs for algorithmic processing.
-- [Discrete Mathematics](/1-discrete-mathematics/5_graph-theory/) -- Graph theory provides the mathematical foundations for graph algorithms including connectivity and paths.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Graph algorithm complexity is analysed using the same Big-O framework as other algorithms.
+- [Data Structures](/2-algorithms-and-data-structures/fundamental-data-structures/) -- Adjacency lists and matrices are the data structures that represent graphs for algorithmic processing.
+- [Discrete Mathematics](/1-discrete-mathematics/graph-theory/) -- Graph theory provides the mathematical foundations for graph algorithms including connectivity and paths.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)

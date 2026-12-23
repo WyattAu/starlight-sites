@@ -15938,8 +15938,8 @@ priors for densities. The open questions are at the boundaries:
 - **[Posterior Asymptotics and the Bernstein–von Mises Theorem](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the parametric ancestor of this theory, and the proof whose Step 4 generalises here.
 - **[Measure Theory](https://mathematics.wyattau.com/10-measure-theory/)**; the $L^p$ spaces and covering-number machinery behind the entropy condition.
 - **[Sobolev Spaces](/11-functional-analysis/sobolev-spaces/)**; the smoothness scale in which the rate $\beta$ is measured.
-- **[Gaussian Processes](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/9_gaussian-processes/)**; the prior class whose contraction theory is the most developed.
-- **[Statistical Decision Theory](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the loss framework in which the minimax rate is defined.
+- **[Gaussian Processes](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/gaussian-processes/)**; the prior class whose contraction theory is the most developed.
+- **[Statistical Decision Theory](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/statistical-decision-theory/)**; the loss framework in which the minimax rate is defined.
 - [The Research Frontier](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/); where this theory meets its open questions.
 
 ## Graduate-Stochastic-Analysis
@@ -48084,7 +48084,7 @@ $\blacksquare$
 | Real Analysis (Overview)   | WyattsNotes | [View](/3-real-analysis/)                   |
 | Complex Analysis           | WyattsNotes | [View](/6-complex-analysis/)                |
 | Multivariable Calculus     | WyattsNotes | [View](/4-multivariable-calculus/)          |
-| Differential Equations     | WyattsNotes | [View](https://alevel.wyattau.com/further-maths/pure-mathematics/07-differential-equations/)          |
+| Differential Equations     | WyattsNotes | [View](https://alevel.wyattau.com/further-maths/pure-mathematics/differential-equations/)          |
 | Real Analysis, MIT 18.100 | MIT OCW     | [View](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/) |
 
 </div>
@@ -52418,7 +52418,7 @@ $\blacksquare$
 | Multivariable Calculus (Overview)  | WyattsNotes | [View](/4-multivariable-calculus/)                   |
 | Real Analysis                      | WyattsNotes | [View](/3-real-analysis/)                            |
 | Linear Algebra                     | WyattsNotes | [View](/2-linear-algebra/)                           |
-| Differential Equations             | WyattsNotes | [View](https://alevel.wyattau.com/further-maths/pure-mathematics/07-differential-equations/)                   |
+| Differential Equations             | WyattsNotes | [View](https://alevel.wyattau.com/further-maths/pure-mathematics/differential-equations/)                   |
 | Multivariable Calculus, MIT 18.02 | MIT OCW     | [View](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/) |
 
 </div>
@@ -55398,7 +55398,7 @@ Ordinary differential equations describe how quantities evolve, and each method 
 | Topic                    | Site       | Link                                                                                                                  |
 | ------------------------ | ---------- | --------------------------------------------------------------------------------------------------------------------- |
 | [Differential Equations] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/further-maths/pure-mathematics/07-differential-equations) |
-| [Differential Equations] | IB         | [View](https://ib.wyattau.com/maths/5-calculus/5_differential-equations/)                                      |
+| [Differential Equations] | IB         | [View](https://ib.wyattau.com/maths/5-calculus/differential-equations/)                                      |
 | [Differential Equations] | University | [View](https://mathematics.wyattau.com/)    |
 
 </div>
@@ -59742,7 +59742,7 @@ Complex analysis is the study of functions that respect the geometry of the comp
 | Topic             | Site       | Link                                                                                                           |
 | ----------------- | ---------- | -------------------------------------------------------------------------------------------------------------- |
 | [Complex Numbers] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/further-maths/pure-mathematics/01-complex-numbers) |
-| [Complex Numbers] | IB         | [View](https://ib.wyattau.com/maths/1-number-and-algebra/2_complex-numbers/)                            |
+| [Complex Numbers] | IB         | [View](https://ib.wyattau.com/maths/1-number-and-algebra/complex-numbers/)                            |
 | [Complex Numbers] | University | [View](https://mathematics.wyattau.com/)                  |
 
 </div>
@@ -66439,7 +66439,7 @@ flowchart TD
 | Topic                                 | Site        | Link                                                            |
 | ------------------------------------- | ----------- | --------------------------------------------------------------- |
 | Probability and Statistics (Overview) | WyattsNotes | [View](/8-probability-and-statistics/) |
-| Probability                           | WyattsNotes | [View](https://alevel.wyattau.com/maths/statistics/03-probability/)                |
+| Probability                           | WyattsNotes | [View](https://alevel.wyattau.com/maths/statistics/probability/)                |
 | Real Analysis                         | WyattsNotes | [View](/3-real-analysis/)              |
 | Probability, Harvard Stat 110        | Harvard     | [View](https://stat110.com/)                                    |
 
@@ -67121,8 +67121,8 @@ flowchart TD
 | Topic         | Site       | Link                                                                                               |
 | ------------- | ---------- | -------------------------------------------------------------------------------------------------- |
 | [Probability] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/maths/statistics/03-probability)       |
-| [Probability] | IB         | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/1_probability/)            |
-| [Probability] | DSE        | [View](https://dse.wyattau.com/maths/compulsory/11_probability/)                           |
+| [Probability] | IB         | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/probability/)            |
+| [Probability] | DSE        | [View](https://dse.wyattau.com/maths/compulsory/probability/)                           |
 | [Probability] | University | [View](https://mathematics.wyattau.com/) |
 
 </div>
@@ -71259,7 +71259,7 @@ Attempt these before track 1. Answers below; each links back to its section.
   $\varepsilon$–$\delta$ definitions of §1 made into a subject.
 - [Smooth Manifolds](/12-differential-geometry/smooth-manifolds/); where the
   coordinate geometry of §7 becomes a theory.
-- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/1_measure-theoretic-probability/) -
+- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/measure-theoretic-probability/) -
   where §2's countability distinction decides which theorems hold.
 
 ## Related in this track

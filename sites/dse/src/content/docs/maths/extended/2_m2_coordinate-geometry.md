@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Extended", "url": "https://dse.wyattau.com/maths/extended"}, {"name": "2_m2_coordinate Geometry", "url": "https://dse.wyattau.com/maths/extended/2_m2_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Extended", "url": "https://dse.wyattau.com/maths/extended"}, {"name": "2_m2_coordinate Geometry", "url": "https://dse.wyattau.com/maths/extended/m2_coordinate-geometry"}]
 }
 </script>
 
@@ -387,9 +387,9 @@ Mathematics is the study of structure, quantity, and change. Algebra provides sy
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](https://alevel.wyattau.com/further-maths/flashcards-further-statistics/)
-- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/trigonometry/)
 ## See also
 
-- [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/)
+- [Coordinate Geometry](/maths/compulsory/coordinate-geometry/)
 - [Coordinate Geometry -- Diagnostic Tests](/maths/diagnostics/diag-coordinate-geometry/)
-- [M1: Algebra and Calculus](/maths/extended/1_m1_algebra-and-calculus/)
+- [M1: Algebra and Calculus](/maths/extended/m1_algebra-and-calculus/)

@@ -10,7 +10,7 @@ description: "Study notes for Newton's Laws of Motion with worked examples, prac
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "01 Laws Of Motion", "url": "https://cbse.wyattau.com/physics/mechanics/01-laws-of-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "01 Laws Of Motion", "url": "https://cbse.wyattau.com/physics/mechanics/laws-of-motion"}]
 }
 </script>
 
@@ -222,11 +222,11 @@ On an inclined plane at angle $\theta$, the component of weight along the inclin
 
 ## Cross-References
 
-- [Work, Energy, and Power](/physics/mechanics/02-work-energy-power/) -- The work-energy theorem provides an alternative formulation of Newton's second law in terms of energy.
-- [Rotational Motion](/physics/mechanics/03-rotational-motion/) -- Newton's second law extends to rotational dynamics through torque and angular acceleration.
+- [Work, Energy, and Power](/physics/mechanics/work-energy-power/) -- The work-energy theorem provides an alternative formulation of Newton's second law in terms of energy.
+- [Rotational Motion](/physics/mechanics/rotational-motion/) -- Newton's second law extends to rotational dynamics through torque and angular acceleration.
 - Gravitation -- Gravitational force is an application of Newton's law of universal gravitation combined with the second law.
 
 ## Related in this track
 
-- [Rotational motion](/physics/mechanics/03-rotational-motion/)
-- [Work energy power](/physics/mechanics/02-work-energy-power/)
+- [Rotational motion](/physics/mechanics/rotational-motion/)
+- [Work energy power](/physics/mechanics/work-energy-power/)

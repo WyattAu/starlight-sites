@@ -13,7 +13,7 @@ description: "Dynamic programming (DP) solves problems by: Comprehensive educati
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "5_dynamic Programming", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/5_dynamic-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "5_dynamic Programming", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/dynamic-programming"}]
 }
 </script>
 
@@ -300,7 +300,7 @@ Dynamic programming is solving complex problems by breaking them into overlappin
 
 ## Cross-References
 
-- **[Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/):** Complexity analysis fundamentals for dynamic programming.
+- **[Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/):** Complexity analysis fundamentals for dynamic programming.
 - **[Algorithms Flashcards](/1-algorithms/flashcards-algorithms/):** Algorithm design paradigms including dynamic programming.
 - **Databases:** Query optimization using dynamic programming for join ordering.
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -308,7 +308,7 @@ Dynamic programming is solving complex problems by breaking them into overlappin
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)

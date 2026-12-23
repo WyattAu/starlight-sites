@@ -12,7 +12,7 @@ description: "The Solow model derived: the law of motion, existence and stabilit
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "2 Macroeconomics", "url": "https://economics.wyattau.com/2-macroeconomics"}, {"name": "The Solow Growth Model", "url": "https://economics.wyattau.com/2-macroeconomics/1_solow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "2 Macroeconomics", "url": "https://economics.wyattau.com/2-macroeconomics"}, {"name": "The Solow Growth Model", "url": "https://economics.wyattau.com/2-macroeconomics/solow"}]
 }
 </script>
 
@@ -123,7 +123,7 @@ failures are informative.
 
 ### Where to go next
 
-- [The Ramsey problem](/2-macroeconomics/2_ramsey/); the saving rate chosen by households
+- [The Ramsey problem](/2-macroeconomics/ramsey/); the saving rate chosen by households
   rather than assumed, with the Euler equation derived from the household's problem.
 - The [micro theory track](/1-microeconomic-theory/); the firm's profit maximisation assumed
   here ($F$ neoclassical) is the same object proved there.

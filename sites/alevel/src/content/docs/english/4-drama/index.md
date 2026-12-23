@@ -13,7 +13,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [1_drama Analysis](/english/4-drama/1_drama-analysis/)
+- [1_drama Analysis](/english/4-drama/drama-analysis/)
 
 ## Learning Objectives
 

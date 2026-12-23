@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -769,7 +769,7 @@ Then B," you must undo B first, then undo A.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -884,7 +884,7 @@ $\mathbf{A}^{-1} = \dfrac{1}{-1}\begin{pmatrix}1&2&-2\\-1&-2&1\\-1&-1&1\end{pmat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -908,7 +908,7 @@ $\mathbf{A}^{-1} = \dfrac{1}{-1}\begin{pmatrix}1&2&-2\\-1&-2&1\\-1&-1&1\end{pmat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -979,7 +979,7 @@ $\boxed{\lambda = 2 \text{ and } \lambda = 3}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -993,12 +993,12 @@ Complex eigenvalues lead to rotation-scaling transformations. See
 ### 11.2 Matrices and vectors
 
 The cross product can be written as a matrix multiplication. See
-[Vectors in 3D](/maths/pure-mathematics/12-vectors/).
+[Vectors in 3D](/maths/pure-mathematics/vectors/).
 
 ### 11.3 Matrices and further algebra
 
 Cayley--Hamilton connects matrices to polynomial algebra. See
-[Further Algebra](/further-maths/pure-mathematics/03-further-algebra/).
+[Further Algebra](/further-maths/pure-mathematics/further-algebra/).
 
 ---
 
@@ -1007,7 +1007,7 @@ Cayley--Hamilton connects matrices to polynomial algebra. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -1035,7 +1035,7 @@ Cayley--Hamilton connects matrices to polynomial algebra. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -1081,7 +1081,7 @@ Formally: this follows from the permutation definition of the determinant. $\bla
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -1128,7 +1128,7 @@ The spectral norm: $\|\mathbf{A}\|_2 = \sigma_{\max}$ (largest singular value).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -1189,7 +1189,7 @@ Since the characteristic polynomials are identical, the eigenvalues are the same
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -1229,7 +1229,7 @@ Equivalent conditions: all eigenvalues positive, all leading principal minors po
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "02 Matrices", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/matrices"}]
 }
 </script>
 
@@ -1265,14 +1265,14 @@ Therefore $\text{tr}\,\mathbf{A} = \lambda_1 + \lambda_2 + \cdots + \lambda_n$. 
 
 ## Cross-References
 
-- [Complex Numbers](/further-maths/pure-mathematics/01-complex-numbers/) -- Complex eigenvalues lead to rotation-scaling transformations, connecting matrix theory to the geometry of complex arithmetic.
-- [Further Algebra](/further-maths/pure-mathematics/03-further-algebra/) -- The Cayley-Hamilton theorem links matrices to polynomial algebra through the characteristic equation.
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/) -- Matrix methods underpin systems of differential equations solved using eigenvalues and eigenvectors.
-- [Vectors in 3D](/further-maths/pure-mathematics/09-vectors-in-3d/) -- The cross product can be written as a matrix multiplication, connecting vector algebra to linear transformations.
+- [Complex Numbers](/further-maths/pure-mathematics/complex-numbers/) -- Complex eigenvalues lead to rotation-scaling transformations, connecting matrix theory to the geometry of complex arithmetic.
+- [Further Algebra](/further-maths/pure-mathematics/further-algebra/) -- The Cayley-Hamilton theorem links matrices to polynomial algebra through the characteristic equation.
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/) -- Matrix methods underpin systems of differential equations solved using eigenvalues and eigenvectors.
+- [Vectors in 3D](/further-maths/pure-mathematics/vectors-in-3d/) -- The cross product can be written as a matrix multiplication, connecting vector algebra to linear transformations.
 
 ## Related in this track
 
-- [Complex Numbers](/further-maths/pure-mathematics/01-complex-numbers/)
-- [Further Algebra](/further-maths/pure-mathematics/03-further-algebra/)
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/)
-- [Vectors in 3D](/further-maths/pure-mathematics/09-vectors-in-3d/)
+- [Complex Numbers](/further-maths/pure-mathematics/complex-numbers/)
+- [Further Algebra](/further-maths/pure-mathematics/further-algebra/)
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/)
+- [Vectors in 3D](/further-maths/pure-mathematics/vectors-in-3d/)

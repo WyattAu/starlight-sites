@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "4_system_utilities", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities"}, {"name": "1_filesystem", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities/1_filesystem"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "4_system_utilities", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities"}, {"name": "1_filesystem", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities/filesystem"}]
 }
 </script>
 
@@ -309,9 +309,9 @@ Confirmation. Never call it with a path derived from untrusted user input withou
 
 ## See Also
 
-- [Chrono Library](/standard_library/4_system_utilities/2_chrono/)
-- [Random Number Generation](/standard_library/4_system_utilities/3_random_numbers/)
-- [Regular Expressions](/standard_library/4_system_utilities/4_regular_expressions/)
+- [Chrono Library](/standard_library/4_system_utilities/chrono/)
+- [Random Number Generation](/standard_library/4_system_utilities/random_numbers/)
+- [Regular Expressions](/standard_library/4_system_utilities/regular_expressions/)
 
 ### File Metadata and `fs::file_time_type`
 
@@ -636,6 +636,6 @@ void atomic_write(const fs::path& target, std::string_view content) {
 
 ## Related in this track
 
-- [Chrono Library](/standard_library/4_system_utilities/2_chrono/)
-- [Random Number Generation](/standard_library/4_system_utilities/3_random_numbers/)
-- [Regular Expressions](/standard_library/4_system_utilities/4_regular_expressions/)
+- [Chrono Library](/standard_library/4_system_utilities/chrono/)
+- [Random Number Generation](/standard_library/4_system_utilities/random_numbers/)
+- [Regular Expressions](/standard_library/4_system_utilities/regular_expressions/)

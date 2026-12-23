@@ -13,7 +13,7 @@ description: "If task can be done in ways and task in ways, and they cannot both
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "4_combinatorics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/4_combinatorics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "4_combinatorics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/combinatorics"}]
 }
 </script>
 
@@ -324,12 +324,12 @@ Combinatorics counts and structures discrete objects. Permutations arrange objec
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
 
 ## Related in this track
 
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)

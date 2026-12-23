@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "5_property_propagation", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management/5_property_propagation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "5_property_propagation", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management/property_propagation"}]
 }
 </script>
 
@@ -730,11 +730,11 @@ The following table lists commonly used generator expressions for property propa
 
 ## See Also
 
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/) -- How the dependency graph is
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/) -- How the dependency graph is
   constructed
-- [vcpkg](/enviroment_and_toolchain/3_dependency_management/3_vcpkg/) -- How vcpkg manages property propagation for installed packages
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/) -- How `add_subdirectory` merges dependency properties
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/) -- Binary artifacts and their dependency metadata
+- [vcpkg](/enviroment_and_toolchain/3_dependency_management/vcpkg/) -- How vcpkg manages property propagation for installed packages
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/) -- How `add_subdirectory` merges dependency properties
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/) -- Binary artifacts and their dependency metadata
 
 ## Summary
 
@@ -753,7 +753,7 @@ key principles and practical applications.
 
 ## Related in this track
 
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/)
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/)
-- [Conan | C++ - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/4_conan/)
-- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models/)
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/)
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/)
+- [Conan | C++ - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/conan/)
+- [Dependency Resolution](/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models/)

@@ -13,7 +13,7 @@ categories: "- DSE - Biology"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -115,7 +115,7 @@ more closely related.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -239,7 +239,7 @@ which lowers its diversity index despite having the same richness.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -355,7 +355,7 @@ Function.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -436,7 +436,7 @@ reproductive Isolation arises.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -552,7 +552,7 @@ Increasing global temperatures.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -636,7 +636,7 @@ destroyed).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -723,7 +723,7 @@ But soil remains intact.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -861,7 +861,7 @@ and nucleic acids in dead organisms and urea in waste, releasing ammonia into th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -928,7 +928,7 @@ and nucleic acids in dead organisms and urea in waste, releasing ammonia into th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1160,7 +1160,7 @@ If you get this wrong, revise: Human Impact -- Climate Change; Conservation Stra
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1171,7 +1171,7 @@ If you get this wrong, revise: Human Impact -- Climate Change; Conservation Stra
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1231,7 +1231,7 @@ beetles but became a major invasive species:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1281,7 +1281,7 @@ diversity in a small, inbred population.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1329,7 +1329,7 @@ Biodiversity and Conservation with other biology topics to test synthesis under 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1407,7 +1407,7 @@ A plagioclimax is a stable community that is prevented from reaching its natural
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1464,7 +1464,7 @@ remains relatively stable.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1565,7 +1565,7 @@ Where:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1661,7 +1661,7 @@ Extremophiles are organisms, predominantly archaea, that thrive in extreme envir
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1699,7 +1699,7 @@ Higher biodiversity generally leads to greater ecosystem stability:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://dse.wyattau.com/biology/2-ecology"}, {"name": "2_biodiversity And Conservation", "url": "https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation"}]
 }
 </script>
 
@@ -1745,5 +1745,5 @@ linked above.
 ## See Also
 
 - [Ecology](./)
-- [Evolution and Ecology](/biology/2-ecology/1_ecology/)
+- [Evolution and Ecology](/biology/2-ecology/ecology/)
 - [DSE Biology](/)

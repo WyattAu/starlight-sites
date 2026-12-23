@@ -379,7 +379,7 @@ Perimeter $= 2(13 + 5) = 2(18) = 36\,\text{cm}$.
 
 ## Cross-References
 
-- **[Algebra](/maths/1-algebra/1_algebra/):** Full notes on equations, inequalities, sequences, and algebraic proofs.
-- **[Calculus](/maths/2-calculus/2_calculus/):** Covers differentiation and integration, which build on algebraic manipulation skills.
+- **[Algebra](/maths/1-algebra/algebra/):** Full notes on equations, inequalities, sequences, and algebraic proofs.
+- **[Calculus](/maths/2-calculus/calculus/):** Covers differentiation and integration, which build on algebraic manipulation skills.
 - **[Practice Maths](/maths/practice-maths/):** Interactive practice problems covering algebra, calculus, geometry, and probability.
-- **[Probability and Statistics](/maths/4-probability-statistics/4_probability-statistics/):** Covers probability and statistics topics that use algebraic techniques.
+- **[Probability and Statistics](/maths/4-probability-statistics/probability-statistics/):** Covers probability and statistics topics that use algebraic techniques.

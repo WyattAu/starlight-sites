@@ -14,15 +14,15 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "11_probability", "url": "https://dse.wyattau.com/maths/compulsory/11_probability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "11_probability", "url": "https://dse.wyattau.com/maths/compulsory/probability"}]
 }
 </script>
 
 Probability theory provides a rigorous mathematical framework for quantifying uncertainty. In the
 DSE compulsory syllabus, we focus on discrete probability spaces, combinatorial counting,
 Conditional probability, and independence. This page connects to
-[Permutations and Combinations](/maths/compulsory/13_permutations-and-combinations/)
-For counting techniques and [Dispersion](/maths/compulsory/12_dispersion/) for the statistical interpretation of
+[Permutations and Combinations](/maths/compulsory/permutations-and-combinations/)
+For counting techniques and [Dispersion](/maths/compulsory/dispersion/) for the statistical interpretation of
 probability distributions.
 
 ## Notations
@@ -68,7 +68,7 @@ $$
 $$
 
 This definition reduces probability to a counting problem and directly connects to the techniques in
-[../compulsory/13_permutations-and-combinations](/maths/compulsory/13_permutations-and-combinations/)).
+[../compulsory/13_permutations-and-combinations](/maths/compulsory/permutations-and-combinations/)).
 
 <details>
 <summary>Example</summary>
@@ -267,7 +267,7 @@ $$
 
 When outcomes are equally likely, dividing both sides by $|S|$ yields the general addition rule. The
 full inclusion-exclusion principle extends to $n$ sets and is covered in
-[../compulsory/13_permutations-and-combinations](/maths/compulsory/13_permutations-and-combinations/)).
+[../compulsory/13_permutations-and-combinations](/maths/compulsory/permutations-and-combinations/)).
 
 </details>
 <summary>DSE-style Example</summary>
@@ -717,7 +717,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "11_probability", "url": "https://dse.wyattau.com/maths/compulsory/11_probability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "11_probability", "url": "https://dse.wyattau.com/maths/compulsory/probability"}]
 }
 </script>
 
@@ -997,7 +997,7 @@ For the A-Level treatment of this topic, see
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "11_probability", "url": "https://dse.wyattau.com/maths/compulsory/11_probability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "11_probability", "url": "https://dse.wyattau.com/maths/compulsory/probability"}]
 }
 </script>
 
@@ -1059,8 +1059,8 @@ $\blacksquare$
 | Topic         | Site       | Link                                                                                               |
 | ------------- | ---------- | -------------------------------------------------------------------------------------------------- |
 | [Probability] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/maths/statistics/03-probability)       |
-| [Probability] | IB         | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/1_probability/)            |
-| [Probability] | DSE        | [View](https://dse.wyattau.com/maths/compulsory/11_probability/)                           |
+| [Probability] | IB         | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/probability/)            |
+| [Probability] | DSE        | [View](https://dse.wyattau.com/maths/compulsory/probability/)                           |
 | [Probability] | University | [View](https://mathematics.wyattau.com/) |
 
 </div>
@@ -1079,7 +1079,7 @@ each approach.
 
 ## Related in this track
 
-- [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/)
-- [Dispersion](/maths/compulsory/12_dispersion/)
-- [Functions (Advanced)](/maths/compulsory/2_functions-advanced/)
-- [Geometries](/maths/compulsory/8_geometries/)
+- [Coordinate Geometry](/maths/compulsory/coordinate-geometry/)
+- [Dispersion](/maths/compulsory/dispersion/)
+- [Functions (Advanced)](/maths/compulsory/functions-advanced/)
+- [Geometries](/maths/compulsory/geometries/)

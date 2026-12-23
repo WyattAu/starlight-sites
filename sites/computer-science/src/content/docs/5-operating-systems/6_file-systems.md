@@ -13,7 +13,7 @@ description: 'A is a named collection of related data on secondary storage. Comp
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "6_file Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/6_file-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "6_file Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/file-systems"}]
 }
 </script>
 
@@ -274,12 +274,12 @@ A file system is the librarian of storage, it keeps track of which bytes belong 
 ## See Also
 
 - [Operating Systems](./)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+- [Memory Management](/5-operating-systems/memory-management/)

@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Style And Patterns](/java/07-best-practices/01-style-and-patterns/)
+- [Style And Patterns](/java/07-best-practices/style-and-patterns/)
 
 ## Learning Objectives
 
@@ -57,5 +57,5 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## See also
 
-- [Best Practices](/dart/04-best-practices/)
-- [Style and Idioms](/python/07-best-practices/01-style-and-idioms/)
+- [Best Practices](/dart/best-practices/)
+- [Style and Idioms](/python/07-best-practices/style-and-idioms/)

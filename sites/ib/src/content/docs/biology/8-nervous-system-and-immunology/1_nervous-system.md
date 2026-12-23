@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -95,7 +95,7 @@ Non-neuronal cells that support, nourish, and protect neurons:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -166,7 +166,7 @@ Constant.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -217,7 +217,7 @@ Potentials, not their amplitude.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -274,7 +274,7 @@ In myelinated axons, the action potential "jumps" between nodes of Ranvier:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -335,7 +335,7 @@ is Fired.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -394,7 +394,7 @@ Acetylcholine (ACh) is the neurotransmitter at:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -449,7 +449,7 @@ Example: touching a hot object.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -553,7 +553,7 @@ signals (graded potentials, then action potentials) --- a process called **trans
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -629,7 +629,7 @@ The synapse between a motor neuron and a skeletal muscle fibre:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -669,7 +669,7 @@ The synapse between a motor neuron and a skeletal muscle fibre:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -708,7 +708,7 @@ sympathetic** Innervation. The adrenal medulla releases adrenaline (epinephrine)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -752,7 +752,7 @@ The adrenal medulla is essentially a sympathetic ganglion:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -784,7 +784,7 @@ The adrenal medulla is essentially a sympathetic ganglion:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -953,7 +953,7 @@ secretion. Atropine blocks muscarinic receptors on salivary glands, causing dry 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -1023,7 +1023,7 @@ Episodic neurological deficits.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -1054,7 +1054,7 @@ Episodic neurological deficits.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -1138,22 +1138,22 @@ lead to involuntary movements (dyskinesias).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Cell membrane structure and transport** --> Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/)
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/)
 - **Protein structure and enzymes** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
 - **Muscle contraction and energy** --> Review
-  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/2_metabolism/)
+  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/metabolism/)
 - **Homeostasis and hormonal control** --> Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/)
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/)
 - **Immune system and neuromuscular disorders** --> Review
-  [../2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [../2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
 
 ---
 
@@ -1162,7 +1162,7 @@ lead to involuntary movements (dyskinesias).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -1388,7 +1388,7 @@ hand.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -1421,7 +1421,7 @@ hand.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -1675,26 +1675,26 @@ and early Detection using biomarkers (PET imaging, cerebrospinal fluid analysis)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **Cell membrane structure and ion channels**: Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for membrane proteins and
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/) for membrane proteins and
   fluid mosaic model.
 - **Muscle contraction and calcium**: Review
-  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/2_metabolism/) for actin-myosin interaction and
+  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/metabolism/) for actin-myosin interaction and
   ATP in muscle contraction.
 - **Homeostasis and feedback**: Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/) for
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/) for
   thermoregulation and blood glucose homeostasis.
 - **Immune system and neuromuscular disorders**: Review
-  [../2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [../2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
   for myasthenia gravis and multiple sclerosis.
 - **Endocrine system**: Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/) for
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/) for
   adrenaline, cortisol, and hormone-receptor interactions.
 
 ---
@@ -1704,7 +1704,7 @@ and early Detection using biomarkers (PET imaging, cerebrospinal fluid analysis)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 
@@ -1713,8 +1713,8 @@ and early Detection using biomarkers (PET imaging, cerebrospinal fluid analysis)
 | Topic            | Site    | Link                                                                                              |
 | ---------------- | ------- | ------------------------------------------------------------------------------------------------- |
 | [Nervous System] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/nervous-system)                    |
-| [Nervous System] | IB      | [View](https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system/)   |
-| [Nervous System] | DSE     | [View](https://dse.wyattau.com/biology/7-nervous-system-and-immunology/1_nervous-system/) |
+| [Nervous System] | IB      | [View](https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system/)   |
+| [Nervous System] | DSE     | [View](https://dse.wyattau.com/biology/7-nervous-system-and-immunology/nervous-system/) |
 
 </div>
 
@@ -1869,7 +1869,7 @@ $= 150\,000 \times 2 \times 10^{-20} = 3 \times 10^{-15}\;\mathrm{J}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/1_nervous-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "1_nervous System", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/nervous-system"}]
 }
 </script>
 

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/haskell/01-basics"}, {"name": "1_types And Functions", "url": "https://languages.wyattau.com/haskell/01-basics/1_types-and-functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/haskell/01-basics"}, {"name": "1_types And Functions", "url": "https://languages.wyattau.com/haskell/01-basics/types-and-functions"}]
 }
 </script>
 
@@ -868,9 +868,9 @@ wordFrequenciesLet text =
 
 ## Cross-References
 
-- **[Pattern Matching](/haskell/02-pattern-matching/1_pattern-matching/):** Extends function dispatch with structural pattern matching on data types.
-- **[Monads and Functors](/haskell/04-monads/1_monads-and-functors/):** Higher-kinded abstractions built on the function composition introduced here.
-- **[Advanced Types](/haskell/05-advanced/1_advanced-types/):** GADTs and type families that extend the basic type system.
+- **[Pattern Matching](/haskell/02-pattern-matching/pattern-matching/):** Extends function dispatch with structural pattern matching on data types.
+- **[Monads and Functors](/haskell/04-monads/monads-and-functors/):** Higher-kinded abstractions built on the function composition introduced here.
+- **[Advanced Types](/haskell/05-advanced/advanced-types/):** GADTs and type families that extend the basic type system.
 
 ## Common Mistakes
 

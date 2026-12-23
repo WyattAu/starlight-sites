@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Networks", "url": "https://alevel.wyattau.com/computer-science/networks"}, {"name": "01 Network Fundamentals", "url": "https://alevel.wyattau.com/computer-science/networks/01-network-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Networks", "url": "https://alevel.wyattau.com/computer-science/networks"}, {"name": "01 Network Fundamentals", "url": "https://alevel.wyattau.com/computer-science/networks/network-fundamentals"}]
 }
 </script>
 
@@ -550,7 +550,7 @@ at Layer 3, making decisions about which network to forward packets to, enabling
 Communication.
 
 For revision on network security, see
-[Network Security](/computer-science/networks/01-network-fundamentals/).
+[Network Security](/computer-science/networks/network-fundamentals/).
 
 </details>
 
@@ -833,5 +833,5 @@ implementation, and key applications.
 
 ## Related in this track
 
-- [Network Security](/computer-science/networks/02-network-security/)
-- [Web Technologies](/computer-science/networks/05-web-technologies/)
+- [Network Security](/computer-science/networks/network-security/)
+- [Web Technologies](/computer-science/networks/web-technologies/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "06 Hash Tables", "url": "https://alevel.wyattau.com/computer-science/data-structures/06-hash-tables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "06 Hash Tables", "url": "https://alevel.wyattau.com/computer-science/data-structures/hash-tables"}]
 }
 </script>
 
@@ -493,7 +493,7 @@ Hash function, table size, and collision resolution method. Justify your choices
 - Load factor < 0.7 ensures average $O(1)$ operations
 
 For revision on complexity, see
-[Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/).
+[Complexity Analysis](/computer-science/algorithms/complexity-analysis/).
 
 </details>
 
@@ -980,13 +980,13 @@ available for insertion.
 
 ## Cross-References
 
-- **[Number Systems](/computer-science/fundamentals/01-number-systems/):** Hash functions convert keys to array indices
-- **[Graphs](/computer-science/data-structures/05-graphs/):** Hash tables enable efficient graph vertex lookup
-- **[Linked Lists](/computer-science/data-structures/02-linked-lists/):** Hash collisions are resolved using linked lists
+- **[Number Systems](/computer-science/fundamentals/number-systems/):** Hash functions convert keys to array indices
+- **[Graphs](/computer-science/data-structures/graphs/):** Hash tables enable efficient graph vertex lookup
+- **[Linked Lists](/computer-science/data-structures/linked-lists/):** Hash collisions are resolved using linked lists
 
 ## Related in this track
 
-- [Arrays and Records](/computer-science/data-structures/01-arrays-and-records/)
-- [Graphs | A-Level - Wyatt's Notes](/computer-science/data-structures/05-graphs/)
-- [Linked Lists](/computer-science/data-structures/02-linked-lists/)
-- [Stacks and Queues](/computer-science/data-structures/03-stacks-and-queues/)
+- [Arrays and Records](/computer-science/data-structures/arrays-and-records/)
+- [Graphs | A-Level - Wyatt's Notes](/computer-science/data-structures/graphs/)
+- [Linked Lists](/computer-science/data-structures/linked-lists/)
+- [Stacks and Queues](/computer-science/data-structures/stacks-and-queues/)

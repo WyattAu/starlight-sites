@@ -12,7 +12,7 @@ description: "The saving rate chosen rather than assumed: the household's proble
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "2 Macroeconomics", "url": "https://economics.wyattau.com/2-macroeconomics"}, {"name": "The Ramsey Problem", "url": "https://economics.wyattau.com/2-macroeconomics/2_ramsey"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "2 Macroeconomics", "url": "https://economics.wyattau.com/2-macroeconomics"}, {"name": "The Ramsey Problem", "url": "https://economics.wyattau.com/2-macroeconomics/ramsey"}]
 }
 </script>
 
@@ -174,7 +174,7 @@ prototype.
 
 ### Where to go next
 
-- [The OLS estimator](/3-econometrics/1_ols-estimator/); the empirical counterpart: the Euler
+- [The OLS estimator](/3-econometrics/ols-estimator/); the empirical counterpart: the Euler
   equation's parameters are estimated with the machinery proved in the econometrics track.
 - The [micro track](/1-microeconomic-theory/); the household here is the consumer problem of
   that track, extended to an infinite horizon.

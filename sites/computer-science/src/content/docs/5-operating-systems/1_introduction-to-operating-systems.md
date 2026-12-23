@@ -13,7 +13,7 @@ description: "An operating system (OS) is system software that manages hardware 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "1_introduction To Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/1_introduction-to-operating-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "1_introduction To Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/introduction-to-operating-systems"}]
 }
 </script>
 
@@ -164,16 +164,16 @@ An operating system is the government of a computer: it manages resources (CPU t
 
 ## Cross-References
 
-- [Process Management](/5-operating-systems/2_process-management/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
-- [File Systems](/5-operating-systems/6_file-systems/)
+- [Process Management](/5-operating-systems/process-management/)
+- [Memory Management](/5-operating-systems/memory-management/)
+- [File Systems](/5-operating-systems/file-systems/)
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Memory Management](/5-operating-systems/memory-management/)

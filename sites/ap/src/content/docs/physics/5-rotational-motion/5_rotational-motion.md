@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "5 Rotational Motion", "url": "https://ap.wyattau.com/physics/5-rotational-motion"}, {"name": "5_rotational Motion", "url": "https://ap.wyattau.com/physics/5-rotational-motion/5_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "5 Rotational Motion", "url": "https://ap.wyattau.com/physics/5-rotational-motion"}, {"name": "5_rotational Motion", "url": "https://ap.wyattau.com/physics/5-rotational-motion/rotational-motion"}]
 }
 </script>
 
@@ -1001,7 +1001,7 @@ Conservation: $L_f = L_i$$I_f\omega_f = 2.4$$\omega_f = 2.4/0.33 = 7.27 \mathrm{
 
 ## Cross-References
 
-- [Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/) -- Rotational dynamics extends Newton's second law to torque and angular acceleration.
-- [Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/) -- Rotational kinetic energy and rotational work parallel the translational concepts.
-- [Momentum and Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/) -- Angular momentum conservation connects rotational motion to the conservation principles.
-- **[AP Calculus, Integrals](/maths/3-integrals/3_integrals/):** Moment of inertia and rotational work are computed via integrals over continuous mass distributions, applying integration to rotational systems.
+- [Newton's Laws](/physics/2-newtons-laws/newtons-laws/) -- Rotational dynamics extends Newton's second law to torque and angular acceleration.
+- [Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/) -- Rotational kinetic energy and rotational work parallel the translational concepts.
+- [Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/) -- Angular momentum conservation connects rotational motion to the conservation principles.
+- **[AP Calculus, Integrals](/maths/3-integrals/integrals/):** Moment of inertia and rotational work are computed via integrals over continuous mass distributions, applying integration to rotational systems.

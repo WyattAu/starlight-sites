@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/python/02-fundamentals"}, {"name": "01 Types And Variables", "url": "https://languages.wyattau.com/python/02-fundamentals/01-types-and-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/python/02-fundamentals"}, {"name": "01 Types And Variables", "url": "https://languages.wyattau.com/python/02-fundamentals/types-and-variables"}]
 }
 </script>
 
@@ -989,13 +989,13 @@ Python variables are not boxes that contain values, they are labels stuck on obj
 
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), Truthiness rules and short-circuit evaluation govern how booleans behave in conditional expressions and loops.
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), Lists, tuples, and dicts are the primary data structures whose type properties depend on mutability and hashability.
-- [Python Internals](/python/02-fundamentals/05-python-internals/), Integer caching, string interning, and the PyObject header explain the runtime behaviour of types introduced here.
-- [Dicts, Sets, and Collections Deep Dive](/python/03-data-structures/02-dicts-sets-counter/), The type hierarchy and immutability concepts are prerequisites for understanding dict key and set membership requirements.
+- [Python Internals](/python/02-fundamentals/python-internals/), Integer caching, string interning, and the PyObject header explain the runtime behaviour of types introduced here.
+- [Dicts, Sets, and Collections Deep Dive](/python/03-data-structures/dicts-sets-counter/), The type hierarchy and immutability concepts are prerequisites for understanding dict key and set membership requirements.
 :::
 
 ## Related in this track
 
-- [Control Flow](/python/02-fundamentals/02-control-flow/)
-- [Functions, Closures, and Decorators](/python/02-fundamentals/03-functions/)
-- [Generators and Iterators](/python/02-fundamentals/04-generators-and-iterators/)
-- [Modules and Packages](/python/02-fundamentals/06-modules-and-packages/)
+- [Control Flow](/python/02-fundamentals/control-flow/)
+- [Functions, Closures, and Decorators](/python/02-fundamentals/functions/)
+- [Generators and Iterators](/python/02-fundamentals/generators-and-iterators/)
+- [Modules and Packages](/python/02-fundamentals/modules-and-packages/)

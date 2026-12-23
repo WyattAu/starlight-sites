@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -323,7 +323,7 @@ semiconductors, the gap is small enough that thermal energy can promote some ele
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -355,7 +355,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -403,7 +403,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -471,7 +471,7 @@ This delocalisation provides extra stability (resonance energy, approximately 15
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -538,7 +538,7 @@ the Lewis structure $\mathrm{N\equiv\mathrm{N}}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -580,7 +580,7 @@ Network. Very high melting point, hard, insulator.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -618,7 +618,7 @@ Produce stronger electrostatic attraction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -663,7 +663,7 @@ The reaction is exothermic, consistent with combustion.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -690,7 +690,7 @@ The reaction is exothermic, consistent with combustion.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -741,7 +741,7 @@ Pairs + lone pairs):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -770,7 +770,7 @@ Arrangement. This prevents layers from sliding , making the alloy harder than th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -816,7 +816,7 @@ Order of vapour pressure (decreasing): London forces > dipole-dipole > hydrogen 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -843,7 +843,7 @@ Order of vapour pressure (decreasing): London forces > dipole-dipole > hydrogen 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -897,7 +897,7 @@ In reality, all four S-O bonds are equivalent due to resonance.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -940,7 +940,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)

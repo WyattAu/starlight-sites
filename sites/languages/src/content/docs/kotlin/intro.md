@@ -203,6 +203,6 @@ Kotlin is the language that modernised the JVM. It runs on the JVM but adds null
 - [Coroutines](https://kotlin.wyattau.com/intermediate/coroutines/)
 ## See also
 
-- [Introduction to Dart & Flutter](/dart/01-intro/)
-- [Introduction to Elixir](/elixir/00-intro/1_elixir-intro/)
+- [Introduction to Dart & Flutter](/dart/intro/)
+- [Introduction to Elixir](/elixir/00-intro/elixir-intro/)
 - [Introduction to Go](/go/intro/)

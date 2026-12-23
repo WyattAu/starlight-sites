@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -217,7 +217,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -407,7 +407,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -605,7 +605,7 @@ General solution: $y = Ae^x + Be^{2x} + 2e^{3x}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -694,7 +694,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 
@@ -735,7 +735,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/3_calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "3 Calculus", "url": "https://highers.wyattau.com/maths/3-calculus"}, {"name": "3_calculus", "url": "https://highers.wyattau.com/maths/3-calculus/calculus"}]
 }
 </script>
 

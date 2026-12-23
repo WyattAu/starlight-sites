@@ -8,14 +8,14 @@
 ---
 
 ## Control Flow
-URL: https://java.wyattau.com/02-fundamentals/02-control-flow/
+URL: https://java.wyattau.com/02-fundamentals/control-flow/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "02 Control Flow", "url": "https://java.wyattau.com/02-fundamentals/02-control-flow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "02 Control Flow", "url": "https://java.wyattau.com/02-fundamentals/control-flow"}]
 }
 </script>
 
@@ -1079,25 +1079,25 @@ Control flow in Java is deliberately strict to prevent bugs. The if statement re
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- primitive and reference types
-- [Strings and Text Processing](/02-fundamentals/03-strings/) -- string manipulation
-- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/01-records-sealed-patterns/) -- modern switch patterns
+- [Strings and Text Processing](/02-fundamentals/strings/) -- string manipulation
+- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- modern switch patterns
 
 ## Related in this track
 
-- [Strings and Text Processing](/02-fundamentals/03-strings/)
-- [Types and Variables](/02-fundamentals/01-types-and-variables/)
+- [Strings and Text Processing](/02-fundamentals/strings/)
+- [Types and Variables](/02-fundamentals/types-and-variables/)
 
 ---
 
 ## Strings
-URL: https://java.wyattau.com/02-fundamentals/03-strings/
+URL: https://java.wyattau.com/02-fundamentals/strings/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "03 Strings", "url": "https://java.wyattau.com/02-fundamentals/03-strings"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "03 Strings", "url": "https://java.wyattau.com/02-fundamentals/strings"}]
 }
 </script>
 
@@ -2102,26 +2102,26 @@ Strings in Java are immutable sequences of UTF-16 code units. Every operation th
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- String immutability and the pool
-- [Collections Framework](/04-collections/01-collections-framework/) -- using Strings as keys
-- [Streams API](/05-streams/01-streams-api/) -- string processing with streams
+- [Collections Framework](/04-collections/collections-framework/) -- using Strings as keys
+- [Streams API](/05-streams/streams-api/) -- string processing with streams
 :::
 
 ## Related in this track
 
-- [Control Flow](/02-fundamentals/02-control-flow/)
-- [Types and Variables](/02-fundamentals/01-types-and-variables/)
+- [Control Flow](/02-fundamentals/control-flow/)
+- [Types and Variables](/02-fundamentals/types-and-variables/)
 
 ---
 
 ## Types And Variables
-URL: https://java.wyattau.com/02-fundamentals/01-types-and-variables/
+URL: https://java.wyattau.com/02-fundamentals/types-and-variables/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "01 Types And Variables", "url": "https://java.wyattau.com/02-fundamentals/01-types-and-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "01 Types And Variables", "url": "https://java.wyattau.com/02-fundamentals/types-and-variables"}]
 }
 </script>
 
@@ -3050,21 +3050,21 @@ Java's type system is built on two pillars: primitives for speed and objects for
 ## Cross-References
 
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/) -- if/else, switch, and loops
-- [Classes and Inheritance](/03-object-oriented/01-classes/) -- object-oriented foundations
-- [Collections Framework](/04-collections/01-collections-framework/) -- generics and type safety
+- [Classes and Inheritance](/03-object-oriented/classes/) -- object-oriented foundations
+- [Collections Framework](/04-collections/collections-framework/) -- generics and type safety
 :::
 
 ## Related in this track
 
-- [Control Flow](/02-fundamentals/02-control-flow/)
-- [Strings and Text Processing](/02-fundamentals/03-strings/)
+- [Control Flow](/02-fundamentals/control-flow/)
+- [Strings and Text Processing](/02-fundamentals/strings/)
 
 ## Object-Oriented
 
 ---
 
 ## Classes
-URL: https://java.wyattau.com/03-object-oriented/01-classes/
+URL: https://java.wyattau.com/03-object-oriented/classes/
 
 import Citations from '@components/Citations.astro'
 
@@ -3073,7 +3073,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "03 Object Oriented", "url": "https://java.wyattau.com/03-object-oriented"}, {"name": "01 Classes", "url": "https://java.wyattau.com/03-object-oriented/01-classes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "03 Object Oriented", "url": "https://java.wyattau.com/03-object-oriented"}, {"name": "01 Classes", "url": "https://java.wyattau.com/03-object-oriented/classes"}]
 }
 </script>
 
@@ -4557,22 +4557,22 @@ Classes are blueprints for creating objects. A class defines fields (state) and 
 
 ## Cross-References
 
-- [Inheritance and Polymorphism](/03-object-oriented/02-inheritance-polymorphism/) -- extending classes and overriding methods
-- [Collections Framework](/04-collections/01-collections-framework/) -- equals/hashCode in practice
-- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/01-records-sealed-patterns/) -- records as data carriers
+- [Inheritance and Polymorphism](/03-object-oriented/inheritance-polymorphism/) -- extending classes and overriding methods
+- [Collections Framework](/04-collections/collections-framework/) -- equals/hashCode in practice
+- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- records as data carriers
 :::
 
 ---
 
 ## Inheritance Polymorphism
-URL: https://java.wyattau.com/03-object-oriented/02-inheritance-polymorphism/
+URL: https://java.wyattau.com/03-object-oriented/inheritance-polymorphism/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "03 Object Oriented", "url": "https://java.wyattau.com/03-object-oriented"}, {"name": "02 Inheritance Polymorphism", "url": "https://java.wyattau.com/03-object-oriented/02-inheritance-polymorphism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "03 Object Oriented", "url": "https://java.wyattau.com/03-object-oriented"}, {"name": "02 Inheritance Polymorphism", "url": "https://java.wyattau.com/03-object-oriented/inheritance-polymorphism"}]
 }
 </script>
 
@@ -5507,9 +5507,9 @@ Inheritance establishes an is-a relationship where a subclass inherits fields an
 
 ## Cross-References
 
-- [Classes and Inheritance](/03-object-oriented/01-classes/) -- class declarations and access modifiers
-- [Streams API](/05-streams/01-streams-api/) -- functional interfaces and lambdas
-- [Concurrency](/06-concurrency/01-concurrency/) -- thread safety and synchronization
+- [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and access modifiers
+- [Streams API](/05-streams/streams-api/) -- functional interfaces and lambdas
+- [Concurrency](/06-concurrency/concurrency/) -- thread safety and synchronization
 :::
 
 ## Collections
@@ -5517,14 +5517,14 @@ Inheritance establishes an is-a relationship where a subclass inherits fields an
 ---
 
 ## Collections Framework
-URL: https://java.wyattau.com/04-collections/01-collections-framework/
+URL: https://java.wyattau.com/04-collections/collections-framework/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "04 Collections", "url": "https://java.wyattau.com/04-collections"}, {"name": "01 Collections Framework", "url": "https://java.wyattau.com/04-collections/01-collections-framework"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "04 Collections", "url": "https://java.wyattau.com/04-collections"}, {"name": "01 Collections Framework", "url": "https://java.wyattau.com/04-collections/collections-framework"}]
 }
 </script>
 
@@ -6763,21 +6763,21 @@ The Collections Framework provides a hierarchy of interfaces (List, Set, Queue, 
 
 ## Cross-References
 
-- [Maps and Sets](/04-collections/02-maps-and-sets/) -- HashMap, TreeMap, and Set implementations
-- [Streams API](/05-streams/01-streams-api/) -- stream operations on collections
-- [Concurrency](/06-concurrency/01-concurrency/) -- ConcurrentHashMap and thread-safe collections
+- [Maps and Sets](/04-collections/maps-and-sets/) -- HashMap, TreeMap, and Set implementations
+- [Streams API](/05-streams/streams-api/) -- stream operations on collections
+- [Concurrency](/06-concurrency/concurrency/) -- ConcurrentHashMap and thread-safe collections
 
 ---
 
 ## Maps And Sets
-URL: https://java.wyattau.com/04-collections/02-maps-and-sets/
+URL: https://java.wyattau.com/04-collections/maps-and-sets/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "04 Collections", "url": "https://java.wyattau.com/04-collections"}, {"name": "02 Maps And Sets", "url": "https://java.wyattau.com/04-collections/02-maps-and-sets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "04 Collections", "url": "https://java.wyattau.com/04-collections"}, {"name": "02 Maps And Sets", "url": "https://java.wyattau.com/04-collections/maps-and-sets"}]
 }
 </script>
 
@@ -7765,23 +7765,23 @@ Maps associate keys with values, and Sets enforce uniqueness -- both rely on equ
 
 ## Cross-References
 
-- [Collections Framework](/04-collections/01-collections-framework/) -- List, Queue, and collection hierarchy
-- [Concurrency](/06-concurrency/01-concurrency/) -- ConcurrentHashMap and concurrent collections
-- [Streams API](/05-streams/01-streams-api/) -- stream operations on maps and sets
+- [Collections Framework](/04-collections/collections-framework/) -- List, Queue, and collection hierarchy
+- [Concurrency](/06-concurrency/concurrency/) -- ConcurrentHashMap and concurrent collections
+- [Streams API](/05-streams/streams-api/) -- stream operations on maps and sets
 
 ## Streams
 
 ---
 
 ## Streams Api
-URL: https://java.wyattau.com/05-streams/01-streams-api/
+URL: https://java.wyattau.com/05-streams/streams-api/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "05 Streams", "url": "https://java.wyattau.com/05-streams"}, {"name": "01 Streams Api", "url": "https://java.wyattau.com/05-streams/01-streams-api"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "05 Streams", "url": "https://java.wyattau.com/05-streams"}, {"name": "01 Streams Api", "url": "https://java.wyattau.com/05-streams/streams-api"}]
 }
 </script>
 
@@ -8947,9 +8947,9 @@ Streams are pipelines that describe computations over data without modifying the
 
 ## Cross-References
 
-- [Collections Framework](/04-collections/01-collections-framework/) -- creating streams from collections
-- [Concurrency](/06-concurrency/01-concurrency/) -- parallel streams and ForkJoinPool
-- [Classes and Inheritance](/03-object-oriented/01-classes/) -- functional interfaces and lambdas
+- [Collections Framework](/04-collections/collections-framework/) -- creating streams from collections
+- [Concurrency](/06-concurrency/concurrency/) -- parallel streams and ForkJoinPool
+- [Classes and Inheritance](/03-object-oriented/classes/) -- functional interfaces and lambdas
 :::
 
 ## Concurrency
@@ -8957,14 +8957,14 @@ Streams are pipelines that describe computations over data without modifying the
 ---
 
 ## Concurrency
-URL: https://java.wyattau.com/06-concurrency/01-concurrency/
+URL: https://java.wyattau.com/06-concurrency/concurrency/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "06 Concurrency", "url": "https://java.wyattau.com/06-concurrency"}, {"name": "01 Concurrency", "url": "https://java.wyattau.com/06-concurrency/01-concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "06 Concurrency", "url": "https://java.wyattau.com/06-concurrency"}, {"name": "01 Concurrency", "url": "https://java.wyattau.com/06-concurrency/concurrency"}]
 }
 </script>
 
@@ -10202,22 +10202,22 @@ Concurrency is about managing multiple tasks that may execute interleaved on a s
 
 ## Cross-References
 
-- [Concurrency Deep Dive](/06-concurrency/02-concurrency-deep-dive/) -- locks, atomics, and ForkJoin
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/) -- Project Loom
-- [Collections Framework](/04-collections/01-collections-framework/) -- ConcurrentHashMap and thread-safe collections
+- [Concurrency Deep Dive](/06-concurrency/concurrency-deep-dive/) -- locks, atomics, and ForkJoin
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/) -- Project Loom
+- [Collections Framework](/04-collections/collections-framework/) -- ConcurrentHashMap and thread-safe collections
 :::
 
 ---
 
 ## Concurrency Deep Dive
-URL: https://java.wyattau.com/06-concurrency/02-concurrency-deep-dive/
+URL: https://java.wyattau.com/06-concurrency/concurrency-deep-dive/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "06 Concurrency", "url": "https://java.wyattau.com/06-concurrency"}, {"name": "02 Concurrency Deep Dive", "url": "https://java.wyattau.com/06-concurrency/02-concurrency-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "06 Concurrency", "url": "https://java.wyattau.com/06-concurrency"}, {"name": "02 Concurrency Deep Dive", "url": "https://java.wyattau.com/06-concurrency/concurrency-deep-dive"}]
 }
 </script>
 
@@ -11111,23 +11111,23 @@ Explicit locks like ReentrantLock extend synchronized with fairness control, tim
 
 ## Cross-References
 
-- [Concurrency](/06-concurrency/01-concurrency/) -- threads, synchronized, and volatile
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/) -- modern concurrency
-- [Streams API](/05-streams/01-streams-api/) -- parallel streams and ForkJoinPool
+- [Concurrency](/06-concurrency/concurrency/) -- threads, synchronized, and volatile
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/) -- modern concurrency
+- [Streams API](/05-streams/streams-api/) -- parallel streams and ForkJoinPool
 
 ## Best-Practices
 
 ---
 
 ## Style And Patterns
-URL: https://java.wyattau.com/07-best-practices/01-style-and-patterns/
+URL: https://java.wyattau.com/07-best-practices/style-and-patterns/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "07 Best Practices", "url": "https://java.wyattau.com/07-best-practices"}, {"name": "01 Style And Patterns", "url": "https://java.wyattau.com/07-best-practices/01-style-and-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "07 Best Practices", "url": "https://java.wyattau.com/07-best-practices"}, {"name": "01 Style And Patterns", "url": "https://java.wyattau.com/07-best-practices/style-and-patterns"}]
 }
 </script>
 
@@ -12513,21 +12513,21 @@ linked above.
 
 - [Best Practices](./)
 - [Java](/)
-- [Types and Variables](/02-fundamentals/01-types-and-variables/)
+- [Types and Variables](/02-fundamentals/types-and-variables/)
 
 ## Modern-Java
 
 ---
 
 ## Records Sealed Patterns
-URL: https://java.wyattau.com/08-modern-java/01-records-sealed-patterns/
+URL: https://java.wyattau.com/08-modern-java/records-sealed-patterns/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "08 Modern Java", "url": "https://java.wyattau.com/08-modern-java"}, {"name": "01 Records Sealed Patterns", "url": "https://java.wyattau.com/08-modern-java/01-records-sealed-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "08 Modern Java", "url": "https://java.wyattau.com/08-modern-java"}, {"name": "01 Records Sealed Patterns", "url": "https://java.wyattau.com/08-modern-java/records-sealed-patterns"}]
 }
 </script>
 
@@ -13225,13 +13225,13 @@ Always prefer arrow syntax unless you deliberately need fall-through.
 
 ## See Also
 
-- [Concurrency](/06-concurrency/01-concurrency/) -- pattern matching and sealed classes
+- [Concurrency](/06-concurrency/concurrency/) -- pattern matching and sealed classes
   integrate with concurrent data structures
-- [Collections Framework](/04-collections/01-collections-framework/) -- records as collection
+- [Collections Framework](/04-collections/collections-framework/) -- records as collection
   element types
-- [Style and Patterns](/07-best-practices/01-style-and-patterns/) -- when to use records vs
+- [Style and Patterns](/07-best-practices/style-and-patterns/) -- when to use records vs
   regular classes in production code
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/)
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/)
   -- modern concurrency features
 
 ## Summary
@@ -13255,21 +13255,21 @@ Records are concise data carriers where the compiler generates the constructor, 
 
 ## Cross-References
 
-- [Classes and Inheritance](/03-object-oriented/01-classes/) -- class declarations and Object methods
-- [Inheritance and Polymorphism](/03-object-oriented/02-inheritance-polymorphism/) -- abstract classes and interfaces
+- [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and Object methods
+- [Inheritance and Polymorphism](/03-object-oriented/inheritance-polymorphism/) -- abstract classes and interfaces
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/) -- switch expressions and pattern matching
 
 ---
 
 ## Virtual Threads Structured Concurrency
-URL: https://java.wyattau.com/08-modern-java/02-virtual-threads-structured-concurrency/
+URL: https://java.wyattau.com/08-modern-java/virtual-threads-structured-concurrency/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "08 Modern Java", "url": "https://java.wyattau.com/08-modern-java"}, {"name": "02 Virtual Threads Structured Concurrency", "url": "https://java.wyattau.com/08-modern-java/02-virtual-threads-structured-concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "08 Modern Java", "url": "https://java.wyattau.com/08-modern-java"}, {"name": "02 Virtual Threads Structured Concurrency", "url": "https://java.wyattau.com/08-modern-java/virtual-threads-structured-concurrency"}]
 }
 </script>
 
@@ -14099,13 +14099,13 @@ public UserData fetchUserData(String userId) throws Exception {
 
 ## See Also
 
-- [Concurrency](/06-concurrency/01-concurrency/) -- traditional concurrency primitives,
+- [Concurrency](/06-concurrency/concurrency/) -- traditional concurrency primitives,
   `ReentrantLock`, `CompletableFuture`
-- [Collections Framework](/04-collections/01-collections-framework/) -- thread-safe collections
+- [Collections Framework](/04-collections/collections-framework/) -- thread-safe collections
   for concurrent access
-- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/01-records-sealed-patterns/)
+- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/)
   -- pattern matching used in structured concurrency
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/) -- how the JVM
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/) -- how the JVM
   manages threads and memory
 
 ## Summary
@@ -14129,23 +14129,23 @@ Virtual threads decouple Java-level threads from OS threads. When a virtual thre
 
 ## Cross-References
 
-- [Concurrency](/06-concurrency/01-concurrency/) -- threads, synchronized, and volatile
-- [Concurrency Deep Dive](/06-concurrency/02-concurrency-deep-dive/) -- locks, atomics, and ForkJoin
-- [Streams API](/05-streams/01-streams-api/) -- parallel streams and ForkJoinPool
+- [Concurrency](/06-concurrency/concurrency/) -- threads, synchronized, and volatile
+- [Concurrency Deep Dive](/06-concurrency/concurrency-deep-dive/) -- locks, atomics, and ForkJoin
+- [Streams API](/05-streams/streams-api/) -- parallel streams and ForkJoinPool
 
 ## Jvm-Internals
 
 ---
 
 ## Class Loading Memory
-URL: https://java.wyattau.com/09-jvm-internals/01-class-loading-memory/
+URL: https://java.wyattau.com/09-jvm-internals/class-loading-memory/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "01 Class Loading Memory", "url": "https://java.wyattau.com/09-jvm-internals/01-class-loading-memory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "01 Class Loading Memory", "url": "https://java.wyattau.com/09-jvm-internals/class-loading-memory"}]
 }
 </script>
 
@@ -14822,12 +14822,12 @@ Native memory that is not part of the heap. Virtual threads eliminate this probl
 
 ## See Also
 
-- [Concurrency](/06-concurrency/01-concurrency/) -- how threads interact with JVM memory
-- [Style and Patterns](/07-best-practices/01-style-and-patterns/) -- memory management best
+- [Concurrency](/06-concurrency/concurrency/) -- how threads interact with JVM memory
+- [Style and Patterns](/07-best-practices/style-and-patterns/) -- memory management best
   practices
-- [JIT Compilation](/09-jvm-internals/02-jit-compilation/) -- how the JIT compiler optimizes hot
+- [JIT Compilation](/09-jvm-internals/jit-compilation/) -- how the JIT compiler optimizes hot
   code
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/)
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/)
   -- virtual thread memory characteristics
 
 ## Intuition
@@ -14838,20 +14838,20 @@ The JVM class loading system works like a chain of trust. When your code needs a
 
 ## Related in this track
 
-- [Garbage Collection](/09-jvm-internals/03-garbage-collection/)
-- [JIT Compilation and Deoptimization](/09-jvm-internals/02-jit-compilation/)
+- [Garbage Collection](/09-jvm-internals/garbage-collection/)
+- [JIT Compilation and Deoptimization](/09-jvm-internals/jit-compilation/)
 
 ---
 
 ## Garbage Collection
-URL: https://java.wyattau.com/09-jvm-internals/03-garbage-collection/
+URL: https://java.wyattau.com/09-jvm-internals/garbage-collection/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "03 Garbage Collection", "url": "https://java.wyattau.com/09-jvm-internals/03-garbage-collection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "03 Garbage Collection", "url": "https://java.wyattau.com/09-jvm-internals/garbage-collection"}]
 }
 </script>
 
@@ -15682,25 +15682,25 @@ Garbage collection is the JVM's automatic memory manager. It traces from GC root
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ## Related in this track
 
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/)
-- [JIT Compilation and Deoptimization](/09-jvm-internals/02-jit-compilation/)
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/)
+- [JIT Compilation and Deoptimization](/09-jvm-internals/jit-compilation/)
 
 ---
 
 ## Jit Compilation
-URL: https://java.wyattau.com/09-jvm-internals/02-jit-compilation/
+URL: https://java.wyattau.com/09-jvm-internals/jit-compilation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "02 Jit Compilation", "url": "https://java.wyattau.com/09-jvm-internals/02-jit-compilation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "02 Jit Compilation", "url": "https://java.wyattau.com/09-jvm-internals/jit-compilation"}]
 }
 </script>
 
@@ -16314,12 +16314,12 @@ Compiled (use `-XX:+PrintCompilation`).
 
 ## See Also
 
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/) -- how class
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/) -- how class
   loading and GC interact with JIT compilation
-- [Concurrency](/06-concurrency/01-concurrency/) -- JIT optimization of concurrent code
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/)
+- [Concurrency](/06-concurrency/concurrency/) -- JIT optimization of concurrent code
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/)
   -- JIT behavior with virtual threads
-- [Style and Patterns](/07-best-practices/01-style-and-patterns/) -- writing JIT-friendly code
+- [Style and Patterns](/07-best-practices/style-and-patterns/) -- writing JIT-friendly code
 
 ## Intuition
 
@@ -16329,22 +16329,22 @@ The JIT compiler is like a chef who starts by following a recipe exactly (interp
 
 ## Related in this track
 
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/)
-- [Garbage Collection](/09-jvm-internals/03-garbage-collection/)
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/)
+- [Garbage Collection](/09-jvm-internals/garbage-collection/)
 
 ## Io-Nio
 
 ---
 
 ## Io Nio
-URL: https://java.wyattau.com/10-io-nio/01-io-nio/
+URL: https://java.wyattau.com/10-io-nio/io-nio/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -16615,7 +16615,7 @@ Single JVM or integrating with legacy APIs.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -16915,7 +16915,7 @@ Handles leak. It follows symlinks by default, which can loop if a symlink points
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -17217,7 +17217,7 @@ Key concepts:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -17357,7 +17357,7 @@ try (FileChannel ch = FileChannel.open(Path.of("data.db"),
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -17414,20 +17414,20 @@ public class Example {
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ---
 
 ## Nio Deep Dive
-URL: https://java.wyattau.com/10-io-nio/02-nio-deep-dive/
+URL: https://java.wyattau.com/10-io-nio/nio-deep-dive/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "02 Nio Deep Dive", "url": "https://java.wyattau.com/10-io-nio/02-nio-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "02 Nio Deep Dive", "url": "https://java.wyattau.com/10-io-nio/nio-deep-dive"}]
 }
 </script>
 
@@ -18433,7 +18433,7 @@ NIO is built on three abstractions: buffers hold data, channels move data, and s
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ## Generics-Reflection
@@ -18441,14 +18441,14 @@ NIO is built on three abstractions: buffers hold data, channels move data, and s
 ---
 
 ## Annotations Reflection
-URL: https://java.wyattau.com/11-generics-reflection/02-annotations-reflection/
+URL: https://java.wyattau.com/11-generics-reflection/annotations-reflection/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "11 Generics Reflection", "url": "https://java.wyattau.com/11-generics-reflection"}, {"name": "02 Annotations Reflection", "url": "https://java.wyattau.com/11-generics-reflection/02-annotations-reflection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "11 Generics Reflection", "url": "https://java.wyattau.com/11-generics-reflection"}, {"name": "02 Annotations Reflection", "url": "https://java.wyattau.com/11-generics-reflection/annotations-reflection"}]
 }
 </script>
 
@@ -19409,20 +19409,20 @@ Annotations are metadata that attach information to code elements without changi
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ---
 
 ## Generics
-URL: https://java.wyattau.com/11-generics-reflection/01-generics/
+URL: https://java.wyattau.com/11-generics-reflection/generics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "11 Generics Reflection", "url": "https://java.wyattau.com/11-generics-reflection"}, {"name": "01 Generics", "url": "https://java.wyattau.com/11-generics-reflection/01-generics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "11 Generics Reflection", "url": "https://java.wyattau.com/11-generics-reflection"}, {"name": "01 Generics", "url": "https://java.wyattau.com/11-generics-reflection/generics"}]
 }
 </script>
 
@@ -20357,7 +20357,7 @@ Generics add a layer of type safety to collections and other parameterized types
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ## Exceptions
@@ -20365,14 +20365,14 @@ Generics add a layer of type safety to collections and other parameterized types
 ---
 
 ## Exceptions
-URL: https://java.wyattau.com/12-exceptions/01-exceptions/
+URL: https://java.wyattau.com/12-exceptions/exceptions/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "12 Exceptions", "url": "https://java.wyattau.com/12-exceptions"}, {"name": "01 Exceptions", "url": "https://java.wyattau.com/12-exceptions/01-exceptions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "12 Exceptions", "url": "https://java.wyattau.com/12-exceptions"}, {"name": "01 Exceptions", "url": "https://java.wyattau.com/12-exceptions/exceptions"}]
 }
 </script>
 
@@ -23351,7 +23351,7 @@ linked above.
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ## Overview
@@ -23516,7 +23516,7 @@ Java is "write once, run anywhere", code compiles to bytecode that runs on the J
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ## Detailed Content
@@ -25108,7 +25108,7 @@ Still in incubator status as of JDK 23. The API surface may change before final 
 ## Virtual Threads (Project Loom)
 
 Virtual threads are covered in depth in
-[Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/).
+[Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/).
 This section provides a condensed reference.
 
 ### Key Facts
@@ -25157,7 +25157,7 @@ try { socket.read(buffer); } finally { lock.unlock(); }
 ## Structured Concurrency (Preview)
 
 Structured concurrency is covered in depth in
-[Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/).
+[Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/).
 This section provides a condensed reference.
 
 ### Key Facts
@@ -25187,7 +25187,7 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 ## Record Patterns and Pattern Matching
 
 Record patterns and pattern matching for switch are covered in depth in
-[Records, Sealed Classes, and Pattern Matching](/08-modern-java/01-records-sealed-patterns/).
+[Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/).
 This section provides a condensed reference.
 
 ### Key Facts
@@ -25716,7 +25716,7 @@ linked above.
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ## Related in this track
@@ -25785,13 +25785,13 @@ Core Java covers the language fundamentals that every Java developer must master
 
 ### Topic Notes
 
-- [Types and Variables](/02-fundamentals/01-types-and-variables/), primitive types, reference types, boxing, and type conversion
-- [Control Flow](/02-fundamentals/02-control-flow/), if/else, switch expressions, for/while loops, and pattern matching
+- [Types and Variables](/02-fundamentals/types-and-variables/), primitive types, reference types, boxing, and type conversion
+- [Control Flow](/02-fundamentals/control-flow/), if/else, switch expressions, for/while loops, and pattern matching
 - Methods and Scope, parameter passing, method overloading, and variable scope
-- [Exceptions](/12-exceptions/01-exceptions/), checked vs unchecked exceptions, try-with-resources, and exception hierarchies
+- [Exceptions](/12-exceptions/exceptions/), checked vs unchecked exceptions, try-with-resources, and exception hierarchies
 - [Generics](https://kotlin.wyattau.com/intermediate/generics/), type parameters, bounded types, wildcards, and type erasure
-- [Generics and Type Erasure](/11-generics-reflection/01-generics/), generic classes and methods, wildcards, and how erasure works
-- [I/O, NIO, and the Path API](/10-io-nio/01-io-nio/), byte and character streams, channels, buffers, and file access with Path
+- [Generics and Type Erasure](/11-generics-reflection/generics/), generic classes and methods, wildcards, and how erasure works
+- [I/O, NIO, and the Path API](/10-io-nio/io-nio/), byte and character streams, channels, buffers, and file access with Path
 
 ### Key Concepts
 
@@ -25809,13 +25809,13 @@ Java is fundamentally an object-oriented language. Understanding class design, i
 
 ### Topic Notes
 
-- [Classes and Inheritance](/03-object-oriented/01-classes/), classes, objects, inheritance, and polymorphism
+- [Classes and Inheritance](/03-object-oriented/classes/), classes, objects, inheritance, and polymorphism
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, fields, methods, and the `this` reference
 - Inheritance and Polymorphism, extends, method overriding, super, and dynamic dispatch
 - [Interfaces and Abstract Classes](https://go.wyattau.com/intermediate/interfaces/), interface design, default methods, and the IS-A relationship
-- [Sealed Classes and Records](https://dart.wyattau.com/07-dart3-features/02-sealed-classes/), Java 17+ features for modeling closed hierarchies and immutable data
+- [Sealed Classes and Records](https://dart.wyattau.com/07-dart3-features/sealed-classes/), Java 17+ features for modeling closed hierarchies and immutable data
 - Design Principles, SOLID principles, composition over inheritance, and clean code practices
-- [Style and Patterns](/07-best-practices/01-style-and-patterns/), idiomatic Java style, common patterns, and maintainable code
+- [Style and Patterns](/07-best-practices/style-and-patterns/), idiomatic Java style, common patterns, and maintainable code
 
 ### Key Concepts
 
@@ -25833,12 +25833,12 @@ The Java Collections Framework provides the data structures and algorithms that 
 
 ### Topic Notes
 
-- [Collections Framework](/04-collections/01-collections-framework/), the framework's interfaces, implementations, and algorithms
+- [Collections Framework](/04-collections/collections-framework/), the framework's interfaces, implementations, and algorithms
 - [Collection Interfaces](https://go.wyattau.com/intermediate/interfaces/), Collection, List, Set, Map, and their contracts
 - Implementations, ArrayList, LinkedList, HashMap, TreeMap, HashSet, and when to use each
 - Iterators and Streams, Iterator, ListIterator, the Stream API, and lazy evaluation
-- [Streams API](/05-streams/01-streams-api/), intermediate and terminal operations, collectors, and lazy pipelines
-- [Concurrency-Safe Collections](/06-concurrency/01-concurrency/), ConcurrentHashMap, CopyOnWriteArrayList, and blocking queues
+- [Streams API](/05-streams/streams-api/), intermediate and terminal operations, collectors, and lazy pipelines
+- [Concurrency-Safe Collections](/06-concurrency/concurrency/), ConcurrentHashMap, CopyOnWriteArrayList, and blocking queues
 - [Sorting and Searching](https://tools.wyattau.com/algorithms/05-sorting/sorting/), Comparable, Comparator, Collections.sort, and Arrays.sort
 
 ### Key Concepts
@@ -25861,8 +25861,8 @@ Java's concurrency model is one of its greatest strengths. The language provides
 - Synchronized and Locks, intrinsic locks, ReentrantLock, ReadWriteLock, and deadlock prevention
 - Atomics and Memory Model, volatile, AtomicReference, happens-before, and memory ordering
 - Executor Framework, thread pools, ScheduledExecutorService, and CompletableFuture
-- [Virtual Threads](/08-modern-java/02-virtual-threads-structured-concurrency/), Project Loom, structured concurrency, and lightweight threading
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/), class loaders, JVM memory areas, and garbage collection
+- [Virtual Threads](/08-modern-java/virtual-threads-structured-concurrency/), Project Loom, structured concurrency, and lightweight threading
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/), class loaders, JVM memory areas, and garbage collection
 
 ### Key Concepts
 
@@ -25884,7 +25884,7 @@ Spring is the dominant framework for building Java applications. Spring Boot sim
 - Spring MVC, controllers, request mapping, validation, and REST APIs
 - Spring Data, repositories, JPA, query methods, and transactions
 - Spring Security, authentication, authorization, and JWT
-- [Testing in Spring](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), @SpringBootTest, MockMvc, and TestContainers
+- [Testing in Spring](https://alevel.wyattau.com/computer-science/software-engineering/testing/), @SpringBootTest, MockMvc, and TestContainers
 - [Testing in Java](/14-testing/testing/), JUnit 5, assertions, test lifecycle, and mocking
 - [Build Tools and Dependency Management](/13-build-tools/build-tools/), Maven, Gradle, dependency resolution, and build lifecycles
 
@@ -25992,57 +25992,57 @@ Java is a programming language with a rich type system and ecosystem. Work throu
 ## Topics
 
 <CardGrid>
-  <a href="/02-fundamentals/01-types-and-variables/" class="landing-card">
+  <a href="/02-fundamentals/types-and-variables/" class="landing-card">
     <Card title="Fundamentals" icon="document">
       Java fundamentals notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/03-object-oriented/01-classes/" class="landing-card">
+  <a href="/03-object-oriented/classes/" class="landing-card">
     <Card title="Object oriented" icon="document">
       Java object oriented notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/04-collections/01-collections-framework/" class="landing-card">
+  <a href="/04-collections/collections-framework/" class="landing-card">
     <Card title="Collections" icon="document">
       Java collections notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/05-streams/01-streams-api/" class="landing-card">
+  <a href="/05-streams/streams-api/" class="landing-card">
     <Card title="Streams" icon="document">
       Java streams notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/06-concurrency/01-concurrency/" class="landing-card">
+  <a href="/06-concurrency/concurrency/" class="landing-card">
     <Card title="Concurrency" icon="document">
       Java concurrency notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/07-best-practices/01-style-and-patterns/" class="landing-card">
+  <a href="/07-best-practices/style-and-patterns/" class="landing-card">
     <Card title="Best practices" icon="document">
       Java best practices notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/08-modern-java/01-records-sealed-patterns/" class="landing-card">
+  <a href="/08-modern-java/records-sealed-patterns/" class="landing-card">
     <Card title="Modern java" icon="document">
       Java modern java notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/09-jvm-internals/01-class-loading-memory/" class="landing-card">
+  <a href="/09-jvm-internals/class-loading-memory/" class="landing-card">
     <Card title="Jvm internals" icon="document">
       Java jvm internals notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/10-io-nio/01-io-nio/" class="landing-card">
+  <a href="/10-io-nio/io-nio/" class="landing-card">
     <Card title="Io nio" icon="document">
       Java io nio notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/11-generics-reflection/01-generics/" class="landing-card">
+  <a href="/11-generics-reflection/generics/" class="landing-card">
     <Card title="Generics reflection" icon="document">
       Java generics reflection notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/12-exceptions/01-exceptions/" class="landing-card">
+  <a href="/12-exceptions/exceptions/" class="landing-card">
     <Card title="Exceptions" icon="document">
       Java exceptions notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
@@ -26086,7 +26086,7 @@ Java remains one of the most widely used languages in enterprise software, Andro
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](flashcards-java-basics):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](06-concurrency/01-concurrency):** Multithreading and concurrent programming.
+- **[Concurrency](06-concurrency/concurrency):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ---
@@ -26491,7 +26491,7 @@ class AsyncPatterns \{
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ---
@@ -26799,7 +26799,7 @@ Hello World
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.
 
 ---

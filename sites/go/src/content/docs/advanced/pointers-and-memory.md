@@ -299,7 +299,7 @@ Pointers in Go hold memory addresses instead of values. When you pass a pointer 
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- zero values and type conversions
 - [Arrays, Slices, and Maps](/basics/arrays-slices-maps/) -- value vs reference semantics
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- value vs pointer receivers
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- value vs pointer receivers
 
 ## Related in this track
 

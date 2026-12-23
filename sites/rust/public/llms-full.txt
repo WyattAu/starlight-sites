@@ -1089,7 +1089,7 @@ Control flow in Rust is expression-oriented: almost everything returns a value. 
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
 - [Structs and Enums](https://languages.wyattau.com/rust/03-structs-enums/structs-and-enums/)
-- [Error Handling](https://dart.wyattau.com/08-error-handling/)
+- [Error Handling](https://dart.wyattau.com/error-handling/)
 
 ---
 
@@ -6000,7 +6000,7 @@ Rust splits errors into two bins: bugs (panics) and expected failures (Results).
 
 ## Cross-References
 
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/)
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/)
 - [Ownership and Borrowing](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/)
 - [Traits and Generics](https://languages.wyattau.com/rust/05-traits-generics/traits-and-generics/)
 ## See also
@@ -7018,7 +7018,7 @@ Error handling patterns in Rust are about designing APIs that make failure modes
 
 ## Cross-References
 
-- [Error Handling](https://dart.wyattau.com/08-error-handling/)
+- [Error Handling](https://dart.wyattau.com/error-handling/)
 - [Traits and Generics](https://languages.wyattau.com/rust/05-traits-generics/traits-and-generics/)
 - [Cargo and Ecosystem](https://languages.wyattau.com/rust/07-cargo-ecosystem/cargo-and-ecosystem/)
 ## See also
@@ -8945,7 +8945,7 @@ Async Rust is like a restaurant with a single waiter who can handle many tables.
 
 ## Cross-References
 
-- [Concurrency](https://java.wyattau.com/06-concurrency/01-concurrency/)
+- [Concurrency](https://java.wyattau.com/06-concurrency/concurrency/)
 - [Channels and Message Passing](https://languages.wyattau.com/rust/06-concurrency/channels-and-message-passing/)
 - [Ownership and Borrowing](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/)
 
@@ -9973,7 +9973,7 @@ Channels are Rust's answer to "share memory by communicating" instead of "commun
 
 ## Cross-References
 
-- [Concurrency](https://java.wyattau.com/06-concurrency/01-concurrency/)
+- [Concurrency](https://java.wyattau.com/06-concurrency/concurrency/)
 - [Async Deep Dive](https://languages.wyattau.com/rust/06-concurrency/async-deep-dive/)
 - [Ownership and Borrowing](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/)
 
@@ -11944,7 +11944,7 @@ Cargo is Rust's project manager, build system, and dependency registry rolled in
 ## Cross-References
 
 - [Unsafe Rust](https://languages.wyattau.com/rust/07-cargo-ecosystem/unsafe-rust/)
-- [Macros](https://languages.wyattau.com/rust/08-macros/)
+- [Macros](https://languages.wyattau.com/rust/macros/)
 - [Traits and Generics](https://languages.wyattau.com/rust/05-traits-generics/traits-and-generics/)
 ## See also
 
@@ -12980,7 +12980,7 @@ For questions, corrections, or suggestions, visit [wyattsnotes.wyattau.com](http
 ## See Also
 
 - [Rust](./)
-- [Macros](/08-macros/)
+- [Macros](/macros/)
 - [Rust Flashcards: Fundamentals](/flashcards-rust-basics/)
 
 ## Detailed Content
@@ -13001,7 +13001,7 @@ For questions, corrections, or suggestions, visit [wyattsnotes.wyattau.com](http
 
 - [Complete Rust Programming Study Guide](/hub/)
 - [Introduction to Rust](/intro/)
-- [Macros | Rust - Wyatt's Notes](/08-macros/)
+- [Macros | Rust - Wyatt's Notes](/macros/)
 - [Rust Glossary, Key Terms and Definitions](/glossary/)
 
 ---
@@ -13769,7 +13769,7 @@ struct Array<T, const N: usize> {
 - [About This Site](/about/)
 - [Complete Rust Programming Study Guide](/hub/)
 - [Introduction to Rust](/intro/)
-- [Macros | Rust - Wyatt's Notes](/08-macros/)
+- [Macros | Rust - Wyatt's Notes](/macros/)
 
 ---
 
@@ -13833,9 +13833,9 @@ Ownership is Rust's most distinctive feature. Every value has exactly one owner.
 ### Topic Notes
 
 - [Ownership Basics](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), move semantics, Copy trait, and Clone trait
-- [References and Borrowing](https://tools.wyattau.com/git/02-fundamentals/03-references/), shared references, mutable references, and the borrow checker
+- [References and Borrowing](https://tools.wyattau.com/git/02-fundamentals/references/), shared references, mutable references, and the borrow checker
 - [Ownership Transfer](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), function parameters, return values, and move vs copy
-- [Slice References](https://tools.wyattau.com/git/02-fundamentals/03-references/), string slices, array slices, and the &str type
+- [Slice References](https://tools.wyattau.com/git/02-fundamentals/references/), string slices, array slices, and the &str type
 
 ### Key Concepts
 
@@ -13875,9 +13875,9 @@ Rust has a rich type system with structs, enums, tuples, arrays, vectors, and ha
 ### Topic Notes
 
 - [Types and Variables](/01-fundamentals/types-and-variables/), scalar and compound types, variables, mutability, and shadowing
-- [Structs](https://alevel.wyattau.com/computer-science/programming/01-programming-constructs/), field initialization, methods, associated functions, and tuple structs
+- [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), field initialization, methods, associated functions, and tuple structs
 - [Structs and Enums](/03-structs-enums/structs-and-enums/), defining custom types with structs and enum variants
-- [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/01-pattern-matching/), enum variants, match expressions, and destructuring
+- [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), enum variants, match expressions, and destructuring
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), Vec, HashMap, HashSet, and BTreeMap
 - String Types, String vs &str, UTF-8, and string manipulation
 
@@ -13924,7 +13924,7 @@ Rust handles errors with `Result<T, E>` and `Option<T>`no exceptions. `Result` r
 - Result and Option, creating, pattern matching, and unwrapping
 - The ? Operator, error propagation, the From trait, and ergonomic error handling
 - Custom Error Types, defining error types, the thiserror and anyhow crates
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/), when to use unwrap, expect, and how to design error types
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/), when to use unwrap, expect, and how to design error types
 
 ### Key Concepts
 
@@ -13946,7 +13946,7 @@ Rust's async/await provides asynchronous programming with zero-cost abstractions
 - Async Runtime, Tokio, async-std, and the executor model
 - Streams and Async Traits, Stream trait, async streams, and async in traits
 - [Channels and Message Passing](/06-concurrency/channels-and-message-passing/), mpsc channels and the actor model for task communication
-- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/01-concurrency/), tokio::spawn, join!, select!, and channels
+- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/concurrency/), tokio::spawn, join!, select!, and channels
 
 ### Key Concepts
 
@@ -14058,7 +14058,7 @@ For most applications, no. Safe Rust provides everything you need. Unsafe Rust i
 
 - [About This Site](/about/)
 - [Introduction to Rust](/intro/)
-- [Macros | Rust - Wyatt's Notes](/08-macros/)
+- [Macros | Rust - Wyatt's Notes](/macros/)
 - [Rust Glossary, Key Terms and Definitions](/glossary/)
 
 ---
@@ -14108,7 +14108,7 @@ Rust is a programming language with a rich type system and ecosystem. Work throu
       Rust cargo ecosystem notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/08-macros/" class="landing-card">
+  <a href="/macros/" class="landing-card">
     <Card title="Macros" icon="document">
       Rust macros notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
@@ -14336,19 +14336,19 @@ Rust is a systems programming language that gives you the control of C without t
 
 - [Ownership and Borrowing](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/)
 - [Traits and Generics](https://languages.wyattau.com/rust/05-traits-generics/traits-and-generics/)
-- [Error Handling](https://dart.wyattau.com/08-error-handling/)
+- [Error Handling](https://dart.wyattau.com/error-handling/)
 
 ## Related in this track
 
 - [About This Site](/about/)
 - [Complete Rust Programming Study Guide](/hub/)
-- [Macros | Rust - Wyatt's Notes](/08-macros/)
+- [Macros | Rust - Wyatt's Notes](/macros/)
 - [Rust Glossary, Key Terms and Definitions](/glossary/)
 
 ---
 
 ## Macros
-URL: https://rust.wyattau.com/08-macros/
+URL: https://rust.wyattau.com/macros/
 
 import Citations from '@components/Citations.astro'
 
@@ -14357,7 +14357,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "rust", "url": "https://rust.wyattau.com"}, {"name": "08 Macros", "url": "https://rust.wyattau.com/08-macros"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "rust", "url": "https://rust.wyattau.com"}, {"name": "08 Macros", "url": "https://rust.wyattau.com/macros"}]
 }
 </script>
 
@@ -17817,4 +17817,4 @@ fn main() {
 - [About This Site](/about/)
 - [Complete Rust Programming Study Guide](/hub/)
 - [Introduction to Rust](/intro/)
-- [Macros | Rust - Wyatt's Notes](/08-macros/)
+- [Macros | Rust - Wyatt's Notes](/macros/)

@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "07 Best Practices", "url": "https://languages.wyattau.com/java/07-best-practices"}, {"name": "01 Style And Patterns", "url": "https://languages.wyattau.com/java/07-best-practices/01-style-and-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "07 Best Practices", "url": "https://languages.wyattau.com/java/07-best-practices"}, {"name": "01 Style And Patterns", "url": "https://languages.wyattau.com/java/07-best-practices/style-and-patterns"}]
 }
 </script>
 
@@ -1397,4 +1397,4 @@ linked above.
 
 - [Best Practices](./)
 - [Java](/)
-- [Style and Idioms](/python/07-best-practices/01-style-and-idioms/)
+- [Style and Idioms](/python/07-best-practices/style-and-idioms/)

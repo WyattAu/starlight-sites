@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [1_control Flow](/ruby/02-control-flow/1_control-flow/)
+- [1_control Flow](/ruby/02-control-flow/control-flow/)
 
 ## Learning Objectives
 
@@ -58,4 +58,4 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## See also
 
 - [Control Flow](/go/basics/control-flow/)
-- [Control Flow](/java/02-fundamentals/02-control-flow/)
+- [Control Flow](/java/02-fundamentals/control-flow/)

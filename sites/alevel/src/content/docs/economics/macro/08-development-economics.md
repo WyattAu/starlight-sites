@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "08 Development Economics", "url": "https://alevel.wyattau.com/economics/macro/08-development-economics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "08 Development Economics", "url": "https://alevel.wyattau.com/economics/macro/development-economics"}]
 }
 </script>
 
@@ -407,13 +407,13 @@ social premium for community development projects (schools, healthcare, clean wa
   countries.
 ## See also
 
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/)
-- [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/)
-- [The Financial Sector](/economics/macro/03-the-financial-sector/)
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/)
+- [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)
+- [The Financial Sector](/economics/macro/the-financial-sector/)
 
 ## Related in this track
 
-- [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/)
-- [Fiscal Policy](/economics/macro/04-fiscal-policy/)
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/)
-- [Macroeconomic Policy Debates](/economics/macro/07-macroeconomic-policy-debates/)
+- [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)
+- [Fiscal Policy](/economics/macro/fiscal-policy/)
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/)
+- [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/)

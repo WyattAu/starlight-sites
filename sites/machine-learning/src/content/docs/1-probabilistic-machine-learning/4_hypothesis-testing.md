@@ -12,7 +12,7 @@ description: "Hypothesis testing from first principles: the Neyman-Pearson lemma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "4_hypothesis-testing", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/4_hypothesis-testing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "4_hypothesis-testing", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/hypothesis-testing"}]
 }
 </script>
 
@@ -24,7 +24,7 @@ optimal, and derives confidence sets from tests by duality; so the $p$-value's
 meaning can be *read off a definition* rather than remembered wrongly.
 
 The prerequisite is [decision
-theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/): a
+theory](/1-probabilistic-machine-learning/statistical-decision-theory/): a
 test is a decision rule whose action space has two elements, and its errors are
 priced by two risks that cannot be minimised simultaneously.
 
@@ -307,15 +307,15 @@ cat(sprintf("permutation p = %.4f   t-test p = %.4f\n", p_perm, p_t))
 
 ## Cross-References
 
-- **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the zero–one loss of which size and power are the two coordinates.
-- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)**; the binomial and normal laws the tests run on.
-- **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; the MLE whose likelihood ratio Wilks' theorem asymptotics.
-- **[Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)**; the posterior, which answers the question the $p$-value cannot.
-- **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; generalisation bounds as multiple-testing corrections.
+- **[Statistical Decision Theory](/1-probabilistic-machine-learning/statistical-decision-theory/)**; the zero–one loss of which size and power are the two coordinates.
+- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/measure-theoretic-probability/)**; the binomial and normal laws the tests run on.
+- **[Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)**; the MLE whose likelihood ratio Wilks' theorem asymptotics.
+- **[Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)**; the posterior, which answers the question the $p$-value cannot.
+- **[Statistical Learning Theory](/1-probabilistic-machine-learning/statistical-learning-theory/)**; generalisation bounds as multiple-testing corrections.
 
 ## Related in this track
 
-- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)
-- [Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)
-- [Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)
-- [Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)
+- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)
+- [Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)
+- [Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)
+- [Linear and Generalised Linear Models](/1-probabilistic-machine-learning/linear-and-generalised-linear-models/)

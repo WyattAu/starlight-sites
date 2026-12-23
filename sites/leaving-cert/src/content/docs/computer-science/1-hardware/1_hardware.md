@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -974,12 +974,12 @@ implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
 ## Cross-References
 
-- [Programming](/computer-science/2-programming/2_programming/) covers the software that runs on the hardware architectures described here.
-- [Databases](/computer-science/3-databases/3_databases/) explains data storage systems that rely on the hardware's memory and processing capabilities.
-- [Algorithms](/computer-science/5-algorithms/5_algorithms/) defines the computational methods that hardware executes through instruction sets.
+- [Programming](/computer-science/2-programming/programming/) covers the software that runs on the hardware architectures described here.
+- [Databases](/computer-science/3-databases/databases/) explains data storage systems that rely on the hardware's memory and processing capabilities.
+- [Algorithms](/computer-science/5-algorithms/algorithms/) defines the computational methods that hardware executes through instruction sets.

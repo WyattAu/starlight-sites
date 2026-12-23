@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "12_databases Advanced", "url": "https://computer-science.wyattau.com/4-databases/12_databases-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "12_databases Advanced", "url": "https://computer-science.wyattau.com/4-databases/databases-advanced"}]
 }
 </script>
 
@@ -1472,16 +1472,16 @@ flowchart TD
 
 ## Cross-References
 
-- [SQL](/4-databases/3_sql/) -- Advanced query optimisation builds on fundamental SQL knowledge including joins and subqueries.
-- [Normalisation](/4-databases/4_normalisation/) -- Advanced normal forms extend the normalisation theory beyond third normal form.
-- [Transaction Management](/4-databases/6_transaction-management/) -- Concurrency control and recovery in advanced databases build on the ACID properties.
+- [SQL](/4-databases/sql/) -- Advanced query optimisation builds on fundamental SQL knowledge including joins and subqueries.
+- [Normalisation](/4-databases/normalisation/) -- Advanced normal forms extend the normalisation theory beyond third normal form.
+- [Transaction Management](/4-databases/transaction-management/) -- Concurrency control and recovery in advanced databases build on the ACID properties.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)

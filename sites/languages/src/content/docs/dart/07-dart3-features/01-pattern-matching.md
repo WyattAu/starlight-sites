@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "07 Dart3 Features", "url": "https://languages.wyattau.com/dart/07-dart3-features"}, {"name": "01 Pattern Matching", "url": "https://languages.wyattau.com/dart/07-dart3-features/01-pattern-matching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "07 Dart3 Features", "url": "https://languages.wyattau.com/dart/07-dart3-features"}, {"name": "01 Pattern Matching", "url": "https://languages.wyattau.com/dart/07-dart3-features/pattern-matching"}]
 }
 </script>
 
@@ -1199,11 +1199,11 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Sealed Classes](/dart/07-dart3-features/02-sealed-classes/) -- Sealed classes are designed to be used with pattern matching for exhaustive switch expressions.
-- [Object-Oriented Programming](/dart/04-object-oriented/01-classes-and-inheritance/) -- Pattern matching on objects uses destructuring to extract fields from class instances.
-- [Error Handling](/dart/08-error-handling/) -- Pattern matching provides type-safe error handling through exhaustive case analysis.
+- [Sealed Classes](/dart/07-dart3-features/sealed-classes/) -- Sealed classes are designed to be used with pattern matching for exhaustive switch expressions.
+- [Object-Oriented Programming](/dart/04-object-oriented/classes-and-inheritance/) -- Pattern matching on objects uses destructuring to extract fields from class instances.
+- [Error Handling](/dart/error-handling/) -- Pattern matching provides type-safe error handling through exhaustive case analysis.
 
 ## Related in this track
 
-- [Class Modifiers](/dart/07-dart3-features/03-class-modifiers/)
-- [Sealed Classes](/dart/07-dart3-features/02-sealed-classes/)
+- [Class Modifiers](/dart/07-dart3-features/class-modifiers/)
+- [Sealed Classes](/dart/07-dart3-features/sealed-classes/)

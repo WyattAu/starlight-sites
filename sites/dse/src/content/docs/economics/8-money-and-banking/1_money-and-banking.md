@@ -11,7 +11,7 @@ categories: [DSE, Economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -59,7 +59,7 @@ the value of the debt because it is denominated in money.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -102,7 +102,7 @@ Systems (e.g., bank transfers, credit cards, mobile payments like Octopus, Alipa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -126,7 +126,7 @@ The evolution of money reflects the increasing complexity of economies:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -195,7 +195,7 @@ In Hong Kong, the de facto central bank is the **Hong Kong Monetary Authority (H
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -315,7 +315,7 @@ The money multiplier falls from 10 to 3.33 due to cash leakages.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -378,7 +378,7 @@ M1 contains the most liquid assets; M2 includes less liquid assets as well.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -514,7 +514,7 @@ the open market.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -565,7 +565,7 @@ The HKMA maintains the peg through:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -633,7 +633,7 @@ Real interest rate $\approx 5\% - 2\% = 3\%$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -686,7 +686,7 @@ The process by which monetary policy affects the economy:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -741,7 +741,7 @@ per bank.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -800,7 +800,7 @@ If rrr = 0.2, then $m = 5$ Not 0.2.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -1164,7 +1164,7 @@ control.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -1213,7 +1213,7 @@ interest Rates.
 
 </details>
 
-If you get this wrong, revise: [Open Market Operations (OMO)](/economics/8-money-and-banking/1_money-and-banking/)
+If you get this wrong, revise: [Open Market Operations (OMO)](/economics/8-money-and-banking/money-and-banking/)
 
 ### Problem 3: Real vs Nominal Interest Rates
 
@@ -1373,7 +1373,7 @@ If you get this wrong, revise:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -1431,7 +1431,7 @@ depositor) provides additional confidence.
 
 </details>
 
-If you get this wrong, revise: [Banking System Stability](/economics/8-money-and-banking/1_money-and-banking/)
+If you get this wrong, revise: [Banking System Stability](/economics/8-money-and-banking/money-and-banking/)
 
 ### Problem 10: Interest Rate Risk and Bank Profitability
 
@@ -1497,7 +1497,7 @@ deposits, reducing the amount of deposits that reprice quickly.
 
 </details>
 
-If you get this wrong, revise: [Bank Management](/economics/8-money-and-banking/1_money-and-banking/)
+If you get this wrong, revise: [Bank Management](/economics/8-money-and-banking/money-and-banking/)
 
 ### Problem 11: Monetary Policy and Asset Price Bubbles
 
@@ -1557,7 +1557,7 @@ aligned with the Fed.
 
 </details>
 
-If you get this wrong, revise: [Monetary Policy and Asset Prices](/economics/8-money-and-banking/1_money-and-banking/)
+If you get this wrong, revise: [Monetary Policy and Asset Prices](/economics/8-money-and-banking/money-and-banking/)
 
 ### Problem 12: Digital Currencies and the Future of Money
 
@@ -1619,7 +1619,7 @@ carefully managing the risks to financial stability.
 
 </details>
 
-If you get this wrong, revise: [Future of Money](/economics/8-money-and-banking/1_money-and-banking/)
+If you get this wrong, revise: [Future of Money](/economics/8-money-and-banking/money-and-banking/)
 
 ---
 
@@ -1628,7 +1628,7 @@ If you get this wrong, revise: [Future of Money](/economics/8-money-and-banking/
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/1_money-and-banking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "8 Money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking"}, {"name": "1_money And Banking", "url": "https://dse.wyattau.com/economics/8-money-and-banking/money-and-banking"}]
 }
 </script>
 
@@ -1676,7 +1676,7 @@ unwilling to reduce lending if loan demand is strong (they may sell other assets
 
 </details>
 
-If you get this wrong, revise: [Open Market Operations](/economics/8-money-and-banking/1_money-and-banking/)
+If you get this wrong, revise: [Open Market Operations](/economics/8-money-and-banking/money-and-banking/)
 
 ### Problem 14: Inflation Targeting and Central Bank Credibility
 
@@ -1808,7 +1808,7 @@ diminishes and may eventually turn negative.
    technology). Encourage fintech innovation (digital payments, peer-to-peer lending, robo-advisors)
    to challenge incumbents.
 
-If you get this wrong, revise: [Financial Development](/economics/8-money-and-banking/1_money-and-banking/)
+If you get this wrong, revise: [Financial Development](/economics/8-money-and-banking/money-and-banking/)
 
 </details>
 
@@ -1831,7 +1831,7 @@ success in this subject.
 
 ## Cross-References
 
-- [National Income](/economics/5-macroeconomic-indicators/1_national-income/) -- Money supply and banking activity are measured through national income accounting and GDP.
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/) -- Healthcare spending and pharmaceutical economics connect biology to money and banking.
-- [Organic Chemistry](/chemistry/7-organic-chemistry/1_organic-chemistry/) -- Pharmaceutical industry economics involve the commercialisation of organic compounds.
-- [Plant Biology](/biology/5-plant-biology/1_plant-biology/) -- Agricultural economics and commodity markets link plant biology to financial systems.
+- [National Income](/economics/5-macroeconomic-indicators/national-income/) -- Money supply and banking activity are measured through national income accounting and GDP.
+- [Human Physiology](/biology/4-human-physiology/human-physiology/) -- Healthcare spending and pharmaceutical economics connect biology to money and banking.
+- [Organic Chemistry](/chemistry/7-organic-chemistry/organic-chemistry/) -- Pharmaceutical industry economics involve the commercialisation of organic compounds.
+- [Plant Biology](/biology/5-plant-biology/plant-biology/) -- Agricultural economics and commodity markets link plant biology to financial systems.

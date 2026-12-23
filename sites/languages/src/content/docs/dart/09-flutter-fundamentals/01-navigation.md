@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -109,7 +109,7 @@ Flutter has evolved through several navigation APIs to arrive at the current bes
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -290,7 +290,7 @@ Navigator 1.0 works well for simple apps but has serious limitations at scale:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -437,7 +437,7 @@ Building custom routing solutions that GoRouter cannot express.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -565,7 +565,7 @@ Call in your codebase.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -667,7 +667,7 @@ with `filepath` equal to `docs/report.pdf`.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -752,7 +752,7 @@ BLoC) rather than relying on query parameters.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -879,7 +879,7 @@ authService.addListener(() {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -988,7 +988,7 @@ Originally intended content. This requires a third-party service like Firebase D
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -1160,7 +1160,7 @@ class TabPage extends StatelessWidget {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -1304,7 +1304,7 @@ GoRoute(
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/01-navigation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Flutter Fundamentals", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals"}, {"name": "01 Navigation", "url": "https://languages.wyattau.com/dart/09-flutter-fundamentals/navigation"}]
 }
 </script>
 
@@ -1402,7 +1402,7 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Dart State Management](/dart/10-state-management/01-state-management/) -- Navigation state must be managed alongside application state for consistent user experience.
-- [Dart Widgets](https://dart.wyattau.com/09-flutter-fundamentals/02-widgets-and-lifecycle/) -- Navigation relies on the widget tree and build context to manage screen transitions.
-- [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/01-async-and-futures/) -- Asynchronous data loading often accompanies navigation between screens.
-- [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/01-classes/) -- Route arguments and parameters are passed as objects between navigated screens.
+- [Dart State Management](/dart/10-state-management/state-management/) -- Navigation state must be managed alongside application state for consistent user experience.
+- [Dart Widgets](https://dart.wyattau.com/09-flutter-fundamentals/widgets-and-lifecycle/) -- Navigation relies on the widget tree and build context to manage screen transitions.
+- [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/async-and-futures/) -- Asynchronous data loading often accompanies navigation between screens.
+- [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/classes/) -- Route arguments and parameters are passed as objects between navigated screens.

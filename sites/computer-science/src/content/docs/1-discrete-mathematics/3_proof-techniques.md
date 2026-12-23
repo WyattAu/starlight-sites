@@ -13,7 +13,7 @@ description: "To prove : assume Derive by a chain of logical deductions. Compreh
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "3_proof Techniques", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/3_proof-techniques"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "3_proof Techniques", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/proof-techniques"}]
 }
 </script>
 
@@ -213,12 +213,12 @@ Proof techniques establish mathematical truth. Direct proof assumes premises and
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)

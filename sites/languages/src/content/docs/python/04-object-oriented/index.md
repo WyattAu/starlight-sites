@@ -13,9 +13,9 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Classes](/python/04-object-oriented/01-classes/)
-- [Metaclasses](/python/04-object-oriented/02-metaclasses/)
-- [Descriptors](/python/04-object-oriented/03-descriptors/)
+- [Classes](/python/04-object-oriented/classes/)
+- [Metaclasses](/python/04-object-oriented/metaclasses/)
+- [Descriptors](/python/04-object-oriented/descriptors/)
 
 ## Learning Objectives
 

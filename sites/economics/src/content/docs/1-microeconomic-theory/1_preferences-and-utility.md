@@ -12,7 +12,7 @@ description: "Preference axioms stated precisely, and the representation theorem
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Preferences and Utility", "url": "https://economics.wyattau.com/1-microeconomic-theory/1_preferences-and-utility"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Preferences and Utility", "url": "https://economics.wyattau.com/1-microeconomic-theory/preferences-and-utility"}]
 }
 </script>
 
@@ -117,7 +117,7 @@ are the benchmark whose failures are informative.
 
 ## Related in this track
 
-- [General Equilibrium](/1-microeconomic-theory/4_general-equilibrium/)
-- [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/)
-- [The Welfare Theorems](/1-microeconomic-theory/3_welfare-theorems/)
-- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/2_utility-maximisation/)
+- [General Equilibrium](/1-microeconomic-theory/general-equilibrium/)
+- [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/)
+- [The Welfare Theorems](/1-microeconomic-theory/welfare-theorems/)
+- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/utility-maximisation/)

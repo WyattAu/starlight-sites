@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "2 Programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming"}, {"name": "2_programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming/2_programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "2 Programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming"}, {"name": "2_programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming/programming"}]
 }
 </script>
 
@@ -811,12 +811,12 @@ practical implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "2 Programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming"}, {"name": "2_programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming/2_programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "2 Programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming"}, {"name": "2_programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming/programming"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hardware](/computer-science/1-hardware/1_hardware/) provides the physical platform that programs execute on, including CPU and memory architecture.
-- [Databases](/computer-science/3-databases/3_databases/) covers data persistence and retrieval that programs interact with through database queries.
-- [Algorithms](/computer-science/5-algorithms/5_algorithms/) defines the computational procedures that programming implementations must follow.
+- [Hardware](/computer-science/1-hardware/hardware/) provides the physical platform that programs execute on, including CPU and memory architecture.
+- [Databases](/computer-science/3-databases/databases/) covers data persistence and retrieval that programs interact with through database queries.
+- [Algorithms](/computer-science/5-algorithms/algorithms/) defines the computational procedures that programming implementations must follow.

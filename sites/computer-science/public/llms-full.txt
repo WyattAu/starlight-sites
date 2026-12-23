@@ -1014,7 +1014,7 @@ Complexity theory classifies problems by their inherent difficulty. P contains p
 | ------- | ------ |
 | Algorithm Design | [View](/1-algorithms/algorithm-design/) |
 | Data Structures | [View](/1-algorithms/data-structures/) |
-| Graph Algorithms | [View](https://alevel.wyattau.com/computer-science/algorithms/03-graph-algorithms/) |
+| Graph Algorithms | [View](https://alevel.wyattau.com/computer-science/algorithms/graph-algorithms/) |
 
 </div>
 
@@ -1739,7 +1739,7 @@ Data structures organize data for efficient access and modification. Arrays prov
 | Topic             | Link                                                        |
 | ----------------- | ----------------------------------------------------------- |
 | Algorithm Design  | [View](/1-algorithms/algorithm-design/)  |
-| Graph Algorithms  | [View](https://alevel.wyattau.com/computer-science/algorithms/03-graph-algorithms/)  |
+| Graph Algorithms  | [View](https://alevel.wyattau.com/computer-science/algorithms/graph-algorithms/)  |
 | Complexity Theory | [View](/1-algorithms/complexity-theory/) |
 
 </div>
@@ -1809,8 +1809,8 @@ Algorithms are **step-by-step procedures for solving problems**. The key insight
 
 ## Cross-References
 
-- **[Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/):** Amortised analysis and complexity classes beyond basic algorithm design.
-- **[Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/):** Memoisation and tabulation patterns covered in the algorithms flashcards.
+- **[Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/):** Amortised analysis and complexity classes beyond basic algorithm design.
+- **[Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/):** Memoisation and tabulation patterns covered in the algorithms flashcards.
 - **Discrete Mathematics:** Mathematical foundations for algorithm analysis and graph theory.
 
 ---
@@ -2495,7 +2495,7 @@ Each section includes:
 
 ## Cross-References
 
-- **[Algorithm Analysis](../2-algorithms-and-data-structures/1_algorithm-analysis):** Formal complexity analysis for the algorithms studied here.
+- **[Algorithm Analysis](../2-algorithms-and-data-structures/algorithm-analysis):** Formal complexity analysis for the algorithms studied here.
 - **Discrete Mathematics:** Graph theory and combinatorics foundations for algorithm design.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -2901,14 +2901,14 @@ root
 ---
 
 ## Combinatorics
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/4_combinatorics/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/combinatorics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "4_combinatorics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/4_combinatorics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "4_combinatorics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/combinatorics"}]
 }
 </script>
 
@@ -3219,20 +3219,20 @@ Combinatorics counts and structures discrete objects. Permutations arrange objec
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
 
 ## Related in this track
 
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
 
 ---
 
 ## Flashcards Discrete Mathematics
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/8_flashcards-discrete-mathematics/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/flashcards-discrete-mathematics/
 
 import FlashcardDeck from "@components/FlashcardDeck";
 import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flashcards/computing/1-discrete-mathematics/8_flashcards-discrete-mathematics-data.js';
@@ -3304,21 +3304,21 @@ Discrete mathematics is the **language of computer science**, it provides the to
 ## Cross-References
 
 - **[Discrete Mathematics Practice](/practice-discrete-math/):** Auto-graded problems testing the same discrete math concepts.
-- **[Algorithms](/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures/):** Algorithm design techniques build on discrete math foundations.
+- **[Algorithms](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** Algorithm design techniques build on discrete math foundations.
 - **[Theory of Computation](/3-theory/flashcards-theory/):** Automata theory and complexity classes use formal languages from discrete math.
-- **[Databases](/4-databases/13_flashcards-databases/):** Relational databases are based on set theory and relations from discrete math.
+- **[Databases](/4-databases/flashcards-databases/):** Relational databases are based on set theory and relations from discrete math.
 
 ---
 
 ## Graph Theory
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/5_graph-theory/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/graph-theory/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "5_graph Theory", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/5_graph-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "5_graph Theory", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/graph-theory"}]
 }
 </script>
 
@@ -3697,15 +3697,15 @@ Graph theory studies networks of vertices connected by edges. Paths, cycles, and
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
 
 ---
 
@@ -3758,13 +3758,13 @@ The major topics include propositional and predicate logic, which formalise reas
 
 ## Contents
 
-1. [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-2. [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
-3. [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
-4. [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-5. [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-6. [Recurrence Relations](/1-discrete-mathematics/6_recurrence-relations/)
-7. [Problem Set](/1-discrete-mathematics/7_problem-set/)
+1. [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+2. [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
+3. [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
+4. [Combinatorics](/1-discrete-mathematics/combinatorics/)
+5. [Graph Theory](/1-discrete-mathematics/graph-theory/)
+6. [Recurrence Relations](/1-discrete-mathematics/recurrence-relations/)
+7. [Problem Set](/1-discrete-mathematics/problem-set/)
 
 ## Overview
 
@@ -3834,7 +3834,7 @@ Graphs model relationships between objects, social networks, computer networks, 
 ---
 
 ## Practice Discrete Mathematics
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/9_practice-discrete-mathematics/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/practice-discrete-mathematics/
 
 import PracticeProblem from "@components/PracticeProblem";
 
@@ -3869,27 +3869,27 @@ the explanation.
 
 ## Cross-References
 
-- **[Discrete Mathematics Flashcards](/1-discrete-mathematics/8_flashcards-discrete-mathematics/):** Interactive flashcards covering the same discrete math concepts.
+- **[Discrete Mathematics Flashcards](/1-discrete-mathematics/flashcards-discrete-mathematics/):** Interactive flashcards covering the same discrete math concepts.
 - **Algorithms:** Algorithm design techniques that apply graph theory from discrete math.
 - **Mathematics:** University-level mathematics including graph theory and combinatorics.
 
 ## See also
 
 - [Discrete Mathematics: Practice Problems](/practice-discrete-math/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
 
 ---
 
 ## Problem Set
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/7_problem-set/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/problem-set/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/7_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/problem-set"}]
 }
 </script>
 
@@ -4263,22 +4263,22 @@ Practice problems consolidate theoretical understanding. Work through problems s
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
 
 ---
 
 ## Proof Techniques
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/3_proof-techniques/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/proof-techniques/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "3_proof Techniques", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/3_proof-techniques"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "3_proof Techniques", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/proof-techniques"}]
 }
 </script>
 
@@ -4478,27 +4478,27 @@ Proof techniques establish mathematical truth. Direct proof assumes premises and
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
 
 ---
 
 ## Propositional And Predicate Logic
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/1_propositional-and-predicate-logic/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/propositional-and-predicate-logic/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "1_propositional And Predicate Logic", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/1_propositional-and-predicate-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "1_propositional And Predicate Logic", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/propositional-and-predicate-logic"}]
 }
 </script>
 
@@ -4869,27 +4869,27 @@ Logic is the foundation of mathematical reasoning and computer science. Proposit
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
 
 ---
 
 ## Recurrence Relations
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/6_recurrence-relations/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/recurrence-relations/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "6_recurrence Relations", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/6_recurrence-relations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "6_recurrence Relations", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/recurrence-relations"}]
 }
 </script>
 
@@ -5122,27 +5122,27 @@ Recurrence relations define sequences where each term depends on previous terms.
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
 
 ---
 
 ## Sets Relations And Functions
-URL: https://computer-science.wyattau.com/1-discrete-mathematics/2_sets-relations-and-functions/
+URL: https://computer-science.wyattau.com/1-discrete-mathematics/sets-relations-and-functions/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "2_sets Relations And Functions", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/2_sets-relations-and-functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "2_sets Relations And Functions", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/sets-relations-and-functions"}]
 }
 </script>
 
@@ -5338,29 +5338,29 @@ Sets are unordered collections of distinct elements. Relations connect elements 
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
 
 ## Algorithms-And-Data-Structures
 
 ---
 
 ## Advanced Topics
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/6_advanced-topics/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/advanced-topics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "6_advanced Topics", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/6_advanced-topics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "6_advanced Topics", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/advanced-topics"}]
 }
 </script>
 
@@ -5746,31 +5746,31 @@ $\blacksquare$
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/) -- Advanced algorithm design uses amortised analysis and potential methods beyond basic complexity.
-- [Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/) -- Advanced topics include approximation algorithms and randomised algorithms that complement dynamic programming.
-- [Graph Algorithms](/2-algorithms-and-data-structures/4_graph-algorithms/) -- Network flow and matching algorithms are advanced graph problems with practical applications.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Advanced algorithm design uses amortised analysis and potential methods beyond basic complexity.
+- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/) -- Advanced topics include approximation algorithms and randomised algorithms that complement dynamic programming.
+- [Graph Algorithms](/2-algorithms-and-data-structures/graph-algorithms/) -- Network flow and matching algorithms are advanced graph problems with practical applications.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)
 
 ---
 
 ## Algorithm Analysis
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/1_algorithm-analysis/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithm-analysis/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "1_algorithm Analysis", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/1_algorithm-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "1_algorithm Analysis", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithm-analysis"}]
 }
 </script>
 
@@ -6077,7 +6077,7 @@ bounded by a constant.
 
 ## Cross-References
 
-- **[Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/):** Memoisation and tabulation patterns that build on complexity analysis.
+- **[Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/):** Memoisation and tabulation patterns that build on complexity analysis.
 - **[Algorithms Flashcards](/1-algorithms/flashcards-algorithms/):** Interactive flashcards covering algorithm complexity.
 - **Systems:** Hardware and software systems that impose real-world performance constraints.
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -6085,22 +6085,22 @@ bounded by a constant.
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)
 
 ---
 
 ## Algorithm Analysis
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/1_algorithm_analysis/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithm_analysis/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "1_algorithm_analysis", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/1_algorithm_analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "1_algorithm_analysis", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithm_analysis"}]
 }
 </script>
 
@@ -6151,10 +6151,10 @@ Using more memory can make an algorithm faster, and vice versa:
 
 ## Cross-References
 
-- **[Algorithms and Data Structures](/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures/):** Data structure operations and algorithm design techniques.
-- **[Discrete Mathematics](/1-discrete-mathematics/8_flashcards-discrete-mathematics/):** Recurrence relations and combinatorics underpin algorithm analysis.
+- **[Algorithms and Data Structures](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** Data structure operations and algorithm design techniques.
+- **[Discrete Mathematics](/1-discrete-mathematics/flashcards-discrete-mathematics/):** Recurrence relations and combinatorics underpin algorithm analysis.
 - **[Theory of Computation](/3-theory/flashcards-theory/):** Complexity classes classify problems by their algorithmic difficulty.
-- **[Operating Systems](/5-operating-systems/12_flashcards-operating-systems/):** OS scheduling and resource management depend on algorithm efficiency.
+- **[Operating Systems](/5-operating-systems/flashcards-operating-systems/):** OS scheduling and resource management depend on algorithm efficiency.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -6171,22 +6171,22 @@ and data structure for a given problem.
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)
 
 ---
 
 ## Algorithms Advanced
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/9_algorithms-advanced/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithms-advanced/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "9_algorithms Advanced", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/9_algorithms-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "9_algorithms Advanced", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithms-advanced"}]
 }
 </script>
 
@@ -7908,31 +7908,31 @@ flowchart TD
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/) -- Advanced algorithms build on the complexity analysis foundations of Big-O notation and asymptotic analysis.
-- [Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/) -- Many advanced algorithms use memoisation or tabulation, connecting greedy and divide-and-conquer approaches to dynamic programming.
-- [Graph Algorithms](/2-algorithms-and-data-structures/4_graph-algorithms/) -- Advanced topics include network flow and matching algorithms that extend classical graph traversal.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Advanced algorithms build on the complexity analysis foundations of Big-O notation and asymptotic analysis.
+- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/) -- Many advanced algorithms use memoisation or tabulation, connecting greedy and divide-and-conquer approaches to dynamic programming.
+- [Graph Algorithms](/2-algorithms-and-data-structures/graph-algorithms/) -- Advanced topics include network flow and matching algorithms that extend classical graph traversal.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)
 
 ---
 
 ## Data Structures Advanced
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/8_data-structures-advanced/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/data-structures-advanced/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "8_data Structures Advanced", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/8_data-structures-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "8_data Structures Advanced", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/data-structures-advanced"}]
 }
 </script>
 
@@ -9843,7 +9843,7 @@ flowchart TD
 | Topic             | Site       | Link                                                                                                                 |
 | ----------------- | ---------- | -------------------------------------------------------------------------------------------------------------------- |
 | [Data Structures] | A-Level    | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/data-structures/01-arrays-and-records)       |
-| [Data Structures] | IB         | [View](https://ib.wyattau.com/computer-science/5-abstract-data-structures/1_abstraction-and-data-management/) |
+| [Data Structures] | IB         | [View](https://ib.wyattau.com/computer-science/5-abstract-data-structures/abstraction-and-data-management/) |
 | [Data Structures] | University | [View](https://computer-science.wyattau.com/)    |
 
 </div>
@@ -9854,27 +9854,27 @@ flowchart TD
 ## See Also
 
 - [Algorithms and Data Structures](./)
-- [Algorithms and Data Structures -- Practice Problems](/2-algorithms-and-data-structures/12_practice-algorithms-data-structures/)
-- [Fundamental Data Structures](/2-algorithms-and-data-structures/2_fundamental-data-structures/)
+- [Algorithms and Data Structures -- Practice Problems](/2-algorithms-and-data-structures/practice-algorithms-data-structures/)
+- [Fundamental Data Structures](/2-algorithms-and-data-structures/fundamental-data-structures/)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
 
 ---
 
 ## Dynamic Programming
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/5_dynamic-programming/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/dynamic-programming/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "5_dynamic Programming", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/5_dynamic-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "5_dynamic Programming", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/dynamic-programming"}]
 }
 </script>
 
@@ -10161,7 +10161,7 @@ Dynamic programming is solving complex problems by breaking them into overlappin
 
 ## Cross-References
 
-- **[Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/):** Complexity analysis fundamentals for dynamic programming.
+- **[Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/):** Complexity analysis fundamentals for dynamic programming.
 - **[Algorithms Flashcards](/1-algorithms/flashcards-algorithms/):** Algorithm design paradigms including dynamic programming.
 - **Databases:** Query optimization using dynamic programming for join ordering.
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -10169,15 +10169,15 @@ Dynamic programming is solving complex problems by breaking them into overlappin
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
 
 ---
 
 ## Flashcards Algorithms And Data Structures
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/
 
 import FlashcardDeck from "@components/FlashcardDeck";
 import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flashcards/computing/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures-data.js';
@@ -10248,22 +10248,22 @@ Data structures are **organised ways to store and access data**. The choice of d
 
 ## Cross-References
 
-- **[Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/):** Formal complexity analysis for the data structures covered here.
-- **[Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/):** Memoisation and tabulation patterns tested in the flashcards.
-- **[Discrete Mathematics](/1-discrete-mathematics/8_flashcards-discrete-mathematics/):** Graph theory and combinatorics underpin algorithm design.
+- **[Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/):** Formal complexity analysis for the data structures covered here.
+- **[Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/):** Memoisation and tabulation patterns tested in the flashcards.
+- **[Discrete Mathematics](/1-discrete-mathematics/flashcards-discrete-mathematics/):** Graph theory and combinatorics underpin algorithm design.
 - **[Theory of Computation](/3-theory/flashcards-theory/):** Complexity classes classify algorithm efficiency.
 
 ---
 
 ## Fundamental Data Structures
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/2_fundamental-data-structures/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/fundamental-data-structures/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "2_fundamental Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/2_fundamental-data-structures"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "2_fundamental Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/fundamental-data-structures"}]
 }
 </script>
 
@@ -10823,27 +10823,27 @@ Fundamental data structures include arrays, linked lists, stacks, queues, hash t
 ## See Also
 
 - [Algorithms and Data Structures](./)
-- [Algorithms and Data Structures -- Practice Problems](/2-algorithms-and-data-structures/12_practice-algorithms-data-structures/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Algorithms and Data Structures -- Practice Problems](/2-algorithms-and-data-structures/practice-algorithms-data-structures/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
 
 ---
 
 ## Graph Algorithms
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/4_graph-algorithms/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/graph-algorithms/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "4_graph Algorithms", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/4_graph-algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "4_graph Algorithms", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/graph-algorithms"}]
 }
 </script>
 
@@ -11342,19 +11342,19 @@ ${A, B, C, D, E}$. Cost: 14.
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/) -- Graph algorithm complexity is analysed using the same Big-O framework as other algorithms.
-- [Data Structures](/2-algorithms-and-data-structures/2_fundamental-data-structures/) -- Adjacency lists and matrices are the data structures that represent graphs for algorithmic processing.
-- [Discrete Mathematics](/1-discrete-mathematics/5_graph-theory/) -- Graph theory provides the mathematical foundations for graph algorithms including connectivity and paths.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Graph algorithm complexity is analysed using the same Big-O framework as other algorithms.
+- [Data Structures](/2-algorithms-and-data-structures/fundamental-data-structures/) -- Adjacency lists and matrices are the data structures that represent graphs for algorithmic processing.
+- [Discrete Mathematics](/1-discrete-mathematics/graph-theory/) -- Graph theory provides the mathematical foundations for graph algorithms including connectivity and paths.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
 
 ---
 
@@ -11415,13 +11415,13 @@ Algorithm analysis uses big-$O$ notation to describe how running time or memory 
 
 ## Contents
 
-1. [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-2. [Fundamental Data Structures](/2-algorithms-and-data-structures/2_fundamental-data-structures/)
-3. [Sorting Algorithms](/2-algorithms-and-data-structures/3_sorting-algorithms/)
-4. [Graph Algorithms](/2-algorithms-and-data-structures/4_graph-algorithms/)
-5. [Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/)
-6. [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-7. [Problem Set](/2-algorithms-and-data-structures/7_problem-set/)
+1. [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+2. [Fundamental Data Structures](/2-algorithms-and-data-structures/fundamental-data-structures/)
+3. [Sorting Algorithms](/2-algorithms-and-data-structures/sorting-algorithms/)
+4. [Graph Algorithms](/2-algorithms-and-data-structures/graph-algorithms/)
+5. [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/)
+6. [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+7. [Problem Set](/2-algorithms-and-data-structures/problem-set/)
 
 ## Overview
 
@@ -11474,8 +11474,8 @@ Each section includes:
 
 ## Cross-References
 
-- **[Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/):** Formal complexity analysis for the algorithms studied here.
-- **[Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/):** Memoisation and tabulation patterns for optimisation problems.
+- **[Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/):** Formal complexity analysis for the algorithms studied here.
+- **[Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/):** Memoisation and tabulation patterns for optimisation problems.
 - **Systems:** Hardware systems that affect real-world algorithm performance.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -11484,7 +11484,7 @@ Each section includes:
 ---
 
 ## Practice Algorithms And Data Structures
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/11_practice-algorithms-and-data-structures/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/practice-algorithms-and-data-structures/
 
 import PracticeProblem from "@components/PracticeProblem";
 
@@ -11511,8 +11511,8 @@ the explanation.
 
 ## Cross-References
 
-- **[Algorithms and Data Structures Flashcards](/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures/):** Interactive flashcards covering the same algorithmic concepts.
-- **[Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/):** Complexity analysis and amortised bounds.
+- **[Algorithms and Data Structures Flashcards](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** Interactive flashcards covering the same algorithmic concepts.
+- **[Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/):** Complexity analysis and amortised bounds.
 - **Discrete Mathematics:** Mathematical foundations for algorithm analysis.
 
 ## Common Mistakes
@@ -11526,7 +11526,7 @@ the explanation.
 ---
 
 ## Practice Algorithms Data Structures
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/12_practice-algorithms-data-structures/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/practice-algorithms-data-structures/
 
 import PracticeProblem from "@components/PracticeProblem";
 
@@ -11553,20 +11553,20 @@ import PracticeProblem from "@components/PracticeProblem";
 ## See Also
 
 - [Algorithms and Data Structures](./)
-- [Algorithms and Data Structures Practice (Interactive)](/2-algorithms-and-data-structures/11_practice-algorithms-and-data-structures/)
-- [University Computing Flashcards: Algorithms and Data Structures](/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures/)
+- [Algorithms and Data Structures Practice (Interactive)](/2-algorithms-and-data-structures/practice-algorithms-and-data-structures/)
+- [University Computing Flashcards: Algorithms and Data Structures](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/)
 
 ---
 
 ## Problem Set
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/7_problem-set/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/problem-set/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/7_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/problem-set"}]
 }
 </script>
 
@@ -11732,7 +11732,7 @@ TSP cost (since optimal TSP minus one edge is a spanning tree).
 
 | Topic                                       | Site       | Link                                                                                                                    |
 | ------------------------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------- |
-| [Algorithms and Data Structures (Advanced)] | IB         | [View](https://ib.wyattau.com/computer-science/4-computational-thinking/2_algorithms-and-data-structures/)       |
+| [Algorithms and Data Structures (Advanced)] | IB         | [View](https://ib.wyattau.com/computer-science/4-computational-thinking/algorithms-and-data-structures/)       |
 | [Algorithms and Data Structures (Advanced)] | University | [View](https://computer-science.wyattau.com/) |
 
 </div>
@@ -11743,27 +11743,27 @@ TSP cost (since optimal TSP minus one edge is a spanning tree).
 ## See Also
 
 - [Algorithms and Data Structures](./)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
 
 ---
 
 ## Sorting Algorithms
-URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/3_sorting-algorithms/
+URL: https://computer-science.wyattau.com/2-algorithms-and-data-structures/sorting-algorithms/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "3_sorting Algorithms", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/3_sorting-algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "3_sorting Algorithms", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/sorting-algorithms"}]
 }
 </script>
 
@@ -12032,18 +12032,18 @@ Sorting is arranging data in a specific order. It is one of the most studied pro
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Data Structures](/2-algorithms-and-data-structures/2_fundamental-data-structures/)
-- [Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Data Structures](/2-algorithms-and-data-structures/fundamental-data-structures/)
+- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
 
 ## Systems
 
@@ -12657,7 +12657,7 @@ Databases organize data for efficient retrieval and modification. The relational
 | ------------------- | ------------------------------------------------------------- |
 | Distributed Systems | [View](/2-systems/distributed-systems/) |
 | Networking          | [View](/2-systems/networking/)          |
-| Operating Systems   | [View](https://alevel.wyattau.com/computer-science/fundamentals/05-operating-systems/)   |
+| Operating Systems   | [View](https://alevel.wyattau.com/computer-science/fundamentals/operating-systems/)   |
 
 </div>
 
@@ -13300,7 +13300,7 @@ Distributed systems face fundamental challenges: the CAP theorem states you can 
 | ----------------- | ----------------------------------------------------------- |
 | Databases         | [View](/2-systems/databases/)         |
 | Networking        | [View](/2-systems/networking/)        |
-| Operating Systems | [View](https://alevel.wyattau.com/computer-science/fundamentals/05-operating-systems/) |
+| Operating Systems | [View](https://alevel.wyattau.com/computer-science/fundamentals/operating-systems/) |
 
 </div>
 
@@ -13387,9 +13387,9 @@ Computer systems are about **how hardware and software cooperate** to execute pr
 
 ## See also
 
-- [University Computing Flashcards: Operating Systems](/5-operating-systems/12_flashcards-operating-systems/)
+- [University Computing Flashcards: Operating Systems](/5-operating-systems/flashcards-operating-systems/)
 - [University CS Flashcards: Algorithms](/1-algorithms/flashcards-algorithms/)
-- [University Computing Flashcards: Discrete Mathematics](/1-discrete-mathematics/8_flashcards-discrete-mathematics/)
+- [University Computing Flashcards: Discrete Mathematics](/1-discrete-mathematics/flashcards-discrete-mathematics/)
 
 ---
 
@@ -14139,7 +14139,7 @@ Networking connects computers through layered protocols. TCP provides reliable, 
 | ------------------- | ------------------------------------------------------------- |
 | Databases           | [View](/2-systems/databases/)           |
 | Distributed Systems | [View](/2-systems/distributed-systems/) |
-| Operating Systems   | [View](https://alevel.wyattau.com/computer-science/fundamentals/05-operating-systems/)   |
+| Operating Systems   | [View](https://alevel.wyattau.com/computer-science/fundamentals/operating-systems/)   |
 
 </div>
 
@@ -14959,7 +14959,7 @@ strategies, and query optimization. Select an option to check your answer and vi
 ## Cross-References
 
 - **Databases:** Relational model, normalisation, and query optimisation.
-- **[Databases Practice](/4-databases/14_practice-databases/):** Auto-graded problems testing database concepts.
+- **[Databases Practice](/4-databases/practice-databases/):** Auto-graded problems testing database concepts.
 
 ## See also
 
@@ -15052,7 +15052,7 @@ DNS, HTTP, and error detection. Select an option to check your answer and view t
 ## Cross-References
 
 - **Computer Networks:** OSI/TCP-IP models and network layer protocols.
-- **[Computer Networks Practice](/3-computer-networks/11_practice-computer-networks/):** Auto-graded problems testing networking concepts.
+- **[Computer Networks Practice](/3-computer-networks/practice-computer-networks/):** Auto-graded problems testing networking concepts.
 
 ## See also
 
@@ -15097,7 +15097,7 @@ virtual memory. Select an option to check your answer and view the explanation.
 ## Cross-References
 
 - **Operating Systems:** Process management, synchronisation, and deadlocks.
-- **[Operating Systems Flashcards](/5-operating-systems/12_flashcards-operating-systems/):** Interactive flashcards covering OS concepts.
+- **[Operating Systems Flashcards](/5-operating-systems/flashcards-operating-systems/):** Interactive flashcards covering OS concepts.
 
 ---
 
@@ -15151,14 +15151,14 @@ kernel, and virtual memory. Select an option to check your answer and view the e
 ---
 
 ## Application Layer
-URL: https://computer-science.wyattau.com/3-computer-networks/6_application-layer/
+URL: https://computer-science.wyattau.com/3-computer-networks/application-layer/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "6_application Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/6_application-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "6_application Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/application-layer"}]
 }
 </script>
 
@@ -15428,28 +15428,28 @@ The application layer is the interface between your code and the network, like t
 
 ## Cross-References
 
-- **[Transport Layer](/3-computer-networks/5_transport-layer/):** TCP and UDP protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** HTTPS and TLS encryption.
-- **[Data Link Layer](/3-computer-networks/3_data-link-layer/):** MAC addressing and Ethernet.
+- **[Transport Layer](/3-computer-networks/transport-layer/):** TCP and UDP protocols.
+- **[Network Security](/3-computer-networks/network-security/):** HTTPS and TLS encryption.
+- **[Data Link Layer](/3-computer-networks/data-link-layer/):** MAC addressing and Ethernet.
 
 ## Related in this track
 
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Network Models](/3-computer-networks/1_network-models/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Network Models](/3-computer-networks/network-models/)
 
 ---
 
 ## Computer Networks Advanced
-URL: https://computer-science.wyattau.com/3-computer-networks/9_computer-networks-advanced/
+URL: https://computer-science.wyattau.com/3-computer-networks/computer-networks-advanced/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "9_computer Networks Advanced", "url": "https://computer-science.wyattau.com/3-computer-networks/9_computer-networks-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "9_computer Networks Advanced", "url": "https://computer-science.wyattau.com/3-computer-networks/computer-networks-advanced"}]
 }
 </script>
 
@@ -16937,31 +16937,31 @@ flowchart TD
 
 ## Cross-References
 
-- [Network Models](/3-computer-networks/1_network-models/) -- Advanced networking topics extend the OSI and TCP/IP models discussed in the fundamentals.
-- [Network Security](/3-computer-networks/7_network-security/) -- Advanced topics include intrusion detection and prevention systems that build on basic security concepts.
-- [Transport Layer](/3-computer-networks/5_transport-layer/) -- TCP congestion control and advanced protocols extend the reliable transport mechanisms.
+- [Network Models](/3-computer-networks/network-models/) -- Advanced networking topics extend the OSI and TCP/IP models discussed in the fundamentals.
+- [Network Security](/3-computer-networks/network-security/) -- Advanced topics include intrusion detection and prevention systems that build on basic security concepts.
+- [Transport Layer](/3-computer-networks/transport-layer/) -- TCP congestion control and advanced protocols extend the reliable transport mechanisms.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Network Models](/3-computer-networks/1_network-models/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Network Models](/3-computer-networks/network-models/)
 
 ---
 
 ## Data Link Layer
-URL: https://computer-science.wyattau.com/3-computer-networks/3_data-link-layer/
+URL: https://computer-science.wyattau.com/3-computer-networks/data-link-layer/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "3_data Link Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/3_data-link-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "3_data Link Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/data-link-layer"}]
 }
 </script>
 
@@ -17342,21 +17342,21 @@ Cannot detect corrupted frames before forwarding them.
 
 ## Cross-References
 
-- **[Network Layer](/3-computer-networks/4_network-layer/):** IP addressing and routing protocols.
-- **[Transport Layer](/3-computer-networks/5_transport-layer/):** TCP and UDP protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** Encryption and authentication at the data link layer.
+- **[Network Layer](/3-computer-networks/network-layer/):** IP addressing and routing protocols.
+- **[Transport Layer](/3-computer-networks/transport-layer/):** TCP and UDP protocols.
+- **[Network Security](/3-computer-networks/network-security/):** Encryption and authentication at the data link layer.
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Network Models](/3-computer-networks/1_network-models/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Network Models](/3-computer-networks/network-models/)
 
 ---
 
 ## Flashcards Computer Networks
-URL: https://computer-science.wyattau.com/3-computer-networks/10_flashcards-computer-networks/
+URL: https://computer-science.wyattau.com/3-computer-networks/flashcards-computer-networks/
 
 import FlashcardDeck from "@components/FlashcardDeck";
 import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flashcards/computing/3-computer-networks/10_flashcards-computer-networks-data.js';
@@ -17409,9 +17409,9 @@ Computer networks are about **how data travels between machines**. The internet 
 
 ## Cross-References
 
-- **[Computer Networks Practice](/3-computer-networks/11_practice-computer-networks/):** Auto-graded problems testing networking concepts.
+- **[Computer Networks Practice](/3-computer-networks/practice-computer-networks/):** Auto-graded problems testing networking concepts.
 - **Systems:** Computer architecture and systems that networking builds upon.
-- **[Network Security](/3-computer-networks/7_network-security/):** TLS, encryption, and authentication protocols.
+- **[Network Security](/3-computer-networks/network-security/):** TLS, encryption, and authentication protocols.
 
 ---
 
@@ -17472,14 +17472,14 @@ The TCP/IP model defines four layers: link, internet, transport, and application
 
 ## Contents
 
-1. [Network Models](/3-computer-networks/1_network-models/)
-2. [Physical Layer](/3-computer-networks/2_physical-layer/)
-3. [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-4. [Network Layer](/3-computer-networks/4_network-layer/)
-5. [Transport Layer](/3-computer-networks/5_transport-layer/)
-6. [Application Layer](/3-computer-networks/6_application-layer/)
-7. [Network Security](/3-computer-networks/7_network-security/)
-8. [Problem Set](/3-computer-networks/8_problem-set/)
+1. [Network Models](/3-computer-networks/network-models/)
+2. [Physical Layer](/3-computer-networks/physical-layer/)
+3. [Data Link Layer](/3-computer-networks/data-link-layer/)
+4. [Network Layer](/3-computer-networks/network-layer/)
+5. [Transport Layer](/3-computer-networks/transport-layer/)
+6. [Application Layer](/3-computer-networks/application-layer/)
+7. [Network Security](/3-computer-networks/network-security/)
+8. [Problem Set](/3-computer-networks/problem-set/)
 
 ## Overview
 
@@ -17525,7 +17525,7 @@ Each section includes:
 ## Cross-References
 
 - **Systems:** Computer architecture and operating systems that networking relies on.
-- **[Network Security](/3-computer-networks/7_network-security/):** TLS, encryption, and authentication protocols.
+- **[Network Security](/3-computer-networks/network-security/):** TLS, encryption, and authentication protocols.
 - **Databases:** Distributed databases that depend on network communication.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -17541,14 +17541,14 @@ Each section includes:
 ---
 
 ## Network Layer
-URL: https://computer-science.wyattau.com/3-computer-networks/4_network-layer/
+URL: https://computer-science.wyattau.com/3-computer-networks/network-layer/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "4_network Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/4_network-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "4_network Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/network-layer"}]
 }
 </script>
 
@@ -17961,30 +17961,30 @@ single host route. The Formula $2^n - 2$ usable hosts applies only for prefixes 
 
 ## Cross-References
 
-- **[Data Link Layer](/3-computer-networks/3_data-link-layer/):** MAC addressing and Ethernet protocols.
-- **[Transport Layer](/3-computer-networks/5_transport-layer/):** TCP and UDP protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** IPsec and network security protocols.
+- **[Data Link Layer](/3-computer-networks/data-link-layer/):** MAC addressing and Ethernet protocols.
+- **[Transport Layer](/3-computer-networks/transport-layer/):** TCP and UDP protocols.
+- **[Network Security](/3-computer-networks/network-security/):** IPsec and network security protocols.
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Models](/3-computer-networks/1_network-models/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Models](/3-computer-networks/network-models/)
 
 ---
 
 ## Network Models
-URL: https://computer-science.wyattau.com/3-computer-networks/1_network-models/
+URL: https://computer-science.wyattau.com/3-computer-networks/network-models/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "1_network Models", "url": "https://computer-science.wyattau.com/3-computer-networks/1_network-models"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "1_network Models", "url": "https://computer-science.wyattau.com/3-computer-networks/network-models"}]
 }
 </script>
 
@@ -18120,28 +18120,28 @@ Network models are the organisational charts of data communication. The OSI mode
 
 ## Cross-References
 
-- [Physical Layer](/3-computer-networks/2_physical-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Transport Layer](/3-computer-networks/5_transport-layer/)
+- [Physical Layer](/3-computer-networks/physical-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Transport Layer](/3-computer-networks/transport-layer/)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
 
 ---
 
 ## Network Security
-URL: https://computer-science.wyattau.com/3-computer-networks/7_network-security/
+URL: https://computer-science.wyattau.com/3-computer-networks/network-security/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "7_network Security", "url": "https://computer-science.wyattau.com/3-computer-networks/7_network-security"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "7_network Security", "url": "https://computer-science.wyattau.com/3-computer-networks/network-security"}]
 }
 </script>
 
@@ -18389,31 +18389,31 @@ Network security is a layered defense strategy: encryption hides the message, au
 
 ## Cross-References
 
-- **[Transport Layer](/3-computer-networks/5_transport-layer/):** TLS handshake and encryption.
-- **[Network Layer](/3-computer-networks/4_network-layer/):** IPsec and network security.
-- **[Application Layer](/3-computer-networks/6_application-layer/):** HTTPS and certificate management.
+- **[Transport Layer](/3-computer-networks/transport-layer/):** TLS handshake and encryption.
+- **[Network Layer](/3-computer-networks/network-layer/):** IPsec and network security.
+- **[Application Layer](/3-computer-networks/application-layer/):** HTTPS and certificate management.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
 
 ---
 
 ## Physical Layer
-URL: https://computer-science.wyattau.com/3-computer-networks/2_physical-layer/
+URL: https://computer-science.wyattau.com/3-computer-networks/physical-layer/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "2_physical Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/2_physical-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "2_physical Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/physical-layer"}]
 }
 </script>
 
@@ -18614,20 +18614,20 @@ Transitions for clock recovery, preventing long runs of identical bits.
 ## See Also
 
 - [Computer Networks](./)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Transport Layer](/3-computer-networks/5_transport-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Transport Layer](/3-computer-networks/transport-layer/)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
 
 ---
 
 ## Practice Computer Networks
-URL: https://computer-science.wyattau.com/3-computer-networks/11_practice-computer-networks/
+URL: https://computer-science.wyattau.com/3-computer-networks/practice-computer-networks/
 
 import PracticeProblem from "@components/PracticeProblem";
 
@@ -18662,21 +18662,21 @@ the explanation.
 
 ## Cross-References
 
-- **[Computer Networks Flashcards](/3-computer-networks/10_flashcards-computer-networks/):** Interactive flashcards covering networking concepts.
-- **[Data Link Layer](/3-computer-networks/3_data-link-layer/):** Physical and data link layer protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** Encryption and authentication protocols.
+- **[Computer Networks Flashcards](/3-computer-networks/flashcards-computer-networks/):** Interactive flashcards covering networking concepts.
+- **[Data Link Layer](/3-computer-networks/data-link-layer/):** Physical and data link layer protocols.
+- **[Network Security](/3-computer-networks/network-security/):** Encryption and authentication protocols.
 
 ---
 
 ## Problem Set
-URL: https://computer-science.wyattau.com/3-computer-networks/8_problem-set/
+URL: https://computer-science.wyattau.com/3-computer-networks/problem-set/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "8_problem Set", "url": "https://computer-science.wyattau.com/3-computer-networks/8_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "8_problem Set", "url": "https://computer-science.wyattau.com/3-computer-networks/problem-set"}]
 }
 </script>
 
@@ -18853,8 +18853,8 @@ $\blacksquare$
 | Topic      | Site       | Link                                                                                                      |
 | ---------- | ---------- | --------------------------------------------------------------------------------------------------------- |
 | [Networks] | A-Level    | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/networks/01-network-fundamentals) |
-| [Networks] | IB         | [View](https://ib.wyattau.com/computer-science/3-networks/1_networks/)                             |
-| [Networks] | DSE        | [View](https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications/) |
+| [Networks] | IB         | [View](https://ib.wyattau.com/computer-science/3-networks/networks/)                             |
+| [Networks] | DSE        | [View](https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications/) |
 | [Networks] | University | [View](https://computer-science.wyattau.com/)             |
 
 </div>
@@ -18865,27 +18865,27 @@ $\blacksquare$
 ## See Also
 
 - [Computer Networks](./)
-- [Network Models](/3-computer-networks/1_network-models/)
-- [University Computing Flashcards: Computer Networks](/3-computer-networks/10_flashcards-computer-networks/)
+- [Network Models](/3-computer-networks/network-models/)
+- [University Computing Flashcards: Computer Networks](/3-computer-networks/flashcards-computer-networks/)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
 
 ---
 
 ## Transport Layer
-URL: https://computer-science.wyattau.com/3-computer-networks/5_transport-layer/
+URL: https://computer-science.wyattau.com/3-computer-networks/transport-layer/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "5_transport Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/5_transport-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "5_transport Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/transport-layer"}]
 }
 </script>
 
@@ -19194,9 +19194,9 @@ The smoothed RTT converges toward the true average (~240 ms) and the RTO stabili
 
 ## Cross-References
 
-- **[Network Layer](/3-computer-networks/4_network-layer/):** IP addressing and routing protocols.
-- **[Application Layer](/3-computer-networks/6_application-layer/):** HTTP and application protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** TLS and transport security.
+- **[Network Layer](/3-computer-networks/network-layer/):** IP addressing and routing protocols.
+- **[Application Layer](/3-computer-networks/application-layer/):** HTTP and application protocols.
+- **[Network Security](/3-computer-networks/network-security/):** TLS and transport security.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -19210,10 +19210,10 @@ The smoothed RTT converges toward the true average (~240 ms) and the RTO stabili
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
 
 ## Theory
 
@@ -21413,9 +21413,9 @@ The theory of computation asks: **what can and cannot be computed, and how effic
 
 ## Cross-References
 
-- **[Discrete Mathematics](/1-discrete-mathematics/8_flashcards-discrete-mathematics/):** Logic, sets, and graph theory provide the mathematical foundations for theory of computation.
-- **[Algorithms](/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures/):** Algorithm analysis connects to complexity classes; P and NP classify algorithm efficiency.
-- **[Operating Systems](/5-operating-systems/12_flashcards-operating-systems/):** Computability limits affect what operating systems can and cannot do automatically.
+- **[Discrete Mathematics](/1-discrete-mathematics/flashcards-discrete-mathematics/):** Logic, sets, and graph theory provide the mathematical foundations for theory of computation.
+- **[Algorithms](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** Algorithm analysis connects to complexity classes; P and NP classify algorithm efficiency.
+- **[Operating Systems](/5-operating-systems/flashcards-operating-systems/):** Computability limits affect what operating systems can and cannot do automatically.
 
 ---
 
@@ -22555,14 +22555,14 @@ Step 5 (Optimisation): Constant fold if `b` or `2` are known, or strength reduct
 ---
 
 ## Databases Advanced
-URL: https://computer-science.wyattau.com/4-databases/12_databases-advanced/
+URL: https://computer-science.wyattau.com/4-databases/databases-advanced/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "12_databases Advanced", "url": "https://computer-science.wyattau.com/4-databases/12_databases-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "12_databases Advanced", "url": "https://computer-science.wyattau.com/4-databases/databases-advanced"}]
 }
 </script>
 
@@ -24018,31 +24018,31 @@ flowchart TD
 
 ## Cross-References
 
-- [SQL](/4-databases/3_sql/) -- Advanced query optimisation builds on fundamental SQL knowledge including joins and subqueries.
-- [Normalisation](/4-databases/4_normalisation/) -- Advanced normal forms extend the normalisation theory beyond third normal form.
-- [Transaction Management](/4-databases/6_transaction-management/) -- Concurrency control and recovery in advanced databases build on the ACID properties.
+- [SQL](/4-databases/sql/) -- Advanced query optimisation builds on fundamental SQL knowledge including joins and subqueries.
+- [Normalisation](/4-databases/normalisation/) -- Advanced normal forms extend the normalisation theory beyond third normal form.
+- [Transaction Management](/4-databases/transaction-management/) -- Concurrency control and recovery in advanced databases build on the ACID properties.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
 
 ---
 
 ## Distributed Databases
-URL: https://computer-science.wyattau.com/4-databases/9_distributed-databases/
+URL: https://computer-science.wyattau.com/4-databases/distributed-databases/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "9_distributed Databases", "url": "https://computer-science.wyattau.com/4-databases/9_distributed-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "9_distributed Databases", "url": "https://computer-science.wyattau.com/4-databases/distributed-databases"}]
 }
 </script>
 
@@ -24220,20 +24220,20 @@ A distributed database is like a library with multiple branches, each branch has
 ## See Also
 
 - [Database Systems](./)
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [University Computing Flashcards: Databases](/4-databases/13_flashcards-databases/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [University Computing Flashcards: Databases](/4-databases/flashcards-databases/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
 
 ---
 
 ## Flashcards Databases
-URL: https://computer-science.wyattau.com/4-databases/13_flashcards-databases/
+URL: https://computer-science.wyattau.com/4-databases/flashcards-databases/
 
 import FlashcardDeck from "@components/FlashcardDeck";
 import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flashcards/computing/4-databases/13_flashcards-databases-data.js';
@@ -24304,22 +24304,22 @@ Databases are about **organising, storing, and retrieving data efficiently and r
 
 ## Cross-References
 
-- **[Databases Practice](/4-databases/14_practice-databases/):** Auto-graded problems testing database concepts.
+- **[Databases Practice](/4-databases/practice-databases/):** Auto-graded problems testing database concepts.
 - **Systems:** Computer architecture that database systems build upon; I/O and memory management matter.
 - **[Theory of Computation](/3-theory/flashcards-theory/):** Formal languages underlying query languages; relational algebra is formal.
-- **[Operating Systems](/5-operating-systems/12_flashcards-operating-systems/):** OS provides file systems and concurrency primitives used by databases.
+- **[Operating Systems](/5-operating-systems/flashcards-operating-systems/):** OS provides file systems and concurrency primitives used by databases.
 
 ---
 
 ## Further Reading
-URL: https://computer-science.wyattau.com/4-databases/11_further-reading/
+URL: https://computer-science.wyattau.com/4-databases/further-reading/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "11_further Reading", "url": "https://computer-science.wyattau.com/4-databases/11_further-reading"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "11_further Reading", "url": "https://computer-science.wyattau.com/4-databases/further-reading"}]
 }
 </script>
 
@@ -24453,8 +24453,8 @@ snapshot but may still see phantoms (rows appearing/disappearing in range querie
 | Topic       | Site       | Link                                                                                                       |
 | ----------- | ---------- | ---------------------------------------------------------------------------------------------------------- |
 | [Databases] | A-Level    | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/databases/01-relational-databases) |
-| [Databases] | IB         | [View](https://ib.wyattau.com/computer-science/6-resource-management/1_databases/)                  |
-| [Databases] | DSE        | [View](https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management/)                 |
+| [Databases] | IB         | [View](https://ib.wyattau.com/computer-science/6-resource-management/databases/)                  |
+| [Databases] | DSE        | [View](https://dse.wyattau.com/ict/3-programming-and-databases/data-management/)                 |
 | [Databases] | University | [View](https://computer-science.wyattau.com/)                              |
 
 </div>
@@ -24491,15 +24491,15 @@ snapshot but may still see phantoms (rows appearing/disappearing in range querie
 ## See Also
 
 - [Database Systems](./)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
-- [Problem Set](/4-databases/10_problem-set/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
+- [Problem Set](/4-databases/problem-set/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Indexing](/4-databases/5_indexing/)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Indexing](/4-databases/indexing/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
 
 ---
 
@@ -24781,17 +24781,17 @@ Distributed databases spread data across multiple machines, providing scalabilit
 
 ## Contents
 
-1. [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
-2. [Relational Model](/4-databases/2_relational-model/)
-3. [SQL](/4-databases/3_sql/)
-4. [Normalisation](/4-databases/4_normalisation/)
-5. [Indexing](/4-databases/5_indexing/)
-6. [Transaction Management](/4-databases/6_transaction-management/)
-7. [Query Optimisation](/4-databases/7_query-optimisation/)
-8. [NoSQL Overview](/4-databases/8_nosql-overview/)
-9. [Distributed Databases](/4-databases/9_distributed-databases/)
-10. [Problem Set](/4-databases/10_problem-set/)
-11. [Further Reading](/4-databases/11_further-reading/)
+1. [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
+2. [Relational Model](/4-databases/relational-model/)
+3. [SQL](/4-databases/sql/)
+4. [Normalisation](/4-databases/normalisation/)
+5. [Indexing](/4-databases/indexing/)
+6. [Transaction Management](/4-databases/transaction-management/)
+7. [Query Optimisation](/4-databases/query-optimisation/)
+8. [NoSQL Overview](/4-databases/nosql-overview/)
+9. [Distributed Databases](/4-databases/distributed-databases/)
+10. [Problem Set](/4-databases/problem-set/)
+11. [Further Reading](/4-databases/further-reading/)
 
 ## Overview
 
@@ -24865,14 +24865,14 @@ Each section includes:
 ---
 
 ## Indexing
-URL: https://computer-science.wyattau.com/4-databases/5_indexing/
+URL: https://computer-science.wyattau.com/4-databases/indexing/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "5_indexing", "url": "https://computer-science.wyattau.com/4-databases/5_indexing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "5_indexing", "url": "https://computer-science.wyattau.com/4-databases/indexing"}]
 }
 </script>
 
@@ -25149,22 +25149,22 @@ Indexes are the lookup tables that make database queries fast, like the index at
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
 
 ---
 
 ## Introduction To Database Systems
-URL: https://computer-science.wyattau.com/4-databases/1_introduction-to-database-systems/
+URL: https://computer-science.wyattau.com/4-databases/introduction-to-database-systems/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "1_introduction To Database Systems", "url": "https://computer-science.wyattau.com/4-databases/1_introduction-to-database-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "1_introduction To Database Systems", "url": "https://computer-science.wyattau.com/4-databases/introduction-to-database-systems"}]
 }
 </script>
 
@@ -25308,28 +25308,28 @@ A database is a organised collection of data designed for efficient retrieval. T
 
 ## Cross-References
 
-- [Relational Model](/4-databases/2_relational-model/)
-- [SQL](/4-databases/3_sql/)
-- [Normalisation](/4-databases/4_normalisation/)
+- [Relational Model](/4-databases/relational-model/)
+- [SQL](/4-databases/sql/)
+- [Normalisation](/4-databases/normalisation/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
 
 ---
 
 ## Normalisation
-URL: https://computer-science.wyattau.com/4-databases/4_normalisation/
+URL: https://computer-science.wyattau.com/4-databases/normalisation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "4_normalisation", "url": "https://computer-science.wyattau.com/4-databases/4_normalisation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "4_normalisation", "url": "https://computer-science.wyattau.com/4-databases/normalisation"}]
 }
 </script>
 
@@ -25610,31 +25610,31 @@ Normalization is the process of breaking a large, messy table into smaller, well
 
 ## Cross-References
 
-- **[Relational Model](/4-databases/2_relational-model/):** Relational model fundamentals.
-- **[Indexing](/4-databases/5_indexing/):** Index structures for normalised schemas.
-- **[Query Optimisation](/4-databases/7_query-optimisation/):** How normalisation affects query planning.
+- **[Relational Model](/4-databases/relational-model/):** Relational model fundamentals.
+- **[Indexing](/4-databases/indexing/):** Index structures for normalised schemas.
+- **[Query Optimisation](/4-databases/query-optimisation/):** How normalisation affects query planning.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
 
 ---
 
 ## Nosql Overview
-URL: https://computer-science.wyattau.com/4-databases/8_nosql-overview/
+URL: https://computer-science.wyattau.com/4-databases/nosql-overview/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "8_nosql Overview", "url": "https://computer-science.wyattau.com/4-databases/8_nosql-overview"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "8_nosql Overview", "url": "https://computer-science.wyattau.com/4-databases/nosql-overview"}]
 }
 </script>
 
@@ -25784,15 +25784,15 @@ NoSQL databases are like different types of filing cabinets. Document stores are
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
 
 ---
 
 ## Practice Databases
-URL: https://computer-science.wyattau.com/4-databases/14_practice-databases/
+URL: https://computer-science.wyattau.com/4-databases/practice-databases/
 
 import PracticeProblem from "@components/PracticeProblem";
 
@@ -25827,21 +25827,21 @@ the explanation.
 
 ## Cross-References
 
-- **[Databases Flashcards](/4-databases/13_flashcards-databases/):** Interactive flashcards covering database concepts.
-- **[Indexing](/4-databases/5_indexing/):** B-tree and hash index structures.
-- **[Normalisation](/4-databases/4_normalisation/):** Schema design and functional dependencies.
+- **[Databases Flashcards](/4-databases/flashcards-databases/):** Interactive flashcards covering database concepts.
+- **[Indexing](/4-databases/indexing/):** B-tree and hash index structures.
+- **[Normalisation](/4-databases/normalisation/):** Schema design and functional dependencies.
 
 ---
 
 ## Problem Set
-URL: https://computer-science.wyattau.com/4-databases/10_problem-set/
+URL: https://computer-science.wyattau.com/4-databases/problem-set/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "10_problem Set", "url": "https://computer-science.wyattau.com/4-databases/10_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "10_problem Set", "url": "https://computer-science.wyattau.com/4-databases/problem-set"}]
 }
 </script>
 
@@ -26006,28 +26006,28 @@ Database problems teach you to think about data as a structured resource that mu
 
 ## Cross-References
 
-- **[Databases Practice](/4-databases/14_practice-databases/):** Auto-graded database problems.
-- **[Normalisation](/4-databases/4_normalisation/):** Schema design and functional dependencies.
-- **[Query Optimisation](/4-databases/7_query-optimisation/):** Query planning and execution.
+- **[Databases Practice](/4-databases/practice-databases/):** Auto-graded database problems.
+- **[Normalisation](/4-databases/normalisation/):** Schema design and functional dependencies.
+- **[Query Optimisation](/4-databases/query-optimisation/):** Query planning and execution.
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
 
 ---
 
 ## Query Optimisation
-URL: https://computer-science.wyattau.com/4-databases/7_query-optimisation/
+URL: https://computer-science.wyattau.com/4-databases/query-optimisation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "7_query Optimisation", "url": "https://computer-science.wyattau.com/4-databases/7_query-optimisation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "7_query Optimisation", "url": "https://computer-science.wyattau.com/4-databases/query-optimisation"}]
 }
 </script>
 
@@ -26198,22 +26198,22 @@ Query optimisation is the difference between a librarian who checks every shelf 
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
 
 ---
 
 ## Relational Model
-URL: https://computer-science.wyattau.com/4-databases/2_relational-model/
+URL: https://computer-science.wyattau.com/4-databases/relational-model/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "2_relational Model", "url": "https://computer-science.wyattau.com/4-databases/2_relational-model"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "2_relational Model", "url": "https://computer-science.wyattau.com/4-databases/relational-model"}]
 }
 </script>
 
@@ -26496,27 +26496,27 @@ The relational model organizes data into tables with rows and columns, like a sp
 ## See Also
 
 - [Database Systems](./)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
-- [Problem Set](/4-databases/10_problem-set/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
+- [Problem Set](/4-databases/problem-set/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
 
 ---
 
 ## Sql
-URL: https://computer-science.wyattau.com/4-databases/3_sql/
+URL: https://computer-science.wyattau.com/4-databases/sql/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "3_sql", "url": "https://computer-science.wyattau.com/4-databases/3_sql"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "3_sql", "url": "https://computer-science.wyattau.com/4-databases/sql"}]
 }
 </script>
 
@@ -26904,31 +26904,31 @@ SQL is the language of asking questions of data. A SELECT statement is a questio
 
 ## Cross-References
 
-- [Relational Model](/4-databases/2_relational-model/) -- SQL operates on the relational model, with tables corresponding to relations and rows to tuples.
-- [Normalisation](/4-databases/4_normalisation/) -- Well-normalised schemas produce cleaner SQL queries with fewer anomalies.
-- [Indexing](/4-databases/5_indexing/) -- SQL query performance depends on indexing strategies that accelerate data retrieval.
+- [Relational Model](/4-databases/relational-model/) -- SQL operates on the relational model, with tables corresponding to relations and rows to tuples.
+- [Normalisation](/4-databases/normalisation/) -- Well-normalised schemas produce cleaner SQL queries with fewer anomalies.
+- [Indexing](/4-databases/indexing/) -- SQL query performance depends on indexing strategies that accelerate data retrieval.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
 
 ---
 
 ## Transaction Management
-URL: https://computer-science.wyattau.com/4-databases/6_transaction-management/
+URL: https://computer-science.wyattau.com/4-databases/transaction-management/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "6_transaction Management", "url": "https://computer-science.wyattau.com/4-databases/6_transaction-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "6_transaction Management", "url": "https://computer-science.wyattau.com/4-databases/transaction-management"}]
 }
 </script>
 
@@ -27196,29 +27196,29 @@ Transaction management guarantees that database operations follow the ACID prope
 ## See Also
 
 - [Database Systems](./)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
-- [Problem Set](/4-databases/10_problem-set/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
+- [Problem Set](/4-databases/problem-set/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
 
 ## Operating-Systems
 
 ---
 
 ## Deadlocks
-URL: https://computer-science.wyattau.com/5-operating-systems/4_deadlocks/
+URL: https://computer-science.wyattau.com/5-operating-systems/deadlocks/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "4_deadlocks", "url": "https://computer-science.wyattau.com/5-operating-systems/4_deadlocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "4_deadlocks", "url": "https://computer-science.wyattau.com/5-operating-systems/deadlocks"}]
 }
 </script>
 
@@ -27450,31 +27450,31 @@ is Overly restrictive.
 
 ## Cross-References
 
-- **[Synchronisation](/5-operating-systems/3_synchronisation/):** Mutexes, semaphores, and condition variables.
-- **[Process Management](/5-operating-systems/2_process-management/):** Process scheduling and lifecycle.
-- **[I/O Systems](/5-operating-systems/7_i-o-systems/):** I/O resource allocation and deadlock.
+- **[Synchronisation](/5-operating-systems/synchronisation/):** Mutexes, semaphores, and condition variables.
+- **[Process Management](/5-operating-systems/process-management/):** Process scheduling and lifecycle.
+- **[I/O Systems](/5-operating-systems/i-o-systems/):** I/O resource allocation and deadlock.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+- [Memory Management](/5-operating-systems/memory-management/)
 
 ---
 
 ## File Systems
-URL: https://computer-science.wyattau.com/5-operating-systems/6_file-systems/
+URL: https://computer-science.wyattau.com/5-operating-systems/file-systems/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "6_file Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/6_file-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "6_file Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/file-systems"}]
 }
 </script>
 
@@ -27735,20 +27735,20 @@ A file system is the librarian of storage, it keeps track of which bytes belong 
 ## See Also
 
 - [Operating Systems](./)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+- [Memory Management](/5-operating-systems/memory-management/)
 
 ---
 
 ## Flashcards Operating Systems
-URL: https://computer-science.wyattau.com/5-operating-systems/12_flashcards-operating-systems/
+URL: https://computer-science.wyattau.com/5-operating-systems/flashcards-operating-systems/
 
 import FlashcardDeck from "@components/FlashcardDeck";
 import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flashcards/computing/5-operating-systems/12_flashcards-operating-systems-data.js';
@@ -27822,12 +27822,12 @@ An operating system is **the layer between hardware and applications**, it manag
 - **Operating Systems Practice:** Process management, synchronisation, and memory management.
 - **Systems:** Computer architecture and hardware systems; OS implements the abstractions.
 - **Databases:** Transaction management and concurrency control; databases depend on OS primitives.
-- **[Algorithms](/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures/):** Scheduling and page replacement algorithms use algorithm design techniques.
+- **[Algorithms](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** Scheduling and page replacement algorithms use algorithm design techniques.
 
 ---
 
 ## I O Systems
-URL: https://computer-science.wyattau.com/5-operating-systems/7_i-o-systems/
+URL: https://computer-science.wyattau.com/5-operating-systems/i-o-systems/
 
 ------------- | -------------------------- | -------------- | | Human-readable | Keyboard, screen, printer | Low |"
 ---
@@ -27837,7 +27837,7 @@ URL: https://computer-science.wyattau.com/5-operating-systems/7_i-o-systems/
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "7_i O Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/7_i-o-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "7_i O Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/i-o-systems"}]
 }
 </script>
 
@@ -27970,19 +27970,19 @@ I/O systems are the nervous system connecting the CPU to the outside world. Poll
 
 ## Cross-References
 
-- **[Synchronisation](/5-operating-systems/3_synchronisation/):** I/O synchronisation and interrupt handling.
-- **[File Systems](/5-operating-systems/6_file-systems/):** File system I/O operations.
-- **[Process Management](/5-operating-systems/2_process-management/):** Process scheduling and I/O wait states.
+- **[Synchronisation](/5-operating-systems/synchronisation/):** I/O synchronisation and interrupt handling.
+- **[File Systems](/5-operating-systems/file-systems/):** File system I/O operations.
+- **[Process Management](/5-operating-systems/process-management/):** Process scheduling and I/O wait states.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+- [Memory Management](/5-operating-systems/memory-management/)
 
 ---
 
@@ -28043,16 +28043,16 @@ Process management involves scheduling algorithms that determine which process e
 
 ## Contents
 
-1. [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-2. [Process Management](/5-operating-systems/2_process-management/)
-3. [Synchronisation](/5-operating-systems/3_synchronisation/)
-4. [Deadlocks](/5-operating-systems/4_deadlocks/)
-5. [Memory Management](/5-operating-systems/5_memory-management/)
-6. [File Systems](/5-operating-systems/6_file-systems/)
-7. [I/O Systems](/5-operating-systems/7_i-o-systems/)
-8. [Virtualization](/5-operating-systems/8_virtualization/)
-9. [Security](/5-operating-systems/9_security/)
-10. [Problem Set](/5-operating-systems/10_problem-set/)
+1. [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+2. [Process Management](/5-operating-systems/process-management/)
+3. [Synchronisation](/5-operating-systems/synchronisation/)
+4. [Deadlocks](/5-operating-systems/deadlocks/)
+5. [Memory Management](/5-operating-systems/memory-management/)
+6. [File Systems](/5-operating-systems/file-systems/)
+7. [I/O Systems](/5-operating-systems/i-o-systems/)
+8. [Virtualization](/5-operating-systems/virtualization/)
+9. [Security](/5-operating-systems/security/)
+10. [Problem Set](/5-operating-systems/problem-set/)
 
 ## Overview
 
@@ -28119,14 +28119,14 @@ Each section includes:
 ---
 
 ## Introduction To Operating Systems
-URL: https://computer-science.wyattau.com/5-operating-systems/1_introduction-to-operating-systems/
+URL: https://computer-science.wyattau.com/5-operating-systems/introduction-to-operating-systems/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "1_introduction To Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/1_introduction-to-operating-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "1_introduction To Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems/introduction-to-operating-systems"}]
 }
 </script>
 
@@ -28277,31 +28277,31 @@ An operating system is the government of a computer: it manages resources (CPU t
 
 ## Cross-References
 
-- [Process Management](/5-operating-systems/2_process-management/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
-- [File Systems](/5-operating-systems/6_file-systems/)
+- [Process Management](/5-operating-systems/process-management/)
+- [Memory Management](/5-operating-systems/memory-management/)
+- [File Systems](/5-operating-systems/file-systems/)
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Memory Management](/5-operating-systems/memory-management/)
 
 ---
 
 ## Memory Management
-URL: https://computer-science.wyattau.com/5-operating-systems/5_memory-management/
+URL: https://computer-science.wyattau.com/5-operating-systems/memory-management/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "5_memory Management", "url": "https://computer-science.wyattau.com/5-operating-systems/5_memory-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "5_memory Management", "url": "https://computer-science.wyattau.com/5-operating-systems/memory-management"}]
 }
 </script>
 
@@ -28721,8 +28721,8 @@ just that page.
 ## Cross-References
 
 - Process Management -- Each process has its own address space managed by the operating system's memory management subsystem.
-- [Virtualization](/5-operating-systems/8_virtualization/) -- Memory virtualization extends basic memory management to support multiple virtual machines.
-- [File Systems](/5-operating-systems/6_file-systems/) -- Memory-mapped files blur the boundary between memory management and file system operations.
+- [Virtualization](/5-operating-systems/virtualization/) -- Memory virtualization extends basic memory management to support multiple virtual machines.
+- [File Systems](/5-operating-systems/file-systems/) -- Memory-mapped files blur the boundary between memory management and file system operations.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -28741,22 +28741,22 @@ just that page.
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ---
 
 ## Operating Systems Advanced
-URL: https://computer-science.wyattau.com/5-operating-systems/11_operating-systems-advanced/
+URL: https://computer-science.wyattau.com/5-operating-systems/operating-systems-advanced/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "11_operating Systems Advanced", "url": "https://computer-science.wyattau.com/5-operating-systems/11_operating-systems-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "11_operating Systems Advanced", "url": "https://computer-science.wyattau.com/5-operating-systems/operating-systems-advanced"}]
 }
 </script>
 
@@ -30246,23 +30246,23 @@ flowchart TD
 ## Cross-References
 
 - Process Management -- Advanced scheduling and concurrency control extend the basic process management concepts.
-- [Memory Management](/5-operating-systems/5_memory-management/) -- Virtual memory and paging systems are advanced topics building on basic memory management.
-- [Security](/5-operating-systems/9_security/) -- Operating system security mechanisms protect processes, memory, and files from unauthorised access.
+- [Memory Management](/5-operating-systems/memory-management/) -- Virtual memory and paging systems are advanced topics building on basic memory management.
+- [Security](/5-operating-systems/security/) -- Operating system security mechanisms protect processes, memory, and files from unauthorised access.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ---
 
 ## Practice Operating Systems
-URL: https://computer-science.wyattau.com/5-operating-systems/13_practice-operating-systems/
+URL: https://computer-science.wyattau.com/5-operating-systems/practice-operating-systems/
 
 import PracticeProblem from "@components/PracticeProblem";
 
@@ -30298,20 +30298,20 @@ the explanation.
 ## See Also
 
 - [Operating Systems](./)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-- [Operating Systems (Advanced)](/5-operating-systems/11_operating-systems-advanced/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+- [Operating Systems (Advanced)](/5-operating-systems/operating-systems-advanced/)
 
 ---
 
 ## Problem Set
-URL: https://computer-science.wyattau.com/5-operating-systems/10_problem-set/
+URL: https://computer-science.wyattau.com/5-operating-systems/problem-set/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "10_problem Set", "url": "https://computer-science.wyattau.com/5-operating-systems/10_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "10_problem Set", "url": "https://computer-science.wyattau.com/5-operating-systems/problem-set"}]
 }
 </script>
 
@@ -30930,27 +30930,27 @@ $\blacksquare$
 ## See Also
 
 - [Operating Systems](./)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-- [Operating Systems (Advanced)](/5-operating-systems/11_operating-systems-advanced/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+- [Operating Systems (Advanced)](/5-operating-systems/operating-systems-advanced/)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ---
 
 ## Process Management
-URL: https://computer-science.wyattau.com/5-operating-systems/2_process-management/
+URL: https://computer-science.wyattau.com/5-operating-systems/process-management/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "2_process Management", "url": "https://computer-science.wyattau.com/5-operating-systems/2_process-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "2_process Management", "url": "https://computer-science.wyattau.com/5-operating-systems/process-management"}]
 }
 </script>
 
@@ -31325,22 +31325,22 @@ Named pipes (`mkfifo`) allow unrelated processes to communicate.
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ---
 
 ## Security
-URL: https://computer-science.wyattau.com/5-operating-systems/9_security/
+URL: https://computer-science.wyattau.com/5-operating-systems/security/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "9_security", "url": "https://computer-science.wyattau.com/5-operating-systems/9_security"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "9_security", "url": "https://computer-science.wyattau.com/5-operating-systems/security"}]
 }
 </script>
 
@@ -31507,22 +31507,22 @@ Operating system security is the bouncer, the lock, and the surveillance camera 
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ---
 
 ## Synchronisation
-URL: https://computer-science.wyattau.com/5-operating-systems/3_synchronisation/
+URL: https://computer-science.wyattau.com/5-operating-systems/synchronisation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "3_synchronisation", "url": "https://computer-science.wyattau.com/5-operating-systems/3_synchronisation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "3_synchronisation", "url": "https://computer-science.wyattau.com/5-operating-systems/synchronisation"}]
 }
 </script>
 
@@ -31766,22 +31766,22 @@ Synchronisation is the art of preventing chaos when multiple threads share resou
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ---
 
 ## Virtualization
-URL: https://computer-science.wyattau.com/5-operating-systems/8_virtualization/
+URL: https://computer-science.wyattau.com/5-operating-systems/virtualization/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "8_virtualization", "url": "https://computer-science.wyattau.com/5-operating-systems/8_virtualization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "8_virtualization", "url": "https://computer-science.wyattau.com/5-operating-systems/virtualization"}]
 }
 </script>
 
@@ -31926,24 +31926,24 @@ stronger isolation. $\blacksquare$
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
 
 ## Theory-Of-Computation
 
 ---
 
 ## Complexity Theory
-URL: https://computer-science.wyattau.com/6-theory-of-computation/6_complexity-theory/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/complexity-theory/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "6_complexity Theory", "url": "https://computer-science.wyattau.com/6-theory-of-computation/6_complexity-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "6_complexity Theory", "url": "https://computer-science.wyattau.com/6-theory-of-computation/complexity-theory"}]
 }
 </script>
 
@@ -32603,16 +32603,16 @@ modern verifiable computation possible.
 
 ### Where to go next
 
-- [Computability](/6-theory-of-computation/4_turing-machines/); the undecidability results that
+- [Computability](/6-theory-of-computation/turing-machines/); the undecidability results that
   motivate the complexity classes.
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/); the concrete
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/); the concrete
   algorithms whose running times populate the complexity classes.
 
 ## Cross-References
 
-- [Turing Machines](/6-theory-of-computation/4_turing-machines/) -- Complexity classes are defined in terms of Turing machine resources, connecting computational models to complexity.
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/) -- Complexity theory classifies the computational difficulty of problems that algorithms attempt to solve.
-- [Regular Languages](/6-theory-of-computation/2_regular-languages/) -- The Chomsky hierarchy places regular languages at the simplest level of the complexity hierarchy.
+- [Turing Machines](/6-theory-of-computation/turing-machines/) -- Complexity classes are defined in terms of Turing machine resources, connecting computational models to complexity.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Complexity theory classifies the computational difficulty of problems that algorithms attempt to solve.
+- [Regular Languages](/6-theory-of-computation/regular-languages/) -- The Chomsky hierarchy places regular languages at the simplest level of the complexity hierarchy.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -32631,22 +32631,22 @@ modern verifiable computation possible.
 
 ## Related in this track
 
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
-- [Problem Set](/6-theory-of-computation/7_problem-set/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)
+- [Problem Set](/6-theory-of-computation/problem-set/)
 
 ---
 
 ## Context Free Languages
-URL: https://computer-science.wyattau.com/6-theory-of-computation/3_context-free-languages/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/context-free-languages/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "3_context Free Languages", "url": "https://computer-science.wyattau.com/6-theory-of-computation/3_context-free-languages"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "3_context Free Languages", "url": "https://computer-science.wyattau.com/6-theory-of-computation/context-free-languages"}]
 }
 </script>
 
@@ -33051,22 +33051,22 @@ and $C \to a$.
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
-- [Problem Set](/6-theory-of-computation/7_problem-set/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)
+- [Problem Set](/6-theory-of-computation/problem-set/)
 
 ---
 
 ## Decidability
-URL: https://computer-science.wyattau.com/6-theory-of-computation/5_decidability/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/decidability/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "5_decidability", "url": "https://computer-science.wyattau.com/6-theory-of-computation/5_decidability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "5_decidability", "url": "https://computer-science.wyattau.com/6-theory-of-computation/decidability"}]
 }
 </script>
 
@@ -33324,8 +33324,8 @@ about $B$.
 
 ## Cross-References
 
-- **[Turing Machines](/6-theory-of-computation/4_turing-machines/):** Turing machine formalism and computability.
-- **[Theory of Computation Flashcards](/6-theory-of-computation/8_flashcards-theory-of-computation/):** Interactive flashcards covering complexity classes.
+- **[Turing Machines](/6-theory-of-computation/turing-machines/):** Turing machine formalism and computability.
+- **[Theory of Computation Flashcards](/6-theory-of-computation/flashcards-theory-of-computation/):** Interactive flashcards covering complexity classes.
 - **Algorithms:** Algorithm design and complexity theory.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -33345,15 +33345,15 @@ about $B$.
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
-- [Problem Set](/6-theory-of-computation/7_problem-set/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Introduction](/6-theory-of-computation/introduction/)
+- [Problem Set](/6-theory-of-computation/problem-set/)
 
 ---
 
 ## Flashcards Theory Of Computation
-URL: https://computer-science.wyattau.com/6-theory-of-computation/8_flashcards-theory-of-computation/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/flashcards-theory-of-computation/
 
 import FlashcardDeck from "@components/FlashcardDeck";
 import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flashcards/computing/6-theory-of-computation/8_flashcards-theory-of-computation-data.js';
@@ -33469,13 +33469,13 @@ The Chomsky hierarchy classifies formal languages by the type of automaton that 
 
 ## Contents
 
-1. [Introduction](/6-theory-of-computation/1_introduction/)
-2. [Regular Languages](/6-theory-of-computation/2_regular-languages/)
-3. [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-4. [Turing Machines](/6-theory-of-computation/4_turing-machines/)
-5. [Decidability](/6-theory-of-computation/5_decidability/)
-6. [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-7. [Problem Set](/6-theory-of-computation/7_problem-set/)
+1. [Introduction](/6-theory-of-computation/introduction/)
+2. [Regular Languages](/6-theory-of-computation/regular-languages/)
+3. [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+4. [Turing Machines](/6-theory-of-computation/turing-machines/)
+5. [Decidability](/6-theory-of-computation/decidability/)
+6. [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+7. [Problem Set](/6-theory-of-computation/problem-set/)
 
 ## Overview
 
@@ -33541,14 +33541,14 @@ Each section includes:
 ---
 
 ## Introduction
-URL: https://computer-science.wyattau.com/6-theory-of-computation/1_introduction/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/introduction/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "1_introduction", "url": "https://computer-science.wyattau.com/6-theory-of-computation/1_introduction"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "1_introduction", "url": "https://computer-science.wyattau.com/6-theory-of-computation/introduction"}]
 }
 </script>
 
@@ -33686,24 +33686,24 @@ Theory of computation asks: what can computers do, and how efficiently? The hier
 
 ## Cross-References
 
-- [Regular Languages](/6-theory-of-computation/2_regular-languages/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Turing Machines](/6-theory-of-computation/4_turing-machines/)
+- [Regular Languages](/6-theory-of-computation/regular-languages/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Turing Machines](/6-theory-of-computation/turing-machines/)
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Problem Set](/6-theory-of-computation/7_problem-set/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Problem Set](/6-theory-of-computation/problem-set/)
 
 ---
 
 ## Practice Theory Of Computation
-URL: https://computer-science.wyattau.com/6-theory-of-computation/9_practice-theory-of-computation/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/practice-theory-of-computation/
 
 import PracticeProblem from "@components/PracticeProblem";
 
@@ -33731,20 +33731,20 @@ the explanation.
 ## See Also
 
 - [Theory of Computation](./)
-- [University Computing Flashcards: Theory of Computation](/6-theory-of-computation/8_flashcards-theory-of-computation/)
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
+- [University Computing Flashcards: Theory of Computation](/6-theory-of-computation/flashcards-theory-of-computation/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
 
 ---
 
 ## Problem Set
-URL: https://computer-science.wyattau.com/6-theory-of-computation/7_problem-set/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/problem-set/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/6-theory-of-computation/7_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/6-theory-of-computation/problem-set"}]
 }
 </script>
 
@@ -33940,27 +33940,27 @@ $\blacksquare$
 ## See Also
 
 - [Theory of Computation](./)
-- [Introduction](/6-theory-of-computation/1_introduction/)
-- [Regular Languages](/6-theory-of-computation/2_regular-languages/)
+- [Introduction](/6-theory-of-computation/introduction/)
+- [Regular Languages](/6-theory-of-computation/regular-languages/)
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)
 
 ---
 
 ## Regular Languages
-URL: https://computer-science.wyattau.com/6-theory-of-computation/2_regular-languages/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/regular-languages/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "2_regular Languages", "url": "https://computer-science.wyattau.com/6-theory-of-computation/2_regular-languages"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "2_regular Languages", "url": "https://computer-science.wyattau.com/6-theory-of-computation/regular-languages"}]
 }
 </script>
 
@@ -34371,9 +34371,9 @@ Regular. Closure properties do not apply when one operand is non-regular.
 
 ## Cross-References
 
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/) -- Regular languages are a subset of context-free languages, forming the simplest level of the Chomsky hierarchy.
-- [Turing Machines](/6-theory-of-computation/4_turing-machines/) -- Finite automata that recognise regular languages are the simplest computational model in the hierarchy.
-- [Propositional Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/) -- Boolean algebra underpins both propositional logic and the transition functions of finite automata.
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/) -- Regular languages are a subset of context-free languages, forming the simplest level of the Chomsky hierarchy.
+- [Turing Machines](/6-theory-of-computation/turing-machines/) -- Finite automata that recognise regular languages are the simplest computational model in the hierarchy.
+- [Propositional Logic](/1-discrete-mathematics/propositional-and-predicate-logic/) -- Boolean algebra underpins both propositional logic and the transition functions of finite automata.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -34392,22 +34392,22 @@ Regular. Closure properties do not apply when one operand is non-regular.
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)
 
 ---
 
 ## Turing Machines
-URL: https://computer-science.wyattau.com/6-theory-of-computation/4_turing-machines/
+URL: https://computer-science.wyattau.com/6-theory-of-computation/turing-machines/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "4_turing Machines", "url": "https://computer-science.wyattau.com/6-theory-of-computation/4_turing-machines"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "4_turing Machines", "url": "https://computer-science.wyattau.com/6-theory-of-computation/turing-machines"}]
 }
 </script>
 
@@ -34625,10 +34625,10 @@ verifies one pair. If any pair mismatches, the string is not of the form $w\#w^R
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)
 
 ## Overview
 
@@ -37119,8 +37119,8 @@ import { Citation } from "@components/Citations.astro"
 
 | Topic                    | Site        | Link                                                                            |
 | ------------------------ | ----------- | ------------------------------------------------------------------------------- |
-| Advanced Algorithms      | WyattsNotes | [View](/2-algorithms-and-data-structures/9_algorithms-advanced/)                          |
-| Advanced Data Structures | WyattsNotes | [View](/2-algorithms-and-data-structures/8_data-structures-advanced/)                     |
+| Advanced Algorithms      | WyattsNotes | [View](/2-algorithms-and-data-structures/algorithms-advanced/)                          |
+| Advanced Data Structures | WyattsNotes | [View](/2-algorithms-and-data-structures/data-structures-advanced/)                     |
 | Discrete Mathematics     | WyattsNotes | [View](/discrete-mathematics/)                         |
 | Theory of Computation    | WyattsNotes | [View](/theory-of-computation/)                        |
 | Algorithms, MIT 6.006   | MIT OCW     | [View](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/) |
@@ -39393,8 +39393,8 @@ flowchart TD
 
 | Topic                          | Site           | Link                                                          |
 | ------------------------------ | -------------- | ------------------------------------------------------------- |
-| Advanced Computer Networks     | WyattsNotes    | [View](/3-computer-networks/9_computer-networks-advanced/) |
-| Operating Systems              | WyattsNotes    | [View](https://alevel.wyattau.com/computer-science/fundamentals/05-operating-systems/)          |
+| Advanced Computer Networks     | WyattsNotes    | [View](/3-computer-networks/computer-networks-advanced/) |
+| Operating Systems              | WyattsNotes    | [View](https://alevel.wyattau.com/computer-science/fundamentals/operating-systems/)          |
 | Databases                      | WyattsNotes    | [View](/2-systems/databases/)                  |
 | Computer Networking, Stanford | Stanford CS144 | [View](https://cs144.github.io/)                              |
 
@@ -41454,7 +41454,7 @@ flowchart TD
 
 | Topic                          | Site        | Link                                                                    |
 | ------------------------------ | ----------- | ----------------------------------------------------------------------- |
-| Advanced Databases             | WyattsNotes | [View](/4-databases/12_databases-advanced/)                   |
+| Advanced Databases             | WyattsNotes | [View](/4-databases/databases-advanced/)                   |
 | Advanced SQL                   | WyattsNotes | [View](https://databases.wyattau.com/02-sql-fundamentals/advanced-sql/) |
 | Algorithms and Data Structures | WyattsNotes | [View](/algorithms-and-data-structures/)       |
 | Database Systems, CMU 15-445  | CMU         | [View](https://15445.courses.cs.cmu.edu/)                               |
@@ -43639,7 +43639,7 @@ URL: https://computer-science.wyattau.com/glossary/
 
 ## Related Resources
 
-- [Algorithms Course](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Algorithms Course](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)
 - [Data Structures Tutorial](/1-algorithms/data-structures/)
 - [Database Design Guide](/2-systems/databases/)
 - [Network Fundamentals](https://alevel.wyattau.com/computer-science/diagnostics/diag-networks/)
@@ -44045,7 +44045,7 @@ The key mental model is **abstraction layers**. At the lowest level, hardware ex
 Approach these notes by building intuition before formalism. Understand *why* a data structure exists (what problem does it solve?), then learn its operations and complexity. For distributed systems, start with the CAP theorem and work outward to consensus protocols. For theory, begin with finite automata and build up to Turing machines. The practice problems are designed to test whether you can apply concepts to new situations, not just recall definitions, but reason about trade-offs and choose the right tool for the problem.
 ## See also
 
-- [University Computing Flashcards: Computer Networks](/3-computer-networks/10_flashcards-computer-networks/)
+- [University Computing Flashcards: Computer Networks](/3-computer-networks/flashcards-computer-networks/)
 - [Computer Science Glossary, Key Terms and Definitions](/glossary/)
 - [Complete Computer Science Study Guide](/hub/)
 
@@ -46646,7 +46646,7 @@ flowchart TD
 
 | Topic                          | Site        | Link                                                          |
 | ------------------------------ | ----------- | ------------------------------------------------------------- |
-| Advanced Operating Systems     | WyattsNotes | [View](/5-operating-systems/11_operating-systems-advanced/) |
+| Advanced Operating Systems     | WyattsNotes | [View](/5-operating-systems/operating-systems-advanced/) |
 | Computer Networks              | WyattsNotes | [View](/computer-networks/)          |
 | Databases                      | WyattsNotes | [View](/2-systems/databases/)                  |
 | Operating Systems, MIT 6.S081 | MIT         | [View](https://pdos.csail.mit.edu/6.828/2021/schedule.html)   |
@@ -49485,7 +49485,7 @@ flowchart TD
 | ---------------------------------- | ----------- | ---------------------------------------------------------------------------- |
 | Discrete Mathematics               | WyattsNotes | [View](/discrete-mathematics/)                      |
 | Algorithms and Data Structures     | WyattsNotes | [View](/algorithms-and-data-structures/)            |
-| Advanced Algorithms                | WyattsNotes | [View](/2-algorithms-and-data-structures/9_algorithms-advanced/)                       |
+| Advanced Algorithms                | WyattsNotes | [View](/2-algorithms-and-data-structures/algorithms-advanced/)                       |
 | Theory of Computation, MIT 18.404 | MIT         | [View](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/) |
 
 </div>

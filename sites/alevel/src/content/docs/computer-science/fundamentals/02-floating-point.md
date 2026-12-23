@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "02 Floating Point", "url": "https://alevel.wyattau.com/computer-science/fundamentals/02-floating-point"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "02 Floating Point", "url": "https://alevel.wyattau.com/computer-science/fundamentals/floating-point"}]
 }
 </script>
 
@@ -843,12 +843,12 @@ practical implementation, and key applications.
 ## See Also
 
 - [Fundamentals](./)
-- [Number Systems](/computer-science/fundamentals/01-number-systems/)
-- [Boolean Algebra](/computer-science/fundamentals/03-boolean-algebra/)
+- [Number Systems](/computer-science/fundamentals/number-systems/)
+- [Boolean Algebra](/computer-science/fundamentals/boolean-algebra/)
 
 ## Related in this track
 
-- [Boolean Algebra](/computer-science/fundamentals/03-boolean-algebra/)
-- [Computer Architecture](/computer-science/fundamentals/04-computer-architecture/)
-- [Legal, Ethical, and Moral Issues](/computer-science/fundamentals/06-legal-ethical-moral/)
-- [Number Systems](/computer-science/fundamentals/01-number-systems/)
+- [Boolean Algebra](/computer-science/fundamentals/boolean-algebra/)
+- [Computer Architecture](/computer-science/fundamentals/computer-architecture/)
+- [Legal, Ethical, and Moral Issues](/computer-science/fundamentals/legal-ethical-moral/)
+- [Number Systems](/computer-science/fundamentals/number-systems/)

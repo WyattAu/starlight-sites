@@ -9,7 +9,7 @@ description: "Study notes for Chemistry - Acids, Bases, and Electrochemistry wit
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -80,7 +80,7 @@ $\mathrm{H}_2\mathrm{SO}_4$$\mathrm{HClO}_4$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -226,7 +226,7 @@ Each unit change in pH represents a **tenfold** change in $[\mathrm{H}^+]$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -284,7 +284,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -356,7 +356,7 @@ Describe how to prepare a sample of copper(II) sulphate crystals.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -461,7 +461,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -561,7 +561,7 @@ $2\mathrm{H}_2\mathrm{O} + 2\mathrm{NaCl} \to \mathrm{H}_2 + \mathrm{Cl}_2 + 2\m
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -631,7 +631,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -719,7 +719,7 @@ The electrochemical series ranks half-reactions by their standard electrode pote
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -753,7 +753,7 @@ The electrochemical series ranks half-reactions by their standard electrode pote
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -852,7 +852,7 @@ Overall: $\mathrm{Zn} + 2\mathrm{Ag}^+ \to \mathrm{Zn}^{2+} + 2\mathrm{Ag}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -936,7 +936,7 @@ $\mathrm{p}K_a \pm 1$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -1016,7 +1016,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -1066,7 +1066,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -1137,7 +1137,7 @@ metal** method can be used:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 
@@ -1203,7 +1203,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "5 Acids Bases", "url": "https://dse.wyattau.com/chemistry/5-acids-bases"}, {"name": "1_acids Bases And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry"}]
 }
 </script>
 

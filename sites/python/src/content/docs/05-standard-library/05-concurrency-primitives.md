@@ -972,9 +972,9 @@ Python's concurrency primitives address the GIL limitation. `threading` works fo
 
 ## Cross-References
 
-- [Async/Await](https://languages.wyattau.com/python/06-async/01-async-await/)
-- [Python Internals](https://languages.wyattau.com/python/02-fundamentals/05-python-internals/)
-- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/02-debugging-and-profiling/)
+- [Async/Await](https://languages.wyattau.com/python/06-async/async-await/)
+- [Python Internals](https://languages.wyattau.com/python/02-fundamentals/python-internals/)
+- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/debugging-and-profiling/)
 
 ## Related in this track
 

@@ -14,7 +14,7 @@ description: "1. The oxidation state of an element in its standard state is (e.g
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -85,7 +85,7 @@ This is a mixed oxidation state compound (Fe$_2$O$_3$ $\cdot$ FeO, with Fe(III) 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -222,7 +222,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -277,7 +277,7 @@ $\mathrm{Fe}(s) + 2\mathrm{H}^+(aq) \to \mathrm{Fe}^{2+}(aq) + \mathrm{H}_2(g)$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -338,7 +338,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -474,7 +474,7 @@ The two series are consistent: a more reactive metal has a more negative $E^\cir
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -662,7 +662,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -713,7 +713,7 @@ Rusting if the coating is damaged, because Sn is less reactive than Fe and Fe be
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 :::
@@ -760,7 +760,7 @@ $\mathrm{O}_2(g) + 2\mathrm{H}_2\mathrm{O}(l) + 4e^- \to 4\mathrm{OH}^-(aq)$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -806,7 +806,7 @@ $\mathrm{O}_2(g) + 2\mathrm{H}_2\mathrm{O}(l) + 4e^- \to 4\mathrm{OH}^-(aq)$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -1131,7 +1131,7 @@ the OH$^-$ at the cathode is consumed by this acid.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "1_redox Reactions", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-reactions"}]
 }
 </script>
 
@@ -1164,8 +1164,8 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 
 | Topic             | Site | Link                                                                                                         |
 | ----------------- | ---- | ------------------------------------------------------------------------------------------------------------ |
-| [Redox Reactions] | IB   | [View](https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions/)                                   |
-| [Redox Reactions] | DSE  | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry/) |
+| [Redox Reactions] | IB   | [View](https://ib.wyattau.com/chemistry/9-redox/redox-reactions/)                                   |
+| [Redox Reactions] | DSE  | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry/) |
 
 </div>
 
@@ -1174,10 +1174,10 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 ## See Also
 
 - [Redox](./)
-- [Redox Reactions (Advanced)](/chemistry/9-redox/2_redox-advanced/)
-- [Electrochemistry](/chemistry/9-redox/3_electrochemistry/)
+- [Redox Reactions (Advanced)](/chemistry/9-redox/redox-advanced/)
+- [Electrochemistry](/chemistry/9-redox/electrochemistry/)
 
 ## Related in this track
 
-- [Electrochemistry](/chemistry/9-redox/3_electrochemistry/)
-- [Redox Reactions (Advanced)](/chemistry/9-redox/2_redox-advanced/)
+- [Electrochemistry](/chemistry/9-redox/electrochemistry/)
+- [Redox Reactions (Advanced)](/chemistry/9-redox/redox-advanced/)

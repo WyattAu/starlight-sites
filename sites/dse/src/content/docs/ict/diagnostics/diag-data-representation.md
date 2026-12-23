@@ -251,7 +251,7 @@ designed to be collision-resistant.
 
 ## Cross-References
 
-- **[Data Representation](/ict/1-data-representation/1_data-representation/):** Data is fundamental to ICT
+- **[Data Representation](/ict/1-data-representation/data-representation/):** Data is fundamental to ICT
 - **[Computer Systems](/ict/diagnostics/diag-computer-systems/):** Systems process data
 - **[Programming](/ict/diagnostics/diag-programming-databases/):** Programming manipulates data
 

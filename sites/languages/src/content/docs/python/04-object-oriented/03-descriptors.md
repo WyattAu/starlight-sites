@@ -11,7 +11,7 @@ description: "Descriptors are the mechanism behind And the entire Attribute acce
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "04 Object Oriented", "url": "https://languages.wyattau.com/python/04-object-oriented"}, {"name": "03 Descriptors", "url": "https://languages.wyattau.com/python/04-object-oriented/03-descriptors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "04 Object Oriented", "url": "https://languages.wyattau.com/python/04-object-oriented"}, {"name": "03 Descriptors", "url": "https://languages.wyattau.com/python/04-object-oriented/descriptors"}]
 }
 </script>
 
@@ -923,12 +923,12 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [Classes](/python/04-object-oriented/01-classes/): Shows how descriptors are used in class design, including properties, class methods, and static methods.
-- [Metaclasses](/python/04-object-oriented/02-metaclasses/): Explores how metaclasses can manipulate descriptors during class creation.
-- [Protocols and Dunder Methods](/python/08-advanced-topics/04-protocols-dunder-methods/): Explains the **get**, **set**, and **delete** dunder methods that define the descriptor protocol.
-- [Data Validation](/python/08-advanced-topics/02-data-validation/): Demonstrates how to use descriptors to enforce validation rules on object attributes.
+- [Classes](/python/04-object-oriented/classes/): Shows how descriptors are used in class design, including properties, class methods, and static methods.
+- [Metaclasses](/python/04-object-oriented/metaclasses/): Explores how metaclasses can manipulate descriptors during class creation.
+- [Protocols and Dunder Methods](/python/08-advanced-topics/protocols-dunder-methods/): Explains the **get**, **set**, and **delete** dunder methods that define the descriptor protocol.
+- [Data Validation](/python/08-advanced-topics/data-validation/): Demonstrates how to use descriptors to enforce validation rules on object attributes.
 
 ## Related in this track
 
-- [Classes and Inheritance](/python/04-object-oriented/01-classes/)
-- [Metaclasses and Class Creation](/python/04-object-oriented/02-metaclasses/)
+- [Classes and Inheritance](/python/04-object-oriented/classes/)
+- [Metaclasses and Class Creation](/python/04-object-oriented/metaclasses/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "01 Remote Operations", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/01-remote-operations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "01 Remote Operations", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/remote-operations"}]
 }
 </script>
 
@@ -230,7 +230,7 @@ gitGraph
 
 :::caution
 those commits to a shared branch. If you have, see the
-[Golden Rule of Rebasing](/git/03-branching-and-merging/03-rebasing/#the-golden-rule-of-rebasing).
+[Golden Rule of Rebasing](/git/03-branching-and-merging/rebasing/#the-golden-rule-of-rebasing).
 
 ## Push
 
@@ -482,19 +482,19 @@ linked above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "01 Remote Operations", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/01-remote-operations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "01 Remote Operations", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/remote-operations"}]
 }
 </script>
 
 ## Cross-References
 
-- [Branching](/git/03-branching-and-merging/01-branching/) covers the local branching operations that determine what gets pushed to remotes.
-- [Workflows](/git/04-remotes-and-workflows/02-workflows/) defines the team conventions for how remote operations are structured and coordinated.
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/) extends remote operations into code review and collaborative merge processes.
+- [Branching](/git/03-branching-and-merging/branching/) covers the local branching operations that determine what gets pushed to remotes.
+- [Workflows](/git/04-remotes-and-workflows/workflows/) defines the team conventions for how remote operations are structured and coordinated.
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) extends remote operations into code review and collaborative merge processes.
 
 ## Related in this track
 
-- [Branching Strategies](/git/04-remotes-and-workflows/02-workflows/)
-- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/)
+- [Branching Strategies](/git/04-remotes-and-workflows/workflows/)
+- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/transfer-protocols-and-auth/)

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming"}]
 }
 </script>
 
@@ -141,7 +141,7 @@ try{ /*commands*/ }
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming"}]
 }
 </script>
 
@@ -338,7 +338,7 @@ class Car extends Vehicle {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming"}]
 }
 </script>
 
@@ -395,7 +395,7 @@ Programs. IB exams frequently include UML diagrams and ask you to interpret or c
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming"}]
 }
 </script>
 
@@ -443,7 +443,7 @@ Syllabus.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming"}]
 }
 </script>
 
@@ -493,7 +493,7 @@ for (int i = 0; i < matrix.length; i++) {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming"}]
 }
 </script>
 
@@ -544,7 +544,7 @@ for (int num : numbers) {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming"}]
 }
 </script>
 
@@ -647,7 +647,7 @@ void selectionSort(int[] arr) {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "8 Object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming"}, {"name": "1_object Oriented Programming", "url": "https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming"}]
 }
 </script>
 
@@ -694,7 +694,7 @@ void selectionSort(int[] arr) {
 | Topic                         | Site    | Link                                                                                                                |
 | ----------------------------- | ------- | ------------------------------------------------------------------------------------------------------------------- |
 | [Object-Oriented Programming] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/programming/02-object-oriented-programming) |
-| [Object-Oriented Programming] | IB      | [View](https://ib.wyattau.com/computer-science/8-object-oriented-programming/1_object-oriented-programming/) |
+| [Object-Oriented Programming] | IB      | [View](https://ib.wyattau.com/computer-science/8-object-oriented-programming/object-oriented-programming/) |
 
 </div>
 
@@ -706,4 +706,4 @@ void selectionSort(int[] arr) {
 
 - [Object Oriented Programming](./)
 - [IB Computer Science](/)
-- [Programming Fundamentals](/computer-science/7-control/1_programming-fundamentals/)
+- [Programming Fundamentals](/computer-science/7-control/programming-fundamentals/)

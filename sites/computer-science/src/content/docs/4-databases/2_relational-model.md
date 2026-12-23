@@ -13,7 +13,7 @@ description: "A over attributes is a set of tuples where Each is drawn from the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "2_relational Model", "url": "https://computer-science.wyattau.com/4-databases/2_relational-model"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "2_relational Model", "url": "https://computer-science.wyattau.com/4-databases/relational-model"}]
 }
 </script>
 
@@ -296,12 +296,12 @@ The relational model organizes data into tables with rows and columns, like a sp
 ## See Also
 
 - [Database Systems](./)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
-- [Problem Set](/4-databases/10_problem-set/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
+- [Problem Set](/4-databases/problem-set/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)

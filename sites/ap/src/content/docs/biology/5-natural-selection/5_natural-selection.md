@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "5 Natural Selection", "url": "https://ap.wyattau.com/biology/5-natural-selection"}, {"name": "5_natural Selection", "url": "https://ap.wyattau.com/biology/5-natural-selection/5_natural-selection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "5 Natural Selection", "url": "https://ap.wyattau.com/biology/5-natural-selection"}, {"name": "5_natural Selection", "url": "https://ap.wyattau.com/biology/5-natural-selection/natural-selection"}]
 }
 </script>
 
@@ -907,5 +907,5 @@ Biology explores how living things work, interact, and evolve. Cells are the bas
 
 ## Cross-References
 
-- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
-- [Heredity](/biology/4-heredity/4_heredity/)
+- [Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)
+- [Heredity](/biology/4-heredity/heredity/)

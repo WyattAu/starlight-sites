@@ -55,11 +55,11 @@ mapped to the national curriculum and organised by topic for easy navigation.
 
 ## Topics
 
-- **[1. Fundamentals](/computer-science/1-fundamentals/1_fundamentals/)**
-- **[2. Hardware](/computer-science/2-hardware/2_hardware/)**
-- **[3. Networks](/computer-science/3-networks/3_networks/)**
-- **[4. Algorithms](/computer-science/4-algorithms/4_algorithms/)**
-- **[5. Programming](/computer-science/5-programming/5_programming/)**
+- **[1. Fundamentals](/computer-science/1-fundamentals/fundamentals/)**
+- **[2. Hardware](/computer-science/2-hardware/hardware/)**
+- **[3. Networks](/computer-science/3-networks/networks/)**
+- **[4. Algorithms](/computer-science/4-algorithms/algorithms/)**
+- **[5. Programming](/computer-science/5-programming/programming/)**
 
 ## Topics Covered
 

@@ -13,7 +13,7 @@ description: "A is a statement that is either true or false. Propositional logic
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "1_propositional And Predicate Logic", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/1_propositional-and-predicate-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "1_propositional And Predicate Logic", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/propositional-and-predicate-logic"}]
 }
 </script>
 
@@ -384,12 +384,12 @@ Logic is the foundation of mathematical reasoning and computer science. Proposit
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)

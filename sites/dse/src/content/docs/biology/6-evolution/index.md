@@ -13,7 +13,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [1_evolution](/biology/6-evolution/1_evolution/)
+- [1_evolution](/biology/6-evolution/evolution/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Evolution and Ecology](/biology/2-ecology/1_ecology/)
+- [Evolution and Ecology](/biology/2-ecology/ecology/)
 - [Evolution and Ecology -- Diagnostic Tests](/biology/diagnostics/diag-evolution-ecology/)

@@ -635,7 +635,7 @@ Distributed systems face fundamental challenges: the CAP theorem states you can 
 | ----------------- | ----------------------------------------------------------- |
 | Databases         | [View](/2-systems/databases/)         |
 | Networking        | [View](/2-systems/networking/)        |
-| Operating Systems | [View](https://alevel.wyattau.com/computer-science/fundamentals/05-operating-systems/) |
+| Operating Systems | [View](https://alevel.wyattau.com/computer-science/fundamentals/operating-systems/) |
 
 </div>
 

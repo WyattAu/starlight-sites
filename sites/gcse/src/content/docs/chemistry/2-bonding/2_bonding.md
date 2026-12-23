@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Chemistry", "url": "https://gcse.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://gcse.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://gcse.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Chemistry", "url": "https://gcse.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://gcse.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://gcse.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -1302,6 +1302,6 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 ## Cross-References
 
 - [Chemistry](/chemistry/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
 - [Biology](/biology/)
-- [2 Organisation](/biology/2-organisation/2_organisation/)
+- [2 Organisation](/biology/2-organisation/organisation/)

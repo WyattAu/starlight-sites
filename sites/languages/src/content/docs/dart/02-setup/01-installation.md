@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "02 Setup", "url": "https://languages.wyattau.com/dart/02-setup"}, {"name": "01 Installation", "url": "https://languages.wyattau.com/dart/02-setup/01-installation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "02 Setup", "url": "https://languages.wyattau.com/dart/02-setup"}, {"name": "01 Installation", "url": "https://languages.wyattau.com/dart/02-setup/installation"}]
 }
 </script>
 
@@ -477,8 +477,8 @@ implementation, and key applications.
 
 ## Cross-References
 
-- **[Introduction to Dart](/dart/01-intro/):** Provides the language overview and motivation before diving into setup.
-- **[Entry Point](/dart/03-basics/01-entrypoint/):** First code you run after installation, the `main()` function.
-- **[Best Practices](/dart/04-best-practices/):** Configuration and tooling best practices once your environment is ready.
-- **[Error Handling](/dart/08-error-handling/):** Error handling setup and crash reporting integration for production apps.
+- **[Introduction to Dart](/dart/intro/):** Provides the language overview and motivation before diving into setup.
+- **[Entry Point](/dart/03-basics/entrypoint/):** First code you run after installation, the `main()` function.
+- **[Best Practices](/dart/best-practices/):** Configuration and tooling best practices once your environment is ready.
+- **[Error Handling](/dart/error-handling/):** Error handling setup and crash reporting integration for production apps.
 :::

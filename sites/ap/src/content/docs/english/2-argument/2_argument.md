@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "2 Argument", "url": "https://ap.wyattau.com/english/2-argument"}, {"name": "2_argument", "url": "https://ap.wyattau.com/english/2-argument/2_argument"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "2 Argument", "url": "https://ap.wyattau.com/english/2-argument"}, {"name": "2_argument", "url": "https://ap.wyattau.com/english/2-argument/argument"}]
 }
 </script>
 
@@ -233,5 +233,5 @@ Literature is a window into human experience across time and culture. Analysing 
 
 ## Cross-References
 
-- [Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/)
-- [Literary Analysis](https://alevel.wyattau.com/english/1-literary-analysis/1_literary-analysis/)
+- [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/)
+- [Literary Analysis](https://alevel.wyattau.com/english/1-literary-analysis/literary-analysis/)

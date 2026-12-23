@@ -971,4 +971,4 @@ Traits define shared behavior as interfaces, while generics enable code that wor
 
 - [Traits Generics](./)
 - [Rust](/)
-- [Classes and Inheritance](/dart/04-object-oriented/01-classes-and-inheritance/)
+- [Classes and Inheritance](/dart/04-object-oriented/classes-and-inheritance/)

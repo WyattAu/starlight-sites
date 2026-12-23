@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "04 Theory Of The Firm", "url": "https://alevel.wyattau.com/economics/microeconomics/04-theory-of-the-firm"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "04 Theory Of The Firm", "url": "https://alevel.wyattau.com/economics/microeconomics/theory-of-the-firm"}]
 }
 </script>
 
@@ -1318,14 +1318,14 @@ each approach.
 
 ## Cross-References
 
-- [Market Failure](/economics/microeconomics/03-market-failure/) covers externalities and government intervention that constrain firm behaviour and market outcomes.
-- [Labour Markets](/economics/microeconomics/05-labour-markets/) applies the monopsony and minimum wage models that extend the theory of the firm to factor markets.
-- [The Financial Sector](/economics/macro/03-the-financial-sector/) explains how interest rates and monetary policy affect firms' cost of borrowing and investment decisions.
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/) provides the demand and cost foundations used throughout the theory of the firm analysis.
+- [Market Failure](/economics/microeconomics/market-failure/) covers externalities and government intervention that constrain firm behaviour and market outcomes.
+- [Labour Markets](/economics/microeconomics/labour-markets/) applies the monopsony and minimum wage models that extend the theory of the firm to factor markets.
+- [The Financial Sector](/economics/macro/the-financial-sector/) explains how interest rates and monetary policy affect firms' cost of borrowing and investment decisions.
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/) provides the demand and cost foundations used throughout the theory of the firm analysis.
 
 ## Related in this track
 
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/)
-- [Distribution of Income](/economics/microeconomics/06-distribution-of-income/)
-- [Labour Markets](/economics/microeconomics/05-labour-markets/)
-- [Market Failure](/economics/microeconomics/03-market-failure/)
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)
+- [Distribution of Income](/economics/microeconomics/distribution-of-income/)
+- [Labour Markets](/economics/microeconomics/labour-markets/)
+- [Market Failure](/economics/microeconomics/market-failure/)

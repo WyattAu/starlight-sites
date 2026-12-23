@@ -11,7 +11,7 @@ categories: [DSE, Economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -49,7 +49,7 @@ an absolute advantage in ALL goods. For that, we need comparative advantage.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -172,7 +172,7 @@ Comparative advantage arises from differences between countries in:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -230,7 +230,7 @@ Year.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -324,7 +324,7 @@ production and allowing them to sell at a lower price.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -385,7 +385,7 @@ production and allowing them to sell at a lower price.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -472,7 +472,7 @@ Hong Kong runs a **current account surplus** because:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -600,7 +600,7 @@ trade balance improves.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -636,7 +636,7 @@ more expensive (increasing costs and imported inflation), and the current accoun
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -685,7 +685,7 @@ Exceeding 300%. This reflects:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -745,7 +745,7 @@ Exceeding 300%. This reflects:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -1189,7 +1189,7 @@ can create trade diversion that partially offsets the benefits of trade creation
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -1433,7 +1433,7 @@ If you get this wrong, revise: [Trade Barriers](#trade-barriers)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -1543,7 +1543,7 @@ currencies, making non-USD imports cheaper and HKD exports more expensive.
 
 </details>
 
-If you get this wrong, revise: [Exchange Rates and Inflation](/economics/7-international-trade/1_international-trade-and-finance/)
+If you get this wrong, revise: [Exchange Rates and Inflation](/economics/7-international-trade/international-trade-and-finance/)
 
 ### Problem 11: Balance of Payments and the Mundell-Fleming Model
 
@@ -1592,7 +1592,7 @@ the HKMA to expand the money supply, amplifying the stimulus.
 
 </details>
 
-If you get this wrong, revise: [Mundell-Fleming Model](/economics/7-international-trade/1_international-trade-and-finance/)
+If you get this wrong, revise: [Mundell-Fleming Model](/economics/7-international-trade/international-trade-and-finance/)
 
 ### Problem 12: Foreign Direct Investment and Development
 
@@ -1627,7 +1627,7 @@ now creates a growing primary income deficit in the BOP.
 
 </details>
 
-If you get this wrong, revise: [Foreign Direct Investment](/economics/7-international-trade/1_international-trade-and-finance/)
+If you get this wrong, revise: [Foreign Direct Investment](/economics/7-international-trade/international-trade-and-finance/)
 
 ---
 
@@ -1636,7 +1636,7 @@ If you get this wrong, revise: [Foreign Direct Investment](/economics/7-internat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/1_international-trade-and-finance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "7 International Trade", "url": "https://dse.wyattau.com/economics/7-international-trade"}, {"name": "1_international Trade And Finance", "url": "https://dse.wyattau.com/economics/7-international-trade/international-trade-and-finance"}]
 }
 </script>
 
@@ -1673,7 +1673,7 @@ loss $\to$ crisis. Reserves are finite; when exhausted, devaluation is forced.
 
 </details>
 
-If you get this wrong, revise: [Currency Crises](/economics/7-international-trade/1_international-trade-and-finance/)
+If you get this wrong, revise: [Currency Crises](/economics/7-international-trade/international-trade-and-finance/)
 
 ### Problem 14: Global Value Chains and Trade in Value Added
 
@@ -1710,7 +1710,7 @@ finance.
 
 </details>
 
-If you get this wrong, revise: [Global Value Chains](/economics/7-international-trade/1_international-trade-and-finance/)
+If you get this wrong, revise: [Global Value Chains](/economics/7-international-trade/international-trade-and-finance/)
 
 ### Problem 15: Development Strategies -- ISI vs Export Promotion
 
@@ -1751,7 +1751,7 @@ EP outperforms ISI because: (1) international competition forces efficiency; (2)
 markets enables scale economies; (3) export earnings provide foreign exchange; (4) EP is
 self-correcting (uncompetitive firms fail), while ISI rewards inefficiency.
 
-If you get this wrong, revise: [Development Strategies](/economics/7-international-trade/1_international-trade-and-finance/)
+If you get this wrong, revise: [Development Strategies](/economics/7-international-trade/international-trade-and-finance/)
 
 </details>
 

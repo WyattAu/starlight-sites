@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "03 References", "url": "https://tools.wyattau.com/git/02-fundamentals/03-references"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "03 References", "url": "https://tools.wyattau.com/git/02-fundamentals/references"}]
 }
 </script>
 
@@ -149,7 +149,7 @@ Saving the commit hash.
 ### Tags
 
 Tags are references stored at `.git/refs/tags/<tag-name>`. Unlike branches, tags **do not move**
-When new commits are created, they are static pointers. See [Git Objects](/git/02-fundamentals/02-git-objects/) for
+When new commits are created, they are static pointers. See [Git Objects](/git/02-fundamentals/git-objects/) for
 the distinction between lightweight and annotated tags.
 
 ### Remote References
@@ -300,7 +300,7 @@ $ git config gc.reflogExpire 30.days
 $ git reflog --date=iso
 ```
 
-See [Reflog](/git/05-advanced-topics/01-reflog/) for a deeper treatment.
+See [Reflog](/git/05-advanced-topics/reflog/) for a deeper treatment.
 
 ## Symbolic References
 
@@ -379,11 +379,11 @@ linked above.
 
 ## Cross-References
 
-- **[Git Objects](/git/02-fundamentals/02-git-objects/):** Covers the underlying object model (commits, trees, blobs) that references point to.
-- **[The Three Trees](/git/02-fundamentals/01-the-three-trees/):** Explains the working directory, staging area, and repository lifecycle.
-- **[Branching](/git/03-branching-and-merging/01-branching/):** Branch creation and management that uses references to track commit history.
+- **[Git Objects](/git/02-fundamentals/git-objects/):** Covers the underlying object model (commits, trees, blobs) that references point to.
+- **[The Three Trees](/git/02-fundamentals/the-three-trees/):** Explains the working directory, staging area, and repository lifecycle.
+- **[Branching](/git/03-branching-and-merging/branching/):** Branch creation and management that uses references to track commit history.
 
 ## Related in this track
 
-- [Git Objects](/git/02-fundamentals/02-git-objects/)
-- [The Three Trees](/git/02-fundamentals/01-the-three-trees/)
+- [Git Objects](/git/02-fundamentals/git-objects/)
+- [The Three Trees](/git/02-fundamentals/the-three-trees/)

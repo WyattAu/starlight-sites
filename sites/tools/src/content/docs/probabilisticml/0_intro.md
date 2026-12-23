@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "0_intro", "url": "https://tools.wyattau.com/probabilisticml/0_intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "0_intro", "url": "https://tools.wyattau.com/probabilisticml/intro"}]
 }
 </script>
 
@@ -219,5 +219,5 @@ finance.
 
 ## Cross-References
 
-- [Supervised Learning](/probabilisticml/1_fundamentals/1_supervised_learning/) - The foundation of predictive modeling that probabilistic methods extend
-- [Definitions](/probabilisticml/1_fundamentals/2_definitions/) - Mathematical foundations for probability and statistics
+- [Supervised Learning](/probabilisticml/1_fundamentals/supervised_learning/) - The foundation of predictive modeling that probabilistic methods extend
+- [Definitions](/probabilisticml/1_fundamentals/definitions/) - Mathematical foundations for probability and statistics

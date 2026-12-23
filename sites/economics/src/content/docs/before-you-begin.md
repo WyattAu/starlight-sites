@@ -76,7 +76,7 @@ Three tools, developed fully on the [mathematics site](https://mathematics.wyatt
   $\frac{dC}{dL} = \frac{\partial C}{\partial q} \cdot \frac{dq}{dL}$.
 - **Constrained optimisation (Lagrangian)**: maximise $u(x, y)$ subject to $p_x x + p_y y = m$.
   The Lagrangian $\mathcal{L} = u(x,y) - \lambda(p_x x + p_y y - m)$, first-order conditions in
-  $x$, $y$, $\lambda$, solve. The [micro track's consumer problem](/1-microeconomic-theory/2_utility-maximisation/)
+  $x$, $y$, $\lambda$, solve. The [micro track's consumer problem](/1-microeconomic-theory/utility-maximisation/)
   runs entirely on this.
 
 ### 5. Econometrics Preview: Randomness Enters

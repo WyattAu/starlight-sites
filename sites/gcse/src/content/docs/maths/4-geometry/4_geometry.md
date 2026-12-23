@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Maths", "url": "https://gcse.wyattau.com/maths"}, {"name": "4 Geometry", "url": "https://gcse.wyattau.com/maths/4-geometry"}, {"name": "4_geometry", "url": "https://gcse.wyattau.com/maths/4-geometry/4_geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Maths", "url": "https://gcse.wyattau.com/maths"}, {"name": "4 Geometry", "url": "https://gcse.wyattau.com/maths/4-geometry"}, {"name": "4_geometry", "url": "https://gcse.wyattau.com/maths/4-geometry/geometry"}]
 }
 </script>
 

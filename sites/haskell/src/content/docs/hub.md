@@ -77,7 +77,7 @@ Haskell is the purest functional programming language in mainstream use. Functio
 
 - [Introduction to Haskell](/00-intro/1_haskell-intro/), what Haskell is, purity, and the toolchain
 - Syntax Basics, function definitions, guards, and where clauses
-- [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), map, filter, fold, and function composition
+- [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), map, filter, fold, and function composition
 - Currying and Partial Application, all functions take one argument, function application
 - Laziness, lazy evaluation, infinite data structures, and thunks
 - Lists and Recursion, list comprehension, pattern matching, and recursive data structures
@@ -124,9 +124,9 @@ Type classes define interfaces for groups of types. They are similar to interfac
 
 - [Type Classes](/03-type-classes/1_type-classes/), the type classes track from Eq to Monad
 - Type Class Basics, defining type classes, deriving instances
-- [Standard Type Classes](https://java.wyattau.com/03-object-oriented/01-classes/), Eq, Ord, Show, Read, Num, Functor, Applicative, Monad
+- [Standard Type Classes](https://java.wyattau.com/03-object-oriented/classes/), Eq, Ord, Show, Read, Num, Functor, Applicative, Monad
 - Instance Resolution, how the compiler finds the right instance
-- [Multi-Parameter Type Classes](https://java.wyattau.com/03-object-oriented/01-classes/) and functional dependencies
+- [Multi-Parameter Type Classes](https://java.wyattau.com/03-object-oriented/classes/) and functional dependencies
 
 ### Key Concepts
 
@@ -192,7 +192,7 @@ These topics cover Haskell's deeper layers, applicatives, monoids, lenses, and p
 - Applicative Functors, pure, (<*>), and applicative style
 - Monoids and Folds, Monoid type class, foldMap, and monoidal aggregation
 - Lenses, focusing on parts of nested data structures
-- [Property-Based Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), QuickCheck, Arbitrary, and generative testing
+- [Property-Based Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), QuickCheck, Arbitrary, and generative testing
 
 ### Key Concepts
 

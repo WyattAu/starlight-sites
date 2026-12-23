@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -90,7 +90,7 @@ stomata:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -188,7 +188,7 @@ To sink in the phloem.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -273,7 +273,7 @@ fruit protects the seeds and aids in their dispersal.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -400,7 +400,7 @@ Phytochromes exist in two interconvertible forms:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -425,7 +425,7 @@ Phytochromes exist in two interconvertible forms:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -565,7 +565,7 @@ germination response --- a property known as phytochrome reversibility.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -700,7 +700,7 @@ Gibberellin-dependent.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -734,7 +734,7 @@ Gibberellin-dependent.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -857,20 +857,20 @@ the Resulting zygote and endosperm after fertilisation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Cell structure and membrane transport** --> Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/)
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/)
 - **Photosynthesis and biochemistry** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
-- **Genetics and meiosis** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
+- **Genetics and meiosis** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/genetics/)
 - **Human physiology -- gas exchange** --> Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/)
-- **Ecosystems and energy flow** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/1_ecology/)
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/)
+- **Ecosystems and energy flow** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/ecology/)
 
 ---
 
@@ -879,7 +879,7 @@ the Resulting zygote and endosperm after fertilisation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -924,7 +924,7 @@ Sucrose is unloaded from the sieve tube by:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -955,7 +955,7 @@ organic carbon (sugars) from the plant in return.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1041,7 +1041,7 @@ is broken when ABA levels decline (e.g., through cold stratification or leaching
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1086,7 +1086,7 @@ is broken when ABA levels decline (e.g., through cold stratification or leaching
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1140,7 +1140,7 @@ This demonstrated that the **last light exposure** determines the phytochrome st
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1181,7 +1181,7 @@ This demonstrated that the **last light exposure** determines the phytochrome st
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1271,7 +1271,7 @@ $35^\circ\mathrm{C}$ and $70\%$ humidity.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1493,7 +1493,7 @@ rate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1526,7 +1526,7 @@ rate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1736,25 +1736,25 @@ adaptations, Including the role of specific hormones and osmoprotectants.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **Cell membrane and transport**: Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for membrane structure,
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/) for membrane structure,
   osmosis, and active transport.
 - **Enzymes and protein structure**: Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/) for
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/) for
   enzyme kinetics and protein folding.
 - **Photosynthesis and light reactions**: Review
-  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/2_metabolism/) for light absorption, electron
+  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/metabolism/) for light absorption, electron
   transport, and the Calvin cycle.
 - **Genetics and gene expression**: Review
-  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/) for transcription factors
+  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/) for transcription factors
   and gene regulation in plant development.
-- **Ecology and biomes**: Review [.../4-ecology/1_ecology](/biology/4-ecology/1_ecology/) for plant
+- **Ecology and biomes**: Review [.../4-ecology/1_ecology](/biology/4-ecology/ecology/) for plant
   adaptations to different biomes and ecosystems.
 
 ---
@@ -1764,7 +1764,7 @@ adaptations, Including the role of specific hormones and osmoprotectants.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "7 Plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology"}, {"name": "1_plant Biology", "url": "https://ib.wyattau.com/biology/7-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1772,8 +1772,8 @@ adaptations, Including the role of specific hormones and osmoprotectants.
 
 | Topic           | Site | Link                                                                             |
 | --------------- | ---- | -------------------------------------------------------------------------------- |
-| [Plant Biology] | IB   | [View](https://ib.wyattau.com/biology/7-plant-biology/1_plant-biology/)   |
-| [Plant Biology] | DSE  | [View](https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology/) |
+| [Plant Biology] | IB   | [View](https://ib.wyattau.com/biology/7-plant-biology/plant-biology/)   |
+| [Plant Biology] | DSE  | [View](https://dse.wyattau.com/biology/5-plant-biology/plant-biology/) |
 
 </div>
 

@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "06 Sequences And Series", "url": "https://alevel.wyattau.com/maths/pure-mathematics/06-sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "06 Sequences And Series", "url": "https://alevel.wyattau.com/maths/pure-mathematics/sequences-and-series"}]
 }
 </script>
 
@@ -825,7 +825,7 @@ $$
 This is the formula for $n + 1$. ✓ $\blacksquare$
 
 </details>
-<b>If you get this wrong, revise:</b> [Proof by induction](/maths/pure-mathematics/13-proof/)
+<b>If you get this wrong, revise:</b> [Proof by induction](/maths/pure-mathematics/proof/)
 
 <hr />
 
@@ -886,7 +886,7 @@ $$
 $$
 
 </details>
-<b>If you get this wrong, revise:</b> [Method of differences](/maths/pure-mathematics/06-sequences-and-series/)
+<b>If you get this wrong, revise:</b> [Method of differences](/maths/pure-mathematics/sequences-and-series/)
 
 <hr />
 
@@ -989,7 +989,7 @@ Verification:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "06 Sequences And Series", "url": "https://alevel.wyattau.com/maths/pure-mathematics/06-sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "06 Sequences And Series", "url": "https://alevel.wyattau.com/maths/pure-mathematics/sequences-and-series"}]
 }
 </script>
 
@@ -1017,15 +1017,15 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/), Algebraic manipulation and partial fractions are essential for the method of differences.
-- [Proof](/maths/pure-mathematics/13-proof/), Mathematical induction is used to prove the sum formulas for arithmetic and geometric series.
-- [Functions](/maths/pure-mathematics/05-functions/), Exponential and logarithmic functions arise in the analysis of geometric series convergence.
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/), Solving equations for unknown parameters in sequences draws on the equation-solving methods developed here.
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/), Algebraic manipulation and partial fractions are essential for the method of differences.
+- [Proof](/maths/pure-mathematics/proof/), Mathematical induction is used to prove the sum formulas for arithmetic and geometric series.
+- [Functions](/maths/pure-mathematics/functions/), Exponential and logarithmic functions arise in the analysis of geometric series convergence.
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/), Solving equations for unknown parameters in sequences draws on the equation-solving methods developed here.
 :::
 
 ## Related in this track
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/)
-- [Binomial Expansion](/maths/pure-mathematics/07-binomial-expansion/)
-- [Coordinates and Geometry](/maths/pure-mathematics/04-coordinates-and-geometry/)
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/)
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/)
+- [Binomial Expansion](/maths/pure-mathematics/binomial-expansion/)
+- [Coordinates and Geometry](/maths/pure-mathematics/coordinates-and-geometry/)
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/)

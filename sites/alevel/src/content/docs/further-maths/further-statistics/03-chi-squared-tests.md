@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -395,7 +395,7 @@ $\nu = 4 - 1 - 1 = 2$. Critical value: $\chi^2_{0.05,\,2} = 5.991$.
 $6.204 > 5.991$: **reject** $H_0$. Evidence the data does not follow Poisson.
 
 **If you get this wrong, revise:**
-[Worked example: Poisson goodness of fit](/further-maths/further-statistics/03-chi-squared-tests/), Section 2.6.
+[Worked example: Poisson goodness of fit](/further-maths/further-statistics/chi-squared-tests/), Section 2.6.
 
 </details>
 
@@ -980,7 +980,7 @@ it uses up one piece of information from the data.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1183,7 +1183,7 @@ $10.87 > 3.84$: **reject** $H_0$. Significant association between region and tea
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1207,7 +1207,7 @@ $10.87 > 3.84$: **reject** $H_0$. Significant association between region and tea
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1272,7 +1272,7 @@ and column variables.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1300,7 +1300,7 @@ Hypothesis testing relies on understanding significance levels, $p$-values, and 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1337,7 +1337,7 @@ Hypothesis testing relies on understanding significance levels, $p$-values, and 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1388,7 +1388,7 @@ the test.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1432,7 +1432,7 @@ The chi-squared test is related to:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1494,7 +1494,7 @@ A normal distribution.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1545,7 +1545,7 @@ Values with $|r_i| > 2$ indicate significant deviations.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1592,7 +1592,7 @@ Fisher's exact test should be used when:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/03-chi-squared-tests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "03 Chi Squared Tests", "url": "https://alevel.wyattau.com/further-maths/further-statistics/chi-squared-tests"}]
 }
 </script>
 
@@ -1633,9 +1633,9 @@ Unfair.
 - [Advanced Genetics](/biology/genetics-advanced/) -- The chi-squared test is used to analyse genetic ratios and test for linkage in dihybrid crosses.
 - [Biodiversity, Classification and Evolution](/biology/biodiversity-classification-evolution/) -- Statistical analysis of species diversity and distribution data uses chi-squared tests.
 - [Data Analysis](/maths/diagnostics/diag-correlation-and-regression/) -- Regression analysis and correlation complement the categorical data analysis provided by chi-squared tests.
-- [Further Probability](/maths/statistics/03-probability/) -- Probability distributions underpin the expected frequencies used in chi-squared calculations.
+- [Further Probability](/maths/statistics/probability/) -- Probability distributions underpin the expected frequencies used in chi-squared calculations.
 
 ## Related in this track
 
-- [Exponential Distribution and Continuous Random Variables](/further-maths/further-statistics/02-exponential-and-continuous-random-variables/)
-- [Poisson and Geometric Distributions](/further-maths/further-statistics/01-poisson-and-geometric-distributions/)
+- [Exponential Distribution and Continuous Random Variables](/further-maths/further-statistics/exponential-and-continuous-random-variables/)
+- [Poisson and Geometric Distributions](/further-maths/further-statistics/poisson-and-geometric-distributions/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -899,7 +899,7 @@ Therefore: $\displaystyle\sum_{k=1}^{n-1}\frac{1}{1 - \omega^k} = \frac{n - 1}{2
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1027,7 +1027,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1051,7 +1051,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1113,7 +1113,7 @@ $y = 6$ or $y = 0$. So $z = 6i$ or $z = 0$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1122,7 +1122,7 @@ $y = 6$ or $y = 0$. So $z = 6i$ or $z = 0$.
 ### 11.1 Complex numbers and matrices
 
 Complex eigenvalues of 2×2 matrices correspond to rotation-scaling transformations. See
-[Matrices](/further-maths/pure-mathematics/02-matrices/).
+[Matrices](/further-maths/pure-mathematics/matrices/).
 
 ### 11.2 Complex numbers and hyperbolic functions
 
@@ -1132,7 +1132,7 @@ $e^{ix} = \cos x + i\sin x$ connects exponential, trigonometric, and hyperbolic 
 ### 11.3 Complex numbers and polar coordinates
 
 Argand diagrams and polar form $(r, \theta)$ connect to polar coordinates. See
-[Polar Coordinates](/further-maths/pure-mathematics/05-polar-coordinates/).
+[Polar Coordinates](/further-maths/pure-mathematics/polar-coordinates/).
 
 ---
 
@@ -1141,7 +1141,7 @@ Argand diagrams and polar form $(r, \theta)$ connect to polar coordinates. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1169,7 +1169,7 @@ Argand diagrams and polar form $(r, \theta)$ connect to polar coordinates. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1217,7 +1217,7 @@ $|z_1 z_2| = r_1 r_2 = |z_1||z_2|$. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1275,7 +1275,7 @@ These are essential for deriving trigonometric identities and solving certain in
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1331,7 +1331,7 @@ the equation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1382,7 +1382,7 @@ Key properties:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1447,7 +1447,7 @@ $\boxed{|z-w| = 5}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1489,7 +1489,7 @@ De Moivre's theorem connects complex numbers to number theory:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/01-complex-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "01 Complex Numbers", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/complex-numbers"}]
 }
 </script>
 
@@ -1536,14 +1536,14 @@ four sides. $\blacksquare$
 
 ## Cross-References
 
-- [Further Algebra and Functions](/further-maths/pure-mathematics/03-further-algebra/) -- Polynomial roots and factor theorem are extended to the complex domain in this topic.
-- [Matrices](/further-maths/pure-mathematics/02-matrices/) -- Linear transformations in the complex plane can be represented using matrix multiplication.
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/) -- Integration of complex-valued functions and residue theory build on the algebraic foundations here.
+- [Further Algebra and Functions](/further-maths/pure-mathematics/further-algebra/) -- Polynomial roots and factor theorem are extended to the complex domain in this topic.
+- [Matrices](/further-maths/pure-mathematics/matrices/) -- Linear transformations in the complex plane can be represented using matrix multiplication.
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/) -- Integration of complex-valued functions and residue theory build on the algebraic foundations here.
 - [Mechanics](/physics/mechanics/) -- Oscillations and wave motion in physics are logically described using complex exponentials.
 
 ## Related in this track
 
-- [Further Algebra](/further-maths/pure-mathematics/03-further-algebra/)
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/)
-- [Matrices](/further-maths/pure-mathematics/02-matrices/)
-- [Vectors in 3D](/further-maths/pure-mathematics/09-vectors-in-3d/)
+- [Further Algebra](/further-maths/pure-mathematics/further-algebra/)
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/)
+- [Matrices](/further-maths/pure-mathematics/matrices/)
+- [Vectors in 3D](/further-maths/pure-mathematics/vectors-in-3d/)

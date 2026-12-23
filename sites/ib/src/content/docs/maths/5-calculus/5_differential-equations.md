@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -35,7 +35,7 @@ or boundary conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -104,7 +104,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -196,7 +196,7 @@ Using $y(0) = 1$: $1 = -2 + C \implies C = 3$. Hence $y = 3e^{3x} - 2$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -299,7 +299,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -463,7 +463,7 @@ The **terminal velocity** is $v_T = \dfrac{mg}{k}$ (as $t \to \infty$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -555,7 +555,7 @@ behaviour Of the DE (equilibrium, asymptotes, periodicity).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -750,7 +750,7 @@ Error: $|1.522 - 1.505| \approx 0.017$ Roughly $1.1\%$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -799,7 +799,7 @@ A differential equation is a sentence about change. It does not tell you where y
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -835,16 +835,16 @@ A differential equation is a sentence about change. It does not tell you where y
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
 ## Cross-References
 
 - **Integration techniques** used in solving DEs: see
-  [Integration Techniques](/maths/5-calculus/3_integration-techniques/)
+  [Integration Techniques](/maths/5-calculus/integration-techniques/)
 - **Maclaurin series** arise when linearising DE solutions: see
-  [Sequences and Series](/maths/5-calculus/6_sequences-and-series/)
+  [Sequences and Series](/maths/5-calculus/sequences-and-series/)
 
 For the A-Level Further Maths treatment of this topic, see
 [Differential Equations](https://alevel.wyattau.com/docs/further-maths/pure-mathematics/differential-equations).
@@ -856,7 +856,7 @@ For the A-Level Further Maths treatment of this topic, see
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/5_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "5_differential Equations", "url": "https://ib.wyattau.com/maths/5-calculus/differential-equations"}]
 }
 </script>
 
@@ -875,7 +875,7 @@ and building a personal test matrix.
 | Topic                    | Site       | Link                                                                                                                  |
 | ------------------------ | ---------- | --------------------------------------------------------------------------------------------------------------------- |
 | [Differential Equations] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/further-maths/pure-mathematics/07-differential-equations) |
-| [Differential Equations] | IB         | [View](https://ib.wyattau.com/maths/5-calculus/5_differential-equations/)                                      |
+| [Differential Equations] | IB         | [View](https://ib.wyattau.com/maths/5-calculus/differential-equations/)                                      |
 | [Differential Equations] | University | [View](https://mathematics.wyattau.com/)    |
 
 </div>
@@ -897,12 +897,12 @@ Regular practice with a variety of question types is essential to build fluency 
 applying these mathematical techniques. | [Differential Equations] | A-Level |
 [View](https://alevel-maths-physics.wyattau.com/docs/alevel/further-maths/pure-mathematics/07-differential-equations)
 | | [Differential Equations] | IB |
-[View](https://ib.wyattau.com/maths/5-calculus/5_differential-equations/) | | [Differential
+[View](https://ib.wyattau.com/maths/5-calculus/differential-equations/) | | [Differential
 Equations] | University |
 [View](https://mathematics.wyattau.com/)
 |
 
 ## Related in this track
 
-- [Integration Techniques](/maths/5-calculus/3_integration-techniques/)
-- [Sequences and Series](/maths/5-calculus/6_sequences-and-series/)
+- [Integration Techniques](/maths/5-calculus/integration-techniques/)
+- [Sequences and Series](/maths/5-calculus/sequences-and-series/)

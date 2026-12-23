@@ -12,7 +12,7 @@ description: "A-Level Geography Glacial Systems and Landscapes notes covering ke
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -34,7 +34,7 @@ land surface is currently covered by glaciers and ice sheets, but during the las
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -70,7 +70,7 @@ land surface is currently covered by glaciers and ice sheets, but during the las
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -160,7 +160,7 @@ or encounters a flattening of gradient. Glacial deposits (till) are characterist
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -208,7 +208,7 @@ or encounters a flattening of gradient. Glacial deposits (till) are characterist
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -255,7 +255,7 @@ Alaska, and high mountain areas.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -296,7 +296,7 @@ Glacial landforms and deposits provide crucial evidence for understanding past c
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -368,7 +368,7 @@ Monitoring Network (GLAMOS) reported that Swiss glaciers lost over 6% of their r
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -383,7 +383,7 @@ A glacier behaves like an incredibly slow-moving river of ice. It flows downhill
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -410,7 +410,7 @@ A glacier behaves like an incredibly slow-moving river of ice. It flows downhill
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -478,7 +478,7 @@ Mayo, Ireland.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -504,7 +504,7 @@ Mayo, Ireland.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/3_glacial-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "3_glacial Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/glacial-systems"}]
 }
 </script>
 
@@ -516,10 +516,10 @@ Mayo, Ireland.
 
 - **[Physical Geography](/geography/flashcards-physical-geography/):** Physical geography studies natural Earth processes
 - **[Human Geography](/geography/flashcards-human-geography/):** Human geography studies people-environment interactions
-- **[Fieldwork](/geography/3-fieldwork/1_fieldwork-methodology/):** Fieldwork methods apply to geographic study
+- **[Fieldwork](/geography/3-fieldwork/fieldwork-methodology/):** Fieldwork methods apply to geographic study
 
 ## Related in this track
 
-- [Coastal Systems and Landscapes](/geography/1-physical-geography/2_coastal-systems/)
-- [Hazards](/geography/1-physical-geography/4_hazards/)
-- [Water and Carbon Cycles](/geography/1-physical-geography/1_water-and-carbon-cycles/)
+- [Coastal Systems and Landscapes](/geography/1-physical-geography/coastal-systems/)
+- [Hazards](/geography/1-physical-geography/hazards/)
+- [Water and Carbon Cycles](/geography/1-physical-geography/water-and-carbon-cycles/)

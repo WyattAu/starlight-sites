@@ -16,7 +16,7 @@ description: "A-Level Psychology Memory notes covering key definitions, core con
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "3 Memory", "url": "https://alevel.wyattau.com/psychology/3-memory"}, {"name": "1_memory", "url": "https://alevel.wyattau.com/psychology/3-memory/1_memory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "3 Memory", "url": "https://alevel.wyattau.com/psychology/3-memory"}, {"name": "1_memory", "url": "https://alevel.wyattau.com/psychology/3-memory/memory"}]
 }
 </script>
 
@@ -449,5 +449,5 @@ The mind works like an information processing system. Perception filters raw sen
 ## Cross-References
 
 - [Research Methods](https://ib.wyattau.com/psychology/research-methods/)
-- [Approaches in Psychology](/psychology/6-approaches/1_approaches-in-psychology/)
-- [Biopsychology](/psychology/7-biopsychology/1_biopsychology/)
+- [Approaches in Psychology](/psychology/6-approaches/approaches-in-psychology/)
+- [Biopsychology](/psychology/7-biopsychology/biopsychology/)

@@ -13,7 +13,7 @@ description: "A holds on relation if for any two tuples in Comprehensive educati
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "4_normalisation", "url": "https://computer-science.wyattau.com/4-databases/4_normalisation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "4_normalisation", "url": "https://computer-science.wyattau.com/4-databases/normalisation"}]
 }
 </script>
 
@@ -294,16 +294,16 @@ Normalization is the process of breaking a large, messy table into smaller, well
 
 ## Cross-References
 
-- **[Relational Model](/4-databases/2_relational-model/):** Relational model fundamentals.
-- **[Indexing](/4-databases/5_indexing/):** Index structures for normalised schemas.
-- **[Query Optimisation](/4-databases/7_query-optimisation/):** How normalisation affects query planning.
+- **[Relational Model](/4-databases/relational-model/):** Relational model fundamentals.
+- **[Indexing](/4-databases/indexing/):** Index structures for normalised schemas.
+- **[Query Optimisation](/4-databases/query-optimisation/):** How normalisation affects query planning.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)

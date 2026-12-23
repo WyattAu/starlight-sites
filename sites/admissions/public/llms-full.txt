@@ -3342,7 +3342,7 @@ When working with mat preparation, follow a structured approach:
 | TMUA Preparation | WyattsNotes  | [View](/tmua-preparation/)                                    |
 | STEP Preparation | WyattsNotes  | [View](/step-preparation/)                                    |
 | Real Analysis    | WyattsNotes  | [View](https://mathematics.wyattau.com/3-real-analysis/)                                      |
-| Probability      | WyattsNotes  | [View](https://alevel.wyattau.com/maths/statistics/03-probability/)                                        |
+| Probability      | WyattsNotes  | [View](https://alevel.wyattau.com/maths/statistics/probability/)                                        |
 
 </div>
 
@@ -4187,8 +4187,8 @@ When working with step preparation, follow a structured approach:
 | STEP Support Programme     | Cambridge            | [View](https://maths.org/step/)                                                 |
 | MAT Preparation            | WyattsNotes          | [View](/mat-preparation/)                             |
 | TMUA Preparation           | WyattsNotes          | [View](/tmua-preparation/)                            |
-| Calculus, Differentiation | WyattsNotes          | [View](https://alevel.wyattau.com/maths/pure-mathematics/10-differentiation/)                           |
-| Calculus, Integration     | WyattsNotes          | [View](https://alevel.wyattau.com/maths/pure-mathematics/11-integration/)                               |
+| Calculus, Differentiation | WyattsNotes          | [View](https://alevel.wyattau.com/maths/pure-mathematics/differentiation/)                           |
+| Calculus, Integration     | WyattsNotes          | [View](https://alevel.wyattau.com/maths/pure-mathematics/integration/)                               |
 
 </div>
 
@@ -4783,7 +4783,7 @@ When working with tmua preparation, follow a structured approach:
 | TMUA Practice Papers | UAT         | [View](https://uat.ucl.ac.uk/tmua/practice-papers)   |
 | MAT Preparation      | WyattsNotes | [View](/mat-preparation/)  |
 | STEP Preparation     | WyattsNotes | [View](/step-preparation/) |
-| Probability          | WyattsNotes | [View](https://alevel.wyattau.com/maths/statistics/03-probability/)     |
+| Probability          | WyattsNotes | [View](https://alevel.wyattau.com/maths/statistics/probability/)     |
 | Real Analysis        | WyattsNotes | [View](https://mathematics.wyattau.com/3-real-analysis/)   |
 
 </div>

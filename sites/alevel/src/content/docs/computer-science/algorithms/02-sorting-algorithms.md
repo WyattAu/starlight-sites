@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms"}, {"name": "02 Sorting Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms/02-sorting-algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms"}, {"name": "02 Sorting Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms/sorting-algorithms"}]
 }
 </script>
 
@@ -582,8 +582,8 @@ $O(d(n + b))$ where $d$ is the number of digits and $b$ is the base.
 </details>
 
 For revision on data structures used in sorting, see
-[Trees](/computer-science/data-structures/04-trees/) (heap sort) and
-[Linked Lists](/computer-science/data-structures/02-linked-lists/) (merge sort).
+[Trees](/computer-science/data-structures/trees/) (heap sort) and
+[Linked Lists](/computer-science/data-structures/linked-lists/) (merge sort).
 
 ## Common Pitfalls
 
@@ -613,6 +613,6 @@ For revision on data structures used in sorting, see
 
 ## Related in this track
 
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
-- [Graph Algorithms](/computer-science/algorithms/03-graph-algorithms/)
-- [Searching Algorithms](/computer-science/algorithms/01-searching-algorithms/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)
+- [Graph Algorithms](/computer-science/algorithms/graph-algorithms/)
+- [Searching Algorithms](/computer-science/algorithms/searching-algorithms/)

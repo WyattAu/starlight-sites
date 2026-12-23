@@ -13,7 +13,7 @@ description: "Construct a DFA over that accepts exactly those strings whose Leng
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/6-theory-of-computation/7_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/6-theory-of-computation/problem-set"}]
 }
 </script>
 
@@ -209,12 +209,12 @@ $\blacksquare$
 ## See Also
 
 - [Theory of Computation](./)
-- [Introduction](/6-theory-of-computation/1_introduction/)
-- [Regular Languages](/6-theory-of-computation/2_regular-languages/)
+- [Introduction](/6-theory-of-computation/introduction/)
+- [Regular Languages](/6-theory-of-computation/regular-languages/)
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)

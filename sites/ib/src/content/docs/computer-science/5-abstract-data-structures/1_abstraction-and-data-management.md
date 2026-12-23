@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "5 Abstract Data Structures", "url": "https://ib.wyattau.com/computer-science/5-abstract-data-structures"}, {"name": "1_abstraction And Data Management", "url": "https://ib.wyattau.com/computer-science/5-abstract-data-structures/1_abstraction-and-data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "5 Abstract Data Structures", "url": "https://ib.wyattau.com/computer-science/5-abstract-data-structures"}, {"name": "1_abstraction And Data Management", "url": "https://ib.wyattau.com/computer-science/5-abstract-data-structures/abstraction-and-data-management"}]
 }
 </script>
 
@@ -1703,7 +1703,7 @@ practical implementation, and key applications.
 | Topic             | Site       | Link                                                                                                                 |
 | ----------------- | ---------- | -------------------------------------------------------------------------------------------------------------------- |
 | [Data Structures] | A-Level    | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/data-structures/01-arrays-and-records)       |
-| [Data Structures] | IB         | [View](https://ib.wyattau.com/computer-science/5-abstract-data-structures/1_abstraction-and-data-management/) |
+| [Data Structures] | IB         | [View](https://ib.wyattau.com/computer-science/5-abstract-data-structures/abstraction-and-data-management/) |
 | [Data Structures] | University | [View](https://computer-science.wyattau.com/)    |
 
 </div>
@@ -1715,7 +1715,7 @@ practical implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "5 Abstract Data Structures", "url": "https://ib.wyattau.com/computer-science/5-abstract-data-structures"}, {"name": "1_abstraction And Data Management", "url": "https://ib.wyattau.com/computer-science/5-abstract-data-structures/1_abstraction-and-data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "5 Abstract Data Structures", "url": "https://ib.wyattau.com/computer-science/5-abstract-data-structures"}, {"name": "1_abstraction And Data Management", "url": "https://ib.wyattau.com/computer-science/5-abstract-data-structures/abstraction-and-data-management"}]
 }
 </script>
 
@@ -1741,4 +1741,4 @@ Data management is about organising information efficiently. A database stores d
 
 - [Abstract Data Structures](./)
 - [IB Computer Science](/)
-- [Measurement and Data Processing](/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing/)
+- [Measurement and Data Processing](/chemistry/11-measurement-and-data-processing/measurement-and-data-processing/)

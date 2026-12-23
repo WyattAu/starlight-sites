@@ -13,7 +13,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [1_pre1900_poetry](/english/9-pre-1900-poetry/1_pre1900_poetry/)
+- [1_pre1900_poetry](/english/9-pre-1900-poetry/pre1900_poetry/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Poetry Analysis](/english/2-poetry/1_poetry-analysis/)
+- [Poetry Analysis](/english/2-poetry/poetry-analysis/)
 - [Index](/english/2-poetry/)

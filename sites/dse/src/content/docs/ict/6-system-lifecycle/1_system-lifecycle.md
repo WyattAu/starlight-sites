@@ -13,7 +13,7 @@ categories: "- DSE - ICT"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -32,7 +32,7 @@ initial problem Identification through to ongoing maintenance.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -64,7 +64,7 @@ systems. It consists of distinct phases, each with specific activities and deliv
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -191,7 +191,7 @@ improve economic feasibility.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -268,7 +268,7 @@ DFDs show how data flows through a system. They use four symbols:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -348,7 +348,7 @@ Moving data from the old system to the new system requires careful planning.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -418,7 +418,7 @@ A system accepts student scores (0--100) and calculates grades.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -461,7 +461,7 @@ A system accepts student scores (0--100) and calculates grades.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -510,7 +510,7 @@ A formal review conducted after the system has been in use for a defined period 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -541,7 +541,7 @@ underestimated during the initial project planning.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -626,7 +626,7 @@ on The critical path delays the entire project.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -675,7 +675,7 @@ managed To ensure successful adoption.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -719,7 +719,7 @@ managed To ensure successful adoption.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
@@ -982,12 +982,12 @@ including key principles and practical applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/1_system-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "6 System Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle"}, {"name": "1_system Lifecycle", "url": "https://dse.wyattau.com/ict/6-system-lifecycle/system-lifecycle"}]
 }
 </script>
 
 ## Cross-References
 
-- [Web Development and Multimedia](/ict/7-web-and-multimedia/1_web-development-and-multimedia/) applies system lifecycle stages to web application development projects.
-- [Programming and Databases](/ict/3-programming-and-databases/2_programming-and-databases/) covers the implementation phase of the system lifecycle where code and data structures are built.
-- [Network Security](/ict/8-network-security/1_network-security-and-social-implications/) addresses security considerations that must be integrated throughout the system lifecycle.
+- [Web Development and Multimedia](/ict/7-web-and-multimedia/web-development-and-multimedia/) applies system lifecycle stages to web application development projects.
+- [Programming and Databases](/ict/3-programming-and-databases/programming-and-databases/) covers the implementation phase of the system lifecycle where code and data structures are built.
+- [Network Security](/ict/8-network-security/network-security-and-social-implications/) addresses security considerations that must be integrated throughout the system lifecycle.

@@ -16,7 +16,7 @@ description: "A-Level History The Cold War 1945-1991 notes covering key definiti
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "5 Cold War", "url": "https://alevel.wyattau.com/history/5-cold-war"}, {"name": "1_cold War", "url": "https://alevel.wyattau.com/history/5-cold-war/1_cold-war"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "5 Cold War", "url": "https://alevel.wyattau.com/history/5-cold-war"}, {"name": "1_cold War", "url": "https://alevel.wyattau.com/history/5-cold-war/cold-war"}]
 }
 </script>
 
@@ -370,5 +370,5 @@ why the Cold War ended when it did.
 ## Cross-References
 
 - **[Source Analysis](/history/diagnostics/diag-source-analysis/):** Source analysis skills support historical study
-- **[Essay Techniques](/history/11-essay-techniques/1_essay_techniques/):** Essay writing is essential for history
-- **[Tudor England](/history/2-tudor-england/1_tudor-england/):** Tudor period provides rich historical material
+- **[Essay Techniques](/history/11-essay-techniques/essay_techniques/):** Essay writing is essential for history
+- **[Tudor England](/history/2-tudor-england/tudor-england/):** Tudor period provides rich historical material

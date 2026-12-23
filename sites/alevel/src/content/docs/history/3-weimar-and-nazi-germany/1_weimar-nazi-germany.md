@@ -16,7 +16,7 @@ description: "A-Level History Weimar and Nazi Germany 1918-1945 notes covering k
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "3 Weimar And Nazi Germany", "url": "https://alevel.wyattau.com/history/3-weimar-and-nazi-germany"}, {"name": "1_weimar Nazi Germany", "url": "https://alevel.wyattau.com/history/3-weimar-and-nazi-germany/1_weimar-nazi-germany"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "3 Weimar And Nazi Germany", "url": "https://alevel.wyattau.com/history/3-weimar-and-nazi-germany"}, {"name": "1_weimar Nazi Germany", "url": "https://alevel.wyattau.com/history/3-weimar-and-nazi-germany/weimar-nazi-germany"}]
 }
 </script>
 
@@ -323,5 +323,5 @@ testimony.
 ## Cross-References
 
 - **[Source Analysis](/history/diagnostics/diag-source-analysis/):** Source analysis skills support historical study
-- **[Essay Techniques](/history/11-essay-techniques/1_essay_techniques/):** Essay writing is essential for history
-- **[Tudor England](/history/2-tudor-england/1_tudor-england/):** Tudor period provides rich historical material
+- **[Essay Techniques](/history/11-essay-techniques/essay_techniques/):** Essay writing is essential for history
+- **[Tudor England](/history/2-tudor-england/tudor-england/):** Tudor period provides rich historical material

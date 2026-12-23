@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "04 Object Oriented", "url": "https://dart.wyattau.com/04-object-oriented"}, {"name": "01 Classes And Inheritance", "url": "https://dart.wyattau.com/04-object-oriented/01-classes-and-inheritance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "04 Object Oriented", "url": "https://dart.wyattau.com/04-object-oriented"}, {"name": "01 Classes And Inheritance", "url": "https://dart.wyattau.com/04-object-oriented/classes-and-inheritance"}]
 }
 </script>
 

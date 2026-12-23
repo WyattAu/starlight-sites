@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation"}]
 }
 </script>
 
@@ -242,7 +242,7 @@ require numbers ranging from 1 to a trillion. The logarithmic decibel scale comp
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation"}]
 }
 </script>
 
@@ -369,7 +369,7 @@ Background radiation comes from:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation"}]
 }
 </script>
 
@@ -409,7 +409,7 @@ Background radiation comes from:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/5_waves-radiation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Physics", "url": "https://highers.wyattau.com/physics"}, {"name": "5 Waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation"}, {"name": "5_waves Radiation", "url": "https://highers.wyattau.com/physics/5-waves-radiation/waves-radiation"}]
 }
 </script>
 
@@ -911,6 +911,6 @@ Where $\tau$ is the dead time.
 
 ## Cross-References
 
-- [Electricity](/physics/3-electricity/3_electricity/) -- Electromagnetic waves are produced by oscillating charges, connecting wave theory to electricity.
-- [Particles and Waves](/physics/4-particles-waves/4_particles-waves/) -- Wave-particle duality shows that particles exhibit wave properties, bridging classical and quantum physics.
-- [Trigonometry](/maths/2-trigonometry/2_trigonometry/) -- Wave equations use trigonometric functions to describe amplitude, wavelength, and phase.
+- [Electricity](/physics/3-electricity/electricity/) -- Electromagnetic waves are produced by oscillating charges, connecting wave theory to electricity.
+- [Particles and Waves](/physics/4-particles-waves/particles-waves/) -- Wave-particle duality shows that particles exhibit wave properties, bridging classical and quantum physics.
+- [Trigonometry](/maths/2-trigonometry/trigonometry/) -- Wave equations use trigonometric functions to describe amplitude, wavelength, and phase.

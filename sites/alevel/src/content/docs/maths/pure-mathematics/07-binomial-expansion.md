@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "07 Binomial Expansion", "url": "https://alevel.wyattau.com/maths/pure-mathematics/07-binomial-expansion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "07 Binomial Expansion", "url": "https://alevel.wyattau.com/maths/pure-mathematics/binomial-expansion"}]
 }
 </script>
 
@@ -1083,7 +1083,7 @@ Validity: the most restrictive condition is $|x| \lt 1/2$ (from $(1-2x)^{-1}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "07 Binomial Expansion", "url": "https://alevel.wyattau.com/maths/pure-mathematics/07-binomial-expansion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "07 Binomial Expansion", "url": "https://alevel.wyattau.com/maths/pure-mathematics/binomial-expansion"}]
 }
 </script>
 
@@ -1121,14 +1121,14 @@ $$
 
 ## Cross-References
 
-- [Sequences and Series](/maths/pure-mathematics/06-sequences-and-series/) -- Binomial expansions for negative or fractional powers produce infinite series, directly linking to convergence of series.
-- [Proof](/maths/pure-mathematics/13-proof/) -- The binomial theorem is proved by induction, and binomial coefficient identities appear frequently in proof questions.
-- [Differentiation](/maths/pure-mathematics/10-differentiation/) -- The derivative of $x^n$ is proved using the binomial theorem applied to $(x+h)^n$.
-- [Integration](/maths/pure-mathematics/11-integration/) -- Binomial expansions are used to integrate functions that cannot be handled by standard rules.
+- [Sequences and Series](/maths/pure-mathematics/sequences-and-series/) -- Binomial expansions for negative or fractional powers produce infinite series, directly linking to convergence of series.
+- [Proof](/maths/pure-mathematics/proof/) -- The binomial theorem is proved by induction, and binomial coefficient identities appear frequently in proof questions.
+- [Differentiation](/maths/pure-mathematics/differentiation/) -- The derivative of $x^n$ is proved using the binomial theorem applied to $(x+h)^n$.
+- [Integration](/maths/pure-mathematics/integration/) -- Binomial expansions are used to integrate functions that cannot be handled by standard rules.
 
 ## Related in this track
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/)
-- [Coordinates and Geometry](/maths/pure-mathematics/04-coordinates-and-geometry/)
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/)
-- [Functions](/maths/pure-mathematics/05-functions/)
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/)
+- [Coordinates and Geometry](/maths/pure-mathematics/coordinates-and-geometry/)
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/)
+- [Functions](/maths/pure-mathematics/functions/)

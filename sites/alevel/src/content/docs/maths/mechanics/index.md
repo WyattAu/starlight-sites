@@ -192,5 +192,5 @@ Mechanics is the art of predicting what happens next when objects push, pull, an
 ## See Also
 
 - [Maths](..)
-- [Kinematics](/maths/mechanics/01-kinematics/)
-- [Moments](/maths/mechanics/03-moments/)
+- [Kinematics](/maths/mechanics/kinematics/)
+- [Moments](/maths/mechanics/moments/)

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Ffi And Advanced", "url": "https://dart.wyattau.com/09-ffi-and-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Ffi And Advanced", "url": "https://dart.wyattau.com/ffi-and-advanced"}]
 }
 </script>
 
@@ -1805,13 +1805,13 @@ $\blacksquare$
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- FFI interop with native code extends the object model to interact with C libraries and system calls.
-- [Error Handling](/08-error-handling/) -- FFI calls require careful error handling since native code failures may not propagate through Dart's exception system.
-- [Async and Futures](/05-async/01-async-and-futures/) -- Native FFI calls can be wrapped in isolates for asynchronous execution, connecting FFI to Dart's concurrency model.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- FFI interop with native code extends the object model to interact with C libraries and system calls.
+- [Error Handling](/error-handling/) -- FFI calls require careful error handling since native code failures may not propagate through Dart's exception system.
+- [Async and Futures](/05-async/async-and-futures/) -- Native FFI calls can be wrapped in isolates for asynchronous execution, connecting FFI to Dart's concurrency model.
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)

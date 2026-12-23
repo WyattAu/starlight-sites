@@ -13,7 +13,7 @@ description: "Prove that is a tautology using a truth table. Comprehensive educa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/7_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/problem-set"}]
 }
 </script>
 
@@ -387,7 +387,7 @@ Practice problems consolidate theoretical understanding. Work through problems s
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)

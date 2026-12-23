@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/haskell/05-advanced"}, {"name": "2_concurrency", "url": "https://languages.wyattau.com/haskell/05-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/haskell/05-advanced"}, {"name": "2_concurrency", "url": "https://languages.wyattau.com/haskell/05-advanced/concurrency"}]
 }
 </script>
 
@@ -691,9 +691,9 @@ ghc -O2 -threaded -rtsopts -with-rtsopts=-N MyProgram.hs
 
 ## Cross-References
 
-- **[Monads and Functors](/haskell/04-monads/1_monads-and-functors/):** IO monad and monad transformers used for concurrent effect management.
-- **[Types and Functions](/haskell/01-basics/1_types-and-functions/):** Function composition and higher-order functions in parallel strategies.
-- **[Advanced Types](/haskell/05-advanced/1_advanced-types/):** Phantom types and GADTs for type-safe concurrent data structures.
+- **[Monads and Functors](/haskell/04-monads/monads-and-functors/):** IO monad and monad transformers used for concurrent effect management.
+- **[Types and Functions](/haskell/01-basics/types-and-functions/):** Function composition and higher-order functions in parallel strategies.
+- **[Advanced Types](/haskell/05-advanced/advanced-types/):** Phantom types and GADTs for type-safe concurrent data structures.
 
 ## Common Mistakes
 

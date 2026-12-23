@@ -13,7 +13,7 @@ description: "Regular Languages: comprehensive educational content notes with pr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "2_regular Languages", "url": "https://computer-science.wyattau.com/6-theory-of-computation/2_regular-languages"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "2_regular Languages", "url": "https://computer-science.wyattau.com/6-theory-of-computation/regular-languages"}]
 }
 </script>
 
@@ -424,9 +424,9 @@ Regular. Closure properties do not apply when one operand is non-regular.
 
 ## Cross-References
 
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/) -- Regular languages are a subset of context-free languages, forming the simplest level of the Chomsky hierarchy.
-- [Turing Machines](/6-theory-of-computation/4_turing-machines/) -- Finite automata that recognise regular languages are the simplest computational model in the hierarchy.
-- [Propositional Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/) -- Boolean algebra underpins both propositional logic and the transition functions of finite automata.
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/) -- Regular languages are a subset of context-free languages, forming the simplest level of the Chomsky hierarchy.
+- [Turing Machines](/6-theory-of-computation/turing-machines/) -- Finite automata that recognise regular languages are the simplest computational model in the hierarchy.
+- [Propositional Logic](/1-discrete-mathematics/propositional-and-predicate-logic/) -- Boolean algebra underpins both propositional logic and the transition functions of finite automata.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -445,7 +445,7 @@ Regular. Closure properties do not apply when one operand is non-regular.
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)

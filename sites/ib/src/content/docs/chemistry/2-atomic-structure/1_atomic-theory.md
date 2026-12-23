@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -147,7 +147,7 @@ This is the basis of the **quantum mechanical model** of the atom.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -243,7 +243,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -338,7 +338,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -399,7 +399,7 @@ The large jump from $IE_4$ to $IE_5$ indicates 4 valence electrons, consistent w
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -459,7 +459,7 @@ High polarising power combined with high polarizability leads to covalent charac
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -569,7 +569,7 @@ Hund's rule), so it is strongly paramagnetic.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -759,7 +759,7 @@ $\mathrm{Co}^{2+}$ is **paramagnetic** with three unpaired electrons.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -806,7 +806,7 @@ $\mathrm{Co}^{2+}$ is **paramagnetic** with three unpaired electrons.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
@@ -855,20 +855,20 @@ $\mathrm{Co}^{2+}$ is **paramagnetic** with three unpaired electrons.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "1_atomic Theory", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Chemical bonding and VSEPR geometry** → Review
-  [..../4-chemical-bonding/2_chemical-bonding-advanced](/chemistry/4-chemical-bonding/2_chemical-bonding-advanced/)
+  [..../4-chemical-bonding/2_chemical-bonding-advanced](/chemistry/4-chemical-bonding/chemical-bonding-advanced/)
 - **Periodic trends (IE, EN, atomic radius)** → Review
-  [..../3-periodicity/1_periodicity](/chemistry/3-periodicity/1_periodicity/)
+  [..../3-periodicity/1_periodicity](/chemistry/3-periodicity/periodicity/)
 - **Spectroscopy and energy level calculations** → Review
-  [..../11-measurement-and-data-processing/1_measurement-and-data-processing](/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing/)
+  [..../11-measurement-and-data-processing/1_measurement-and-data-processing](/chemistry/11-measurement-and-data-processing/measurement-and-data-processing/)
 - **Redox half-equations and oxidation states** → Review
-  [..../9-redox/2_redox-advanced](/chemistry/9-redox/2_redox-advanced/)
+  [..../9-redox/2_redox-advanced](/chemistry/9-redox/redox-advanced/)
 
 ## Summary
 
@@ -893,8 +893,8 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 | Topic              | Site    | Link                                                                                                             |
 | ------------------ | ------- | ---------------------------------------------------------------------------------------------------------------- |
 | [Atomic Structure] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/atomic-structure)                               |
-| [Atomic Structure] | IB      | [View](https://ib.wyattau.com/chemistry/2-atomic-structure/1_atomic-theory/)                              |
-| [Atomic Structure] | DSE     | [View](https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding/) |
+| [Atomic Structure] | IB      | [View](https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-theory/)                              |
+| [Atomic Structure] | DSE     | [View](https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding/) |
 
 </div>
 :::

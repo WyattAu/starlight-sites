@@ -674,7 +674,7 @@ $\blacksquare$
 | Multivariable Calculus (Overview)  | WyattsNotes | [View](/4-multivariable-calculus/)                   |
 | Real Analysis                      | WyattsNotes | [View](/3-real-analysis/)                            |
 | Linear Algebra                     | WyattsNotes | [View](/2-linear-algebra/)                           |
-| Differential Equations             | WyattsNotes | [View](https://alevel.wyattau.com/further-maths/pure-mathematics/07-differential-equations/)                   |
+| Differential Equations             | WyattsNotes | [View](https://alevel.wyattau.com/further-maths/pure-mathematics/differential-equations/)                   |
 | Multivariable Calculus, MIT 18.02 | MIT OCW     | [View](https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/) |
 
 </div>

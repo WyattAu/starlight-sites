@@ -13,7 +13,7 @@ description: "CREATE TABLE Student ( ID INT PRIMARY KEY, Name VARCHAR(100) NOT N
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "3_sql", "url": "https://computer-science.wyattau.com/4-databases/3_sql"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "3_sql", "url": "https://computer-science.wyattau.com/4-databases/sql"}]
 }
 </script>
 
@@ -401,16 +401,16 @@ SQL is the language of asking questions of data. A SELECT statement is a questio
 
 ## Cross-References
 
-- [Relational Model](/4-databases/2_relational-model/) -- SQL operates on the relational model, with tables corresponding to relations and rows to tuples.
-- [Normalisation](/4-databases/4_normalisation/) -- Well-normalised schemas produce cleaner SQL queries with fewer anomalies.
-- [Indexing](/4-databases/5_indexing/) -- SQL query performance depends on indexing strategies that accelerate data retrieval.
+- [Relational Model](/4-databases/relational-model/) -- SQL operates on the relational model, with tables corresponding to relations and rows to tuples.
+- [Normalisation](/4-databases/normalisation/) -- Well-normalised schemas produce cleaner SQL queries with fewer anomalies.
+- [Indexing](/4-databases/indexing/) -- SQL query performance depends on indexing strategies that accelerate data retrieval.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)

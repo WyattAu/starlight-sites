@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "04 Collections", "url": "https://java.wyattau.com/04-collections"}, {"name": "01 Collections Framework", "url": "https://java.wyattau.com/04-collections/01-collections-framework"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "04 Collections", "url": "https://java.wyattau.com/04-collections"}, {"name": "01 Collections Framework", "url": "https://java.wyattau.com/04-collections/collections-framework"}]
 }
 </script>
 
@@ -1250,6 +1250,6 @@ The Collections Framework provides a hierarchy of interfaces (List, Set, Queue, 
 
 ## Cross-References
 
-- [Maps and Sets](/04-collections/02-maps-and-sets/) -- HashMap, TreeMap, and Set implementations
-- [Streams API](/05-streams/01-streams-api/) -- stream operations on collections
-- [Concurrency](/06-concurrency/01-concurrency/) -- ConcurrentHashMap and thread-safe collections
+- [Maps and Sets](/04-collections/maps-and-sets/) -- HashMap, TreeMap, and Set implementations
+- [Streams API](/05-streams/streams-api/) -- stream operations on collections
+- [Concurrency](/06-concurrency/concurrency/) -- ConcurrentHashMap and thread-safe collections

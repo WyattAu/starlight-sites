@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [1_functions](/swift/02-functions-closures/1_functions/)
+- [1_functions](/swift/02-functions-closures/functions/)
 
 ## Learning Objectives
 
@@ -57,4 +57,4 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## See also
 
-- [Functions, Closures, and Decorators](/python/02-fundamentals/03-functions/)
+- [Functions, Closures, and Decorators](/python/02-fundamentals/functions/)

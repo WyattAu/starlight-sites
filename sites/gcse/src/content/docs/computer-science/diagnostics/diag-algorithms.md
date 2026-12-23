@@ -403,6 +403,6 @@ the data is nearly sorted if an optimised version with an early termination chec
 
 ## Cross-References
 
-- **[Algorithms](/computer-science/4-algorithms/4_algorithms/):** Detailed notes on searching, sorting, and algorithm efficiency.
-- **[Programming](/computer-science/5-programming/5_programming/):** Covers programming concepts and pseudocode used in algorithm design.
+- **[Algorithms](/computer-science/4-algorithms/algorithms/):** Detailed notes on searching, sorting, and algorithm efficiency.
+- **[Programming](/computer-science/5-programming/programming/):** Covers programming concepts and pseudocode used in algorithm design.
 - **[Practice Computer Science](/computer-science/practice-computer-science/):** Interactive practice problems covering algorithms and programming.

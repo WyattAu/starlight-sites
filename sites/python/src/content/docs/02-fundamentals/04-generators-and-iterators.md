@@ -1395,7 +1395,7 @@ Generators are lazy factories: they produce values one at a time instead of buil
 
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/)
 - [Data Structures](https://kotlin.wyattau.com/intermediate/collections/)
-- [Async/Await](https://languages.wyattau.com/python/06-async/01-async-await/)
+- [Async/Await](https://languages.wyattau.com/python/06-async/async-await/)
 
 ## Related in this track
 

@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [1_computer Organization](/computer-science/2-computer-organization/1_computer-organization/)
+- [1_computer Organization](/computer-science/2-computer-organization/computer-organization/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [System In Organizations](/computer-science/1-system-fundamentals/2_system-organization/)
-- [System Design](/computer-science/1-system-fundamentals/1_system-design/)
+- [System In Organizations](/computer-science/1-system-fundamentals/system-organization/)
+- [System Design](/computer-science/1-system-fundamentals/system-design/)

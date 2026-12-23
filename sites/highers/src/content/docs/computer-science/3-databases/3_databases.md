@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -196,7 +196,7 @@ delete the enrolments).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -372,7 +372,7 @@ CREATE TABLE Product (
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -444,7 +444,7 @@ Different format.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -744,7 +744,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://highers.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://highers.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -805,9 +805,9 @@ See the examples integrated throughout the sections above.
 
 ## Cross-References
 
-- [Software](/computer-science/2-software/2_software/) covers the software engineering principles used to design and implement database systems.
-- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware/) explains the storage and processing architecture that determines database performance characteristics.
-- [Algorithms](/computer-science/4-algorithms/4_algorithms/) provides the sorting, searching, and graph algorithms used in database query optimisation.
+- [Software](/computer-science/2-software/software/) covers the software engineering principles used to design and implement database systems.
+- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/) explains the storage and processing architecture that determines database performance characteristics.
+- [Algorithms](/computer-science/4-algorithms/algorithms/) provides the sorting, searching, and graph algorithms used in database query optimisation.
 
 ## Intuition
 

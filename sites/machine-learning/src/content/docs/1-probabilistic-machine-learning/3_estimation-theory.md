@@ -12,7 +12,7 @@ description: "Estimation theory: bias and variance, the Cramer-Rao bound from Ca
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "3_estimation-theory", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/3_estimation-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "3_estimation-theory", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/estimation-theory"}]
 }
 </script>
 
@@ -313,15 +313,15 @@ executed.
 
 ## Cross-References
 
-- **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the risk framework judging these estimators, and admissibility.
-- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)**; the CLT and Slutsky used in the asymptotics.
+- **[Statistical Decision Theory](/1-probabilistic-machine-learning/statistical-decision-theory/)**; the risk framework judging these estimators, and admissibility.
+- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/measure-theoretic-probability/)**; the CLT and Slutsky used in the asymptotics.
 - **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the same LAN machinery, in the Bayesian setting.
 - **[Hodge Theory](https://mathematics.wyattau.com/12-differential-geometry/hodge-theory/)**; the other consumer of elliptic regularity; the pattern "kernel of an operator" recurs.
-- **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the ELBO bound of §4, made the objective.
+- **[Variational Inference](/1-probabilistic-machine-learning/variational-inference/)**; the ELBO bound of §4, made the objective.
 
 ## Related in this track
 
-- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)
-- [Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)
-- [Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)
-- [Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)
+- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)
+- [Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)
+- [Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)
+- [Linear and Generalised Linear Models](/1-probabilistic-machine-learning/linear-and-generalised-linear-models/)

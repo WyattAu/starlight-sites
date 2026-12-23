@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "02 Jit Compilation", "url": "https://java.wyattau.com/09-jvm-internals/02-jit-compilation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "09 Jvm Internals", "url": "https://java.wyattau.com/09-jvm-internals"}, {"name": "02 Jit Compilation", "url": "https://java.wyattau.com/09-jvm-internals/jit-compilation"}]
 }
 </script>
 
@@ -625,12 +625,12 @@ Compiled (use `-XX:+PrintCompilation`).
 
 ## See Also
 
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/) -- how class
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/) -- how class
   loading and GC interact with JIT compilation
-- [Concurrency](/06-concurrency/01-concurrency/) -- JIT optimization of concurrent code
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/)
+- [Concurrency](/06-concurrency/concurrency/) -- JIT optimization of concurrent code
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/)
   -- JIT behavior with virtual threads
-- [Style and Patterns](/07-best-practices/01-style-and-patterns/) -- writing JIT-friendly code
+- [Style and Patterns](/07-best-practices/style-and-patterns/) -- writing JIT-friendly code
 
 ## Intuition
 
@@ -640,5 +640,5 @@ The JIT compiler is like a chef who starts by following a recipe exactly (interp
 
 ## Related in this track
 
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/)
-- [Garbage Collection](/09-jvm-internals/03-garbage-collection/)
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/)
+- [Garbage Collection](/09-jvm-internals/garbage-collection/)

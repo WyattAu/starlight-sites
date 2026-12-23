@@ -13,7 +13,7 @@ description: "Algorithm Analysis: comprehensive educational content notes with p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "1_algorithm Analysis", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/1_algorithm-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "1_algorithm Analysis", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithm-analysis"}]
 }
 </script>
 
@@ -320,7 +320,7 @@ bounded by a constant.
 
 ## Cross-References
 
-- **[Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/):** Memoisation and tabulation patterns that build on complexity analysis.
+- **[Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/):** Memoisation and tabulation patterns that build on complexity analysis.
 - **[Algorithms Flashcards](/1-algorithms/flashcards-algorithms/):** Interactive flashcards covering algorithm complexity.
 - **Systems:** Hardware and software systems that impose real-world performance constraints.
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -328,7 +328,7 @@ bounded by a constant.
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)

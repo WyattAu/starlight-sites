@@ -11,7 +11,7 @@ description: "Commit signing uses cryptographic signatures to prove that a commi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "08 Commit Signing", "url": "https://tools.wyattau.com/git/05-advanced-topics/08-commit-signing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "08 Commit Signing", "url": "https://tools.wyattau.com/git/05-advanced-topics/commit-signing"}]
 }
 </script>
 
@@ -888,19 +888,19 @@ implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "08 Commit Signing", "url": "https://tools.wyattau.com/git/05-advanced-topics/08-commit-signing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "08 Commit Signing", "url": "https://tools.wyattau.com/git/05-advanced-topics/commit-signing"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hooks](/git/05-advanced-topics/07-hooks/) can be configured to enforce commit signing policies automatically before accepting commits.
-- [Branching](/git/03-branching-and-merging/01-branching/) shows how signed commits maintain integrity across branch operations and merges.
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) explains how signed commits are verified during push and pull operations with remote repositories.
+- [Hooks](/git/05-advanced-topics/hooks/) can be configured to enforce commit signing policies automatically before accepting commits.
+- [Branching](/git/03-branching-and-merging/branching/) shows how signed commits maintain integrity across branch operations and merges.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) explains how signed commits are verified during push and pull operations with remote repositories.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
-- [Git Hooks](/git/05-advanced-topics/07-hooks/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
+- [Git Hooks](/git/05-advanced-topics/hooks/)

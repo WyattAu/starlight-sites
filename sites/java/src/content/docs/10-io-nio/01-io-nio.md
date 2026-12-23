@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -286,7 +286,7 @@ Single JVM or integrating with legacy APIs.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -586,7 +586,7 @@ Handles leak. It follows symlinks by default, which can loop if a symlink points
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -888,7 +888,7 @@ Key concepts:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -1028,7 +1028,7 @@ try (FileChannel ch = FileChannel.open(Path.of("data.db"),
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "01 Io Nio", "url": "https://java.wyattau.com/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -1085,5 +1085,5 @@ public class Example {
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.

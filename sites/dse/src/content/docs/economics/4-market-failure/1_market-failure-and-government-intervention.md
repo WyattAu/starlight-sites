@@ -13,7 +13,7 @@ categories: "- DSE - Economics"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -24,9 +24,9 @@ allocate resources in a way that maximises economic welfare. The result is a los
 (deadweight loss): society could be made better off by reallocating resources.
 
 This file assumes familiarity with supply and demand analysis from
-[../2-demand-supply-markets/1_demand-supply-and-markets](/economics/2-demand-supply-markets/1_demand-supply-and-markets/)
+[../2-demand-supply-markets/1_demand-supply-and-markets](/economics/2-demand-supply-markets/demand-supply-and-markets/)
 and the basic market failure overview in
-[../1-basic-economic-concepts/1_basic-economic-concepts](/economics/1-basic-economic-concepts/1_basic-economic-concepts/).
+[../1-basic-economic-concepts/1_basic-economic-concepts](/economics/1-basic-economic-concepts/basic-economic-concepts/).
 
 ### Types of Market Failure
 
@@ -50,7 +50,7 @@ and the basic market failure overview in
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -135,7 +135,7 @@ Does not account for the external cost imposed on others.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -198,7 +198,7 @@ Rationale for government provision or subsidisation of education.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -273,7 +273,7 @@ DWL = `0.5 \times 12 \times (37.5 - 31.5) = 0.5 \times 12 \times 6 = 36`.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -336,7 +336,7 @@ DWL without intervention = `0.5 \times 8 \times (170 - 130) = 0.5 \times 8 \time
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -386,7 +386,7 @@ Quantity of pollution. Firms can buy and sell permits among themselves.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -444,7 +444,7 @@ under-provide them relative to the social optimum.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -503,7 +503,7 @@ But because consumers make poor decisions due to:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -563,7 +563,7 @@ Behaviour during good times, while the insurer (government) bears the cost of fa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -604,7 +604,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -656,7 +656,7 @@ Competition, raising prices, and reducing innovation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -716,7 +716,7 @@ Competition, raising prices, and reducing innovation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -1045,7 +1045,7 @@ lead to an efficient outcome regardless of the initial allocation of property ri
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -1307,7 +1307,7 @@ If you get this wrong, revise:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/1_market-failure-and-government-intervention"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "4 Market Failure", "url": "https://dse.wyattau.com/economics/4-market-failure"}, {"name": "1_market Failure And Government Intervention", "url": "https://dse.wyattau.com/economics/4-market-failure/market-failure-and-government-intervention"}]
 }
 </script>
 
@@ -1367,7 +1367,7 @@ can achieve the efficient outcome at lower cost than private bargaining.
 </details>
 
 If you get this wrong, revise:
-[Coase Theorem and Property Rights](/economics/4-market-failure/1_market-failure-and-government-intervention/)
+[Coase Theorem and Property Rights](/economics/4-market-failure/market-failure-and-government-intervention/)
 
 ### Problem 10: Merit Goods and Demerit Goods
 
@@ -1413,7 +1413,7 @@ benefit beyond what the tax alone achieves.
 
 </details>
 
-If you get this wrong, revise: [Government Intervention Methods](/economics/4-market-failure/1_market-failure-and-government-intervention/)
+If you get this wrong, revise: [Government Intervention Methods](/economics/4-market-failure/market-failure-and-government-intervention/)
 
 ### Problem 11: Tragedy of the Commons -- Fisheries Management
 
@@ -1463,7 +1463,7 @@ conservation Department has explored ITQ systems as part of its fisheries manage
 
 </details>
 
-If you get this wrong, revise: [Common Resources](/economics/4-market-failure/1_market-failure-and-government-intervention/)
+If you get this wrong, revise: [Common Resources](/economics/4-market-failure/market-failure-and-government-intervention/)
 
 ### Problem 12: Information Asymmetry and Warranties
 

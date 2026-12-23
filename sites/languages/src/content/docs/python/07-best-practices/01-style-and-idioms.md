@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "07 Best Practices", "url": "https://languages.wyattau.com/python/07-best-practices"}, {"name": "01 Style And Idioms", "url": "https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "07 Best Practices", "url": "https://languages.wyattau.com/python/07-best-practices"}, {"name": "01 Style And Idioms", "url": "https://languages.wyattau.com/python/07-best-practices/style-and-idioms"}]
 }
 </script>
 
@@ -1349,11 +1349,11 @@ Fixed immediately, not discovered weeks later during code review.
 ## See Also
 
 - [Best Practices](./)
-- [Debugging and Profiling](/python/07-best-practices/02-debugging-and-profiling/)
-- [Error Handling Patterns](/python/07-best-practices/03-error-handling-patterns/)
+- [Debugging and Profiling](/python/07-best-practices/debugging-and-profiling/)
+- [Error Handling Patterns](/python/07-best-practices/error-handling-patterns/)
 
 ## Related in this track
 
-- [Debugging and Profiling](/python/07-best-practices/02-debugging-and-profiling/)
-- [Error Handling Patterns](/python/07-best-practices/03-error-handling-patterns/)
-- [Packaging and Distribution](/python/07-best-practices/04-packaging-distribution/)
+- [Debugging and Profiling](/python/07-best-practices/debugging-and-profiling/)
+- [Error Handling Patterns](/python/07-best-practices/error-handling-patterns/)
+- [Packaging and Distribution](/python/07-best-practices/packaging-distribution/)

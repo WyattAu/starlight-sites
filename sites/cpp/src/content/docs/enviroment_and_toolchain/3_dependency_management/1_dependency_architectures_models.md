@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "1_dependency_architectures_models", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "3_dependency_management", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management"}, {"name": "1_dependency_architectures_models", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/3_dependency_management/dependency_architectures_models"}]
 }
 </script>
 
@@ -772,12 +772,12 @@ Dependencies change rarely. Build caching for internal dependencies requires a d
 
 ## See Also
 
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/)
-- [vcpkg](/enviroment_and_toolchain/3_dependency_management/3_vcpkg/)
-- [Conan](/enviroment_and_toolchain/3_dependency_management/4_conan/)
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/)
-- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/5_property_propagation/)
-- [Cross-compilation Toolchains](/enviroment_and_toolchain/1_compiler_and_standards/4_crosscompilation_toolchains/)
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/)
+- [vcpkg](/enviroment_and_toolchain/3_dependency_management/vcpkg/)
+- [Conan](/enviroment_and_toolchain/3_dependency_management/conan/)
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/)
+- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/property_propagation/)
+- [Cross-compilation Toolchains](/enviroment_and_toolchain/1_compiler_and_standards/crosscompilation_toolchains/)
 
 ## Summary
 
@@ -796,7 +796,7 @@ key principles and practical applications.
 
 ## Related in this track
 
-- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/6_binary_caching/)
-- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/2_cpm/)
-- [Conan | C++ - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/4_conan/)
-- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/5_property_propagation/)
+- [Binary Caching](/enviroment_and_toolchain/3_dependency_management/binary_caching/)
+- [CPM.cmake](/enviroment_and_toolchain/3_dependency_management/cpm/)
+- [Conan | C++ - Wyatt's Notes](/enviroment_and_toolchain/3_dependency_management/conan/)
+- [Property Propagation](/enviroment_and_toolchain/3_dependency_management/property_propagation/)

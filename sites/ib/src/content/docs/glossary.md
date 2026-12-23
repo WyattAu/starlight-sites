@@ -157,7 +157,7 @@ tags: [glossary]
 
 ## Related Resources
 
-- [IB Diploma Overview](https://computer-science.wyattau.com/4-databases/8_nosql-overview/)
+- [IB Diploma Overview](https://computer-science.wyattau.com/4-databases/nosql-overview/)
 - Subject Guides
 - TOK Resources
 - [Extended Essay Guide](https://sat.wyattau.com/writing/essay/)

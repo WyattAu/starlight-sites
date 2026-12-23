@@ -13,7 +13,7 @@ description: "Transport Layer: comprehensive educational content notes with prec
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "5_transport Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/5_transport-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "5_transport Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/transport-layer"}]
 }
 </script>
 
@@ -322,9 +322,9 @@ The smoothed RTT converges toward the true average (~240 ms) and the RTO stabili
 
 ## Cross-References
 
-- **[Network Layer](/3-computer-networks/4_network-layer/):** IP addressing and routing protocols.
-- **[Application Layer](/3-computer-networks/6_application-layer/):** HTTP and application protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** TLS and transport security.
+- **[Network Layer](/3-computer-networks/network-layer/):** IP addressing and routing protocols.
+- **[Application Layer](/3-computer-networks/application-layer/):** HTTP and application protocols.
+- **[Network Security](/3-computer-networks/network-security/):** TLS and transport security.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -338,7 +338,7 @@ The smoothed RTT converges toward the true average (~240 ms) and the RTO stabili
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)

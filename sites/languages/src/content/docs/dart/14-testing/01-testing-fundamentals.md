@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "14 Testing", "url": "https://languages.wyattau.com/dart/14-testing"}, {"name": "01 Testing Fundamentals", "url": "https://languages.wyattau.com/dart/14-testing/01-testing-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "14 Testing", "url": "https://languages.wyattau.com/dart/14-testing"}, {"name": "01 Testing Fundamentals", "url": "https://languages.wyattau.com/dart/14-testing/testing-fundamentals"}]
 }
 </script>
 
@@ -1436,6 +1436,6 @@ implementation, and key applications.
 ## Cross-References
 
 - [Dart Null Safety](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/) -- Null safety catches many potential bugs at compile time, complementing runtime testing.
-- [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/01-async-and-futures/) -- Testing async code requires understanding of futures, streams, and isolate patterns.
-- [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/01-classes/) -- Dependency injection and mocking in tests rely on OOP principles and interfaces.
-- [Rust Error Handling](https://dart.wyattau.com/08-error-handling/) -- Testing error conditions and edge cases is a shared concern across Dart and Rust development.
+- [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/async-and-futures/) -- Testing async code requires understanding of futures, streams, and isolate patterns.
+- [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/classes/) -- Dependency injection and mocking in tests rely on OOP principles and interfaces.
+- [Rust Error Handling](https://dart.wyattau.com/error-handling/) -- Testing error conditions and edge cases is a shared concern across Dart and Rust development.

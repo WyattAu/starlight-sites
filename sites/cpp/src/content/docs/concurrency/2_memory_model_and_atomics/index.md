@@ -13,11 +13,11 @@ This section provides study materials and resources for 2_memory_model_and_atomi
 
 ## Topics
 
-- [1_instruction_reordering](/concurrency/2_memory_model_and_atomics/1_instruction_reordering/)
-- [2_cache_coherency](/concurrency/2_memory_model_and_atomics/2_cache_coherency/)
-- [3_atomic_operations](/concurrency/2_memory_model_and_atomics/3_atomic_operations/)
-- [4_memory_orderings](/concurrency/2_memory_model_and_atomics/4_memory_orderings/)
-- [5_cas_loops](/concurrency/2_memory_model_and_atomics/5_cas_loops/)
+- [1_instruction_reordering](/concurrency/2_memory_model_and_atomics/instruction_reordering/)
+- [2_cache_coherency](/concurrency/2_memory_model_and_atomics/cache_coherency/)
+- [3_atomic_operations](/concurrency/2_memory_model_and_atomics/atomic_operations/)
+- [4_memory_orderings](/concurrency/2_memory_model_and_atomics/memory_orderings/)
+- [5_cas_loops](/concurrency/2_memory_model_and_atomics/cas_loops/)
 
 ## Learning Objectives
 

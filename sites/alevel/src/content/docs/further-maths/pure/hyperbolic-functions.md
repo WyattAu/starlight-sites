@@ -885,7 +885,7 @@ $$
 
 The differential equation $\dfrac{d^2y}{dx^2} - y = 0$ has general solution
 $y = A\cosh x + B\sinh x$ Which can also be written $y = Ce^x + De^{-x}$. See
-[Differential Equations](/further-maths/pure-mathematics/07-differential-equations/).
+[Differential Equations](/further-maths/pure-mathematics/differential-equations/).
 
 ### 10.2 Hyperbolic functions and complex numbers
 
@@ -895,12 +895,12 @@ The identities $\cosh x = \cos(ix)$ and $\sinh x = -i\sin(ix)$ connect the two t
 ### 10.3 Hyperbolic functions and integration techniques
 
 Hyperbolic substitutions ($x = a\sinh u$, $x = a\cosh u$) are powerful alternatives to trigonometric
-Substitutions. See [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/).
+Substitutions. See [Further Calculus](/further-maths/pure-mathematics/further-calculus/).
 
 ### 10.4 The catenary and mechanics
 
 The shape $y = a\cosh(x/a)$ describes a hanging chain. The arc length is $s = a\sinh(x/a)$. See
-[Further Mechanics](/further-maths/further-mechanics/01-projectile-motion/).
+[Further Mechanics](/further-maths/further-mechanics/projectile-motion/).
 
 ---
 
@@ -1452,7 +1452,7 @@ $= \frac{9}{2}\!\left(\operatorname{arsinh}\!\frac{4}{3} + \frac{20}{9}\right) =
 
 ## Cross-References
 
-- **[Further Calculus](/further-maths/pure-mathematics/04-further-calculus/):** Hyperbolic functions use calculus
+- **[Further Calculus](/further-maths/pure-mathematics/further-calculus/):** Hyperbolic functions use calculus
 - **[Pure Mathematics](/further-maths/further-maths/):** Hyperbolic functions are a pure maths topic
 - **[Complex Numbers](/further-maths/diagnostics/diag-complex-numbers/):** Hyperbolic functions relate to complex exponentials
 

@@ -11,7 +11,7 @@ categories: ['java']
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "02 Control Flow", "url": "https://java.wyattau.com/02-fundamentals/02-control-flow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "02 Control Flow", "url": "https://java.wyattau.com/02-fundamentals/control-flow"}]
 }
 </script>
 
@@ -1075,10 +1075,10 @@ Control flow in Java is deliberately strict to prevent bugs. The if statement re
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- primitive and reference types
-- [Strings and Text Processing](/02-fundamentals/03-strings/) -- string manipulation
-- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/01-records-sealed-patterns/) -- modern switch patterns
+- [Strings and Text Processing](/02-fundamentals/strings/) -- string manipulation
+- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- modern switch patterns
 
 ## Related in this track
 
-- [Strings and Text Processing](/02-fundamentals/03-strings/)
-- [Types and Variables](/02-fundamentals/01-types-and-variables/)
+- [Strings and Text Processing](/02-fundamentals/strings/)
+- [Types and Variables](/02-fundamentals/types-and-variables/)

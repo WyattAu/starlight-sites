@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://cpp.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "2_cache_coherency", "url": "https://cpp.wyattau.com/concurrency/2_memory_model_and_atomics/2_cache_coherency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://cpp.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "2_cache_coherency", "url": "https://cpp.wyattau.com/concurrency/2_memory_model_and_atomics/cache_coherency"}]
 }
 </script>
 
@@ -161,7 +161,7 @@ Implications of write-back:
   data.
 - The MESI protocol ensures that any read from another core triggers a write-back before sharing.
 - Store buffers exist between the CPU core and the L1 cache to hide write latency (see
-  [Instruction Reordering](/concurrency/2_memory_model_and_atomics/1_instruction_reordering/)).
+  [Instruction Reordering](/concurrency/2_memory_model_and_atomics/instruction_reordering/)).
 
 ## Cache Line Ownership and Coherence Traffic
 
@@ -863,9 +863,9 @@ Eliminating false sharing entirely. The total is computed by summing all shards.
 
 ## See Also
 
-- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/1_instruction_reordering/)
-- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/3_atomic_operations/)
-- [Memory Orderings](/concurrency/2_memory_model_and_atomics/4_memory_orderings/)
+- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/instruction_reordering/)
+- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/atomic_operations/)
+- [Memory Orderings](/concurrency/2_memory_model_and_atomics/memory_orderings/)
 
 ```mermaid
 flowchart TD
@@ -913,7 +913,7 @@ Cache coherency is like a shared document editing system. When one person edits 
 
 ## Related in this track
 
-- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/3_atomic_operations/)
-- [Compare-and-Swap (CAS) Loops](/concurrency/2_memory_model_and_atomics/5_cas_loops/)
-- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/1_instruction_reordering/)
-- [Memory Orderings](/concurrency/2_memory_model_and_atomics/4_memory_orderings/)
+- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/atomic_operations/)
+- [Compare-and-Swap (CAS) Loops](/concurrency/2_memory_model_and_atomics/cas_loops/)
+- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/instruction_reordering/)
+- [Memory Orderings](/concurrency/2_memory_model_and_atomics/memory_orderings/)

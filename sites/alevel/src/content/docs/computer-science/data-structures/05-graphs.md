@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "05 Graphs", "url": "https://alevel.wyattau.com/computer-science/data-structures/05-graphs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "05 Graphs", "url": "https://alevel.wyattau.com/computer-science/data-structures/graphs"}]
 }
 </script>
 
@@ -700,7 +700,7 @@ For undirected graphs, we additionally check that the back edge doesn't go to th
 </details>
 
 For revision on algorithms, see
-[Graph Algorithms](/computer-science/algorithms/03-graph-algorithms/).
+[Graph Algorithms](/computer-science/algorithms/graph-algorithms/).
 
 ## Common Pitfalls
 
@@ -726,13 +726,13 @@ For revision on algorithms, see
 
 ## Cross-References
 
-- **[Graph Algorithms](/computer-science/algorithms/03-graph-algorithms/):** Dijkstra's and Prim's algorithms operate on graphs
-- **[Linked Lists](/computer-science/data-structures/02-linked-lists/):** Graphs can use adjacency lists with linked structures
-- **[Number Systems](/computer-science/fundamentals/01-number-systems/):** Graph representations use binary data
+- **[Graph Algorithms](/computer-science/algorithms/graph-algorithms/):** Dijkstra's and Prim's algorithms operate on graphs
+- **[Linked Lists](/computer-science/data-structures/linked-lists/):** Graphs can use adjacency lists with linked structures
+- **[Number Systems](/computer-science/fundamentals/number-systems/):** Graph representations use binary data
 
 ## Related in this track
 
-- [Arrays and Records](/computer-science/data-structures/01-arrays-and-records/)
-- [Hash Tables](/computer-science/data-structures/06-hash-tables/)
-- [Linked Lists](/computer-science/data-structures/02-linked-lists/)
-- [Stacks and Queues](/computer-science/data-structures/03-stacks-and-queues/)
+- [Arrays and Records](/computer-science/data-structures/arrays-and-records/)
+- [Hash Tables](/computer-science/data-structures/hash-tables/)
+- [Linked Lists](/computer-science/data-structures/linked-lists/)
+- [Stacks and Queues](/computer-science/data-structures/stacks-and-queues/)

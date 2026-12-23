@@ -1032,4 +1032,4 @@ linked above.
 
 - [Build Tools](./)
 - [Java](/)
-- [CLI Tools](/python/05-standard-library/03-cli-tools/)
+- [CLI Tools](/python/05-standard-library/cli-tools/)

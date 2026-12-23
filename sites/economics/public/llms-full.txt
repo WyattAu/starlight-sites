@@ -8,25 +8,25 @@
 ---
 
 ## General Equilibrium
-URL: https://economics.wyattau.com/1-microeconomic-theory/4_general-equilibrium/
+URL: https://economics.wyattau.com/1-microeconomic-theory/general-equilibrium/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "General Equilibrium", "url": "https://economics.wyattau.com/1-microeconomic-theory/4_general-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "General Equilibrium", "url": "https://economics.wyattau.com/1-microeconomic-theory/general-equilibrium"}]
 }
 </script>
 
 ### 1. From Partial to General
 
-The [consumer problem](/1-microeconomic-theory/2_utility-maximisation/) took prices as given;
+The [consumer problem](/1-microeconomic-theory/utility-maximisation/) took prices as given;
 the [welfare theorems](/3_welfare-theorems/) evaluated the allocation those choices produce.
 General equilibrium closes the loop: *all* markets clear *simultaneously*, with prices doing the
 coordinating. The question the theory answers: does a set of prices exist that clears every
 market at once? The answer is yes; under hypotheses the proof locates precisely; and the
-proof is the [game-theory track's](/4-game-theory/1_nash-equilibrium/) fixed-point argument
+proof is the [game-theory track's](/4-game-theory/nash-equilibrium/) fixed-point argument
 applied to prices instead of strategies.
 
 ### 2. The Exchange Economy
@@ -42,7 +42,7 @@ $p^* \neq 0$, such that:
    maximisation on the budget).
 2. Markets clear: $\sum_i x_i^* = \bar{\omega}$.
 
-Each consumer's demand $x_i(p, w_i)$ is [already proved](/1-microeconomic-theory/2_utility-maximisation/)
+Each consumer's demand $x_i(p, w_i)$ is [already proved](/1-microeconomic-theory/utility-maximisation/)
 to exist (Weierstrass on the compact budget) and be nonempty; convexity makes the *argmax* a
 convex set.
 
@@ -74,7 +74,7 @@ and why one price can be normalised to 1 throughout.
 nonsatiated, convex preferences; $\bar{\omega} \gg 0$), a competitive equilibrium exists.
 
 **Proof.** Normalise $p$ to live in the unit simplex $\Delta = {p \geq 0 : \sum p_i = 1}$ -
-compact and convex, the same arena as the [Nash proof](/4-game-theory/1_nash-equilibrium/).
+compact and convex, the same arena as the [Nash proof](/4-game-theory/nash-equilibrium/).
 Define the **excess-demand correspondence**:
 
 $$
@@ -130,7 +130,7 @@ the equilibrium's definition under local nonsatiation: consumers can take more o
 costlessly. So $(p^*, (x_i(p^*, p^*\cdot\omega_i)))$ is a competitive equilibrium.
 $\blacksquare$
 
-The proof's architecture is the [Nash proof's](/4-game-theory/1_nash-equilibrium/) architecture:
+The proof's architecture is the [Nash proof's](/4-game-theory/nash-equilibrium/) architecture:
 compact convex space, nonempty convex values, closed graph, Kakutani. What changed: the
 correspondence maps *prices to the prices that reward their own excess demands* instead of
 *strategy profiles to best responses*, and Walras' law replaces payoff-linearity in the
@@ -160,7 +160,7 @@ falsifiable footprint; and the theorems say exactly which results each choice pu
 1. Why does Walras' law let the model fix one price to 1? (§3; only $n-1$ excess demands are
    independent; the $n$-th clears by aggregation, so one price is scale, not substance.)
 2. Which hypothesis of Theorem 4.1 is the same as which hypothesis of Nash's theorem? (§4 vs
-   the [game-theory proof](/4-game-theory/1_nash-equilibrium/); compact convex domain and
+   the [game-theory proof](/4-game-theory/nash-equilibrium/); compact convex domain and
    convex values in both; the closed graph plays the same continuity role.)
 3. Why do boundary failures threaten existence, and which hypothesis rules them out? (§4 -
    local nonsatiation keeps demands from collapsing to zero wealth-spending at zero prices.)
@@ -171,17 +171,17 @@ falsifiable footprint; and the theorems say exactly which results each choice pu
 
 - [The Welfare Theorems](/3-welfare-theorems/); the equilibrium this page proves to exist is
   the one the theorems evaluate: efficient, and supportable by redistribution.
-- [Nash Equilibrium](/4-game-theory/1_nash-equilibrium/); the same fixed-point machinery,
+- [Nash Equilibrium](/4-game-theory/nash-equilibrium/); the same fixed-point machinery,
   applied to strategies.
-- [The OLS estimator](/3-econometrics/1_ols-estimator/); the empirical question: do real
+- [The OLS estimator](/3-econometrics/ols-estimator/); the empirical question: do real
   prices behave as if the equilibrium exists?
 
 ## Related in this track
 
-- [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/)
-- [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/)
-- [The Welfare Theorems](/1-microeconomic-theory/3_welfare-theorems/)
-- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/2_utility-maximisation/)
+- [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/)
+- [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/)
+- [The Welfare Theorems](/1-microeconomic-theory/welfare-theorems/)
+- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/utility-maximisation/)
 
 ---
 
@@ -205,12 +205,12 @@ are exactly what applied work leans on.
 
 ## The dependency chain
 
-1. [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/); the axioms,
+1. [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/); the axioms,
    and the theorem that continuous preferences admit a continuous utility representation.
-2. [Utility Maximisation](/1-microeconomic-theory/2_utility-maximisation/); the consumer problem,
+2. [Utility Maximisation](/1-microeconomic-theory/utility-maximisation/); the consumer problem,
    Marshallian demand, indirect utility, expenditure function, Shephard's lemma, and the Slutsky
    decomposition; with proofs.
-3. [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/); cost minimisation by Lagrangian, Shephard's lemma proved, Hotelling's lemma, and the duality between production and cost.
+3. [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/); cost minimisation by Lagrangian, Shephard's lemma proved, Hotelling's lemma, and the duality between production and cost.
 4. General equilibrium and the welfare theorems (coming).
 
 ## Prerequisites
@@ -235,14 +235,14 @@ matters in economics is of assumptions.
 ---
 
 ## Preferences And Utility
-URL: https://economics.wyattau.com/1-microeconomic-theory/1_preferences-and-utility/
+URL: https://economics.wyattau.com/1-microeconomic-theory/preferences-and-utility/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Preferences and Utility", "url": "https://economics.wyattau.com/1-microeconomic-theory/1_preferences-and-utility"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Preferences and Utility", "url": "https://economics.wyattau.com/1-microeconomic-theory/preferences-and-utility"}]
 }
 </script>
 
@@ -347,22 +347,22 @@ are the benchmark whose failures are informative.
 
 ## Related in this track
 
-- [General Equilibrium](/1-microeconomic-theory/4_general-equilibrium/)
-- [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/)
-- [The Welfare Theorems](/1-microeconomic-theory/3_welfare-theorems/)
-- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/2_utility-maximisation/)
+- [General Equilibrium](/1-microeconomic-theory/general-equilibrium/)
+- [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/)
+- [The Welfare Theorems](/1-microeconomic-theory/welfare-theorems/)
+- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/utility-maximisation/)
 
 ---
 
 ## Production And Firm
-URL: https://economics.wyattau.com/1-microeconomic-theory/5_production-and-firm/
+URL: https://economics.wyattau.com/1-microeconomic-theory/production-and-firm/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Production, Cost, and the Firm", "url": "https://economics.wyattau.com/1-microeconomic-theory/5_production-and-firm"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Production, Cost, and the Firm", "url": "https://economics.wyattau.com/1-microeconomic-theory/production-and-firm"}]
 }
 </script>
 
@@ -516,9 +516,9 @@ $\blacksquare$
 2. What is $\lambda$ in the Lagrangian, and which theorem makes that identification? (§2 for
    the FOC; §4's envelope argument for $\lambda = \partial c/\partial y$.)
 3. State the consumer-side analogue of Shephard's lemma. (Roy's identity for the expenditure
-   function; the [consumer page](/1-microeconomic-theory/2_utility-maximisation/) proves the
+   function; the [consumer page](/1-microeconomic-theory/utility-maximisation/) proves the
    same envelope cancellation.)
-4. Why is $c$ concave in $w$ while the [expenditure function](/1-microeconomic-theory/2_utility-maximisation/)
+4. Why is $c$ concave in $w$ while the [expenditure function](/1-microeconomic-theory/utility-maximisation/)
    is convex in $p$? (§5; the cost function is the infimum of linear functions in $w$
    (concave); the expenditure function is the infimum in the consumer's prices (convex; the
    min/max roles swap because the firm minimises what the consumer maximises).)
@@ -532,27 +532,27 @@ $\blacksquare$
   demand, and the fixed-point theorem clears all markets at once.
 - [The Welfare Theorems](/3_welfare-theorems/); the efficiency of the equilibrium, now with
   the firm's technology in the production side.
-- [Econometrics](/3-econometrics/1_ols-estimator/); the cost function's parametric forms are
+- [Econometrics](/3-econometrics/ols-estimator/); the cost function's parametric forms are
   estimated from cost-share data using the Shephard derivatives.
 
 ## Related in this track
 
-- [General Equilibrium](/1-microeconomic-theory/4_general-equilibrium/)
-- [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/)
-- [The Welfare Theorems](/1-microeconomic-theory/3_welfare-theorems/)
-- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/2_utility-maximisation/)
+- [General Equilibrium](/1-microeconomic-theory/general-equilibrium/)
+- [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/)
+- [The Welfare Theorems](/1-microeconomic-theory/welfare-theorems/)
+- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/utility-maximisation/)
 
 ---
 
 ## Utility Maximisation
-URL: https://economics.wyattau.com/1-microeconomic-theory/2_utility-maximisation/
+URL: https://economics.wyattau.com/1-microeconomic-theory/utility-maximisation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Utility Maximisation", "url": "https://economics.wyattau.com/1-microeconomic-theory/2_utility-maximisation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Utility Maximisation", "url": "https://economics.wyattau.com/1-microeconomic-theory/utility-maximisation"}]
 }
 </script>
 
@@ -698,22 +698,22 @@ of this theorem.
 
 ## Related in this track
 
-- [General Equilibrium](/1-microeconomic-theory/4_general-equilibrium/)
-- [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/)
-- [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/)
-- [The Welfare Theorems](/1-microeconomic-theory/3_welfare-theorems/)
+- [General Equilibrium](/1-microeconomic-theory/general-equilibrium/)
+- [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/)
+- [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/)
+- [The Welfare Theorems](/1-microeconomic-theory/welfare-theorems/)
 
 ---
 
 ## Welfare Theorems
-URL: https://economics.wyattau.com/1-microeconomic-theory/3_welfare-theorems/
+URL: https://economics.wyattau.com/1-microeconomic-theory/welfare-theorems/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "The Welfare Theorems", "url": "https://economics.wyattau.com/1-microeconomic-theory/3_welfare-theorems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "The Welfare Theorems", "url": "https://economics.wyattau.com/1-microeconomic-theory/welfare-theorems"}]
 }
 </script>
 
@@ -827,17 +827,17 @@ hyperplane need not exist, and efficient allocations can be unreachable by any p
 
 ### Where to go next
 
-- [The OLS estimator](/3-econometrics/1_ols-estimator/); the empirical machinery for testing
+- [The OLS estimator](/3-econometrics/ols-estimator/); the empirical machinery for testing
   which theorem's hypotheses a real market violates.
 - Production and general equilibrium (next in track); the firm's profit maximisation joins the
   consumer's, and the fixed-point machinery from the game-theory track returns for existence.
 
 ## Related in this track
 
-- [General Equilibrium](/1-microeconomic-theory/4_general-equilibrium/)
-- [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/)
-- [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/)
-- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/2_utility-maximisation/)
+- [General Equilibrium](/1-microeconomic-theory/general-equilibrium/)
+- [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/)
+- [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/)
+- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/utility-maximisation/)
 
 ## Macroeconomics
 
@@ -892,14 +892,14 @@ the mechanics follow; and the empirical question of whether they hold belongs to
 ---
 
 ## Ramsey
-URL: https://economics.wyattau.com/2-macroeconomics/2_ramsey/
+URL: https://economics.wyattau.com/2-macroeconomics/ramsey/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "2 Macroeconomics", "url": "https://economics.wyattau.com/2-macroeconomics"}, {"name": "The Ramsey Problem", "url": "https://economics.wyattau.com/2-macroeconomics/2_ramsey"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "2 Macroeconomics", "url": "https://economics.wyattau.com/2-macroeconomics"}, {"name": "The Ramsey Problem", "url": "https://economics.wyattau.com/2-macroeconomics/ramsey"}]
 }
 </script>
 
@@ -1061,7 +1061,7 @@ prototype.
 
 ### Where to go next
 
-- [The OLS estimator](/3-econometrics/1_ols-estimator/); the empirical counterpart: the Euler
+- [The OLS estimator](/3-econometrics/ols-estimator/); the empirical counterpart: the Euler
   equation's parameters are estimated with the machinery proved in the econometrics track.
 - The [micro track](/1-microeconomic-theory/); the household here is the consumer problem of
   that track, extended to an infinite horizon.
@@ -1069,14 +1069,14 @@ prototype.
 ---
 
 ## Solow
-URL: https://economics.wyattau.com/2-macroeconomics/1_solow/
+URL: https://economics.wyattau.com/2-macroeconomics/solow/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "2 Macroeconomics", "url": "https://economics.wyattau.com/2-macroeconomics"}, {"name": "The Solow Growth Model", "url": "https://economics.wyattau.com/2-macroeconomics/1_solow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "2 Macroeconomics", "url": "https://economics.wyattau.com/2-macroeconomics"}, {"name": "The Solow Growth Model", "url": "https://economics.wyattau.com/2-macroeconomics/solow"}]
 }
 </script>
 
@@ -1187,7 +1187,7 @@ failures are informative.
 
 ### Where to go next
 
-- [The Ramsey problem](/2-macroeconomics/2_ramsey/); the saving rate chosen by households
+- [The Ramsey problem](/2-macroeconomics/ramsey/); the saving rate chosen by households
   rather than assumed, with the Euler equation derived from the household's problem.
 - The [micro theory track](/1-microeconomic-theory/); the firm's profit maximisation assumed
   here ($F$ neoclassical) is the same object proved there.
@@ -1197,14 +1197,14 @@ failures are informative.
 ---
 
 ## Consistency And Failure Modes
-URL: https://economics.wyattau.com/3-econometrics/3_consistency-and-failure-modes/
+URL: https://economics.wyattau.com/3-econometrics/consistency-and-failure-modes/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Consistency and the Failure Modes", "url": "https://economics.wyattau.com/3-econometrics/3_consistency-and-failure-modes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Consistency and the Failure Modes", "url": "https://economics.wyattau.com/3-econometrics/consistency-and-failure-modes"}]
 }
 </script>
 
@@ -1356,22 +1356,22 @@ Remedies chosen before step 3 are decoration.
 
 ## Related in this track
 
-- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/5_inference/)
-- [Instrumental Variables and 2SLS](/3-econometrics/4_instrumental-variables/)
-- [The Gauss--Markov Theorem](/3-econometrics/2_gauss-markov/)
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/)
+- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/inference/)
+- [Instrumental Variables and 2SLS](/3-econometrics/instrumental-variables/)
+- [The Gauss--Markov Theorem](/3-econometrics/gauss-markov/)
+- [The OLS Estimator](/3-econometrics/ols-estimator/)
 
 ---
 
 ## Gauss Markov
-URL: https://economics.wyattau.com/3-econometrics/2_gauss-markov/
+URL: https://economics.wyattau.com/3-econometrics/gauss-markov/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "The Gauss--Markov Theorem", "url": "https://economics.wyattau.com/3-econometrics/2_gauss-markov"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "The Gauss--Markov Theorem", "url": "https://economics.wyattau.com/3-econometrics/gauss-markov"}]
 }
 </script>
 
@@ -1486,15 +1486,15 @@ default is OLS with robust errors rather than GLS.
 
 ### Where to go next
 
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/); the decomposition this proof builds on.
+- [The OLS Estimator](/3-econometrics/ols-estimator/); the decomposition this proof builds on.
 - Consistency and asymptotics; the guarantees that survive weaker exogeneity (next in track).
 
 ## Related in this track
 
-- [Consistency and the Failure Modes](/3-econometrics/3_consistency-and-failure-modes/)
-- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/5_inference/)
-- [Instrumental Variables and 2SLS](/3-econometrics/4_instrumental-variables/)
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/)
+- [Consistency and the Failure Modes](/3-econometrics/consistency-and-failure-modes/)
+- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/inference/)
+- [Instrumental Variables and 2SLS](/3-econometrics/instrumental-variables/)
+- [The OLS Estimator](/3-econometrics/ols-estimator/)
 
 ---
 
@@ -1518,15 +1518,15 @@ hypothesis is doing the work is only visible inside the proof.
 
 ## The dependency chain
 
-1. [The OLS Estimator](/3-econometrics/1_ols-estimator/); the linear model, the orthogonality
+1. [The OLS Estimator](/3-econometrics/ols-estimator/); the linear model, the orthogonality
    condition, algebraic properties, and unbiasedness under strict exogeneity. Everything else
    builds on the decomposition proved here.
-2. [Gauss--Markov](/3-econometrics/2_gauss-markov/); the theorem that OLS is the **best linear
+2. [Gauss--Markov](/3-econometrics/gauss-markov/); the theorem that OLS is the **best linear
    unbiased estimator**, proved by completing the square. The proof shows exactly which
    hypotheses buy which part of the conclusion.
-3. [Consistency and the Failure Modes](/3-econometrics/3_consistency-and-failure-modes/); what survives when the assumptions weaken: attenuation proved, simultaneity derived.
-4. [Instrumental Variables and 2SLS](/3-econometrics/4_instrumental-variables/); the endogeneity remedy derived.
-5. [Inference](/3-econometrics/5_inference/); t-tests, the Eicker--White robust variance, and what p-values do and do not mean.
+3. [Consistency and the Failure Modes](/3-econometrics/consistency-and-failure-modes/); what survives when the assumptions weaken: attenuation proved, simultaneity derived.
+4. [Instrumental Variables and 2SLS](/3-econometrics/instrumental-variables/); the endogeneity remedy derived.
+5. [Inference](/3-econometrics/inference/); t-tests, the Eicker--White robust variance, and what p-values do and do not mean.
 
 ## Prerequisites
 
@@ -1543,14 +1543,14 @@ hypothesis failed. Each page closes with a self-test keyed to its sections.
 ---
 
 ## Inference
-URL: https://economics.wyattau.com/3-econometrics/5_inference/
+URL: https://economics.wyattau.com/3-econometrics/inference/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Inference", "url": "https://economics.wyattau.com/3-econometrics/5_inference"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Inference", "url": "https://economics.wyattau.com/3-econometrics/inference"}]
 }
 </script>
 
@@ -1663,22 +1663,22 @@ first welfare theorem's "in principle" clause teaches about design vs hope).
 
 ## Related in this track
 
-- [Consistency and the Failure Modes](/3-econometrics/3_consistency-and-failure-modes/)
-- [Instrumental Variables and 2SLS](/3-econometrics/4_instrumental-variables/)
-- [The Gauss--Markov Theorem](/3-econometrics/2_gauss-markov/)
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/)
+- [Consistency and the Failure Modes](/3-econometrics/consistency-and-failure-modes/)
+- [Instrumental Variables and 2SLS](/3-econometrics/instrumental-variables/)
+- [The Gauss--Markov Theorem](/3-econometrics/gauss-markov/)
+- [The OLS Estimator](/3-econometrics/ols-estimator/)
 
 ---
 
 ## Instrumental Variables
-URL: https://economics.wyattau.com/3-econometrics/4_instrumental-variables/
+URL: https://economics.wyattau.com/3-econometrics/instrumental-variables/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Instrumental Variables and 2SLS", "url": "https://economics.wyattau.com/3-econometrics/4_instrumental-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Instrumental Variables and 2SLS", "url": "https://economics.wyattau.com/3-econometrics/instrumental-variables"}]
 }
 </script>
 
@@ -1805,22 +1805,22 @@ paper, and the algebra above is the frame it hangs on.
 
 ## Related in this track
 
-- [Consistency and the Failure Modes](/3-econometrics/3_consistency-and-failure-modes/)
-- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/5_inference/)
-- [The Gauss--Markov Theorem](/3-econometrics/2_gauss-markov/)
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/)
+- [Consistency and the Failure Modes](/3-econometrics/consistency-and-failure-modes/)
+- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/inference/)
+- [The Gauss--Markov Theorem](/3-econometrics/gauss-markov/)
+- [The OLS Estimator](/3-econometrics/ols-estimator/)
 
 ---
 
 ## Ols Estimator
-URL: https://economics.wyattau.com/3-econometrics/1_ols-estimator/
+URL: https://economics.wyattau.com/3-econometrics/ols-estimator/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "The OLS Estimator", "url": "https://economics.wyattau.com/3-econometrics/1_ols-estimator"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "The OLS Estimator", "url": "https://economics.wyattau.com/3-econometrics/ols-estimator"}]
 }
 </script>
 
@@ -1965,10 +1965,10 @@ hypotheses fail.
 
 ## Related in this track
 
-- [Consistency and the Failure Modes](/3-econometrics/3_consistency-and-failure-modes/)
-- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/5_inference/)
-- [Instrumental Variables and 2SLS](/3-econometrics/4_instrumental-variables/)
-- [The Gauss--Markov Theorem](/3-econometrics/2_gauss-markov/)
+- [Consistency and the Failure Modes](/3-econometrics/consistency-and-failure-modes/)
+- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/inference/)
+- [Instrumental Variables and 2SLS](/3-econometrics/instrumental-variables/)
+- [The Gauss--Markov Theorem](/3-econometrics/gauss-markov/)
 
 ## Game-Theory
 
@@ -1987,7 +1987,7 @@ cleanest fixed-point theorem in economics. This track proves it rather than citi
 the proof's hypotheses; compact convex strategy spaces, nonempty convex values, closed graph -
 are exactly the assumptions whose failure defines the interesting research areas.
 
-- **[Nash Equilibrium](/4-game-theory/1_nash-equilibrium/)**; dominance and iterated
+- **[Nash Equilibrium](/4-game-theory/nash-equilibrium/)**; dominance and iterated
   elimination (with the statewise argument for why strict dominance survives and weak dominance
   does not), best responses, the mixed extension, the Cournot worked example, and the Nash
   existence theorem proved via Kakutani.
@@ -2030,14 +2030,14 @@ misremembered step.
 ---
 
 ## Nash Equilibrium
-URL: https://economics.wyattau.com/4-game-theory/1_nash-equilibrium/
+URL: https://economics.wyattau.com/4-game-theory/nash-equilibrium/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "4 Game Theory", "url": "https://economics.wyattau.com/4-game-theory"}, {"name": "Nash Equilibrium", "url": "https://economics.wyattau.com/4-game-theory/1_nash-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "4 Game Theory", "url": "https://economics.wyattau.com/4-game-theory"}, {"name": "Nash Equilibrium", "url": "https://economics.wyattau.com/4-game-theory/nash-equilibrium"}]
 }
 </script>
 
@@ -2341,7 +2341,7 @@ Three tools, developed fully on the [mathematics site](https://mathematics.wyatt
   $\frac{dC}{dL} = \frac{\partial C}{\partial q} \cdot \frac{dq}{dL}$.
 - **Constrained optimisation (Lagrangian)**: maximise $u(x, y)$ subject to $p_x x + p_y y = m$.
   The Lagrangian $\mathcal{L} = u(x,y) - \lambda(p_x x + p_y y - m)$, first-order conditions in
-  $x$, $y$, $\lambda$, solve. The [micro track's consumer problem](/1-microeconomic-theory/2_utility-maximisation/)
+  $x$, $y$, $\lambda$, solve. The [micro track's consumer problem](/1-microeconomic-theory/utility-maximisation/)
   runs entirely on this.
 
 ### 5. Econometrics Preview: Randomness Enters
@@ -2652,7 +2652,7 @@ what applied failures reveal.
 ## Start here
 
 - New to university economics: begin with
-  [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/); the axioms are
+  [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/); the axioms are
   the foundation every later theorem consumes.
 - Coming from A-Level or IB economics: the [study hub](/hub/) explains how the exam-board
   treatment maps onto the university one, and the cross-references run both directions.

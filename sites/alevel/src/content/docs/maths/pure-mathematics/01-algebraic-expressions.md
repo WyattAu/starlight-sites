@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "01 Algebraic Expressions", "url": "https://alevel.wyattau.com/maths/pure-mathematics/01-algebraic-expressions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "01 Algebraic Expressions", "url": "https://alevel.wyattau.com/maths/pure-mathematics/algebraic-expressions"}]
 }
 </script>
 
@@ -158,7 +158,7 @@ $$
 
 The extension to rational and real exponents requires more sophisticated machinery (continuity
 Arguments and the exponential function), which we develop in
-[Exponentials and Logarithms](/maths/pure-mathematics/09-exponentials-and-logarithms/).
+[Exponentials and Logarithms](/maths/pure-mathematics/exponentials-and-logarithms/).
 
 _Intuition._ Exponentiation is repeated multiplication, so multiplying two powers of the same base
 Adds the counts. Just as $3 \times 5$ counts $3 + 5$ groups of size 1, $a^3 \cdot a^5$ counts
@@ -584,7 +584,7 @@ $$
 Discriminant: $\Delta = 9 - 20 = -11 < 0$. No real solutions.
 
 </details>
-<b>If you get this wrong, revise:</b> [Algebraic fractions](#6-simplifying-algebraic-fractions) and [Quadratics](/maths/pure-mathematics/02-quadratics/)
+<b>If you get this wrong, revise:</b> [Algebraic fractions](#6-simplifying-algebraic-fractions) and [Quadratics](/maths/pure-mathematics/quadratics/)
 
 <hr />
 
@@ -671,7 +671,7 @@ $k = 6$: gives $x^2 + 6x + 9 = (x + 3)^2$ ✓
 $k = -2$: gives $x^2 - 2x + 1 = (x - 1)^2$ ✓
 
 </details>
-<b>If you get this wrong, revise:</b> [Quadratics](/maths/pure-mathematics/02-quadratics/)
+<b>If you get this wrong, revise:</b> [Quadratics](/maths/pure-mathematics/quadratics/)
 
 ---
 
@@ -680,7 +680,7 @@ $k = -2$: gives $x^2 - 2x + 1 = (x - 1)^2$ ✓
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "01 Algebraic Expressions", "url": "https://alevel.wyattau.com/maths/pure-mathematics/01-algebraic-expressions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "01 Algebraic Expressions", "url": "https://alevel.wyattau.com/maths/pure-mathematics/algebraic-expressions"}]
 }
 </script>
 
@@ -709,14 +709,14 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Quadratics](/maths/pure-mathematics/02-quadratics/), Quadratic equations are solved using the factorisation and completing-the-square methods introduced here.
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/), The factor theorem and polynomial division are applied to solving simultaneous equations.
-- [Sequences and Series](/maths/pure-mathematics/06-sequences-and-series/), Summation notation and algebraic manipulation are essential for working with series.
+- [Quadratics](/maths/pure-mathematics/quadratics/), Quadratic equations are solved using the factorisation and completing-the-square methods introduced here.
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/), The factor theorem and polynomial division are applied to solving simultaneous equations.
+- [Sequences and Series](/maths/pure-mathematics/sequences-and-series/), Summation notation and algebraic manipulation are essential for working with series.
 :::
 
 ## Related in this track
 
-- [Binomial Expansion](/maths/pure-mathematics/07-binomial-expansion/)
-- [Coordinates and Geometry](/maths/pure-mathematics/04-coordinates-and-geometry/)
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/)
-- [Functions](/maths/pure-mathematics/05-functions/)
+- [Binomial Expansion](/maths/pure-mathematics/binomial-expansion/)
+- [Coordinates and Geometry](/maths/pure-mathematics/coordinates-and-geometry/)
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/)
+- [Functions](/maths/pure-mathematics/functions/)

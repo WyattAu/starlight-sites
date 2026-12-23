@@ -11,7 +11,7 @@ description: "The module provides low-level thread primitives. Python threads ar
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "05 Standard Library", "url": "https://languages.wyattau.com/python/05-standard-library"}, {"name": "05 Concurrency Primitives", "url": "https://languages.wyattau.com/python/05-standard-library/05-concurrency-primitives"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "05 Standard Library", "url": "https://languages.wyattau.com/python/05-standard-library"}, {"name": "05 Concurrency Primitives", "url": "https://languages.wyattau.com/python/05-standard-library/concurrency-primitives"}]
 }
 </script>
 
@@ -946,14 +946,14 @@ linked above.
 
 ## Cross-References
 
-- [Serialization](/python/05-standard-library/04-serialization/): Shows how to serialize and deserialize data for inter-process communication in multiprocessing scenarios.
-- [Async/Await](https://dart.wyattau.com/05-async/01-async-and-futures/): Explores the asyncio event loop and coroutines as an alternative concurrency model to threads and processes.
-- [File I/O](/python/05-standard-library/02-file-io/): Demonstrates thread-safe file operations and how concurrency primitives protect shared file resources.
-- [Error Handling](https://dart.wyattau.com/08-error-handling/): Explains how to handle exceptions in concurrent code, including thread-safe error logging and recovery.
+- [Serialization](/python/05-standard-library/serialization/): Shows how to serialize and deserialize data for inter-process communication in multiprocessing scenarios.
+- [Async/Await](https://dart.wyattau.com/05-async/async-and-futures/): Explores the asyncio event loop and coroutines as an alternative concurrency model to threads and processes.
+- [File I/O](/python/05-standard-library/file-io/): Demonstrates thread-safe file operations and how concurrency primitives protect shared file resources.
+- [Error Handling](https://dart.wyattau.com/error-handling/): Explains how to handle exceptions in concurrent code, including thread-safe error logging and recovery.
 
 ## Related in this track
 
-- [CLI Tools](/python/05-standard-library/03-cli-tools/)
-- [Essential Modules](/python/05-standard-library/01-essential-modules/)
-- [File I/O](/python/05-standard-library/02-file-io/)
-- [Serialization and Data Formats](/python/05-standard-library/04-serialization/)
+- [CLI Tools](/python/05-standard-library/cli-tools/)
+- [Essential Modules](/python/05-standard-library/essential-modules/)
+- [File I/O](/python/05-standard-library/file-io/)
+- [Serialization and Data Formats](/python/05-standard-library/serialization/)

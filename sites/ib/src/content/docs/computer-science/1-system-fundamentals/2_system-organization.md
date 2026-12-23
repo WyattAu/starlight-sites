@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "1 System Fundamentals", "url": "https://ib.wyattau.com/computer-science/1-system-fundamentals"}, {"name": "2_system Organization", "url": "https://ib.wyattau.com/computer-science/1-system-fundamentals/2_system-organization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "1 System Fundamentals", "url": "https://ib.wyattau.com/computer-science/1-system-fundamentals"}, {"name": "2_system Organization", "url": "https://ib.wyattau.com/computer-science/1-system-fundamentals/system-organization"}]
 }
 </script>
 

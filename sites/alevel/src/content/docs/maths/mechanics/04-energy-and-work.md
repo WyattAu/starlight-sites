@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "04 Energy And Work", "url": "https://alevel.wyattau.com/maths/mechanics/04-energy-and-work"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "04 Energy And Work", "url": "https://alevel.wyattau.com/maths/mechanics/energy-and-work"}]
 }
 </script>
 
@@ -707,7 +707,7 @@ Section 5.4.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "04 Energy And Work", "url": "https://alevel.wyattau.com/maths/mechanics/04-energy-and-work"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "04 Energy And Work", "url": "https://alevel.wyattau.com/maths/mechanics/energy-and-work"}]
 }
 </script>
 
@@ -746,11 +746,11 @@ linked above.
 
 - [Mechanics](./)
 - [Energy and Work (Extended)](/maths/mechanics/energy-and-work-depth/)
-- [Kinematics](/maths/mechanics/01-kinematics/)
+- [Kinematics](/maths/mechanics/kinematics/)
 
 ## Related in this track
 
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/)
 - [Energy and Work (Extended)](/maths/mechanics/energy-and-work-depth/)
-- [Forces and Newton's Laws](/maths/mechanics/02-forces-and-newtons-laws/)
-- [Kinematics](/maths/mechanics/01-kinematics/)
+- [Forces and Newton's Laws](/maths/mechanics/forces-and-newtons-laws/)
+- [Kinematics](/maths/mechanics/kinematics/)

@@ -13,10 +13,10 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Style And Idioms](/python/07-best-practices/01-style-and-idioms/)
-- [Debugging And Profiling](/python/07-best-practices/02-debugging-and-profiling/)
-- [Error Handling Patterns](/python/07-best-practices/03-error-handling-patterns/)
-- [Packaging Distribution](/python/07-best-practices/04-packaging-distribution/)
+- [Style And Idioms](/python/07-best-practices/style-and-idioms/)
+- [Debugging And Profiling](/python/07-best-practices/debugging-and-profiling/)
+- [Error Handling Patterns](/python/07-best-practices/error-handling-patterns/)
+- [Packaging Distribution](/python/07-best-practices/packaging-distribution/)
 
 ## Learning Objectives
 

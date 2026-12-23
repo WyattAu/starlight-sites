@@ -552,7 +552,7 @@ $\blacksquare$
 | Real Analysis (Overview)   | WyattsNotes | [View](/3-real-analysis/)                   |
 | Complex Analysis           | WyattsNotes | [View](/6-complex-analysis/)                |
 | Multivariable Calculus     | WyattsNotes | [View](/4-multivariable-calculus/)          |
-| Differential Equations     | WyattsNotes | [View](https://alevel.wyattau.com/further-maths/pure-mathematics/07-differential-equations/)          |
+| Differential Equations     | WyattsNotes | [View](https://alevel.wyattau.com/further-maths/pure-mathematics/differential-equations/)          |
 | Real Analysis, MIT 18.100 | MIT OCW     | [View](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/) |
 
 </div>

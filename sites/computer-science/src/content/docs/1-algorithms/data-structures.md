@@ -716,7 +716,7 @@ Data structures organize data for efficient access and modification. Arrays prov
 | Topic             | Link                                                        |
 | ----------------- | ----------------------------------------------------------- |
 | Algorithm Design  | [View](/1-algorithms/algorithm-design/)  |
-| Graph Algorithms  | [View](https://alevel.wyattau.com/computer-science/algorithms/03-graph-algorithms/)  |
+| Graph Algorithms  | [View](https://alevel.wyattau.com/computer-science/algorithms/graph-algorithms/)  |
 | Complexity Theory | [View](/1-algorithms/complexity-theory/) |
 
 </div>

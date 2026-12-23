@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -66,7 +66,7 @@ Size grows.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -231,7 +231,7 @@ def quick_sort(arr):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -300,7 +300,7 @@ def binary_search(arr, target):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -527,7 +527,7 @@ class HashTable:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -619,7 +619,7 @@ def dijkstra(graph, start):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -719,7 +719,7 @@ area (Triangle a b c) = let s = (a + b + c) / 2
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 
@@ -755,7 +755,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://highers.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 

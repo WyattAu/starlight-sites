@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "03 Basics", "url": "https://dart.wyattau.com/03-basics"}, {"name": "02 Variables", "url": "https://dart.wyattau.com/03-basics/02-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "03 Basics", "url": "https://dart.wyattau.com/03-basics"}, {"name": "02 Variables", "url": "https://dart.wyattau.com/03-basics/variables"}]
 }
 </script>
 
@@ -301,7 +301,7 @@ cannot be extended.
 #### Functions
 
 Functions in Dart are first-class objects, they can be assigned to variables, passed as arguments,
-And returned from other functions. See [Function Mechanics](/03-basics/01-entrypoint/) for the entry point
+And returned from other functions. See [Function Mechanics](/03-basics/entrypoint/) for the entry point
 Discussion.
 
 ```dart

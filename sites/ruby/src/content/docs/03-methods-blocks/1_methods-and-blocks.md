@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/1_methods-and-blocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/methods-and-blocks"}]
 }
 </script>
 
@@ -956,7 +956,7 @@ puts config.settings
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/1_methods-and-blocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/methods-and-blocks"}]
 }
 </script>
 
@@ -1000,7 +1000,7 @@ end
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/1_methods-and-blocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/methods-and-blocks"}]
 }
 </script>
 
@@ -1049,9 +1049,9 @@ emitter.emit(:user_created, { name: "Alice", email: "alice@example.com" })
 
 ## Cross-References
 
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - How methods define the interface of Ruby objects and classes
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) - How define_method and method_missing dynamically create methods
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/) - How closures capture variables from their enclosing scope
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How methods define the interface of Ruby objects and classes
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How define_method and method_missing dynamically create methods
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - How closures capture variables from their enclosing scope
 
 ## Common Mistakes
 

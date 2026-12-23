@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "3_cmake_presets_and_toolchain_files", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system/3_cmake_presets_and_toolchain_files"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "3_cmake_presets_and_toolchain_files", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system/cmake_presets_and_toolchain_files"}]
 }
 </script>
 
@@ -99,7 +99,7 @@ Filesystem. The mode variables control this:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "3_cmake_presets_and_toolchain_files", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system/3_cmake_presets_and_toolchain_files"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "2_build_system", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system"}, {"name": "3_cmake_presets_and_toolchain_files", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/2_build_system/cmake_presets_and_toolchain_files"}]
 }
 </script>
 
@@ -667,10 +667,10 @@ This overrides the toolchain for local development without modifying the shared 
 ## See Also
 
 - [2_build_system](./)
-- [CMake Targets Properties and Generator Expressions](/enviroment_and_toolchain/2_build_system/1_cmake_targets_properties_generator/)
-- [Ninja Build System and Parrallelism](/enviroment_and_toolchain/2_build_system/2_ninja_and_parallelism/)
+- [CMake Targets Properties and Generator Expressions](/enviroment_and_toolchain/2_build_system/cmake_targets_properties_generator/)
+- [Ninja Build System and Parrallelism](/enviroment_and_toolchain/2_build_system/ninja_and_parallelism/)
 
 ## Related in this track
 
-- [CMake Targets Properties and Generator Expressions](/enviroment_and_toolchain/2_build_system/1_cmake_targets_properties_generator/)
-- [Ninja Build System and Parrallelism](/enviroment_and_toolchain/2_build_system/2_ninja_and_parallelism/)
+- [CMake Targets Properties and Generator Expressions](/enviroment_and_toolchain/2_build_system/cmake_targets_properties_generator/)
+- [Ninja Build System and Parrallelism](/enviroment_and_toolchain/2_build_system/ninja_and_parallelism/)

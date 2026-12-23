@@ -2374,8 +2374,8 @@ import { Citation } from "@components/Citations.astro"
 
 | Topic                    | Site        | Link                                                                            |
 | ------------------------ | ----------- | ------------------------------------------------------------------------------- |
-| Advanced Algorithms      | WyattsNotes | [View](/2-algorithms-and-data-structures/9_algorithms-advanced/)                          |
-| Advanced Data Structures | WyattsNotes | [View](/2-algorithms-and-data-structures/8_data-structures-advanced/)                     |
+| Advanced Algorithms      | WyattsNotes | [View](/2-algorithms-and-data-structures/algorithms-advanced/)                          |
+| Advanced Data Structures | WyattsNotes | [View](/2-algorithms-and-data-structures/data-structures-advanced/)                     |
 | Discrete Mathematics     | WyattsNotes | [View](/discrete-mathematics/)                         |
 | Theory of Computation    | WyattsNotes | [View](/theory-of-computation/)                        |
 | Algorithms, MIT 6.006   | MIT OCW     | [View](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/) |

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "02 Functions Closures", "url": "https://languages.wyattau.com/swift/02-functions-closures"}, {"name": "1_functions", "url": "https://languages.wyattau.com/swift/02-functions-closures/1_functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "02 Functions Closures", "url": "https://languages.wyattau.com/swift/02-functions-closures"}, {"name": "1_functions", "url": "https://languages.wyattau.com/swift/02-functions-closures/functions"}]
 }
 </script>
 

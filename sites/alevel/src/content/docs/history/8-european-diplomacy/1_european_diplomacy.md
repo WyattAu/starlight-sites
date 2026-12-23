@@ -17,7 +17,7 @@ description: "A-Level History European Diplomacy notes covering Bismarck's allia
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "8 European Diplomacy", "url": "https://alevel.wyattau.com/history/8-european-diplomacy"}, {"name": "1_european_diplomacy", "url": "https://alevel.wyattau.com/history/8-european-diplomacy/1_european_diplomacy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "8 European Diplomacy", "url": "https://alevel.wyattau.com/history/8-european-diplomacy"}, {"name": "1_european_diplomacy", "url": "https://alevel.wyattau.com/history/8-european-diplomacy/european_diplomacy"}]
 }
 </script>
 
@@ -223,5 +223,5 @@ guilt attribution and whether war was structurally inevitable or contingent on s
 ## Cross-References
 
 - **[Source Analysis](/history/diagnostics/diag-source-analysis/):** Source analysis skills support historical study
-- **[Essay Techniques](/history/11-essay-techniques/1_essay_techniques/):** Essay writing is essential for history
-- **[Tudor England](/history/2-tudor-england/1_tudor-england/):** Tudor period provides rich historical material
+- **[Essay Techniques](/history/11-essay-techniques/essay_techniques/):** Essay writing is essential for history
+- **[Tudor England](/history/2-tudor-england/tudor-england/):** Tudor period provides rich historical material

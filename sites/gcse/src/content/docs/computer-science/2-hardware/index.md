@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [2_hardware](/computer-science/2-hardware/2_hardware/)
+- [2_hardware](/computer-science/2-hardware/hardware/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Data Representation](/computer-science/1-fundamentals/1_fundamentals/)
+- [Data Representation](/computer-science/1-fundamentals/fundamentals/)
 - [Fundamentals](/computer-science/1-fundamentals/)

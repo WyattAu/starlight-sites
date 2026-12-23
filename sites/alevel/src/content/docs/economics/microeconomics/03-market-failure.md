@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "03 Market Failure", "url": "https://alevel.wyattau.com/economics/microeconomics/03-market-failure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "03 Market Failure", "url": "https://alevel.wyattau.com/economics/microeconomics/market-failure"}]
 }
 </script>
 
@@ -395,7 +395,7 @@ Alcohol, tobacco, illegal drugs.
 
 ## Related in this track
 
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/)
-- [Distribution of Income](/economics/microeconomics/06-distribution-of-income/)
-- [Labour Markets](/economics/microeconomics/05-labour-markets/)
-- [The Economic Problem](/economics/microeconomics/01-the-economic-problem/)
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)
+- [Distribution of Income](/economics/microeconomics/distribution-of-income/)
+- [Labour Markets](/economics/microeconomics/labour-markets/)
+- [The Economic Problem](/economics/microeconomics/the-economic-problem/)

@@ -192,5 +192,5 @@ This page includes:
 ## See Also
 
 - [Economics](..)
-- [The Economic Problem](/economics/microeconomics/01-the-economic-problem/)
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/)
+- [The Economic Problem](/economics/microeconomics/the-economic-problem/)
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)

@@ -889,7 +889,7 @@ Python internals are the machinery beneath the syntax. CPython compiles source t
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
-- [Concurrency Primitives](https://languages.wyattau.com/python/05-standard-library/05-concurrency-primitives/)
+- [Concurrency Primitives](https://languages.wyattau.com/python/05-standard-library/concurrency-primitives/)
 - [Modules and Packages](https://go.wyattau.com/advanced/modules-and-packages/)
 
 ## Related in this track

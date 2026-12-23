@@ -13,13 +13,13 @@ categories: "- DSE - ICT"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
 This document provides comprehensive coverage of programming fundamentals for the DSE ICT
 examination. Basic programming concepts and SQL are covered in
-[../3-programming-and-databases/2_programming-and-databases](/ict/3-programming-and-databases/2_programming-and-databases/).
+[../3-programming-and-databases/2_programming-and-databases](/ict/3-programming-and-databases/programming-and-databases/).
 This document extends those topics with Deeper treatment of algorithms, string manipulation, file
 handling, debugging, and DSE-specific exam Techniques.
 
@@ -30,7 +30,7 @@ handling, debugging, and DSE-specific exam Techniques.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -108,7 +108,7 @@ type Before performing arithmetic is one of the most common errors in student pr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -297,7 +297,7 @@ END
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -382,7 +382,7 @@ Working back up: fib(2) = 1 + 0 = 1, fib(3) = 1 + 1 = 2, fib(4) = 2 + 1 = 3, fib
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -489,7 +489,7 @@ any pair does not match, the function returns FALSE immediately.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -573,7 +573,7 @@ END
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -706,7 +706,7 @@ END FUNCTION
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -774,7 +774,7 @@ simple function or procedure.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -844,7 +844,7 @@ Every flowchart symbol maps directly to pseudocode:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -924,7 +924,7 @@ Program: Assign grades based on score (A: &gt;= 80, B: &gt;= 60, C: &gt;= 40, F:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -972,7 +972,7 @@ Program: Assign grades based on score (A: &gt;= 80, B: &gt;= 60, C: &gt;= 40, F:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "1_programming Fundamentals", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals"}]
 }
 </script>
 
@@ -1268,5 +1268,5 @@ Programming fundamentals are the grammar of a conversation with a computer. Vari
 
 ## Related in this track
 
-- [Data Management](/ict/3-programming-and-databases/3_data-management/)
-- [ICT - Programming and Databases](/ict/3-programming-and-databases/2_programming-and-databases/)
+- [Data Management](/ict/3-programming-and-databases/data-management/)
+- [ICT - Programming and Databases](/ict/3-programming-and-databases/programming-and-databases/)

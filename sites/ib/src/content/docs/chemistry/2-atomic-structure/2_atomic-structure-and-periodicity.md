@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -117,7 +117,7 @@ Stability depends on the neutron-to-proton ratio:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -270,7 +270,7 @@ All three $2p$ electrons are unpaired with parallel spins, following Hund's rule
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -330,7 +330,7 @@ The IB uses IUPAC group numbers $1$--$18$:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -522,7 +522,7 @@ small atomic radius.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -629,7 +629,7 @@ Alkali metal ions produce characteristic flame colours due to electron transitio
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -750,7 +750,7 @@ Interhalogens are generally more reactive than the parent halogens because the b
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -812,7 +812,7 @@ Fluorine and oxygen can remove or share electrons.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1000,7 +1000,7 @@ Where $n$ is the number of unpaired electrons.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1088,7 +1088,7 @@ classical model predicted a continuous spectrum, which is never observed for ind
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1204,7 +1204,7 @@ molecules with the same nominal mass but different molecular formulas:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1369,7 +1369,7 @@ For $n = 4$: $N = 6$ spectral lines.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1415,7 +1415,7 @@ Percentage abundance of $\mathrm{B}$-10 = $19\%$. (1 mark for setup, 1 mark for 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1442,7 +1442,7 @@ Also: Mg has a stable filled $3s$ subshell configuration. (1 mark)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1472,7 +1472,7 @@ nucleus and decreasing the atomic radius. (1 mark)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1499,7 +1499,7 @@ $m/z = 74$ ($^{37}\mathrm{Cl}$--$^{37}\mathrm{Cl}$) in the ratio $9:6:1$. (1 mar
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1533,7 +1533,7 @@ much more energy to remove. This is an inner shell electron. (1 mark)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1572,7 +1572,7 @@ Facilitating the formation of $\mathrm{NH}_3$. (1 mark)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1608,7 +1608,7 @@ Higher. (1 mark)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -1643,7 +1643,7 @@ electromagnetic spectrum (blue-violet). (2 marks)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "2 Atomic Structure", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure"}, {"name": "2_atomic Structure And Periodicity", "url": "https://ib.wyattau.com/chemistry/2-atomic-structure/atomic-structure-and-periodicity"}]
 }
 </script>
 :::
@@ -1833,7 +1833,7 @@ For the A-Level treatment of this topic, see
 
 ## Cross-References
 
-- [Stoichiometric Relationships](/chemistry/1-stoichiometry/1_stoichiometric-relationships/) -- Mole concept and Avogadro's number are foundational for understanding atomic structure calculations.
-- [Chemical Bonding](/chemistry/4-chemical-bonding/1_chemical-bonding/) -- Electron configuration determines bonding behaviour, linking atomic structure to chemical properties.
-- [Periodicity](/chemistry/3-periodicity/1_periodicity/) -- Trends in ionisation energy and electronegativity arise directly from the atomic structure covered here.
-- [Thermochemistry](/chemistry/5-energetics/1_thermochemistry/) -- Enthalpy changes in reactions depend on bond energies derived from atomic and molecular structure.
+- [Stoichiometric Relationships](/chemistry/1-stoichiometry/stoichiometric-relationships/) -- Mole concept and Avogadro's number are foundational for understanding atomic structure calculations.
+- [Chemical Bonding](/chemistry/4-chemical-bonding/chemical-bonding/) -- Electron configuration determines bonding behaviour, linking atomic structure to chemical properties.
+- [Periodicity](/chemistry/3-periodicity/periodicity/) -- Trends in ionisation energy and electronegativity arise directly from the atomic structure covered here.
+- [Thermochemistry](/chemistry/5-energetics/thermochemistry/) -- Enthalpy changes in reactions depend on bond energies derived from atomic and molecular structure.

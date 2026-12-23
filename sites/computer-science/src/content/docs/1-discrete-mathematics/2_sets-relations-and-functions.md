@@ -13,7 +13,7 @@ description: "Sets, Relations, and Functions: comprehensive educational content 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "2_sets Relations And Functions", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/2_sets-relations-and-functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "2_sets Relations And Functions", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/sets-relations-and-functions"}]
 }
 </script>
 
@@ -209,12 +209,12 @@ Sets are unordered collections of distinct elements. Relations connect elements 
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Graph Theory](/1-discrete-mathematics/5_graph-theory/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Graph Theory](/1-discrete-mathematics/graph-theory/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)

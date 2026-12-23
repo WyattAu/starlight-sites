@@ -16,7 +16,7 @@ description: "A-Level Biopsychology notes covering key definitions, core concept
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "7 Biopsychology", "url": "https://alevel.wyattau.com/psychology/7-biopsychology"}, {"name": "1_biopsychology", "url": "https://alevel.wyattau.com/psychology/7-biopsychology/1_biopsychology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "7 Biopsychology", "url": "https://alevel.wyattau.com/psychology/7-biopsychology"}, {"name": "1_biopsychology", "url": "https://alevel.wyattau.com/psychology/7-biopsychology/biopsychology"}]
 }
 </script>
 
@@ -567,4 +567,4 @@ Psychology bridges the gap between biological processes and human experience. Th
 ## Cross-References
 
 - [Research Methods](https://ib.wyattau.com/psychology/research-methods/)
-- [Approaches in Psychology](/psychology/6-approaches/1_approaches-in-psychology/)
+- [Approaches in Psychology](/psychology/6-approaches/approaches-in-psychology/)

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "1_compiler_and_standards", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards"}, {"name": "3_standard_library_implementation", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/3_standard_library_implementation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "1_compiler_and_standards", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards"}, {"name": "3_standard_library_implementation", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/standard_library_implementation"}]
 }
 </script>
 
@@ -65,7 +65,7 @@ There are three primary implementations of the C++ Standard Library currently in
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "1_compiler_and_standards", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards"}, {"name": "3_standard_library_implementation", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/3_standard_library_implementation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Enviroment_and_toolchain", "url": "https://cpp.wyattau.com/enviroment_and_toolchain"}, {"name": "1_compiler_and_standards", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards"}, {"name": "3_standard_library_implementation", "url": "https://cpp.wyattau.com/enviroment_and_toolchain/1_compiler_and_standards/standard_library_implementation"}]
 }
 </script>
 
@@ -811,12 +811,12 @@ extern "C" {
 
 ## See Also
 
-- [Installing a Compiler](/enviroment_and_toolchain/1_compiler_and_standards/1_installing_compiler/) -- Setting up GCC, Clang, or MSVC
-- [Language Standard and ABI Compatibility](/enviroment_and_toolchain/1_compiler_and_standards/2_language_standard_and_abi_compatibility/) -- How ABI
+- [Installing a Compiler](/enviroment_and_toolchain/1_compiler_and_standards/installing_compiler/) -- Setting up GCC, Clang, or MSVC
+- [Language Standard and ABI Compatibility](/enviroment_and_toolchain/1_compiler_and_standards/language_standard_and_abi_compatibility/) -- How ABI
   changes across standard versions
-- [Cross-compilation Toolchains](/enviroment_and_toolchain/1_compiler_and_standards/4_crosscompilation_toolchains/) -- Choosing the right standard
+- [Cross-compilation Toolchains](/enviroment_and_toolchain/1_compiler_and_standards/crosscompilation_toolchains/) -- Choosing the right standard
   library for cross-compilation
-- [Linker Configuration](/enviroment_and_toolchain/1_compiler_and_standards/5_linker_configuration/) -- Linking against the standard library
+- [Linker Configuration](/enviroment_and_toolchain/1_compiler_and_standards/linker_configuration/) -- Linking against the standard library
 
 ## Summary
 

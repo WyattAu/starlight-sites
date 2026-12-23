@@ -11,7 +11,7 @@ categories: [DSE, Economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -45,7 +45,7 @@ A price greater than zero.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -84,7 +84,7 @@ If it chooses the hospital, the opportunity cost is the school that could have b
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -107,7 +107,7 @@ Different economic systems answer these questions in different ways.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -134,7 +134,7 @@ A rural area but may become an economic good in a polluted city (people pay for 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -253,7 +253,7 @@ the maximum), indicating underutilisation of resources.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -298,7 +298,7 @@ Better off without making anyone worse off.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -336,7 +336,7 @@ worker (or machine) specialising in one or a few tasks.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -385,7 +385,7 @@ This question asks how the output of the economy is distributed among its popula
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -434,7 +434,7 @@ Examples:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -535,7 +535,7 @@ Hong Kong is often described as one of the freest market economies in the world.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -608,7 +608,7 @@ in income, tastes, prices of other goods, etc.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -652,7 +652,7 @@ in income, tastes, prices of other goods, etc.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -1141,7 +1141,7 @@ loss of economic welfare.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -1412,7 +1412,7 @@ If you get this wrong, revise: [Division of Labour](#division-of-labour)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 
@@ -1461,7 +1461,7 @@ services, requiring more retraining and creating higher opportunity costs.
 
 </details>
 
-If you get this wrong, revise: [PPC and Opportunity Cost](/economics/1-basic-economic-concepts/1_basic-economic-concepts/)
+If you get this wrong, revise: [PPC and Opportunity Cost](/economics/1-basic-economic-concepts/basic-economic-concepts/)
 
 ### Problem 10: Mixed Economy -- Government Intervention in Hong Kong Housing
 
@@ -1537,7 +1537,7 @@ support (HOS, PRH) is likely more effective than any single policy.
 </details>
 
 If you get this wrong, revise:
-[Economic Systems and Government Intervention](/economics/1-basic-economic-concepts/1_basic-economic-concepts/)
+[Economic Systems and Government Intervention](/economics/1-basic-economic-concepts/basic-economic-concepts/)
 
 ### Problem 11: Specialisation and Trade with Unequal Country Sizes
 
@@ -1590,7 +1590,7 @@ advantage.
 
 </details>
 
-If you get this wrong, revise: [Specialisation and Trade](/economics/1-basic-economic-concepts/1_basic-economic-concepts/)
+If you get this wrong, revise: [Specialisation and Trade](/economics/1-basic-economic-concepts/basic-economic-concepts/)
 
 ### Problem 12: Opportunity Cost in Everyday Decision-Making
 
@@ -1676,7 +1676,7 @@ success in this subject.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/1_basic-economic-concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "1 Basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts"}, {"name": "1_basic Economic Concepts", "url": "https://dse.wyattau.com/economics/1-basic-economic-concepts/basic-economic-concepts"}]
 }
 </script>
 

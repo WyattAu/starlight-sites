@@ -99,9 +99,9 @@ Biology at the Leaving Cert level explores life from the cellular level to ecosy
 
 ## Cross-References
 
-- **[Cell Biology](/biology/1-cell/1_cell/):** Detailed notes on cell structure and function covered by the flashcards.
+- **[Cell Biology](/biology/1-cell/cell/):** Detailed notes on cell structure and function covered by the flashcards.
 - **[Practice Biology](/biology/practice-biology/):** Interactive practice problems to test your understanding after reviewing the flashcards.
-- **[Ecology](/biology/2-ecology/2_ecology/):** Covers ecological concepts including food webs and environmental interactions.
+- **[Ecology](/biology/2-ecology/ecology/):** Covers ecological concepts including food webs and environmental interactions.
 
 ## Detailed Content
 
@@ -163,8 +163,8 @@ Chemistry explains the composition and behaviour of matter, atoms bond to form m
 
 ## Cross-References
 
-- **[Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/):** Detailed notes on atomic structure and periodic trends covered by the flashcards.
-- **[Chemical Bonding](/chemistry/2-bonding/2_bonding/):** Covers ionic, covalent, and metallic bonding concepts included in the flashcard deck.
+- **[Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/):** Detailed notes on atomic structure and periodic trends covered by the flashcards.
+- **[Chemical Bonding](/chemistry/2-bonding/bonding/):** Covers ionic, covalent, and metallic bonding concepts included in the flashcard deck.
 - **[Practice Chemistry](/chemistry/practice-chemistry/):** Interactive practice problems to reinforce flashcard learning with auto-graded questions.
 
 ## Detailed Content
@@ -219,8 +219,8 @@ Computer science is the study of computation, how to represent information, desi
 
 ## Cross-References
 
-- **[Computer Systems](/computer-science/1-hardware/1_hardware/):** Detailed notes on hardware components and system architecture covered by the flashcards.
-- **[Programming](/computer-science/2-programming/2_programming/):** Covers programming concepts and algorithms included in the flashcard deck.
+- **[Computer Systems](/computer-science/1-hardware/hardware/):** Detailed notes on hardware components and system architecture covered by the flashcards.
+- **[Programming](/computer-science/2-programming/programming/):** Covers programming concepts and algorithms included in the flashcard deck.
 - **[Practice Computer Science](/computer-science/practice-computer-science/):** Interactive practice problems to test understanding after reviewing the flashcards.
 
 ## Detailed Content
@@ -275,8 +275,8 @@ Mathematics is the language of patterns and relationships. Algebra provides tool
 
 ## Cross-References
 
-- **[Algebra](/maths/1-algebra/1_algebra/):** Detailed notes on equations, sequences, and algebraic proofs covered by the flashcards.
-- **[Calculus](/maths/2-calculus/2_calculus/):** Covers differentiation and integration concepts included in the flashcard deck.
+- **[Algebra](/maths/1-algebra/algebra/):** Detailed notes on equations, sequences, and algebraic proofs covered by the flashcards.
+- **[Calculus](/maths/2-calculus/calculus/):** Covers differentiation and integration concepts included in the flashcard deck.
 - **[Practice Maths](/maths/practice-maths/):** Interactive practice problems to reinforce flashcard learning with auto-graded questions.
 
 ## Detailed Content
@@ -331,8 +331,8 @@ Physics describes the fundamental laws of nature through mathematical equations.
 
 ## Cross-References
 
-- **[Mechanics](/physics/1-mechanics/1_mechanics/):** Detailed notes on forces, motion, and energy covered by the flashcards.
-- **[Electricity](/physics/3-electricity/3_electricity/):** Covers electrical circuits and electromagnetic induction included in the flashcard deck.
+- **[Mechanics](/physics/1-mechanics/mechanics/):** Detailed notes on forces, motion, and energy covered by the flashcards.
+- **[Electricity](/physics/3-electricity/electricity/):** Covers electrical circuits and electromagnetic induction included in the flashcard deck.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems to test understanding after reviewing the flashcards.
 
 ## Detailed Content
@@ -1105,14 +1105,14 @@ The Irish Leaving Certificate is like the final exam of a two-year apprenticeshi
 ---
 
 ## Cell
-URL: https://leaving-cert.wyattau.com/biology/1-cell/1_cell/
+URL: https://leaving-cert.wyattau.com/biology/1-cell/cell/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "1 Cell", "url": "https://leaving-cert.wyattau.com/biology/1-cell"}, {"name": "1_cell", "url": "https://leaving-cert.wyattau.com/biology/1-cell/1_cell"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "1 Cell", "url": "https://leaving-cert.wyattau.com/biology/1-cell"}, {"name": "1_cell", "url": "https://leaving-cert.wyattau.com/biology/1-cell/cell"}]
 }
 </script>
 
@@ -1888,10 +1888,10 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
 
 ---
 
@@ -2290,21 +2290,21 @@ and starch, volume, pH).
 
 ## Cross-References
 
-- **[Cell Biology](/biology/1-cell/1_cell/):** Covers the foundational cell structure and organelle content that these diagnostic tests assess.
+- **[Cell Biology](/biology/1-cell/cell/):** Covers the foundational cell structure and organelle content that these diagnostic tests assess.
 - **[Practice Biology](/biology/practice-biology/):** Interactive practice problems that complement the diagnostic format with auto-graded questions.
 - **[Chemistry Diagnostic: Atomic Structure](/chemistry/diagnostics/diag-atomic-structure/):** Explores atomic-level concepts underpinning biological molecules like proteins and lipids.
 
 ---
 
 ## Ecology
-URL: https://leaving-cert.wyattau.com/biology/2-ecology/2_ecology/
+URL: https://leaving-cert.wyattau.com/biology/2-ecology/ecology/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://leaving-cert.wyattau.com/biology/2-ecology"}, {"name": "2_ecology", "url": "https://leaving-cert.wyattau.com/biology/2-ecology/2_ecology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "2 Ecology", "url": "https://leaving-cert.wyattau.com/biology/2-ecology"}, {"name": "2_ecology", "url": "https://leaving-cert.wyattau.com/biology/2-ecology/ecology"}]
 }
 </script>
 
@@ -3081,22 +3081,22 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
 
 ---
 
 ## Genetics
-URL: https://leaving-cert.wyattau.com/biology/3-genetics/3_genetics/
+URL: https://leaving-cert.wyattau.com/biology/3-genetics/genetics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://leaving-cert.wyattau.com/biology/3-genetics"}, {"name": "3_genetics", "url": "https://leaving-cert.wyattau.com/biology/3-genetics/3_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://leaving-cert.wyattau.com/biology/3-genetics"}, {"name": "3_genetics", "url": "https://leaving-cert.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -3863,22 +3863,22 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
 
 ---
 
 ## Human Body
-URL: https://leaving-cert.wyattau.com/biology/5-human-body/5_human-body/
+URL: https://leaving-cert.wyattau.com/biology/5-human-body/human-body/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "5 Human Body", "url": "https://leaving-cert.wyattau.com/biology/5-human-body"}, {"name": "5_human Body", "url": "https://leaving-cert.wyattau.com/biology/5-human-body/5_human-body"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "5 Human Body", "url": "https://leaving-cert.wyattau.com/biology/5-human-body"}, {"name": "5_human Body", "url": "https://leaving-cert.wyattau.com/biology/5-human-body/human-body"}]
 }
 </script>
 
@@ -4652,10 +4652,10 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
 
 ---
 
@@ -4670,7 +4670,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [1_cell](/biology/1-cell/1_cell/)
+- [1_cell](/biology/1-cell/cell/)
 
 ## Learning Objectives
 
@@ -4725,7 +4725,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [2_ecology](/biology/2-ecology/2_ecology/)
+- [2_ecology](/biology/2-ecology/ecology/)
 
 ## Learning Objectives
 
@@ -4780,7 +4780,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [3_genetics](/biology/3-genetics/3_genetics/)
+- [3_genetics](/biology/3-genetics/genetics/)
 
 ## Learning Objectives
 
@@ -4835,7 +4835,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [4_plant Biology](/biology/4-plant-biology/4_plant-biology/)
+- [4_plant Biology](/biology/4-plant-biology/plant-biology/)
 
 ## Learning Objectives
 
@@ -4890,7 +4890,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [5_human Body](/biology/5-human-body/5_human-body/)
+- [5_human Body](/biology/5-human-body/human-body/)
 
 ## Learning Objectives
 
@@ -5013,31 +5013,31 @@ significant emphasis on mandatory practical activities.
 
 Cell structure, membrane transport, cell division, enzymes, and respiration.
 
-→ **[Full notes](/biology/1-cell/1_cell/)**
+→ **[Full notes](/biology/1-cell/cell/)**
 
 ### Ecology
 
 Ecosystems, food webs, nutrient cycles, population dynamics, and human impact.
 
-→ **[Full notes](/biology/2-ecology/2_ecology/)**
+→ **[Full notes](/biology/2-ecology/ecology/)**
 
 ### Genetics & Evolution
 
 Mendelian genetics, DNA, mutations, natural selection, and evidence for evolution.
 
-→ **[Full notes](/biology/3-genetics/3_genetics/)**
+→ **[Full notes](/biology/3-genetics/genetics/)**
 
 ### Plant Biology
 
 Plant structure, photosynthesis, transport, reproduction, and plant responses.
 
-→ **[Full notes](/biology/4-plant-biology/4_plant-biology/)**
+→ **[Full notes](/biology/4-plant-biology/plant-biology/)**
 
 ### Human Body Systems
 
 Digestive, circulatory, respiratory, nervous, endocrine, and excretory systems.
 
-→ **[Full notes](/biology/5-human-body/5_human-body/)**
+→ **[Full notes](/biology/5-human-body/human-body/)**
 
 ## Study Tips
 
@@ -5163,22 +5163,22 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
 
 ---
 
 ## Plant Biology
-URL: https://leaving-cert.wyattau.com/biology/4-plant-biology/4_plant-biology/
+URL: https://leaving-cert.wyattau.com/biology/4-plant-biology/plant-biology/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "4 Plant Biology", "url": "https://leaving-cert.wyattau.com/biology/4-plant-biology"}, {"name": "4_plant Biology", "url": "https://leaving-cert.wyattau.com/biology/4-plant-biology/4_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "4 Plant Biology", "url": "https://leaving-cert.wyattau.com/biology/4-plant-biology"}, {"name": "4_plant Biology", "url": "https://leaving-cert.wyattau.com/biology/4-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -5957,10 +5957,10 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
 
 ---
 
@@ -6015,24 +6015,24 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Cross-References
 
-- **[Cell Biology](/biology/1-cell/1_cell/):** Covers cell structure and organelle function in detail, providing the theory behind the practice questions.
+- **[Cell Biology](/biology/1-cell/cell/):** Covers cell structure and organelle function in detail, providing the theory behind the practice questions.
 - **[Biology Diagnostic: Cell Biology](/biology/diagnostics/diag-cell-biology/):** Extended diagnostic tests for deeper assessment of cell biology concepts.
 - **[Flashcards: Biology](/flashcards-biology/):** Interactive flashcards for quick revision of key biology terminology and concepts.
-- **[Ecology](/biology/2-ecology/2_ecology/):** Detailed notes on ecological topics including carbon cycles and food chains covered in the practice problems.
+- **[Ecology](/biology/2-ecology/ecology/):** Detailed notes on ecological topics including carbon cycles and food chains covered in the practice problems.
 
 ## Chemistry
 
 ---
 
 ## Acids Bases
-URL: https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases/
+URL: https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6341,7 +6341,7 @@ The indicator must change colour within the pH range of the equivalence point.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6457,7 +6457,7 @@ $[\mathrm{H^+] \approx \sqrt{K_a \times c}}$ gives essentially the same result.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6499,7 +6499,7 @@ A buffer is most effective when:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6535,7 +6535,7 @@ The production of $\mathrm{OH^-}$ makes the solution alkaline.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6591,7 +6591,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6612,7 +6612,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6644,7 +6644,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6693,7 +6693,7 @@ pair (Lewis base). A dative covalent bond is formed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6785,7 +6785,7 @@ Mix solutions, filter the precipitate, wash with distilled water, dry.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6817,7 +6817,7 @@ partially dissociated.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6843,7 +6843,7 @@ partially dissociated.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6872,7 +6872,7 @@ partially dissociated.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -6935,7 +6935,7 @@ important intracellularly.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -7008,22 +7008,22 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
 
 ---
 
 ## Atomic Structure
-URL: https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure/
+URL: https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7376,7 +7376,7 @@ This element is chromium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7402,7 +7402,7 @@ This element is chromium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7447,7 +7447,7 @@ This element is chromium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7502,7 +7502,7 @@ Electron configuration $2, 8, 2$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7541,7 +7541,7 @@ Electron positions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7572,7 +7572,7 @@ distance.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7625,7 +7625,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7687,7 +7687,7 @@ The first ionisation energy increases across a period with two notable dips:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7736,7 +7736,7 @@ Radius.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7759,7 +7759,7 @@ fundamental property that determines an element's identity, leading to the moder
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7796,7 +7796,7 @@ And scanning electron microscopy (SEM) are two common types.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7823,7 +7823,7 @@ And scanning electron microscopy (SEM) are two common types.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7861,7 +7861,7 @@ And scanning electron microscopy (SEM) are two common types.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "1 Atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure"}, {"name": "1_atomic Structure", "url": "https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure"}]
 }
 </script>
 
@@ -7930,22 +7930,22 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
 
 ---
 
 ## Bonding
-URL: https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding/
+URL: https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8252,7 +8252,7 @@ semiconductors, the gap is small enough that thermal energy can promote some ele
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8284,7 +8284,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8332,7 +8332,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8400,7 +8400,7 @@ This delocalisation provides extra stability (resonance energy, approximately 15
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8467,7 +8467,7 @@ the Lewis structure $\mathrm{N\equiv\mathrm{N}}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8509,7 +8509,7 @@ Network. Very high melting point, hard, insulator.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8547,7 +8547,7 @@ Produce stronger electrostatic attraction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8592,7 +8592,7 @@ The reaction is exothermic, consistent with combustion.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8619,7 +8619,7 @@ The reaction is exothermic, consistent with combustion.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8670,7 +8670,7 @@ Pairs + lone pairs):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8699,7 +8699,7 @@ Arrangement. This prevents layers from sliding , making the alloy harder than th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8745,7 +8745,7 @@ Order of vapour pressure (decreasing): London forces > dipole-dipole > hydrogen 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8772,7 +8772,7 @@ Order of vapour pressure (decreasing): London forces > dipole-dipole > hydrogen 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8826,7 +8826,7 @@ In reality, all four S-O bonds are equivalent due to resonance.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "2 Bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding"}, {"name": "2_bonding", "url": "https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding"}]
 }
 </script>
 
@@ -8869,10 +8869,10 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
 
 ---
 
@@ -9251,9 +9251,9 @@ expected properties. The element has not yet been synthesised, so the claim rema
 
 ## Cross-References
 
-- **[Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/):** Full notes on atomic structure concepts including quantum numbers and electronic configuration.
-- **[Chemical Bonding](/chemistry/2-bonding/2_bonding/):** Covers the bonding principles that build on periodic trends and electronegativity differences.
-- **[Physics: Modern Physics](/physics/5-modern-physics/5_modern-physics/):** Explores atomic models and the Bohr model, connecting to electronic structure concepts.
+- **[Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/):** Full notes on atomic structure concepts including quantum numbers and electronic configuration.
+- **[Chemical Bonding](/chemistry/2-bonding/bonding/):** Covers the bonding principles that build on periodic trends and electronegativity differences.
+- **[Physics: Modern Physics](/physics/5-modern-physics/modern-physics/):** Explores atomic models and the Bohr model, connecting to electronic structure concepts.
 
 ---
 
@@ -9268,7 +9268,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [1_atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
+- [1_atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
 
 ## Learning Objectives
 
@@ -9323,7 +9323,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [2_bonding](/chemistry/2-bonding/2_bonding/)
+- [2_bonding](/chemistry/2-bonding/bonding/)
 
 ## Learning Objectives
 
@@ -9378,7 +9378,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [3_stoichiometry](/chemistry/3-stoichiometry/3_stoichiometry/)
+- [3_stoichiometry](/chemistry/3-stoichiometry/stoichiometry/)
 
 ## Learning Objectives
 
@@ -9433,7 +9433,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [4_acids Bases](/chemistry/4-acids-bases/4_acids-bases/)
+- [4_acids Bases](/chemistry/4-acids-bases/acids-bases/)
 
 ## Learning Objectives
 
@@ -9488,7 +9488,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [5_organic](/chemistry/5-organic/5_organic/)
+- [5_organic](/chemistry/5-organic/organic/)
 
 ## Learning Objectives
 
@@ -9623,31 +9623,31 @@ understanding of chemical principles.
 
 Atomic models, electron configuration, periodic trends, and radioactivity.
 
-→ **[Full notes](/chemistry/1-atomic-structure/1_atomic-structure/)**
+→ **[Full notes](/chemistry/1-atomic-structure/atomic-structure/)**
 
 ### Bonding
 
 Ionic, covalent, and metallic bonding, intermolecular forces, and molecular geometry.
 
-→ **[Full notes](/chemistry/2-bonding/2_bonding/)**
+→ **[Full notes](/chemistry/2-bonding/bonding/)**
 
 ### Stoichiometry & Formulae
 
 Mole calculations, balanced equations, empirical formulae, and gas laws.
 
-→ **[Full notes](/chemistry/3-stoichiometry/3_stoichiometry/)**
+→ **[Full notes](/chemistry/3-stoichiometry/stoichiometry/)**
 
 ### Acids, Bases & Salts
 
 pH, indicators, neutralisation, salt preparation, and buffer solutions.
 
-→ **[Full notes](/chemistry/4-acids-bases/4_acids-bases/)**
+→ **[Full notes](/chemistry/4-acids-bases/acids-bases/)**
 
 ### Organic Chemistry
 
 Hydrocarbons, functional groups, reaction mechanisms, and organic analysis.
 
-→ **[Full notes](/chemistry/5-organic/5_organic/)**
+→ **[Full notes](/chemistry/5-organic/organic/)**
 
 ## Study Tips
 
@@ -9773,22 +9773,22 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
 
 ---
 
 ## Organic
-URL: https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic/
+URL: https://leaving-cert.wyattau.com/chemistry/5-organic/organic/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10147,7 +10147,7 @@ Images.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10182,7 +10182,7 @@ Priority order (highest first): carboxylic acid, aldehyde, ketone, alcohol, alke
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10221,7 +10221,7 @@ Placing the positive charge on the more substituted (more stable) carbon.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10292,7 +10292,7 @@ Minor product: but-1-ene.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10330,7 +10330,7 @@ specific carbonyl compound.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10362,7 +10362,7 @@ is stabilised by resonance delocalisation of the negative charge over two oxygen
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10394,7 +10394,7 @@ Acid).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10448,7 +10448,7 @@ Groups ($\mathrm{H}$ and $\mathrm{H}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10481,7 +10481,7 @@ Favours $\mathrm{CH_3\mathrm{Cl}}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10512,7 +10512,7 @@ Favours $\mathrm{CH_3\mathrm{Cl}}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10539,7 +10539,7 @@ Favours $\mathrm{CH_3\mathrm{Cl}}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10568,7 +10568,7 @@ Favours $\mathrm{CH_3\mathrm{Cl}}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10630,7 +10630,7 @@ Polymers derived from renewable resources that can be broken down by microorgani
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10659,7 +10659,7 @@ Alcohol
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -10725,10 +10725,10 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
 
 ---
 
@@ -10957,14 +10957,14 @@ Ensure you have mastered the prerequisite material before attempting this advanc
 ---
 
 ## Stoichiometry
-URL: https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/
+URL: https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11342,7 +11342,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11434,7 +11434,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11502,7 +11502,7 @@ Ratio: $1 : 4 : 1$. Empirical formula: $\mathrm{NH_4\mathrm{Cl}}$ (ammonium chlo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11562,7 +11562,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11636,7 +11636,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11671,7 +11671,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11697,7 +11697,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11735,7 +11735,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11786,7 +11786,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11846,7 +11846,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -11908,24 +11908,24 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
 
 ## Computer-Science
 
 ---
 
 ## Algorithms
-URL: https://leaving-cert.wyattau.com/computer-science/5-algorithms/5_algorithms/
+URL: https://leaving-cert.wyattau.com/computer-science/5-algorithms/algorithms/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "5 Algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms"}, {"name": "5_algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms/5_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "5 Algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms"}, {"name": "5_algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms/algorithms"}]
 }
 </script>
 
@@ -12787,27 +12787,27 @@ programming, and requires both theoretical knowledge and hands-on practice.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "5 Algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms"}, {"name": "5_algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms/5_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "5 Algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms"}, {"name": "5_algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms/algorithms"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hardware](/computer-science/1-hardware/1_hardware/) explains the processor architecture that determines how efficiently algorithms execute.
-- [Programming](/computer-science/2-programming/2_programming/) covers the coding techniques used to implement algorithms in practical software systems.
-- [Databases](/computer-science/3-databases/3_databases/) applies algorithmic concepts to database indexing, sorting, and query optimisation.
+- [Hardware](/computer-science/1-hardware/hardware/) explains the processor architecture that determines how efficiently algorithms execute.
+- [Programming](/computer-science/2-programming/programming/) covers the coding techniques used to implement algorithms in practical software systems.
+- [Databases](/computer-science/3-databases/databases/) applies algorithmic concepts to database indexing, sorting, and query optimisation.
 
 ---
 
 ## Databases
-URL: https://leaving-cert.wyattau.com/computer-science/3-databases/3_databases/
+URL: https://leaving-cert.wyattau.com/computer-science/3-databases/databases/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://leaving-cert.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://leaving-cert.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://leaving-cert.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://leaving-cert.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -13583,9 +13583,9 @@ See the examples integrated throughout the sections above.
 
 ## Cross-References
 
-- [Programming](/computer-science/2-programming/2_programming/) covers the languages and techniques used to interact with and manipulate database systems.
-- [Hardware](/computer-science/1-hardware/1_hardware/) explains the storage infrastructure that databases rely on for persistent data management.
-- [Networks](/computer-science/4-networks/4_networks/) covers the distributed systems architecture that enables networked database access.
+- [Programming](/computer-science/2-programming/programming/) covers the languages and techniques used to interact with and manipulate database systems.
+- [Hardware](/computer-science/1-hardware/hardware/) explains the storage infrastructure that databases rely on for persistent data management.
+- [Networks](/computer-science/4-networks/networks/) covers the distributed systems architecture that enables networked database access.
 
 ---
 
@@ -13955,21 +13955,21 @@ HDDs remain useful for large-capacity storage where speed is less critical.
 
 ## Cross-References
 
-- **[Computer Systems](/computer-science/1-hardware/1_hardware/):** Detailed notes on hardware components and the Von Neumann architecture covered in these diagnostics.
-- **[Data Representation](/computer-science/3-databases/3_databases/):** Covers data organisation and binary representation that underpins the data representation questions.
+- **[Computer Systems](/computer-science/1-hardware/hardware/):** Detailed notes on hardware components and the Von Neumann architecture covered in these diagnostics.
+- **[Data Representation](/computer-science/3-databases/databases/):** Covers data organisation and binary representation that underpins the data representation questions.
 - **[Flashcards: Computer Science](/flashcards-computer-science/):** Interactive flashcards for quick revision of key computer science terminology.
 
 ---
 
 ## Hardware
-URL: https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware/
+URL: https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -14927,15 +14927,15 @@ implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
 ## Cross-References
 
-- [Programming](/computer-science/2-programming/2_programming/) covers the software that runs on the hardware architectures described here.
-- [Databases](/computer-science/3-databases/3_databases/) explains data storage systems that rely on the hardware's memory and processing capabilities.
-- [Algorithms](/computer-science/5-algorithms/5_algorithms/) defines the computational methods that hardware executes through instruction sets.
+- [Programming](/computer-science/2-programming/programming/) covers the software that runs on the hardware architectures described here.
+- [Databases](/computer-science/3-databases/databases/) explains data storage systems that rely on the hardware's memory and processing capabilities.
+- [Algorithms](/computer-science/5-algorithms/algorithms/) defines the computational methods that hardware executes through instruction sets.
 
 ---
 
@@ -14950,7 +14950,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [1_hardware](/computer-science/1-hardware/1_hardware/)
+- [1_hardware](/computer-science/1-hardware/hardware/)
 
 ## Learning Objectives
 
@@ -15005,7 +15005,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [2_programming](/computer-science/2-programming/2_programming/)
+- [2_programming](/computer-science/2-programming/programming/)
 
 ## Learning Objectives
 
@@ -15060,7 +15060,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [3_databases](/computer-science/3-databases/3_databases/)
+- [3_databases](/computer-science/3-databases/databases/)
 
 ## Learning Objectives
 
@@ -15115,7 +15115,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [4_networks](/computer-science/4-networks/4_networks/)
+- [4_networks](/computer-science/4-networks/networks/)
 
 ## Learning Objectives
 
@@ -15170,7 +15170,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [5_algorithms](/computer-science/5-algorithms/5_algorithms/)
+- [5_algorithms](/computer-science/5-algorithms/algorithms/)
 
 ## Learning Objectives
 
@@ -15293,31 +15293,31 @@ development skills.
 
 Hardware components, CPU architecture, memory management, and system software.
 
-→ **[Full notes](/computer-science/1-hardware/1_hardware/)**
+→ **[Full notes](/computer-science/1-hardware/hardware/)**
 
 ### Algorithms & Programming
 
 Algorithm design, programming constructs, data structures, and debugging techniques.
 
-→ **[Full notes](/computer-science/2-programming/2_programming/)**
+→ **[Full notes](/computer-science/2-programming/programming/)**
 
 ### Data & Databases
 
 Relational databases, SQL, data modelling, normalisation, and data protection.
 
-→ **[Full notes](/computer-science/3-databases/3_databases/)**
+→ **[Full notes](/computer-science/3-databases/databases/)**
 
 ### Networking & Security
 
 Network topologies, protocols, cybersecurity, encryption, and data privacy.
 
-→ **[Full notes](/computer-science/4-networks/4_networks/)**
+→ **[Full notes](/computer-science/4-networks/networks/)**
 
 ### Computational Thinking
 
 Problem decomposition, pattern recognition, abstraction, algorithm complexity, and AI fundamentals.
 
-→ **[Full notes](/computer-science/5-algorithms/5_algorithms/)**
+→ **[Full notes](/computer-science/5-algorithms/algorithms/)**
 
 ## Study Tips
 
@@ -15445,14 +15445,14 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 ---
 
 ## Networks
-URL: https://leaving-cert.wyattau.com/computer-science/4-networks/4_networks/
+URL: https://leaving-cert.wyattau.com/computer-science/4-networks/networks/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "4 Networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks"}, {"name": "4_networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks/4_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "4 Networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks"}, {"name": "4_networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks/networks"}]
 }
 </script>
 
@@ -16292,15 +16292,15 @@ ORDER BY average_score DESC;
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "4 Networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks"}, {"name": "4_networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks/4_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "4 Networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks"}, {"name": "4_networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks/networks"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hardware](/computer-science/1-hardware/1_hardware/) covers the network interface hardware and communication protocols that enable network connectivity.
-- [Databases](/computer-science/3-databases/3_databases/) explains how databases can be distributed across networked systems using client-server architecture.
-- [Algorithms](/computer-science/5-algorithms/5_algorithms/) provides the routing and graph algorithms that underpin network path finding and optimisation.
+- [Hardware](/computer-science/1-hardware/hardware/) covers the network interface hardware and communication protocols that enable network connectivity.
+- [Databases](/computer-science/3-databases/databases/) explains how databases can be distributed across networked systems using client-server architecture.
+- [Algorithms](/computer-science/5-algorithms/algorithms/) provides the routing and graph algorithms that underpin network path finding and optimisation.
 
 ---
 
@@ -16368,14 +16368,14 @@ import PracticeProblem from "@components/PracticeProblem";
 ---
 
 ## Programming
-URL: https://leaving-cert.wyattau.com/computer-science/2-programming/2_programming/
+URL: https://leaving-cert.wyattau.com/computer-science/2-programming/programming/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "2 Programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming"}, {"name": "2_programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming/2_programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "2 Programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming"}, {"name": "2_programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming/programming"}]
 }
 </script>
 
@@ -17170,29 +17170,29 @@ practical implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "2 Programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming"}, {"name": "2_programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming/2_programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "2 Programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming"}, {"name": "2_programming", "url": "https://leaving-cert.wyattau.com/computer-science/2-programming/programming"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hardware](/computer-science/1-hardware/1_hardware/) provides the physical platform that programs execute on, including CPU and memory architecture.
-- [Databases](/computer-science/3-databases/3_databases/) covers data persistence and retrieval that programs interact with through database queries.
-- [Algorithms](/computer-science/5-algorithms/5_algorithms/) defines the computational procedures that programming implementations must follow.
+- [Hardware](/computer-science/1-hardware/hardware/) provides the physical platform that programs execute on, including CPU and memory architecture.
+- [Databases](/computer-science/3-databases/databases/) covers data persistence and retrieval that programs interact with through database queries.
+- [Algorithms](/computer-science/5-algorithms/algorithms/) defines the computational procedures that programming implementations must follow.
 
 ## Maths
 
 ---
 
 ## Algebra
-URL: https://leaving-cert.wyattau.com/maths/1-algebra/1_algebra/
+URL: https://leaving-cert.wyattau.com/maths/1-algebra/algebra/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "1 Algebra", "url": "https://leaving-cert.wyattau.com/maths/1-algebra"}, {"name": "1_algebra", "url": "https://leaving-cert.wyattau.com/maths/1-algebra/1_algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "1 Algebra", "url": "https://leaving-cert.wyattau.com/maths/1-algebra"}, {"name": "1_algebra", "url": "https://leaving-cert.wyattau.com/maths/1-algebra/algebra"}]
 }
 </script>
 
@@ -17936,7 +17936,7 @@ applying these mathematical techniques.
 ---
 
 ## Calculus
-URL: https://leaving-cert.wyattau.com/maths/2-calculus/2_calculus/
+URL: https://leaving-cert.wyattau.com/maths/2-calculus/calculus/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -19174,22 +19174,22 @@ Perimeter $= 2(13 + 5) = 2(18) = 36\,\text{cm}$.
 
 ## Cross-References
 
-- **[Algebra](/maths/1-algebra/1_algebra/):** Full notes on equations, inequalities, sequences, and algebraic proofs.
-- **[Calculus](/maths/2-calculus/2_calculus/):** Covers differentiation and integration, which build on algebraic manipulation skills.
+- **[Algebra](/maths/1-algebra/algebra/):** Full notes on equations, inequalities, sequences, and algebraic proofs.
+- **[Calculus](/maths/2-calculus/calculus/):** Covers differentiation and integration, which build on algebraic manipulation skills.
 - **[Practice Maths](/maths/practice-maths/):** Interactive practice problems covering algebra, calculus, geometry, and probability.
-- **[Probability and Statistics](/maths/4-probability-statistics/4_probability-statistics/):** Covers probability and statistics topics that use algebraic techniques.
+- **[Probability and Statistics](/maths/4-probability-statistics/probability-statistics/):** Covers probability and statistics topics that use algebraic techniques.
 
 ---
 
 ## Geometry Trig
-URL: https://leaving-cert.wyattau.com/maths/3-geometry-trig/3_geometry-trig/
+URL: https://leaving-cert.wyattau.com/maths/3-geometry-trig/geometry-trig/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "3 Geometry Trig", "url": "https://leaving-cert.wyattau.com/maths/3-geometry-trig"}, {"name": "3_geometry Trig", "url": "https://leaving-cert.wyattau.com/maths/3-geometry-trig/3_geometry-trig"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "3 Geometry Trig", "url": "https://leaving-cert.wyattau.com/maths/3-geometry-trig"}, {"name": "3_geometry Trig", "url": "https://leaving-cert.wyattau.com/maths/3-geometry-trig/geometry-trig"}]
 }
 </script>
 
@@ -19985,31 +19985,31 @@ attracting bonus CAO points.
 
 Expressions, equations, inequalities, complex numbers, matrices, and algebraic proof.
 
-→ **[Full notes](/maths/1-algebra/1_algebra/)**
+→ **[Full notes](/maths/1-algebra/algebra/)**
 
 ### Calculus
 
 Differentiation, integration, rates of change, area under curves, and differential equations.
 
-→ **[Full notes](/maths/2-calculus/2_calculus/)**
+→ **[Full notes](/maths/2-calculus/calculus/)**
 
 ### Geometry & Trigonometry
 
 Coordinate geometry, theorems, trigonometric functions, identities, and solving triangles.
 
-→ **[Full notes](/maths/3-geometry-trig/3_geometry-trig/)**
+→ **[Full notes](/maths/3-geometry-trig/geometry-trig/)**
 
 ### Probability & Statistics
 
 Probability theory, permutations, combinations, statistical distributions, and data analysis.
 
-→ **[Full notes](/maths/4-probability-statistics/4_probability-statistics/)**
+→ **[Full notes](/maths/4-probability-statistics/probability-statistics/)**
 
 ### Number Sets & Sequences
 
 Sets, number systems, sequences, series, arithmetic and geometric progressions, and financial maths.
 
-→ **[Full notes](/maths/5-number-sequences/5_number-sequences/)**
+→ **[Full notes](/maths/5-number-sequences/number-sequences/)**
 
 ## Study Tips
 
@@ -20140,14 +20140,14 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 ---
 
 ## Number Sequences
-URL: https://leaving-cert.wyattau.com/maths/5-number-sequences/5_number-sequences/
+URL: https://leaving-cert.wyattau.com/maths/5-number-sequences/number-sequences/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "5 Number Sequences", "url": "https://leaving-cert.wyattau.com/maths/5-number-sequences"}, {"name": "5_number Sequences", "url": "https://leaving-cert.wyattau.com/maths/5-number-sequences/5_number-sequences"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "5 Number Sequences", "url": "https://leaving-cert.wyattau.com/maths/5-number-sequences"}, {"name": "5_number Sequences", "url": "https://leaving-cert.wyattau.com/maths/5-number-sequences/number-sequences"}]
 }
 </script>
 
@@ -20985,22 +20985,22 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Cross-References
 
-- **[Algebra](/maths/1-algebra/1_algebra/):** Detailed notes on equations, sequences, and algebraic proofs covered in the practice problems.
-- **[Calculus](/maths/2-calculus/2_calculus/):** Covers differentiation and integration concepts included in the practice questions.
-- **[Geometry and Trigonometry](/maths/3-geometry-trig/3_geometry-trig/):** Covers circle theorems and trigonometric rules used in the practice problems.
-- **[Probability and Statistics](/maths/4-probability-statistics/4_probability-statistics/):** Detailed notes on probability rules and statistical measures.
+- **[Algebra](/maths/1-algebra/algebra/):** Detailed notes on equations, sequences, and algebraic proofs covered in the practice problems.
+- **[Calculus](/maths/2-calculus/calculus/):** Covers differentiation and integration concepts included in the practice questions.
+- **[Geometry and Trigonometry](/maths/3-geometry-trig/geometry-trig/):** Covers circle theorems and trigonometric rules used in the practice problems.
+- **[Probability and Statistics](/maths/4-probability-statistics/probability-statistics/):** Detailed notes on probability rules and statistical measures.
 
 ---
 
 ## Probability Statistics
-URL: https://leaving-cert.wyattau.com/maths/4-probability-statistics/4_probability-statistics/
+URL: https://leaving-cert.wyattau.com/maths/4-probability-statistics/probability-statistics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "4 Probability Statistics", "url": "https://leaving-cert.wyattau.com/maths/4-probability-statistics"}, {"name": "4_probability Statistics", "url": "https://leaving-cert.wyattau.com/maths/4-probability-statistics/4_probability-statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "4 Probability Statistics", "url": "https://leaving-cert.wyattau.com/maths/4-probability-statistics"}, {"name": "4_probability Statistics", "url": "https://leaving-cert.wyattau.com/maths/4-probability-statistics/probability-statistics"}]
 }
 </script>
 
@@ -22194,15 +22194,15 @@ being more favourable for massive objects.
 
 ## Cross-References
 
-- **[Mechanics](/physics/1-mechanics/1_mechanics/):** Full notes on kinematics, forces, energy, and circular motion covered by these diagnostics.
-- **[Light and Waves](/physics/2-waves/2_waves/):** Covers wave properties and optics, complementing the mechanics content.
+- **[Mechanics](/physics/1-mechanics/mechanics/):** Full notes on kinematics, forces, energy, and circular motion covered by these diagnostics.
+- **[Light and Waves](/physics/2-waves/waves/):** Covers wave properties and optics, complementing the mechanics content.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering mechanics and other physics topics.
 - **[Flashcards: Physics](/flashcards-physics/):** Interactive flashcards for quick revision of key physics concepts.
 
 ---
 
 ## Electricity
-URL: https://leaving-cert.wyattau.com/physics/3-electricity/3_electricity/
+URL: https://leaving-cert.wyattau.com/physics/3-electricity/electricity/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -23025,9 +23025,9 @@ Block DC while passing AC signals.
 
 ## Cross-References
 
-- **[Mechanics](/physics/1-mechanics/1_mechanics/):** Covers work, energy, and power concepts that connect to electrical energy and circuits.
-- **[Light and Waves](/physics/2-waves/2_waves/):** Explores the electromagnetic spectrum and wave properties, linking to electromagnetic induction.
-- **[Heat and Thermodynamics](/physics/4-heat/4_heat/):** Covers energy transfer and thermodynamics, connecting to the energy dissipation in electrical circuits.
+- **[Mechanics](/physics/1-mechanics/mechanics/):** Covers work, energy, and power concepts that connect to electrical energy and circuits.
+- **[Light and Waves](/physics/2-waves/waves/):** Explores the electromagnetic spectrum and wave properties, linking to electromagnetic induction.
+- **[Heat and Thermodynamics](/physics/4-heat/heat/):** Covers energy transfer and thermodynamics, connecting to the energy dissipation in electrical circuits.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering electricity, circuits, and other physics topics.
 
 ## Intuition
@@ -23041,14 +23041,14 @@ Electromagnetic induction is the principle behind generators and transformers. F
 ---
 
 ## Heat
-URL: https://leaving-cert.wyattau.com/physics/4-heat/4_heat/
+URL: https://leaving-cert.wyattau.com/physics/4-heat/heat/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "4 Heat", "url": "https://leaving-cert.wyattau.com/physics/4-heat"}, {"name": "4_heat", "url": "https://leaving-cert.wyattau.com/physics/4-heat/4_heat"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "4 Heat", "url": "https://leaving-cert.wyattau.com/physics/4-heat"}, {"name": "4_heat", "url": "https://leaving-cert.wyattau.com/physics/4-heat/heat"}]
 }
 </script>
 
@@ -23993,9 +23993,9 @@ and past paper questions, is essential for success in examinations.
 
 ## Cross-References
 
-- **[Mechanics](/physics/1-mechanics/1_mechanics/):** Covers work, energy, and power concepts that connect to heat transfer and thermodynamic processes.
-- **[Electricity](/physics/3-electricity/3_electricity/):** Explores electrical circuits and energy dissipation, relating to heat generation in resistors.
-- **[Modern Physics](/physics/5-modern-physics/5_modern-physics/):** Covers nuclear physics and radioactivity, connecting to the energy and temperature concepts in thermodynamics.
+- **[Mechanics](/physics/1-mechanics/mechanics/):** Covers work, energy, and power concepts that connect to heat transfer and thermodynamic processes.
+- **[Electricity](/physics/3-electricity/electricity/):** Explores electrical circuits and energy dissipation, relating to heat generation in resistors.
+- **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers nuclear physics and radioactivity, connecting to the energy and temperature concepts in thermodynamics.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering heat, thermodynamics, and other physics topics.
 
 ---
@@ -24011,7 +24011,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [1_mechanics](/physics/1-mechanics/1_mechanics/)
+- [1_mechanics](/physics/1-mechanics/mechanics/)
 
 ## Learning Objectives
 
@@ -24066,7 +24066,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [2_waves](/physics/2-waves/2_waves/)
+- [2_waves](/physics/2-waves/waves/)
 
 ## Learning Objectives
 
@@ -24121,7 +24121,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [3_electricity](/physics/3-electricity/3_electricity/)
+- [3_electricity](/physics/3-electricity/electricity/)
 
 ## Learning Objectives
 
@@ -24176,7 +24176,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [4_heat](/physics/4-heat/4_heat/)
+- [4_heat](/physics/4-heat/heat/)
 
 ## Learning Objectives
 
@@ -24231,7 +24231,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [5_modern Physics](/physics/5-modern-physics/5_modern-physics/)
+- [5_modern Physics](/physics/5-modern-physics/modern-physics/)
 
 ## Learning Objectives
 
@@ -24364,31 +24364,31 @@ way exam questions use it.
 
 Kinematics, forces, momentum, energy, circular motion, and gravity.
 
-→ **[Full notes](/physics/1-mechanics/1_mechanics/)**
+→ **[Full notes](/physics/1-mechanics/mechanics/)**
 
 ### Light & Waves
 
 Wave properties, refraction, diffraction, interference, sound, and the electromagnetic spectrum.
 
-→ **[Full notes](/physics/2-waves/2_waves/)**
+→ **[Full notes](/physics/2-waves/waves/)**
 
 ### Electricity
 
 Static electricity, circuits, Ohm's law, electromagnetism, and semiconductor devices.
 
-→ **[Full notes](/physics/3-electricity/3_electricity/)**
+→ **[Full notes](/physics/3-electricity/electricity/)**
 
 ### Heat & Thermodynamics
 
 Temperature scales, specific heat, latent heat, gas laws, and thermodynamic processes.
 
-→ **[Full notes](/physics/4-heat/4_heat/)**
+→ **[Full notes](/physics/4-heat/heat/)**
 
 ### Modern Physics
 
 The atom, radioactivity, nuclear energy, the photoelectric effect, and particle physics.
 
-→ **[Full notes](/physics/5-modern-physics/5_modern-physics/)**
+→ **[Full notes](/physics/5-modern-physics/modern-physics/)**
 
 ## Study Tips
 
@@ -24520,7 +24520,7 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 ---
 
 ## Mechanics
-URL: https://leaving-cert.wyattau.com/physics/1-mechanics/1_mechanics/
+URL: https://leaving-cert.wyattau.com/physics/1-mechanics/mechanics/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -25416,9 +25416,9 @@ Errors:
 
 ## Cross-References
 
-- **[Light and Waves](/physics/2-waves/2_waves/):** Covers wave properties, optics, and the electromagnetic spectrum, complementing mechanics with wave phenomena.
-- **[Electricity](/physics/3-electricity/3_electricity/):** Explores electric circuits and electromagnetic induction, connecting force and energy concepts.
-- **[Heat and Thermodynamics](/physics/4-heat/4_heat/):** Covers thermal physics and energy transfer, extending the energy conservation principles from mechanics.
+- **[Light and Waves](/physics/2-waves/waves/):** Covers wave properties, optics, and the electromagnetic spectrum, complementing mechanics with wave phenomena.
+- **[Electricity](/physics/3-electricity/electricity/):** Explores electric circuits and electromagnetic induction, connecting force and energy concepts.
+- **[Heat and Thermodynamics](/physics/4-heat/heat/):** Covers thermal physics and energy transfer, extending the energy conservation principles from mechanics.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering mechanics, waves, electricity, and modern physics.
 
 ## Intuition
@@ -25432,14 +25432,14 @@ Momentum conservation is the tool for **collision problems**. The total momentum
 ---
 
 ## Modern Physics
-URL: https://leaving-cert.wyattau.com/physics/5-modern-physics/5_modern-physics/
+URL: https://leaving-cert.wyattau.com/physics/5-modern-physics/modern-physics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "5 Modern Physics", "url": "https://leaving-cert.wyattau.com/physics/5-modern-physics"}, {"name": "5_modern Physics", "url": "https://leaving-cert.wyattau.com/physics/5-modern-physics/5_modern-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "5 Modern Physics", "url": "https://leaving-cert.wyattau.com/physics/5-modern-physics"}, {"name": "5_modern Physics", "url": "https://leaving-cert.wyattau.com/physics/5-modern-physics/modern-physics"}]
 }
 </script>
 
@@ -26323,9 +26323,9 @@ and past paper questions, is essential for success in examinations.
 
 ## Cross-References
 
-- **[Light and Waves](/physics/2-waves/2_waves/):** Covers wave properties and the electromagnetic spectrum, connecting to wave-particle duality and the photoelectric effect.
-- **[Heat and Thermodynamics](/physics/4-heat/4_heat/):** Explores kinetic theory and temperature concepts that relate to atomic and nuclear physics.
-- **[Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/):** Chemistry notes on electronic configuration and periodic trends that complement the atomic models covered here.
+- **[Light and Waves](/physics/2-waves/waves/):** Covers wave properties and the electromagnetic spectrum, connecting to wave-particle duality and the photoelectric effect.
+- **[Heat and Thermodynamics](/physics/4-heat/heat/):** Explores kinetic theory and temperature concepts that relate to atomic and nuclear physics.
+- **[Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/):** Chemistry notes on electronic configuration and periodic trends that complement the atomic models covered here.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering modern physics, mechanics, and other topics.
 
 ## Common Mistakes
@@ -26402,21 +26402,21 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Cross-References
 
-- **[Mechanics](/physics/1-mechanics/1_mechanics/):** Detailed notes on kinematics, forces, and energy covered in the practice problems.
-- **[Electricity](/physics/3-electricity/3_electricity/):** Covers circuits and electromagnetic induction included in the practice questions.
+- **[Mechanics](/physics/1-mechanics/mechanics/):** Detailed notes on kinematics, forces, and energy covered in the practice problems.
+- **[Electricity](/physics/3-electricity/electricity/):** Covers circuits and electromagnetic induction included in the practice questions.
 - **[Flashcards: Physics](/flashcards-physics/):** Interactive flashcards for quick revision of key physics terminology.
 
 ---
 
 ## Waves
-URL: https://leaving-cert.wyattau.com/physics/2-waves/2_waves/
+URL: https://leaving-cert.wyattau.com/physics/2-waves/waves/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "2 Waves", "url": "https://leaving-cert.wyattau.com/physics/2-waves"}, {"name": "2_waves", "url": "https://leaving-cert.wyattau.com/physics/2-waves/2_waves"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "2 Waves", "url": "https://leaving-cert.wyattau.com/physics/2-waves"}, {"name": "2_waves", "url": "https://leaving-cert.wyattau.com/physics/2-waves/waves"}]
 }
 </script>
 
@@ -27214,7 +27214,7 @@ different densities.
 
 ## Cross-References
 
-- **[Mechanics](/physics/1-mechanics/1_mechanics/):** Covers forces, motion, and energy concepts that provide the foundation for understanding wave phenomena.
-- **[Electricity](/physics/3-electricity/3_electricity/):** Explores electromagnetic induction and AC circuits, connecting to the electromagnetic spectrum covered here.
-- **[Modern Physics](/physics/5-modern-physics/5_modern-physics/):** Covers the photoelectric effect and wave-particle duality, extending the wave concepts from this topic.
+- **[Mechanics](/physics/1-mechanics/mechanics/):** Covers forces, motion, and energy concepts that provide the foundation for understanding wave phenomena.
+- **[Electricity](/physics/3-electricity/electricity/):** Explores electromagnetic induction and AC circuits, connecting to the electromagnetic spectrum covered here.
+- **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers the photoelectric effect and wave-particle duality, extending the wave concepts from this topic.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering waves, optics, and other physics topics.

@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -69,7 +69,7 @@ At equilibrium:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -139,7 +139,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -208,7 +208,7 @@ $K$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -267,7 +267,7 @@ Equilibrium concentrations: [H$_2$] = [I$_2$] = $0.219\mathrm{ mol/L}$[HI] = $1.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -312,7 +312,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -437,7 +437,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -490,7 +490,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -536,7 +536,7 @@ Forms.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -616,7 +616,7 @@ The solubility is much lower due to the common ion effect.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -695,7 +695,7 @@ four are 1:1 salts, so the highest $K_{sp}$ gives the highest solubility: BaSO$_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -728,7 +728,7 @@ stoichiometry carefully.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -877,7 +877,7 @@ The solution is basic, as expected for the salt of a weak acid and strong base.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -1159,7 +1159,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "7 Equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium"}, {"name": "1_equilibrium", "url": "https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium"}]
 }
 </script>
 
@@ -1193,8 +1193,8 @@ $$
 | Topic                  | Site    | Link                                                                                    |
 | ---------------------- | ------- | --------------------------------------------------------------------------------------- |
 | [Chemical Equilibrium] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/equilibrium)           |
-| [Chemical Equilibrium] | IB      | [View](https://ib.wyattau.com/chemistry/7-equilibrium/1_equilibrium/)            |
-| [Chemical Equilibrium] | DSE     | [View](https://dse.wyattau.com/chemistry/4-equilibrium/1_chemical-equilibrium/) |
+| [Chemical Equilibrium] | IB      | [View](https://ib.wyattau.com/chemistry/7-equilibrium/equilibrium/)            |
+| [Chemical Equilibrium] | DSE     | [View](https://dse.wyattau.com/chemistry/4-equilibrium/chemical-equilibrium/) |
 
 </div>
 

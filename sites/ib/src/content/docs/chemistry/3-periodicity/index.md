@@ -13,7 +13,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [1_periodicity](/chemistry/3-periodicity/1_periodicity/)
+- [1_periodicity](/chemistry/3-periodicity/periodicity/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Atomic Structure and Periodicity](/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity/)
+- [Atomic Structure and Periodicity](/chemistry/2-atomic-structure/atomic-structure-and-periodicity/)
 - [Periodicity -- Diagnostic Tests](/chemistry/diagnostics/diag-periodicity/)

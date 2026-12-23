@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/wrap-up"}]
 }
 </script>
 
@@ -262,7 +262,7 @@ Conservation).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/wrap-up"}]
 }
 </script>
 
@@ -308,7 +308,7 @@ water ($\rho = 1000 \mathrm{ kg m}^{-3}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/wrap-up"}]
 }
 </script>
 
@@ -369,7 +369,7 @@ The pressure **drops** where the fluid speeds up, this is the Venturi effect.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/wrap-up"}]
 }
 </script>
 
@@ -466,7 +466,7 @@ Where $a$ accounts for intermolecular attraction and $b$ accounts for molecular 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/wrap-up"}]
 }
 </script>
 
@@ -551,7 +551,7 @@ Kg$^{-1}$$L_v = 2.26 \times 10^6$ J kg$^{-1}$)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/wrap-up"}]
 }
 </script>
 
@@ -603,12 +603,12 @@ Thermal physics connects microscopic molecular motion to macroscopic temperature
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "2 Particulate Nature Of Matter", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/2-particulate-nature-of-matter/wrap-up"}]
 }
 </script>
 
 ## Cross-References
 
-- [Thermodynamics](/physics/2-particulate-nature-of-matter/1_thermodynamics/) provides the thermal energy concepts tested in these wrap-up problems.
-- [Atomic Physics](/physics/2-particulate-nature-of-matter/2_atomic-physics/) covers the atomic structure knowledge required for nuclear and thermal calculations.
+- [Thermodynamics](/physics/2-particulate-nature-of-matter/thermodynamics/) provides the thermal energy concepts tested in these wrap-up problems.
+- [Atomic Physics](/physics/2-particulate-nature-of-matter/atomic-physics/) covers the atomic structure knowledge required for nuclear and thermal calculations.
 - [Current Electricity](https://gaokao.wyattau.com/physics/electricity/) explains the electrical concepts that complement thermal energy transfer problems.

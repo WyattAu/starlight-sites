@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -101,7 +101,7 @@ The **small intestine** is the primary site of absorption. Adaptations for absor
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -177,7 +177,7 @@ $\mathrm{Hb}$ against partial pressure of $\mathrm{O}_2$ ($\mathrm{pO}_2$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -260,7 +260,7 @@ subsequent exposure, memory cells mount a faster and stronger secondary immune r
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -309,7 +309,7 @@ Alveolar air ($\mathrm{pCO}_2 \approx 5.3\;\mathrm{kPa}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -380,7 +380,7 @@ Effector cell) where signals are transmitted chemically.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -440,7 +440,7 @@ and core.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -506,7 +506,7 @@ and core.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -530,7 +530,7 @@ and core.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -653,7 +653,7 @@ Since these vitamins require dietary fat for absorption.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -781,7 +781,7 @@ Increase in peak titre and the time to peak, and explain the cellular basis for 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -816,7 +816,7 @@ Increase in peak titre and the time to peak, and explain the cellular basis for 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -947,21 +947,21 @@ In a person who has been drinking large volumes of water versus a person who is 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Cell membrane and transport mechanisms** --> Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/)
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/)
 - **DNA and gene expression** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
 - **Enzymes and metabolism** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
-- **Genetics and inheritance** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
+- **Genetics and inheritance** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/genetics/)
 - **Plant hormones and transport** --> Review
-  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/1_plant-biology/)
+  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/plant-biology/)
 
 ---
 
@@ -970,7 +970,7 @@ In a person who has been drinking large volumes of water versus a person who is 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1066,7 +1066,7 @@ Posterior pituitary.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1105,7 +1105,7 @@ Jaundice (yellowing of the skin and sclera) results from elevated bilirubin in t
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1140,7 +1140,7 @@ Jaundice (yellowing of the skin and sclera) results from elevated bilirubin in t
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1192,7 +1192,7 @@ Where $R$ is the respiratory exchange ratio ($\approx 0.85$ at rest).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1231,7 +1231,7 @@ The ECG records the electrical activity of the heart using surface electrodes.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1292,7 +1292,7 @@ disease (e.g., pulmonary fibrosis).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1526,7 +1526,7 @@ The Bohr effect increases oxygen delivery by approximately $47\%$ during exercis
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1558,7 +1558,7 @@ The Bohr effect increases oxygen delivery by approximately $47\%$ during exercis
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1751,25 +1751,25 @@ the presence and absence Of ADH.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **Cell membrane and transport**: Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for membrane proteins,
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/) for membrane proteins,
   osmosis, and active transport.
 - **Gas exchange and haemoglobin**: Review
-  [../1_human-physiology](/biology/6-human-physiology/1_human-physiology/) for the
+  [../1_human-physiology](/biology/6-human-physiology/human-physiology/) for the
   oxygen dissociation curve (within this document).
 - **Nervous system and heart regulation**: Review
-  [../8-nervous-system-and-immunology/1_nervous-system](/biology/8-nervous-system-and-immunology/1_nervous-system/)
+  [../8-nervous-system-and-immunology/1_nervous-system](/biology/8-nervous-system-and-immunology/nervous-system/)
   for autonomic control of heart rate and reflex arcs.
 - **Immunology and defence**: Review
-  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
   for fever, inflammation, and antibody production.
-- **Metabolism and ATP**: Review [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/2_metabolism/)
+- **Metabolism and ATP**: Review [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/metabolism/)
   for cellular respiration and energy production in tissues.
 
 ---
@@ -1779,7 +1779,7 @@ the presence and absence Of ADH.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "6 Human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology"}, {"name": "1_human Physiology", "url": "https://ib.wyattau.com/biology/6-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1788,8 +1788,8 @@ the presence and absence Of ADH.
 | Topic              | Site    | Link                                                                                   |
 | ------------------ | ------- | -------------------------------------------------------------------------------------- |
 | [Human Physiology] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/homeostasis)            |
-| [Human Physiology] | IB      | [View](https://ib.wyattau.com/biology/6-human-physiology/1_human-physiology/)   |
-| [Human Physiology] | DSE     | [View](https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology/) |
+| [Human Physiology] | IB      | [View](https://ib.wyattau.com/biology/6-human-physiology/human-physiology/)   |
+| [Human Physiology] | DSE     | [View](https://dse.wyattau.com/biology/4-human-physiology/human-physiology/) |
 
 </div>
 

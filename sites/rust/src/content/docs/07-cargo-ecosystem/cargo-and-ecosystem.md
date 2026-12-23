@@ -972,7 +972,7 @@ Cargo is Rust's project manager, build system, and dependency registry rolled in
 ## Cross-References
 
 - [Unsafe Rust](https://languages.wyattau.com/rust/07-cargo-ecosystem/unsafe-rust/)
-- [Macros](https://languages.wyattau.com/rust/08-macros/)
+- [Macros](https://languages.wyattau.com/rust/macros/)
 - [Traits and Generics](https://languages.wyattau.com/rust/05-traits-generics/traits-and-generics/)
 ## See also
 

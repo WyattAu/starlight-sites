@@ -8,14 +8,14 @@
 ---
 
 ## Ruby Intro
-URL: https://ruby.wyattau.com/00-intro/1_ruby-intro/
+URL: https://ruby.wyattau.com/00-intro/ruby-intro/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/1_ruby-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/ruby-intro"}]
 }
 </script>
 
@@ -782,7 +782,7 @@ puts result
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/1_ruby-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/ruby-intro"}]
 }
 </script>
 
@@ -833,7 +833,7 @@ puts config.to_h
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/1_ruby-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/ruby-intro"}]
 }
 </script>
 
@@ -884,9 +884,9 @@ puts fetch_with_retry(99)
 
 ## Cross-References
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/) - Ruby's dynamic type system and variable scoping rules
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How blocks, procs, and closures form Ruby's functional capabilities
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - Ruby's object model where everything is an object
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - Ruby's dynamic type system and variable scoping rules
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks, procs, and closures form Ruby's functional capabilities
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - Ruby's object model where everything is an object
 
 ## Common Mistakes
 
@@ -901,7 +901,7 @@ puts fetch_with_retry(99)
 ---
 
 ## Variables And Types
-URL: https://ruby.wyattau.com/01-basics/1_variables-and-types/
+URL: https://ruby.wyattau.com/01-basics/variables-and-types/
 
 import Citations from '@components/Citations.astro'
 
@@ -910,7 +910,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "01 Basics", "url": "https://ruby.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://ruby.wyattau.com/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "01 Basics", "url": "https://ruby.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://ruby.wyattau.com/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -1788,23 +1788,23 @@ Symbols in Ruby are like permanent labels. Unlike strings, which can be modified
 
 ## Cross-References
 
-- [Control Flow](https://languages.wyattau.com/ruby/02-control-flow/1_control-flow/) - How conditionals and loops use Ruby's truthy/falsy evaluation
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How blocks interact with method arguments and variable scope
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - How every value in Ruby is an object with methods and class hierarchy
+- [Control Flow](https://languages.wyattau.com/ruby/02-control-flow/control-flow/) - How conditionals and loops use Ruby's truthy/falsy evaluation
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks interact with method arguments and variable scope
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How every value in Ruby is an object with methods and class hierarchy
 
 ## Control-Flow
 
 ---
 
 ## Control Flow
-URL: https://ruby.wyattau.com/02-control-flow/1_control-flow/
+URL: https://ruby.wyattau.com/02-control-flow/control-flow/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "02 Control Flow", "url": "https://ruby.wyattau.com/02-control-flow"}, {"name": "1_control Flow", "url": "https://ruby.wyattau.com/02-control-flow/1_control-flow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "02 Control Flow", "url": "https://ruby.wyattau.com/02-control-flow"}, {"name": "1_control Flow", "url": "https://ruby.wyattau.com/02-control-flow/control-flow"}]
 }
 </script>
 
@@ -2958,23 +2958,23 @@ Ruby's blocks are like instructions you hand to a method. You give the method a 
 
 ## Cross-References
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/) - How Ruby's truthy/falsy values affect conditional evaluation
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How blocks and procs enable functional-style control flow patterns
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) - How method_missing and eval can create custom control structures
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - How Ruby's truthy/falsy values affect conditional evaluation
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks and procs enable functional-style control flow patterns
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How method_missing and eval can create custom control structures
 
 ## Methods-Blocks
 
 ---
 
 ## Methods And Blocks
-URL: https://ruby.wyattau.com/03-methods-blocks/1_methods-and-blocks/
+URL: https://ruby.wyattau.com/03-methods-blocks/methods-and-blocks/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/1_methods-and-blocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/methods-and-blocks"}]
 }
 </script>
 
@@ -3915,7 +3915,7 @@ puts config.settings
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/1_methods-and-blocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/methods-and-blocks"}]
 }
 </script>
 
@@ -3959,7 +3959,7 @@ end
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/1_methods-and-blocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "03 Methods Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://ruby.wyattau.com/03-methods-blocks/methods-and-blocks"}]
 }
 </script>
 
@@ -4008,9 +4008,9 @@ emitter.emit(:user_created, { name: "Alice", email: "alice@example.com" })
 
 ## Cross-References
 
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - How methods define the interface of Ruby objects and classes
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) - How define_method and method_missing dynamically create methods
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/) - How closures capture variables from their enclosing scope
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How methods define the interface of Ruby objects and classes
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How define_method and method_missing dynamically create methods
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - How closures capture variables from their enclosing scope
 
 ## Common Mistakes
 
@@ -4025,14 +4025,14 @@ emitter.emit(:user_created, { name: "Alice", email: "alice@example.com" })
 ---
 
 ## Oop
-URL: https://ruby.wyattau.com/04-oop/1_oop/
+URL: https://ruby.wyattau.com/04-oop/oop/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/1_oop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/oop"}]
 }
 </script>
 
@@ -4983,7 +4983,7 @@ end
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/1_oop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/oop"}]
 }
 </script>
 
@@ -5056,7 +5056,7 @@ result = processor.process_payment(99.99)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/1_oop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/oop"}]
 }
 </script>
 
@@ -5127,9 +5127,9 @@ end
 
 ## Cross-References
 
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How mixins via modules extend object behavior without inheritance
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) - How method_missing and included hooks enable dynamic class behavior
-- [Concurrency](/05-advanced/2_concurrency/) - How Ruby's GIL affects object-oriented concurrent programming
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How mixins via modules extend object behavior without inheritance
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How method_missing and included hooks enable dynamic class behavior
+- [Concurrency](/05-advanced/concurrency/) - How Ruby's GIL affects object-oriented concurrent programming
 
 ## Common Mistakes
 
@@ -5144,14 +5144,14 @@ end
 ---
 
 ## Concurrency
-URL: https://ruby.wyattau.com/05-advanced/2_concurrency/
+URL: https://ruby.wyattau.com/05-advanced/concurrency/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "2_concurrency", "url": "https://ruby.wyattau.com/05-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "2_concurrency", "url": "https://ruby.wyattau.com/05-advanced/concurrency"}]
 }
 </script>
 
@@ -6037,9 +6037,9 @@ Fibers in Ruby are like coroutine workers who can pause and resume. A fiber is l
 
 ## Cross-References
 
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - How Ruby's object model and GIL constrain concurrent object access
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) - How thread safety considerations affect dynamically defined methods
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How blocks and procs interact with Fiber and Thread scheduling
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How Ruby's object model and GIL constrain concurrent object access
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How thread safety considerations affect dynamically defined methods
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks and procs interact with Fiber and Thread scheduling
 
 ## Common Mistakes
 
@@ -6052,14 +6052,14 @@ Fibers in Ruby are like coroutine workers who can pause and resume. A fiber is l
 ---
 
 ## Metaprogramming
-URL: https://ruby.wyattau.com/05-advanced/1_metaprogramming/
+URL: https://ruby.wyattau.com/05-advanced/metaprogramming/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/metaprogramming"}]
 }
 </script>
 
@@ -7047,7 +7047,7 @@ puts empty_user.errors    # => ["name is required", "email is required"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/metaprogramming"}]
 }
 </script>
 
@@ -7111,7 +7111,7 @@ puts processor.process_batch_timings
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/metaprogramming"}]
 }
 </script>
 
@@ -7191,9 +7191,9 @@ emp.job_title  # => "Engineer"
 
 ## Cross-References
 
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - How metaprogramming extends Ruby's object model with dynamic behavior
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How define_method and method_missing dynamically create method dispatch
-- [Concurrency](/05-advanced/2_concurrency/) - How thread safety concerns affect metaprogrammed code
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How metaprogramming extends Ruby's object model with dynamic behavior
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How define_method and method_missing dynamically create method dispatch
+- [Concurrency](/05-advanced/concurrency/) - How thread safety concerns affect metaprogrammed code
 
 ## Common Mistakes
 
@@ -7635,12 +7635,12 @@ Ruby's fundamentals are designed for simplicity and expressiveness. Everything i
 
 ### Topic Notes
 
-- [Introduction to Ruby](/00-intro/1_ruby-intro/), the language, its design philosophy, and getting started
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/), local, instance, class, and global variables; symbols
-- [Variables and Types](/01-basics/1_variables-and-types/), variable kinds, scoping rules, and core data types
+- [Introduction to Ruby](/00-intro/ruby-intro/), the language, its design philosophy, and getting started
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), local, instance, class, and global variables; symbols
+- [Variables and Types](/01-basics/variables-and-types/), variable kinds, scoping rules, and core data types
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/unless, while/until, loops, and iterators
-- [Control Flow](/02-control-flow/1_control-flow/), conditionals, case/when, loops, and iterators
-- [Strings](https://java.wyattau.com/02-fundamentals/03-strings/), string interpolation, heredocs, and the String class
+- [Control Flow](/02-control-flow/control-flow/), conditionals, case/when, loops, and iterators
+- [Strings](https://java.wyattau.com/02-fundamentals/strings/), string interpolation, heredocs, and the String class
 - Numbers and Math, integers, floats, BigDecimal, and math operations
 - Arrays and Hashes, creation, access, iteration, and common methods
 
@@ -7661,7 +7661,7 @@ Ruby is a pure object-oriented language. Every value is an object, and every ope
 ### Topic Notes
 
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), instance variables, methods, constructors, and accessors
-- [Object-Oriented Programming](/04-oop/1_oop/), classes, objects, attribute access, and inheritance
+- [Object-Oriented Programming](/04-oop/oop/), classes, objects, attribute access, and inheritance
 - [Inheritance](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/inheritance_slicing/), superclass, method lookup, and the super keyword
 - Modules and Mixins, including modules, namespacing, and duck typing
 - Access Control, public, private, and protected methods
@@ -7683,8 +7683,8 @@ Blocks, Procs, and Lambdas are Ruby's tools for passing code as arguments. They 
 
 ### Topic Notes
 
-- [Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/), do/end syntax, yield, and block variables
-- [Methods and Blocks](/03-methods-blocks/1_methods-and-blocks/), method definitions, arguments, default values, and yield
+- [Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/), do/end syntax, yield, and block variables
+- [Methods and Blocks](/03-methods-blocks/methods-and-blocks/), method definitions, arguments, default values, and yield
 - Procs and Lambdas, Proc.new, lambda, and the differences
 - Closures, variable capture, scope, and binding
 - Higher-Order Methods, map, select, reduce, and custom iterators
@@ -7708,7 +7708,7 @@ Ruby has a strong testing culture. RSpec is the most popular testing framework, 
 - RSpec Basics, describe, it, expect, and matchers
 - Test doubles, mocks, stubs, and verifying interactions
 - FactoryBot, factories, sequences, and associations
-- [Integration Testing](https://alevel.wyattau.com/maths/pure-mathematics/11-integration/), request specs, system specs, and Capybara
+- [Integration Testing](https://alevel.wyattau.com/maths/pure-mathematics/integration/), request specs, system specs, and Capybara
 
 ### Key Concepts
 
@@ -7730,7 +7730,7 @@ Ruby on Rails is a full-stack web framework that emphasizes convention over conf
 - Active Record, models, associations, validations, and migrations
 - Action Mailer and Active Job, email sending and background jobs
 - API Mode, building JSON APIs with Rails
-- [Deployment](https://elixir.wyattau.com/04-advanced/2_testing-and-deployment/), Puma, Capistrano, and production configuration
+- [Deployment](https://elixir.wyattau.com/04-advanced/testing-and-deployment/), Puma, Capistrano, and production configuration
 
 ### Key Concepts
 
@@ -7749,10 +7749,10 @@ Ruby's metaprogramming capabilities allow you to write code that writes code. Me
 ### Topic Notes
 
 - Dynamic Methods, define_method, method_missing, and respond_to_missing?
-- [Open Classes](https://java.wyattau.com/03-object-oriented/01-classes/), monkey patching and the risks
+- [Open Classes](https://java.wyattau.com/03-object-oriented/classes/), monkey patching and the risks
 - DSLs, building domain-specific languages with Ruby
 - [Reflection](https://go.wyattau.com/advanced/reflection/), class, methods, instance_variables, and send
-- [Metaprogramming](/05-advanced/1_metaprogramming/), dynamic method definition, method_missing, and runtime introspection
+- [Metaprogramming](/05-advanced/metaprogramming/), dynamic method definition, method_missing, and runtime introspection
 
 ### Key Concepts
 
@@ -7876,32 +7876,32 @@ In Ruby, `self` refers to the current object -- the object that is receiving the
 ## Topics
 
 <CardGrid>
-  <a href="/00-intro/1_ruby-intro/" class="landing-card">
+  <a href="/00-intro/ruby-intro/" class="landing-card">
     <Card title="Intro" icon="document">
       Ruby intro notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/01-basics/1_variables-and-types/" class="landing-card">
+  <a href="/01-basics/variables-and-types/" class="landing-card">
     <Card title="Basics" icon="document">
       Ruby basics notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/02-control-flow/1_control-flow/" class="landing-card">
+  <a href="/02-control-flow/control-flow/" class="landing-card">
     <Card title="Control flow" icon="document">
       Ruby control flow notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/03-methods-blocks/1_methods-and-blocks/" class="landing-card">
+  <a href="/03-methods-blocks/methods-and-blocks/" class="landing-card">
     <Card title="Methods blocks" icon="document">
       Ruby methods blocks notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/04-oop/1_oop/" class="landing-card">
+  <a href="/04-oop/oop/" class="landing-card">
     <Card title="Oop" icon="document">
       Ruby oop notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/05-advanced/1_metaprogramming/" class="landing-card">
+  <a href="/05-advanced/metaprogramming/" class="landing-card">
     <Card title="Advanced" icon="document">
       Ruby advanced notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
@@ -7920,9 +7920,9 @@ In Ruby, `self` refers to the current object -- the object that is receiving the
 
 ## Cross-References
 
-- [Ruby Introduction](https://languages.wyattau.com/ruby/00-intro/1_ruby-intro/) - Language overview and design philosophy
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - Block syntax, procs, and closures
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - Classes, modules, and inheritance patterns
+- [Ruby Introduction](https://languages.wyattau.com/ruby/00-intro/ruby-intro/) - Language overview and design philosophy
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - Block syntax, procs, and closures
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - Classes, modules, and inheritance patterns
 
 ---
 

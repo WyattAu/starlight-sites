@@ -13,8 +13,8 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Io Nio](/java/10-io-nio/01-io-nio/)
-- [Nio Deep Dive](/java/10-io-nio/02-nio-deep-dive/)
+- [Io Nio](/java/10-io-nio/io-nio/)
+- [Nio Deep Dive](/java/10-io-nio/nio-deep-dive/)
 
 ## Learning Objectives
 

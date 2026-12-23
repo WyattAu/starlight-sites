@@ -161,8 +161,8 @@ Matrices are rectangular arrays that compactly represent systems of linear equat
 
 ## Cross-References
 
-- [Matrix Operations](/mathematics/matrices/01-matrix-operations/) -- multiplication, determinant, and inverse
-- [Types of Relations](/mathematics/relations-functions/01-types-of-relations/) -- set theory foundations
+- [Matrix Operations](/mathematics/matrices/matrix-operations/) -- multiplication, determinant, and inverse
+- [Types of Relations](/mathematics/relations-functions/types-of-relations/) -- set theory foundations
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- vectors and coordinate systems
 
 ## Common Mistakes

@@ -154,6 +154,6 @@ mechanics based on your module route.
 
 ## Cross-References
 
-- **[Pure Mathematics](/further-maths/pure-mathematics/04-further-calculus/):** Pure maths extends A-level topics
+- **[Pure Mathematics](/further-maths/pure-mathematics/further-calculus/):** Pure maths extends A-level topics
 - **[Further Mechanics](/further-maths/further-maths/):** Mechanics applies maths to physics
-- **[Further Statistics](/further-maths/further-statistics/02-exponential-and-continuous-random-variables/):** Statistics covers probability distributions
+- **[Further Statistics](/further-maths/further-statistics/exponential-and-continuous-random-variables/):** Statistics covers probability distributions

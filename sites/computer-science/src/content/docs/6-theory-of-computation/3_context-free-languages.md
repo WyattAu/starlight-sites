@@ -13,7 +13,7 @@ description: "Context-Free Languages: comprehensive educational content notes wi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "3_context Free Languages", "url": "https://computer-science.wyattau.com/6-theory-of-computation/3_context-free-languages"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "3_context Free Languages", "url": "https://computer-science.wyattau.com/6-theory-of-computation/context-free-languages"}]
 }
 </script>
 
@@ -418,7 +418,7 @@ and $C \to a$.
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
-- [Problem Set](/6-theory-of-computation/7_problem-set/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)
+- [Problem Set](/6-theory-of-computation/problem-set/)

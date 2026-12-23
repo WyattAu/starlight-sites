@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -353,7 +353,7 @@ because the human eye cannot perceive small differences in colour or detail.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -750,7 +750,7 @@ Restores the saved state, and resumes the calculation. The user does not notice 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -803,7 +803,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
@@ -886,12 +886,12 @@ implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/1_hardware"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "1 Hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware"}, {"name": "1_hardware", "url": "https://highers.wyattau.com/computer-science/1-hardware/hardware"}]
 }
 </script>
 
 ## Cross-References
 
-- [Software](/computer-science/2-software/2_software/) covers the operating systems and applications that run on the hardware foundations described here.
-- [Algorithms](/computer-science/4-algorithms/4_algorithms/) explains the computational methods that hardware executes through its instruction set architecture.
-- [Networks](/computer-science/5-networks/5_networks/) extends hardware concepts to the communication infrastructure connecting distributed systems.
+- [Software](/computer-science/2-software/software/) covers the operating systems and applications that run on the hardware foundations described here.
+- [Algorithms](/computer-science/4-algorithms/algorithms/) explains the computational methods that hardware executes through its instruction set architecture.
+- [Networks](/computer-science/5-networks/networks/) extends hardware concepts to the communication infrastructure connecting distributed systems.

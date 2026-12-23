@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "2 Periods 3 4", "url": "https://ap.wyattau.com/history/2-periods-3-4"}, {"name": "2_periods 3 4", "url": "https://ap.wyattau.com/history/2-periods-3-4/2_periods-3-4"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "2 Periods 3 4", "url": "https://ap.wyattau.com/history/2-periods-3-4"}, {"name": "2_periods 3 4", "url": "https://ap.wyattau.com/history/2-periods-3-4/periods-3-4"}]
 }
 </script>
 
@@ -207,6 +207,6 @@ Periods 3-4 (1754-1848) cover the **creation of the American republic**, from th
 ## Cross-References
 
 - Periods 1-2 (1491-1754): Provides the colonial background that led to the revolutionary movement and the creation of the United States.
-- [Period 5 (1844-1877)](/history/3-period-5/3_period-5/): Examines how the tensions between states' rights and federal authority, which began in this period, ultimately led to the Civil War.
+- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Examines how the tensions between states' rights and federal authority, which began in this period, ultimately led to the Civil War.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your understanding of the American Revolution and early republic, identifying areas for improvement.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Offers practice questions on revolutionary era topics and early American governance.

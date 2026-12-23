@@ -6,57 +6,57 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Fundamentals
 
-- [Control Flow](https://java.wyattau.com/02-fundamentals/02-control-flow/)
-- [Strings](https://java.wyattau.com/02-fundamentals/03-strings/)
-- [Types And Variables](https://java.wyattau.com/02-fundamentals/01-types-and-variables/)
+- [Control Flow](https://java.wyattau.com/02-fundamentals/control-flow/)
+- [Strings](https://java.wyattau.com/02-fundamentals/strings/)
+- [Types And Variables](https://java.wyattau.com/02-fundamentals/types-and-variables/)
 
 ## Object-Oriented
 
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
-- [Inheritance Polymorphism](https://java.wyattau.com/03-object-oriented/02-inheritance-polymorphism/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
+- [Inheritance Polymorphism](https://java.wyattau.com/03-object-oriented/inheritance-polymorphism/)
 
 ## Collections
 
-- [Collections Framework](https://java.wyattau.com/04-collections/01-collections-framework/)
-- [Maps And Sets](https://java.wyattau.com/04-collections/02-maps-and-sets/)
+- [Collections Framework](https://java.wyattau.com/04-collections/collections-framework/)
+- [Maps And Sets](https://java.wyattau.com/04-collections/maps-and-sets/)
 
 ## Streams
 
-- [Streams Api](https://java.wyattau.com/05-streams/01-streams-api/)
+- [Streams Api](https://java.wyattau.com/05-streams/streams-api/)
 
 ## Concurrency
 
-- [Concurrency](https://java.wyattau.com/06-concurrency/01-concurrency/)
-- [Concurrency Deep Dive](https://java.wyattau.com/06-concurrency/02-concurrency-deep-dive/)
+- [Concurrency](https://java.wyattau.com/06-concurrency/concurrency/)
+- [Concurrency Deep Dive](https://java.wyattau.com/06-concurrency/concurrency-deep-dive/)
 
 ## Best-Practices
 
-- [Style And Patterns](https://java.wyattau.com/07-best-practices/01-style-and-patterns/)
+- [Style And Patterns](https://java.wyattau.com/07-best-practices/style-and-patterns/)
 
 ## Modern-Java
 
-- [Records Sealed Patterns](https://java.wyattau.com/08-modern-java/01-records-sealed-patterns/)
-- [Virtual Threads Structured Concurrency](https://java.wyattau.com/08-modern-java/02-virtual-threads-structured-concurrency/)
+- [Records Sealed Patterns](https://java.wyattau.com/08-modern-java/records-sealed-patterns/)
+- [Virtual Threads Structured Concurrency](https://java.wyattau.com/08-modern-java/virtual-threads-structured-concurrency/)
 
 ## Jvm-Internals
 
-- [Class Loading Memory](https://java.wyattau.com/09-jvm-internals/01-class-loading-memory/)
-- [Garbage Collection](https://java.wyattau.com/09-jvm-internals/03-garbage-collection/)
-- [Jit Compilation](https://java.wyattau.com/09-jvm-internals/02-jit-compilation/)
+- [Class Loading Memory](https://java.wyattau.com/09-jvm-internals/class-loading-memory/)
+- [Garbage Collection](https://java.wyattau.com/09-jvm-internals/garbage-collection/)
+- [Jit Compilation](https://java.wyattau.com/09-jvm-internals/jit-compilation/)
 
 ## Io-Nio
 
-- [Io Nio](https://java.wyattau.com/10-io-nio/01-io-nio/)
-- [Nio Deep Dive](https://java.wyattau.com/10-io-nio/02-nio-deep-dive/)
+- [Io Nio](https://java.wyattau.com/10-io-nio/io-nio/)
+- [Nio Deep Dive](https://java.wyattau.com/10-io-nio/nio-deep-dive/)
 
 ## Generics-Reflection
 
-- [Annotations Reflection](https://java.wyattau.com/11-generics-reflection/02-annotations-reflection/)
-- [Generics](https://java.wyattau.com/11-generics-reflection/01-generics/)
+- [Annotations Reflection](https://java.wyattau.com/11-generics-reflection/annotations-reflection/)
+- [Generics](https://java.wyattau.com/11-generics-reflection/generics/)
 
 ## Exceptions
 
-- [Exceptions](https://java.wyattau.com/12-exceptions/01-exceptions/)
+- [Exceptions](https://java.wyattau.com/12-exceptions/exceptions/)
 
 ## Build-Tools
 

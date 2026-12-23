@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "02 Functions Modules", "url": "https://languages.wyattau.com/elixir/02-functions-modules"}, {"name": "1_functions And Modules", "url": "https://languages.wyattau.com/elixir/02-functions-modules/1_functions-and-modules"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "02 Functions Modules", "url": "https://languages.wyattau.com/elixir/02-functions-modules"}, {"name": "1_functions And Modules", "url": "https://languages.wyattau.com/elixir/02-functions-modules/functions-and-modules"}]
 }
 </script>
 

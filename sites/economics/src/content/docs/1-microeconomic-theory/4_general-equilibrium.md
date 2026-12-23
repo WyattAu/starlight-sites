@@ -12,18 +12,18 @@ description: "The Arrow--Debreu model: Walras' law proved, the existence of comp
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "General Equilibrium", "url": "https://economics.wyattau.com/1-microeconomic-theory/4_general-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "General Equilibrium", "url": "https://economics.wyattau.com/1-microeconomic-theory/general-equilibrium"}]
 }
 </script>
 
 ### 1. From Partial to General
 
-The [consumer problem](/1-microeconomic-theory/2_utility-maximisation/) took prices as given;
+The [consumer problem](/1-microeconomic-theory/utility-maximisation/) took prices as given;
 the [welfare theorems](/3_welfare-theorems/) evaluated the allocation those choices produce.
 General equilibrium closes the loop: *all* markets clear *simultaneously*, with prices doing the
 coordinating. The question the theory answers: does a set of prices exist that clears every
 market at once? The answer is yes; under hypotheses the proof locates precisely; and the
-proof is the [game-theory track's](/4-game-theory/1_nash-equilibrium/) fixed-point argument
+proof is the [game-theory track's](/4-game-theory/nash-equilibrium/) fixed-point argument
 applied to prices instead of strategies.
 
 ### 2. The Exchange Economy
@@ -39,7 +39,7 @@ $p^* \neq 0$, such that:
    maximisation on the budget).
 2. Markets clear: $\sum_i x_i^* = \bar{\omega}$.
 
-Each consumer's demand $x_i(p, w_i)$ is [already proved](/1-microeconomic-theory/2_utility-maximisation/)
+Each consumer's demand $x_i(p, w_i)$ is [already proved](/1-microeconomic-theory/utility-maximisation/)
 to exist (Weierstrass on the compact budget) and be nonempty; convexity makes the *argmax* a
 convex set.
 
@@ -71,7 +71,7 @@ and why one price can be normalised to 1 throughout.
 nonsatiated, convex preferences; $\bar{\omega} \gg 0$), a competitive equilibrium exists.
 
 **Proof.** Normalise $p$ to live in the unit simplex $\Delta = {p \geq 0 : \sum p_i = 1}$ -
-compact and convex, the same arena as the [Nash proof](/4-game-theory/1_nash-equilibrium/).
+compact and convex, the same arena as the [Nash proof](/4-game-theory/nash-equilibrium/).
 Define the **excess-demand correspondence**:
 
 $$
@@ -127,7 +127,7 @@ the equilibrium's definition under local nonsatiation: consumers can take more o
 costlessly. So $(p^*, (x_i(p^*, p^*\cdot\omega_i)))$ is a competitive equilibrium.
 $\blacksquare$
 
-The proof's architecture is the [Nash proof's](/4-game-theory/1_nash-equilibrium/) architecture:
+The proof's architecture is the [Nash proof's](/4-game-theory/nash-equilibrium/) architecture:
 compact convex space, nonempty convex values, closed graph, Kakutani. What changed: the
 correspondence maps *prices to the prices that reward their own excess demands* instead of
 *strategy profiles to best responses*, and Walras' law replaces payoff-linearity in the
@@ -157,7 +157,7 @@ falsifiable footprint; and the theorems say exactly which results each choice pu
 1. Why does Walras' law let the model fix one price to 1? (§3; only $n-1$ excess demands are
    independent; the $n$-th clears by aggregation, so one price is scale, not substance.)
 2. Which hypothesis of Theorem 4.1 is the same as which hypothesis of Nash's theorem? (§4 vs
-   the [game-theory proof](/4-game-theory/1_nash-equilibrium/); compact convex domain and
+   the [game-theory proof](/4-game-theory/nash-equilibrium/); compact convex domain and
    convex values in both; the closed graph plays the same continuity role.)
 3. Why do boundary failures threaten existence, and which hypothesis rules them out? (§4 -
    local nonsatiation keeps demands from collapsing to zero wealth-spending at zero prices.)
@@ -168,14 +168,14 @@ falsifiable footprint; and the theorems say exactly which results each choice pu
 
 - [The Welfare Theorems](/3-welfare-theorems/); the equilibrium this page proves to exist is
   the one the theorems evaluate: efficient, and supportable by redistribution.
-- [Nash Equilibrium](/4-game-theory/1_nash-equilibrium/); the same fixed-point machinery,
+- [Nash Equilibrium](/4-game-theory/nash-equilibrium/); the same fixed-point machinery,
   applied to strategies.
-- [The OLS estimator](/3-econometrics/1_ols-estimator/); the empirical question: do real
+- [The OLS estimator](/3-econometrics/ols-estimator/); the empirical question: do real
   prices behave as if the equilibrium exists?
 
 ## Related in this track
 
-- [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/)
-- [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/)
-- [The Welfare Theorems](/1-microeconomic-theory/3_welfare-theorems/)
-- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/2_utility-maximisation/)
+- [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/)
+- [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/)
+- [The Welfare Theorems](/1-microeconomic-theory/welfare-theorems/)
+- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/utility-maximisation/)

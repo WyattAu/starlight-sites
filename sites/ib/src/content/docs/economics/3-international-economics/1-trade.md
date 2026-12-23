@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "3 International Economics", "url": "https://ib.wyattau.com/economics/3-international-economics"}, {"name": "1 Trade", "url": "https://ib.wyattau.com/economics/3-international-economics/1-trade"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "3 International Economics", "url": "https://ib.wyattau.com/economics/3-international-economics"}, {"name": "1 Trade", "url": "https://ib.wyattau.com/economics/3-international-economics/trade"}]
 }
 </script>
 
@@ -2370,10 +2370,10 @@ sufficient consumer surplus gains to offset it.
 
 ## Cross-References
 
-- [Theory of the Firm](/economics/1-microeconomics/4-theory-of-the-firm/) -- Market structures determine how firms respond to international competition and trade policy.
-- [Supply-Side Policy](/economics/2-macroeconomics/4-supply-side-policy/) -- Trade liberalisation is a supply-side policy that increases productive capacity through specialisation.
-- [Descriptive Statistics](/economics/5-quantitative-economics/1-descriptive-statistics/) -- Terms of trade indices and trade data require the quantitative skills covered in this topic.
-- [Game Theory and Behavioural Economics](/economics/6-game-theory/1_game-theory-and-behavioural/) -- Strategic trade theory applies game-theoretic models to international trade policy.
+- [Theory of the Firm](/economics/1-microeconomics/theory-of-the-firm/) -- Market structures determine how firms respond to international competition and trade policy.
+- [Supply-Side Policy](/economics/2-macroeconomics/supply-side-policy/) -- Trade liberalisation is a supply-side policy that increases productive capacity through specialisation.
+- [Descriptive Statistics](/economics/5-quantitative-economics/descriptive-statistics/) -- Terms of trade indices and trade data require the quantitative skills covered in this topic.
+- [Game Theory and Behavioural Economics](/economics/6-game-theory/game-theory-and-behavioural/) -- Strategic trade theory applies game-theoretic models to international trade policy.
 
 ---
 
@@ -2382,7 +2382,7 @@ sufficient consumer surplus gains to offset it.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "3 International Economics", "url": "https://ib.wyattau.com/economics/3-international-economics"}, {"name": "1 Trade", "url": "https://ib.wyattau.com/economics/3-international-economics/1-trade"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "3 International Economics", "url": "https://ib.wyattau.com/economics/3-international-economics"}, {"name": "1 Trade", "url": "https://ib.wyattau.com/economics/3-international-economics/trade"}]
 }
 </script>
 
@@ -2406,5 +2406,5 @@ Think of trade as a positive-sum game, not zero-sum. When countries specialise a
 
 ## Related in this track
 
-- [Balance of Payments](/economics/3-international-economics/3-balance-of-payments/)
-- [Exchange Rates](/economics/3-international-economics/2-exchange-rates/)
+- [Balance of Payments](/economics/3-international-economics/balance-of-payments/)
+- [Exchange Rates](/economics/3-international-economics/exchange-rates/)

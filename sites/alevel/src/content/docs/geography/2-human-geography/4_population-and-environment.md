@@ -12,7 +12,7 @@ description: "A-Level Geography Population and the Environment notes covering ke
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -34,7 +34,7 @@ global challenges such as climate change, food insecurity, and environmental deg
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -73,7 +73,7 @@ global challenges such as climate change, food insecurity, and environmental deg
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -138,7 +138,7 @@ global challenges such as climate change, food insecurity, and environmental deg
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -180,7 +180,7 @@ consumption levels.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -242,7 +242,7 @@ though excess mortality estimates suggest the true figure is significantly highe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -312,7 +312,7 @@ Four dimensions:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -372,7 +372,7 @@ Global primary energy consumption is approximately 580 exajoules per year (2022)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -444,7 +444,7 @@ agricultural production.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -476,7 +476,7 @@ The population debate is a tension between two clocks. Malthus heard a ticking t
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -554,7 +554,7 @@ survive.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -581,7 +581,7 @@ survive.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/4_population-and-environment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "4_population And Environment", "url": "https://alevel.wyattau.com/geography/2-human-geography/population-and-environment"}]
 }
 </script>
 
@@ -592,11 +592,11 @@ survive.
 ## See Also
 
 - [Human Geography](./)
-- [Changing Places](/geography/2-human-geography/1_changing-places/)
-- [Global Systems and Governance](/geography/2-human-geography/2_global-systems/)
+- [Changing Places](/geography/2-human-geography/changing-places/)
+- [Global Systems and Governance](/geography/2-human-geography/global-systems/)
 
 ## Related in this track
 
-- [Changing Places](/geography/2-human-geography/1_changing-places/)
-- [Contemporary Urban Environments](/geography/2-human-geography/3_contemporary-urban-environments/)
-- [Global Systems and Governance](/geography/2-human-geography/2_global-systems/)
+- [Changing Places](/geography/2-human-geography/changing-places/)
+- [Contemporary Urban Environments](/geography/2-human-geography/contemporary-urban-environments/)
+- [Global Systems and Governance](/geography/2-human-geography/global-systems/)

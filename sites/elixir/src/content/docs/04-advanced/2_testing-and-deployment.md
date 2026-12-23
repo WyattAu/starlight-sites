@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "04 Advanced", "url": "https://elixir.wyattau.com/04-advanced"}, {"name": "2_testing And Deployment", "url": "https://elixir.wyattau.com/04-advanced/2_testing-and-deployment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "04 Advanced", "url": "https://elixir.wyattau.com/04-advanced"}, {"name": "2_testing And Deployment", "url": "https://elixir.wyattau.com/04-advanced/testing-and-deployment"}]
 }
 </script>
 
@@ -943,9 +943,9 @@ Elixir provides a comprehensive testing and deployment story:
 
 ## Cross-References
 
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How supervision trees and process isolation affect test setup and teardown
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How behaviours enable mock-based testing with Mox
-- [Metaprogramming](/04-advanced/1_metaprogramming/) - How doctests extract and run code examples from module documentation
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How supervision trees and process isolation affect test setup and teardown
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How behaviours enable mock-based testing with Mox
+- [Metaprogramming](/04-advanced/metaprogramming/) - How doctests extract and run code examples from module documentation
 
 ## Intuition
 

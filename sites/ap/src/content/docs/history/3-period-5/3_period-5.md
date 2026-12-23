@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "3 Period 5", "url": "https://ap.wyattau.com/history/3-period-5"}, {"name": "3_period 5", "url": "https://ap.wyattau.com/history/3-period-5/3_period-5"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "3 Period 5", "url": "https://ap.wyattau.com/history/3-period-5"}, {"name": "3_period 5", "url": "https://ap.wyattau.com/history/3-period-5/period-5"}]
 }
 </script>
 
@@ -209,7 +209,7 @@ Period 5 (1844-1877) is the **most transformative period in American history**, 
 
 ## Cross-References
 
-- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/2_periods-3-4/): Shows how westward expansion and the slavery debate intensified after the American Revolution and early republic.
-- [Period 6 (1865-1898)](/history/4-period-6/4_period-6/): Explores the consequences of the Civil War and Reconstruction, including the rise of Jim Crow laws and economic transformation.
+- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Shows how westward expansion and the slavery debate intensified after the American Revolution and early republic.
+- [Period 6 (1865-1898)](/history/4-period-6/period-6/): Explores the consequences of the Civil War and Reconstruction, including the rise of Jim Crow laws and economic transformation.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your knowledge of the Civil War and Reconstruction era, highlighting areas needing review.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides practice questions on slavery, the Civil War, and Reconstruction.

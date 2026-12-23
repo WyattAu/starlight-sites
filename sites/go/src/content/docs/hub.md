@@ -74,9 +74,9 @@ Go's fundamentals are intentionally simple. The language has fewer keywords than
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/), short declaration, zero values, type inference, and constants
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), short declaration, zero values, type inference, and constants
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, for loops, switch, and defer
-- [Functions and Methods](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), multiple return values, variadic functions, and method receivers
+- [Functions and Methods](https://alevel.wyattau.com/maths/pure-mathematics/functions/), multiple return values, variadic functions, and method receivers
 - Packages and Modules, package organization, imports, go modules, and visibility rules
 
 ### Key Concepts
@@ -95,7 +95,7 @@ Go has a focused set of types: primitives, arrays, slices, maps, and structs. Th
 
 ### Topic Notes
 
-- [Structs](https://alevel.wyattau.com/computer-science/programming/01-programming-constructs/), struct literals, embedded fields, and struct tags
+- [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), struct literals, embedded fields, and struct tags
 - [Slices](/basics/arrays-slices-maps/), underlying arrays, length vs capacity, append, and copy
 - [Maps](/basics/arrays-slices-maps/), creation, key types, zero values, and the comma-ok idiom
 - [Pointers](https://programming.wyattau.com/types/2_pointers_references_views/pointers/), pointer arithmetic (absent), taking addresses, and dereferencing
@@ -140,9 +140,9 @@ Go's concurrency model is its most distinctive feature. Goroutines are lightweig
 
 - [Goroutines](/concurrency/goroutines/), launching goroutines, WaitGroup, and the sync package
 - [Channels](/concurrency/channels/), unbuffered, buffered, direction, and the select statement
-- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/01-concurrency/), fan-out/fan-in, pipelines, context cancellation, and the worker pool
+- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/concurrency/), fan-out/fan-in, pipelines, context cancellation, and the worker pool
 - Sync Primitives, Mutex, RWMutex, Once, atomic operations, and sync.Map
-- [Context](https://computer-science.wyattau.com/6-theory-of-computation/3_context-free-languages/), cancellation, deadlines, and passing values across goroutines
+- [Context](https://computer-science.wyattau.com/6-theory-of-computation/context-free-languages/), cancellation, deadlines, and passing values across goroutines
 
 ### Key Concepts
 
@@ -162,9 +162,9 @@ Go's standard library provides everything needed to build production web service
 
 - [HTTP Basics](https://networking.wyattau.com/05-http-https/http/), http.ListenAndServe, handlers, and the ResponseWriter
 - [Routing](https://networking.wyattau.com/bgp-and-routing-protocols/), chi router, route groups, and middleware
-- [JSON and Serialization](https://languages.wyattau.com/python/05-standard-library/04-serialization/), encoding/json, struct tags, and custom marshalers
+- [JSON and Serialization](https://languages.wyattau.com/python/05-standard-library/serialization/), encoding/json, struct tags, and custom marshalers
 - Database Access, database/sql, sqlx, and migrations
-- [Testing and Middleware](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), httptest, middleware chains, and integration tests
+- [Testing and Middleware](https://alevel.wyattau.com/computer-science/software-engineering/testing/), httptest, middleware chains, and integration tests
 
 ### Key Concepts
 

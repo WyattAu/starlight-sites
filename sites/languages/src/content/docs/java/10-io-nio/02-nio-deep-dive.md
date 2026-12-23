@@ -11,7 +11,7 @@ description: "(New I/O, introduced in JDK 1.4) provides a buffer-oriented, non-b
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "02 Nio Deep Dive", "url": "https://languages.wyattau.com/java/10-io-nio/02-nio-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "02 Nio Deep Dive", "url": "https://languages.wyattau.com/java/10-io-nio/nio-deep-dive"}]
 }
 </script>
 
@@ -995,6 +995,6 @@ implementation, and key applications.
 
 ## Cross-References
 
-- **[I/O and NIO](/java/10-io-nio/01-io-nio/):** Foundational streams, channels, and buffer operations.
-- **[Concurrency Deep Dive](/java/06-concurrency/02-concurrency-deep-dive/):** Selector-based event loops and thread pool integration.
-- **[Garbage Collection](/java/09-jvm-internals/03-garbage-collection/):** MappedByteBuffer lifecycle and native memory management.
+- **[I/O and NIO](/java/10-io-nio/io-nio/):** Foundational streams, channels, and buffer operations.
+- **[Concurrency Deep Dive](/java/06-concurrency/concurrency-deep-dive/):** Selector-based event loops and thread pool integration.
+- **[Garbage Collection](/java/09-jvm-internals/garbage-collection/):** MappedByteBuffer lifecycle and native memory management.

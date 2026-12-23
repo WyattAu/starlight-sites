@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming"}, {"name": "2_concepts_and_constraints", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints"}, {"name": "4_sfinae_vs_concepts", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints/4_sfinae_vs_concepts"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming"}, {"name": "2_concepts_and_constraints", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints"}, {"name": "4_sfinae_vs_concepts", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/2_concepts_and_constraints/sfinae_vs_concepts"}]
 }
 </script>
 
@@ -562,10 +562,10 @@ int main() {
 
 ## See Also
 
-- [Defining Concepts and Requires Clauses](/templates_and_metaprogramming/2_concepts_and_constraints/1_defining_concepts/)
-- [Constraint Subsumption and Overload Resolution](/templates_and_metaprogramming/2_concepts_and_constraints/2_constraint_subsumption/)
-- [Standard Library Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/3_standard_concepts/)
-- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/4_type_traits/)
+- [Defining Concepts and Requires Clauses](/templates_and_metaprogramming/2_concepts_and_constraints/defining_concepts/)
+- [Constraint Subsumption and Overload Resolution](/templates_and_metaprogramming/2_concepts_and_constraints/constraint_subsumption/)
+- [Standard Library Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/standard_concepts/)
+- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/type_traits/)
 
 ## Summary
 
@@ -605,6 +605,6 @@ first choice for constraining templates.
 
 ## Related in this track
 
-- [Constraint Subsumption and Overload Resolution](/templates_and_metaprogramming/2_concepts_and_constraints/2_constraint_subsumption/)
-- [Defining Concepts and Requires Clauses](/templates_and_metaprogramming/2_concepts_and_constraints/1_defining_concepts/)
-- [Standard Library Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/3_standard_concepts/)
+- [Constraint Subsumption and Overload Resolution](/templates_and_metaprogramming/2_concepts_and_constraints/constraint_subsumption/)
+- [Defining Concepts and Requires Clauses](/templates_and_metaprogramming/2_concepts_and_constraints/defining_concepts/)
+- [Standard Library Concepts](/templates_and_metaprogramming/2_concepts_and_constraints/standard_concepts/)

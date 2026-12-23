@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "1 Microeconomics", "url": "https://ib.wyattau.com/economics/1-microeconomics"}, {"name": "1_supply And Demand", "url": "https://ib.wyattau.com/economics/1-microeconomics/1_supply-and-demand"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "1 Microeconomics", "url": "https://ib.wyattau.com/economics/1-microeconomics"}, {"name": "1_supply And Demand", "url": "https://ib.wyattau.com/economics/1-microeconomics/supply-and-demand"}]
 }
 </script>
 
@@ -716,11 +716,11 @@ opportunity cost reflects the concavity of the PPF.
 ## See Also
 
 - [Microeconomics](./)
-- [Elasticity](/economics/1-microeconomics/2_elasticity/)
-- [Market Failure](/economics/1-microeconomics/3-market-failure/)
+- [Elasticity](/economics/1-microeconomics/elasticity/)
+- [Market Failure](/economics/1-microeconomics/market-failure/)
 
 ## Related in this track
 
-- [Elasticity](/economics/1-microeconomics/2_elasticity/)
-- [Market Failure](/economics/1-microeconomics/3-market-failure/)
-- [Theory of the Firm](/economics/1-microeconomics/4-theory-of-the-firm/)
+- [Elasticity](/economics/1-microeconomics/elasticity/)
+- [Market Failure](/economics/1-microeconomics/market-failure/)
+- [Theory of the Firm](/economics/1-microeconomics/theory-of-the-firm/)

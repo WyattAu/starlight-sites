@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/1_functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/functions"}]
 }
 </script>
 
@@ -733,7 +733,7 @@ print(usersRequest.url?.absoluteString ?? "")
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/1_functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/functions"}]
 }
 </script>
 
@@ -783,7 +783,7 @@ let result = try await withRetry(maxAttempts: 3, initialDelay: 1.0, operation: {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/1_functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/functions"}]
 }
 </script>
 
@@ -856,6 +856,6 @@ enable concise, expressive data transformations.
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/1_variables-and-types/) - How closures capture variables and how optionals affect function signatures
-- [Error Handling](/04-advanced/1_error-handling/) - How throwing functions extend the function type system
-- [Classes and Structs](/03-oop/1_classes-and-structs/) - How methods, initializers, and deinitializers structure object behavior
+- [Variables and Types](/01-basics/variables-and-types/) - How closures capture variables and how optionals affect function signatures
+- [Error Handling](/04-advanced/error-handling/) - How throwing functions extend the function type system
+- [Classes and Structs](/03-oop/classes-and-structs/) - How methods, initializers, and deinitializers structure object behavior

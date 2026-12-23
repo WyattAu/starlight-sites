@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Maths", "url": "https://gcse.wyattau.com/maths"}, {"name": "6 Statistics", "url": "https://gcse.wyattau.com/maths/6-statistics"}, {"name": "6_statistics", "url": "https://gcse.wyattau.com/maths/6-statistics/6_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Maths", "url": "https://gcse.wyattau.com/maths"}, {"name": "6 Statistics", "url": "https://gcse.wyattau.com/maths/6-statistics"}, {"name": "6_statistics", "url": "https://gcse.wyattau.com/maths/6-statistics/statistics"}]
 }
 </script>
 

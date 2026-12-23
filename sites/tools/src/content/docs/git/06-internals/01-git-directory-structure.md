@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "01 Git Directory Structure", "url": "https://tools.wyattau.com/git/06-internals/01-git-directory-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "01 Git Directory Structure", "url": "https://tools.wyattau.com/git/06-internals/git-directory-structure"}]
 }
 </script>
 
@@ -129,7 +129,7 @@ tracked):
 ## The Object Store (`.git/objects/`)
 
 The object store is the content-addressable filesystem at the core of Git. It contains four types of
-objects: blobs, trees, commits, and tags. See [Git Objects](/git/02-fundamentals/02-git-objects/)
+objects: blobs, trees, commits, and tags. See [Git Objects](/git/02-fundamentals/git-objects/)
 for the full treatment.
 
 ### Loose Objects
@@ -175,7 +175,7 @@ The pack format stores objects more efficiently than loose objects by:
 2. **Single file**: All objects in one file, reducing filesystem overhead.
 3. **Index file**: A binary index (.idx) enables $O(1)$ object lookup by SHA-1.
 
-See [Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/) for details.
+See [Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/) for details.
 
 ## The Hooks Directory (`.git/hooks/`)
 
@@ -232,7 +232,7 @@ hooks in the repository) or a symlink to a tracked scripts directory.
 
 ## The Refs Directory (`.git/refs/`)
 
-See [References](/git/02-fundamentals/03-references/) for the full treatment. In summary:
+See [References](/git/02-fundamentals/references/) for the full treatment. In summary:
 
 - `.git/refs/heads/`branch references
 - `.git/refs/tags/`tag references
@@ -262,5 +262,5 @@ $ git gc --prune=now
 
 ## Related in this track
 
-- [Hash Algorithm](/git/06-internals/03-hash-algorithm/)
-- [Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/)
+- [Hash Algorithm](/git/06-internals/hash-algorithm/)
+- [Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/)

@@ -13,7 +13,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [1_redox And Electrochemistry](/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry/)
+- [1_redox And Electrochemistry](/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Chemistry - Acids, Bases, and Electrochemistry](/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry/)
+- [Chemistry - Acids, Bases, and Electrochemistry](/chemistry/5-acids-bases/acids-bases-and-electrochemistry/)
 - [Electrochemistry -- Diagnostic Tests](/chemistry/diagnostics/diag-electrochemistry/)

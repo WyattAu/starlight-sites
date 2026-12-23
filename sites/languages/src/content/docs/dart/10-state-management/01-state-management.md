@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "10 State Management", "url": "https://languages.wyattau.com/dart/10-state-management"}, {"name": "01 State Management", "url": "https://languages.wyattau.com/dart/10-state-management/01-state-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "10 State Management", "url": "https://languages.wyattau.com/dart/10-state-management"}, {"name": "01 State Management", "url": "https://languages.wyattau.com/dart/10-state-management/state-management"}]
 }
 </script>
 
@@ -1330,7 +1330,7 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Dart Navigation](/dart/09-flutter-fundamentals/01-navigation/) -- Navigation and state management are deeply connected; route state must be synchronised with app state.
-- [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/01-async-and-futures/) -- State changes often involve async operations like network requests or database queries.
-- [Dart Widgets](https://dart.wyattau.com/09-flutter-fundamentals/02-widgets-and-lifecycle/) -- Understanding widget lifecycle is essential for choosing the right state management approach.
-- [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/01-classes/) -- State management solutions rely on OOP patterns for encapsulating and exposing state.
+- [Dart Navigation](/dart/09-flutter-fundamentals/navigation/) -- Navigation and state management are deeply connected; route state must be synchronised with app state.
+- [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/async-and-futures/) -- State changes often involve async operations like network requests or database queries.
+- [Dart Widgets](https://dart.wyattau.com/09-flutter-fundamentals/widgets-and-lifecycle/) -- Understanding widget lifecycle is essential for choosing the right state management approach.
+- [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/classes/) -- State management solutions rely on OOP patterns for encapsulating and exposing state.

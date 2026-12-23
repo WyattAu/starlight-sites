@@ -8,14 +8,14 @@
 ---
 
 ## Swift Intro
-URL: https://swift.wyattau.com/00-intro/1_swift-intro/
+URL: https://swift.wyattau.com/00-intro/swift-intro/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/1_swift-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/swift-intro"}]
 }
 </script>
 
@@ -555,7 +555,7 @@ print("After: \(outside.celsius)°C")   // 25.0 (unchanged)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/1_swift-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/swift-intro"}]
 }
 </script>
 
@@ -607,7 +607,7 @@ for input in testCases {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/1_swift-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "00 Intro", "url": "https://swift.wyattau.com/00-intro"}, {"name": "1_swift Intro", "url": "https://swift.wyattau.com/00-intro/swift-intro"}]
 }
 </script>
 
@@ -666,16 +666,16 @@ for item in items {
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/1_variables-and-types/) - Swift's type inference system and optionals that underpin safe coding
-- [Functions](/02-functions-closures/1_functions/) - How closures and function types enable functional programming patterns
-- [Classes and Structs](/03-oop/1_classes-and-structs/) - Swift's value and reference type system for object-oriented design
+- [Variables and Types](/01-basics/variables-and-types/) - Swift's type inference system and optionals that underpin safe coding
+- [Functions](/02-functions-closures/functions/) - How closures and function types enable functional programming patterns
+- [Classes and Structs](/03-oop/classes-and-structs/) - Swift's value and reference type system for object-oriented design
 
 ## Basics
 
 ---
 
 ## Variables And Types
-URL: https://swift.wyattau.com/01-basics/1_variables-and-types/
+URL: https://swift.wyattau.com/01-basics/variables-and-types/
 
 import Citations from '@components/Citations.astro'
 
@@ -684,7 +684,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -1414,7 +1414,7 @@ case .failure(let error): print("Error: \(error)")
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -1449,7 +1449,7 @@ print(onlyInFirst(listA, listB))     // [1, 2] (order may vary)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -1506,23 +1506,23 @@ struct DataView: View {
 
 ## Cross-References
 
-- [Functions](/02-functions-closures/1_functions/) - How optionals integrate with function return types and error handling
-- [Error Handling](/04-advanced/1_error-handling/) - How try/try?/try! interact with optional types
-- [Classes and Structs](/03-oop/1_classes-and-structs/) - How value types and reference types affect variable semantics
+- [Functions](/02-functions-closures/functions/) - How optionals integrate with function return types and error handling
+- [Error Handling](/04-advanced/error-handling/) - How try/try?/try! interact with optional types
+- [Classes and Structs](/03-oop/classes-and-structs/) - How value types and reference types affect variable semantics
 
 ## Functions-Closures
 
 ---
 
 ## Functions
-URL: https://swift.wyattau.com/02-functions-closures/1_functions/
+URL: https://swift.wyattau.com/02-functions-closures/functions/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/1_functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/functions"}]
 }
 </script>
 
@@ -2240,7 +2240,7 @@ print(usersRequest.url?.absoluteString ?? "")
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/1_functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/functions"}]
 }
 </script>
 
@@ -2290,7 +2290,7 @@ let result = try await withRetry(maxAttempts: 3, initialDelay: 1.0, operation: {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/1_functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "02 Functions Closures", "url": "https://swift.wyattau.com/02-functions-closures"}, {"name": "1_functions", "url": "https://swift.wyattau.com/02-functions-closures/functions"}]
 }
 </script>
 
@@ -2363,23 +2363,23 @@ enable concise, expressive data transformations.
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/1_variables-and-types/) - How closures capture variables and how optionals affect function signatures
-- [Error Handling](/04-advanced/1_error-handling/) - How throwing functions extend the function type system
-- [Classes and Structs](/03-oop/1_classes-and-structs/) - How methods, initializers, and deinitializers structure object behavior
+- [Variables and Types](/01-basics/variables-and-types/) - How closures capture variables and how optionals affect function signatures
+- [Error Handling](/04-advanced/error-handling/) - How throwing functions extend the function type system
+- [Classes and Structs](/03-oop/classes-and-structs/) - How methods, initializers, and deinitializers structure object behavior
 
 ## Oop
 
 ---
 
 ## Classes And Structs
-URL: https://swift.wyattau.com/03-oop/1_classes-and-structs/
+URL: https://swift.wyattau.com/03-oop/classes-and-structs/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/1_classes-and-structs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/classes-and-structs"}]
 }
 </script>
 
@@ -3206,7 +3206,7 @@ struct APIClient {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/1_classes-and-structs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/classes-and-structs"}]
 }
 </script>
 
@@ -3258,7 +3258,7 @@ print(b.count)  // 3 (unchanged)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/1_classes-and-structs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/classes-and-structs"}]
 }
 </script>
 
@@ -3317,23 +3317,23 @@ print(stack.pop())       // Optional("third")
 
 ## Cross-References
 
-- [Functions](/02-functions-closures/1_functions/) - How closures and function types define protocol witness tables
-- [Error Handling](/04-advanced/1_error-handling/) - How classes and structs implement throwing initializers and methods
-- [Concurrency](/04-advanced/2_concurrency/) - How actors protect shared mutable state in concurrent class instances
+- [Functions](/02-functions-closures/functions/) - How closures and function types define protocol witness tables
+- [Error Handling](/04-advanced/error-handling/) - How classes and structs implement throwing initializers and methods
+- [Concurrency](/04-advanced/concurrency/) - How actors protect shared mutable state in concurrent class instances
 
 ## Advanced
 
 ---
 
 ## Concurrency
-URL: https://swift.wyattau.com/04-advanced/2_concurrency/
+URL: https://swift.wyattau.com/04-advanced/concurrency/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/concurrency"}]
 }
 </script>
 
@@ -4094,7 +4094,7 @@ Task {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/concurrency"}]
 }
 </script>
 
@@ -4143,7 +4143,7 @@ Task {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "2_concurrency", "url": "https://swift.wyattau.com/04-advanced/concurrency"}]
 }
 </script>
 
@@ -4232,21 +4232,21 @@ struct ItemListView: View {
 
 ## Cross-References
 
-- [Classes and Structs](/03-oop/1_classes-and-structs/) - How actors extend the class model for safe concurrent access
-- [Error Handling](/04-advanced/1_error-handling/) - How async functions use try/catch for error propagation
-- [Functions](/02-functions-closures/1_functions/) - How async/await changes function signatures and closure patterns
+- [Classes and Structs](/03-oop/classes-and-structs/) - How actors extend the class model for safe concurrent access
+- [Error Handling](/04-advanced/error-handling/) - How async functions use try/catch for error propagation
+- [Functions](/02-functions-closures/functions/) - How async/await changes function signatures and closure patterns
 
 ---
 
 ## Error Handling
-URL: https://swift.wyattau.com/04-advanced/1_error-handling/
+URL: https://swift.wyattau.com/04-advanced/error-handling/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/1_error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/error-handling"}]
 }
 </script>
 
@@ -4884,7 +4884,7 @@ case .failure(let error):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/1_error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/error-handling"}]
 }
 </script>
 
@@ -4929,7 +4929,7 @@ func applyConfiguration(from path: String) throws -> Config {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/1_error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "04 Advanced", "url": "https://swift.wyattau.com/04-advanced"}, {"name": "1_error Handling", "url": "https://swift.wyattau.com/04-advanced/error-handling"}]
 }
 </script>
 
@@ -5003,9 +5003,9 @@ languages.
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/1_variables-and-types/) - How optionals relate to error handling with try? and optional chaining
-- [Functions](/02-functions-closures/1_functions/) - How throwing functions and rethrows extend the function type system
-- [Concurrency](/04-advanced/2_concurrency/) - How async/await integrates with try/catch for concurrent error handling
+- [Variables and Types](/01-basics/variables-and-types/) - How optionals relate to error handling with try? and optional chaining
+- [Functions](/02-functions-closures/functions/) - How throwing functions and rethrows extend the function type system
+- [Concurrency](/04-advanced/concurrency/) - How async/await integrates with try/catch for concurrent error handling
 
 ## Overview
 
@@ -5459,15 +5459,15 @@ Swift's fundamentals are designed for safety and clarity. The type system catche
 
 ### Topic Notes
 
-- [Introduction to Swift](/00-intro/1_swift-intro/), the language, its design goals, and getting started
+- [Introduction to Swift](/00-intro/swift-intro/), the language, its design goals, and getting started
 - Variables and Types, let vs var, type inference, and basic types
-- [Variables and Types](/01-basics/1_variables-and-types/), constants, variables, type annotations, and tuples
+- [Variables and Types](/01-basics/variables-and-types/), constants, variables, type annotations, and tuples
 - Strings and Characters, string interpolation, multi-line strings, and Unicode
 - Collections, Array, Set, Dictionary, and their mutability
 - Control Flow, if/else, switch, for/while, and where clauses
 - Functions and Closures, parameters, return types, trailing closures, and capture lists
-- [Functions](/02-functions-closures/1_functions/), parameters, return values, argument labels, and overloading
-- [Classes and Structs](/03-oop/1_classes-and-structs/), reference types versus value types, properties, and initializers
+- [Functions](/02-functions-closures/functions/), parameters, return values, argument labels, and overloading
+- [Classes and Structs](/03-oop/classes-and-structs/), reference types versus value types, properties, and initializers
 
 ### Key Concepts
 
@@ -5488,7 +5488,7 @@ Optionals are Swift's most distinctive feature. An optional type (`Type?`) can h
 - Optionals, nil, optional binding, and force unwrapping
 - Optional Chaining, ?. operator and nil coalescing ??
 - Error Handling, throws, try/catch, and Result type
-- [Error Handling](/04-advanced/1_error-handling/), the Error protocol, throwing functions, and do/catch blocks
+- [Error Handling](/04-advanced/error-handling/), the Error protocol, throwing functions, and do/catch blocks
 - Guard Statements, early returns and unwrapping
 
 ### Key Concepts
@@ -5699,27 +5699,27 @@ When a closure captures `self` strongly, it creates a retain cycle: the object h
 ## Topics
 
 <CardGrid>
-  <a href="/00-intro/1_swift-intro/" class="landing-card">
+  <a href="/00-intro/swift-intro/" class="landing-card">
     <Card title="Intro" icon="document">
       Swift intro notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/01-basics/1_variables-and-types/" class="landing-card">
+  <a href="/01-basics/variables-and-types/" class="landing-card">
     <Card title="Basics" icon="document">
       Swift basics notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/02-functions-closures/1_functions/" class="landing-card">
+  <a href="/02-functions-closures/functions/" class="landing-card">
     <Card title="Functions closures" icon="document">
       Swift functions closures notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/03-oop/1_classes-and-structs/" class="landing-card">
+  <a href="/03-oop/classes-and-structs/" class="landing-card">
     <Card title="Oop" icon="document">
       Swift oop notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/04-advanced/1_error-handling/" class="landing-card">
+  <a href="/04-advanced/error-handling/" class="landing-card">
     <Card title="Advanced" icon="document">
       Swift advanced notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
@@ -5738,9 +5738,9 @@ When a closure captures `self` strongly, it creates a retain cycle: the object h
 
 ## Cross-References
 
-- [Swift Introduction](00-intro/1_swift-intro) - Language overview and modern Swift features
-- [Variables and Types](01-basics/1_variables-and-types) - Type system including optionals and type inference
-- [Error Handling](04-advanced/1_error-handling) - do-try-catch patterns and optional-based error propagation
+- [Swift Introduction](00-intro/swift-intro) - Language overview and modern Swift features
+- [Variables and Types](01-basics/variables-and-types) - Type system including optionals and type inference
+- [Error Handling](04-advanced/error-handling) - do-try-catch patterns and optional-based error propagation
 
 ---
 

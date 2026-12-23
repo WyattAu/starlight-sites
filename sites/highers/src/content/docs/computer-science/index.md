@@ -31,31 +31,31 @@ design skills.
 
 Processor architecture, memory, input/output, operating systems, and system performance.
 
-→ **[Full notes](https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware/)**
+→ **[Full notes](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/)**
 
 ### Software Design & Development
 
 Programming constructs, software development lifecycle, testing, and modular design.
 
-→ **[Full notes](/computer-science/2-software/2_software/)**
+→ **[Full notes](/computer-science/2-software/software/)**
 
 ### Database Design & Development
 
 Relational databases, SQL, normalisation, entity-relationship modelling, and data integrity.
 
-→ **[Full notes](https://leaving-cert.wyattau.com/computer-science/3-databases/3_databases/)**
+→ **[Full notes](https://leaving-cert.wyattau.com/computer-science/3-databases/databases/)**
 
 ### Algorithms & Data Structures
 
 Searching, sorting, complexity analysis, abstract data types, and algorithm design.
 
-→ **[Full notes](/computer-science/4-algorithms/4_algorithms/)**
+→ **[Full notes](/computer-science/4-algorithms/algorithms/)**
 
 ### Web Design & Development
 
 HTML, CSS, JavaScript, web architecture, HTTP, and client-server model.
 
-→ **[Full notes](/computer-science/5-networks/5_networks/)**
+→ **[Full notes](/computer-science/5-networks/networks/)**
 
 ## Study Tips
 

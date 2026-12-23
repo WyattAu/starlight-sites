@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -52,7 +52,7 @@ Most common use cases are covered by existing Flutter packages (`camera`, `geolo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -162,7 +162,7 @@ export 'platform_info_mobile.dart' if (dart.library.html) 'platform_info_web.dar
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -351,7 +351,7 @@ desktop) or when the plugin registration is missing.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -524,7 +524,7 @@ Error event through the stream. On the Dart side, this triggers the stream's `on
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -598,7 +598,7 @@ Plugins that need a simple bidirectional pipe.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -765,7 +765,7 @@ class SearchApiImpl: SearchApi {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -885,7 +885,7 @@ Frames), use `EventChannel` instead, which is designed for streaming.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -1032,7 +1032,7 @@ In practice, use the `share_plus` package for sharing, which handles all platfor
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -1213,7 +1213,7 @@ class PigeonSearchDataSource implements SearchDataSource {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/01-platform-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "11 Networking And Data", "url": "https://languages.wyattau.com/dart/11-networking-and-data"}, {"name": "01 Platform Integration", "url": "https://languages.wyattau.com/dart/11-networking-and-data/platform-integration"}]
 }
 </script>
 
@@ -1339,6 +1339,6 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Async and Futures](/dart/05-async/01-async-and-futures/) -- Network requests return Futures, making asynchronous programming essential for HTTP calls.
-- [Error Handling](/dart/08-error-handling/) -- Network errors require proper exception handling to manage timeouts and connection failures.
-- [FFI and Advanced](/dart/09-ffi-and-advanced/) -- Platform channels can use FFI for direct native code integration alongside HTTP-based communication.
+- [Async and Futures](/dart/05-async/async-and-futures/) -- Network requests return Futures, making asynchronous programming essential for HTTP calls.
+- [Error Handling](/dart/error-handling/) -- Network errors require proper exception handling to manage timeouts and connection failures.
+- [FFI and Advanced](/dart/ffi-and-advanced/) -- Platform channels can use FFI for direct native code integration alongside HTTP-based communication.

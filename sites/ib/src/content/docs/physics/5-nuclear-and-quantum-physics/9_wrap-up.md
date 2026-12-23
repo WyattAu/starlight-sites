@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/wrap-up"}]
 }
 </script>
 
@@ -166,7 +166,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/wrap-up"}]
 }
 </script>
 
@@ -222,7 +222,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/wrap-up"}]
 }
 </script>
 
@@ -314,7 +314,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/wrap-up"}]
 }
 </script>
 
@@ -393,7 +393,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/wrap-up"}]
 }
 </script>
 
@@ -461,7 +461,7 @@ regardless of intensity.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/wrap-up"}]
 }
 </script>
 
@@ -534,7 +534,7 @@ This is in the visible (blue-green) region, it is the $H_\beta$ line of the Balm
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/wrap-up"}]
 }
 </script>
 
@@ -588,7 +588,7 @@ Diffraction is observable.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "5 Nuclear And Quantum Physics", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/wrap-up"}]
 }
 </script>
 

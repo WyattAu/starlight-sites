@@ -16,7 +16,7 @@ description: "A-Level English revision notes on Pre-1900 poetry: Romantic, Victo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "9 Pre 1900 Poetry", "url": "https://alevel.wyattau.com/english/9-pre-1900-poetry"}, {"name": "1_pre1900_poetry", "url": "https://alevel.wyattau.com/english/9-pre-1900-poetry/1_pre1900_poetry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "9 Pre 1900 Poetry", "url": "https://alevel.wyattau.com/english/9-pre-1900-poetry"}, {"name": "1_pre1900_poetry", "url": "https://alevel.wyattau.com/english/9-pre-1900-poetry/pre1900_poetry"}]
 }
 </script>
 
@@ -137,4 +137,4 @@ Effective close reading of poetry requires attention to:
 
 - [Pre 1900 Poetry](./)
 - [A-Level English](/)
-- [Poetry Analysis](/english/2-poetry/1_poetry-analysis/)
+- [Poetry Analysis](/english/2-poetry/poetry-analysis/)

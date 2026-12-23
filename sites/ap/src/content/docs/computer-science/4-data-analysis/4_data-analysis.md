@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "4 Data Analysis", "url": "https://ap.wyattau.com/computer-science/4-data-analysis"}, {"name": "4_data Analysis", "url": "https://ap.wyattau.com/computer-science/4-data-analysis/4_data-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "4 Data Analysis", "url": "https://ap.wyattau.com/computer-science/4-data-analysis"}, {"name": "4_data Analysis", "url": "https://ap.wyattau.com/computer-science/4-data-analysis/data-analysis"}]
 }
 </script>
 
@@ -981,5 +981,5 @@ The digital world runs on algorithms and data. From search engines to social med
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)
-- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)
+- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)

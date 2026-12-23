@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "06 Collections", "url": "https://languages.wyattau.com/dart/06-collections"}, {"name": "01 Collections Deep Dive", "url": "https://languages.wyattau.com/dart/06-collections/01-collections-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "06 Collections", "url": "https://languages.wyattau.com/dart/06-collections"}, {"name": "01 Collections Deep Dive", "url": "https://languages.wyattau.com/dart/06-collections/collections-deep-dive"}]
 }
 </script>
 
@@ -1090,4 +1090,4 @@ implementation, and key applications.
 
 - [Collections](./)
 - [Dart](/)
-- [Concurrency Deep Dive](/java/06-concurrency/02-concurrency-deep-dive/)
+- [Concurrency Deep Dive](/java/06-concurrency/concurrency-deep-dive/)

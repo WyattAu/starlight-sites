@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -828,7 +828,7 @@ $= \dfrac{x}{\cos 10°} = \dfrac{220.8}{0.9848} \approx 224.2\,\mathrm{m}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -991,7 +991,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1015,7 +1015,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1101,7 +1101,7 @@ $\boxed{u \approx 25.9\,\mathrm{m\,s^{-1}}}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1110,13 +1110,13 @@ $\boxed{u \approx 25.9\,\mathrm{m\,s^{-1}}}$
 ### 11.1 Projectiles and circular motion
 
 Both topics involve resolving forces and using Newton's second law in 2D. See
-[Circular Motion](/further-maths/further-mechanics/02-circular-motion/).
+[Circular Motion](/further-maths/further-mechanics/circular-motion/).
 
 ### 11.2 Projectile equations and calculus
 
 The trajectory equation is derived by eliminating the parameter $t$ from the parametric equations, a
 standard calculus technique. See
-[Further Calculus](/further-maths/pure-mathematics/04-further-calculus/).
+[Further Calculus](/further-maths/pure-mathematics/further-calculus/).
 
 ### 11.3 Energy methods in projectiles
 
@@ -1130,7 +1130,7 @@ work-energy principle.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1157,7 +1157,7 @@ work-energy principle.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1210,7 +1210,7 @@ $v = \sqrt{u^2 - 2gh}$. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1259,7 +1259,7 @@ Two angles give the same range: $\theta$ and $90° - \theta$ (complementary angl
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1338,7 +1338,7 @@ derived in Example 8.6.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1382,7 +1382,7 @@ of motion. These accounted for air resistance, wind, and the Coriolis effect.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
@@ -1434,18 +1434,18 @@ $u\sin\theta - gt = 0 \implies t = \dfrac{u\sin\theta}{g}$. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/01-projectile-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Mechanics", "url": "https://alevel.wyattau.com/further-maths/further-mechanics"}, {"name": "01 Projectile Motion", "url": "https://alevel.wyattau.com/further-maths/further-mechanics/projectile-motion"}]
 }
 </script>
 
 ## Cross-References
 
-- [Circular Motion](/further-maths/further-mechanics/02-circular-motion/) extends Newton's second law to particles moving in circular paths, using the same force resolution techniques.
-- [Centres of Mass and Elastic Collisions](/further-maths/further-mechanics/03-centres-of-mass-and-elastic-collisions/) applies energy conservation and impulse-momentum principles to systems of particles in direct and oblique impacts.
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/) provides the parametric differentiation and integration methods used to derive the trajectory equation and optimise range.
-- [Vectors in 3D](/further-maths/pure-mathematics/09-vectors-in-3d/) supplies the vector notation and resolution techniques that generalise projectile analysis to three-dimensional motion.
+- [Circular Motion](/further-maths/further-mechanics/circular-motion/) extends Newton's second law to particles moving in circular paths, using the same force resolution techniques.
+- [Centres of Mass and Elastic Collisions](/further-maths/further-mechanics/centres-of-mass-and-elastic-collisions/) applies energy conservation and impulse-momentum principles to systems of particles in direct and oblique impacts.
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/) provides the parametric differentiation and integration methods used to derive the trajectory equation and optimise range.
+- [Vectors in 3D](/further-maths/pure-mathematics/vectors-in-3d/) supplies the vector notation and resolution techniques that generalise projectile analysis to three-dimensional motion.
 
 ## Related in this track
 
-- [Centres of Mass and Elastic Collisions](/further-maths/further-mechanics/03-centres-of-mass-and-elastic-collisions/)
-- [Circular Motion](/further-maths/further-mechanics/02-circular-motion/)
+- [Centres of Mass and Elastic Collisions](/further-maths/further-mechanics/centres-of-mass-and-elastic-collisions/)
+- [Circular Motion](/further-maths/further-mechanics/circular-motion/)

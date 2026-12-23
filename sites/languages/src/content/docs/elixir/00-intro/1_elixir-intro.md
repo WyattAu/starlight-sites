@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/elixir/00-intro"}, {"name": "1_elixir Intro", "url": "https://languages.wyattau.com/elixir/00-intro/1_elixir-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/elixir/00-intro"}, {"name": "1_elixir Intro", "url": "https://languages.wyattau.com/elixir/00-intro/elixir-intro"}]
 }
 </script>
 
@@ -844,8 +844,8 @@ is central to the language.
 
 ## Cross-References
 
-- **[Basics and Pattern Matching](/elixir/01-basics/1_basics-and-pattern-matching/):** Explores the pattern matching and data type fundamentals introduced here.
-- **[Metaprogramming](/elixir/04-advanced/1_metaprogramming/):** Advanced compile-time code generation using macros and quote/unquote.
+- **[Basics and Pattern Matching](/elixir/01-basics/basics-and-pattern-matching/):** Explores the pattern matching and data type fundamentals introduced here.
+- **[Metaprogramming](/elixir/04-advanced/metaprogramming/):** Advanced compile-time code generation using macros and quote/unquote.
 - **[Elixir Flashcards](/elixir/flashcards-elixir-basics/):** Interactive flashcards testing the core concepts from this introduction.
 
 ## Common Mistakes

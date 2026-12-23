@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/5_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/statistics"}]
 }
 </script>
 
@@ -426,7 +426,7 @@ There is a very strong positive linear correlation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/5_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/statistics"}]
 }
 </script>
 
@@ -683,7 +683,7 @@ Regression on $x$. The remaining 15% is due to other factors or random variation
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/5_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/statistics"}]
 }
 </script>
 
@@ -742,7 +742,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/5_statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "5 Statistics", "url": "https://highers.wyattau.com/maths/5-statistics"}, {"name": "5_statistics", "url": "https://highers.wyattau.com/maths/5-statistics/statistics"}]
 }
 </script>
 
@@ -825,6 +825,6 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Algebra and Functions](/maths/1-algebra-functions/1_algebra-functions/) -- Statistical distributions are defined using algebraic functions, connecting probability to function theory.
-- [Calculus](/maths/3-calculus/3_calculus/) -- Continuous probability distributions require integration to calculate probabilities.
-- [Dynamics and Space](/physics/2-dynamics-space/2_dynamics-space/) -- Statistical methods are used to analyse experimental data in physics investigations.
+- [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Statistical distributions are defined using algebraic functions, connecting probability to function theory.
+- [Calculus](/maths/3-calculus/calculus/) -- Continuous probability distributions require integration to calculate probabilities.
+- [Dynamics and Space](/physics/2-dynamics-space/dynamics-space/) -- Statistical methods are used to analyse experimental data in physics investigations.

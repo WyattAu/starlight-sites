@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Object_oriented", "url": "https://cpp.wyattau.com/object_oriented"}, {"name": "1_class_design", "url": "https://cpp.wyattau.com/object_oriented/1_class_design"}, {"name": "3_special_member_functions", "url": "https://cpp.wyattau.com/object_oriented/1_class_design/3_special_member_functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Object_oriented", "url": "https://cpp.wyattau.com/object_oriented"}, {"name": "1_class_design", "url": "https://cpp.wyattau.com/object_oriented/1_class_design"}, {"name": "3_special_member_functions", "url": "https://cpp.wyattau.com/object_oriented/1_class_design/special_member_functions"}]
 }
 </script>
 
@@ -672,8 +672,8 @@ int main() {
 
 ## See Also
 
-- [Access Control and Friendship](/object_oriented/1_class_design/2_access_control/)
-- [Operator Overloading](/object_oriented/1_class_design/4_operator_overloading/)
+- [Access Control and Friendship](/object_oriented/1_class_design/access_control/)
+- [Operator Overloading](/object_oriented/1_class_design/operator_overloading/)
 
 ## Summary
 
@@ -692,7 +692,7 @@ generation rules, including key theorems, methods, and problem-solving approache
 
 ## Related in this track
 
-- [Access Control and Friendship](/object_oriented/1_class_design/2_access_control/)
-- [Custom Formatting with std::formatter](/object_oriented/1_class_design/6_std_formatter/)
-- [Object Layout, vptr, and the this Pointer](/object_oriented/1_class_design/1_object_layout_vptr/)
-- [Operator Overloading](/object_oriented/1_class_design/4_operator_overloading/)
+- [Access Control and Friendship](/object_oriented/1_class_design/access_control/)
+- [Custom Formatting with std::formatter](/object_oriented/1_class_design/std_formatter/)
+- [Object Layout, vptr, and the this Pointer](/object_oriented/1_class_design/object_layout_vptr/)
+- [Operator Overloading](/object_oriented/1_class_design/operator_overloading/)

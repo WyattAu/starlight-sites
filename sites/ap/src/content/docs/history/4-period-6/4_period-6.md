@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "4 Period 6", "url": "https://ap.wyattau.com/history/4-period-6"}, {"name": "4_period 6", "url": "https://ap.wyattau.com/history/4-period-6/4_period-6"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "4 Period 6", "url": "https://ap.wyattau.com/history/4-period-6"}, {"name": "4_period 6", "url": "https://ap.wyattau.com/history/4-period-6/period-6"}]
 }
 </script>
 
@@ -234,7 +234,7 @@ Period 6 (1865-1898) covers the **Gilded Age**, a period of massive economic gro
 
 ## Cross-References
 
-- [Period 5 (1844-1877)](/history/3-period-5/3_period-5/): Shows the post-Civil War context that set the stage for industrialisation and westward expansion in the Gilded Age.
-- [Period 7 (1890-1945)](/history/5-period-7/5_period-7/): Explores the Progressive Era and world wars that emerged as responses to the problems of industrialisation.
+- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Shows the post-Civil War context that set the stage for industrialisation and westward expansion in the Gilded Age.
+- [Period 7 (1890-1945)](/history/5-period-7/period-7/): Explores the Progressive Era and world wars that emerged as responses to the problems of industrialisation.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your understanding of industrialisation and its consequences, identifying gaps in knowledge.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Offers practice questions on Gilded Age politics, immigration, and economic growth.

@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -34,7 +34,7 @@ A sequence **converges** to a limit $L$ if $\displaystyle\lim_{n \to \infty} a_n
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -89,7 +89,7 @@ the arithmetic mean of its neighbours.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -167,7 +167,7 @@ positive terms, each term is the geometric mean of its neighbours.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -209,7 +209,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -277,7 +277,7 @@ harmonic Series) since $\dfrac{1}{n}$ decreases to $0$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -340,7 +340,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -421,7 +421,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -478,7 +478,7 @@ Actual error: $|1.64872 - 1.64583| \approx 0.0029$ Which is within the bound.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -564,7 +564,7 @@ $P(k)$ is not a valid induction argument. Always make it explicit where the hypo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -725,7 +725,7 @@ Actual error: $|0.1823 - 0.18| = 0.0023$ Which is within the bound.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -771,7 +771,7 @@ A sequence is a list of numbers marching toward a destination. Some sequences ma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
@@ -808,20 +808,20 @@ A sequence is a list of numbers marching toward a destination. Some sequences ma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/6_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "5 Calculus", "url": "https://ib.wyattau.com/maths/5-calculus"}, {"name": "6_sequences And Series", "url": "https://ib.wyattau.com/maths/5-calculus/sequences-and-series"}]
 }
 </script>
 
 ## Cross-References
 
 - **Differentiation** is needed to derive Maclaurin and Taylor series: see
-  [Differentiation](/maths/5-calculus/2_differentiation/)
+  [Differentiation](/maths/5-calculus/differentiation/)
 - **Integration** connects to term-by-term integration of power series: see
-  [Integration](/maths/5-calculus/3_integration-techniques/)
+  [Integration](/maths/5-calculus/integration-techniques/)
 - **Differential equations** use series expansions as solution methods: see
-  [Differential Equations](/maths/5-calculus/5_differential-equations/)
+  [Differential Equations](/maths/5-calculus/differential-equations/)
 - **Proof and reasoning** techniques including induction: see
-  [Proof](/maths/1-number-and-algebra/3_proof-and-logic/)
+  [Proof](/maths/1-number-and-algebra/proof-and-logic/)
 
 ## Summary
 
@@ -842,5 +842,5 @@ applying these mathematical techniques.
 
 ## Related in this track
 
-- [Differential Equations](/maths/5-calculus/5_differential-equations/)
-- [Integration Techniques](/maths/5-calculus/3_integration-techniques/)
+- [Differential Equations](/maths/5-calculus/differential-equations/)
+- [Integration Techniques](/maths/5-calculus/integration-techniques/)

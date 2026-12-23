@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "03 Concurrency", "url": "https://elixir.wyattau.com/03-concurrency"}, {"name": "1_concurrency Otp", "url": "https://elixir.wyattau.com/03-concurrency/1_concurrency-otp"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "03 Concurrency", "url": "https://elixir.wyattau.com/03-concurrency"}, {"name": "1_concurrency Otp", "url": "https://elixir.wyattau.com/03-concurrency/concurrency-otp"}]
 }
 </script>
 
@@ -888,6 +888,6 @@ GenServer is like a waiter in a restaurant. Customers (callers) place orders (ca
 
 ## Cross-References
 
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How behaviours and protocols define the interfaces that GenServer and supervisors implement
-- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/) - How pattern matching handles incoming messages in receive blocks
-- [Testing and Deployment](/04-advanced/2_testing-and-deployment/) - How to test GenServer processes and supervise test environments
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How behaviours and protocols define the interfaces that GenServer and supervisors implement
+- [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/) - How pattern matching handles incoming messages in receive blocks
+- [Testing and Deployment](/04-advanced/testing-and-deployment/) - How to test GenServer processes and supervise test environments

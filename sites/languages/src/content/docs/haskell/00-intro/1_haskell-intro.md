@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/haskell/00-intro"}, {"name": "1_haskell Intro", "url": "https://languages.wyattau.com/haskell/00-intro/1_haskell-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/haskell/00-intro"}, {"name": "1_haskell Intro", "url": "https://languages.wyattau.com/haskell/00-intro/haskell-intro"}]
 }
 </script>
 
@@ -718,4 +718,4 @@ systems where correctness is critical and where concurrent operations are the no
 
 - [Intro](./)
 - [Haskell](/)
-- [Introduction to Dart & Flutter](/dart/01-intro/)
+- [Introduction to Dart & Flutter](/dart/intro/)

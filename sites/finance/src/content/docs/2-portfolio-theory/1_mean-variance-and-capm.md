@@ -12,7 +12,7 @@ description: "Portfolio choice solved by Lagrangian: the minimum-variance fronti
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "2 Portfolio Theory", "url": "https://finance.wyattau.com/2-portfolio-theory"}, {"name": "Mean--Variance Optimisation", "url": "https://finance.wyattau.com/2-portfolio-theory/1_mean-variance-and-capm"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "2 Portfolio Theory", "url": "https://finance.wyattau.com/2-portfolio-theory"}, {"name": "Mean--Variance Optimisation", "url": "https://finance.wyattau.com/2-portfolio-theory/mean-variance-and-capm"}]
 }
 </script>
 

@@ -16,7 +16,7 @@ description: "A-Level English Unseen Text Analysis notes covering key definition
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "7 Unseen Texts", "url": "https://alevel.wyattau.com/english/7-unseen-texts"}, {"name": "1_unseen Text Analysis", "url": "https://alevel.wyattau.com/english/7-unseen-texts/1_unseen-text-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "7 Unseen Texts", "url": "https://alevel.wyattau.com/english/7-unseen-texts"}, {"name": "1_unseen Text Analysis", "url": "https://alevel.wyattau.com/english/7-unseen-texts/unseen-text-analysis"}]
 }
 </script>
 
@@ -420,4 +420,4 @@ the first-time reader cannot yet fully interpret.
 
 - [Unseen Texts](./)
 - [A-Level English](/)
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "04 Advanced", "url": "https://elixir.wyattau.com/04-advanced"}, {"name": "1_metaprogramming", "url": "https://elixir.wyattau.com/04-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "04 Advanced", "url": "https://elixir.wyattau.com/04-advanced"}, {"name": "1_metaprogramming", "url": "https://elixir.wyattau.com/04-advanced/metaprogramming"}]
 }
 </script>
 
@@ -758,6 +758,6 @@ Hygiene is like having name tags at a party. When a macro creates a variable cal
 
 ## Cross-References
 
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How the `use` macro and module attributes connect to metaprogramming
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How metaprogramming reduces boilerplate in GenServer and supervisor definitions
-- [Testing and Deployment](/04-advanced/2_testing-and-deployment/) - How macros and DSLs are tested with ExUnit and property-based testing
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How the `use` macro and module attributes connect to metaprogramming
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How metaprogramming reduces boilerplate in GenServer and supervisor definitions
+- [Testing and Deployment](/04-advanced/testing-and-deployment/) - How macros and DSLs are tested with ExUnit and property-based testing

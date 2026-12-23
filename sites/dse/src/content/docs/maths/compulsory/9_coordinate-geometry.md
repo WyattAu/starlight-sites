@@ -13,7 +13,7 @@ categories: "- DSE - Maths"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -64,7 +64,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -129,7 +129,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -158,7 +158,7 @@ Intersection: $\left(\dfrac{3}{7}, \dfrac{23}{7}\right)$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -210,7 +210,7 @@ Centre: $(3, -2)$ Radius: $r = 5$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -264,7 +264,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -304,7 +304,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -325,7 +325,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -351,7 +351,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -457,7 +457,7 @@ $\theta = 45^\circ$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -644,7 +644,7 @@ Verification: $(4-2)^2 + (1-1)^2 = 4 = r^2$. Correct.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -687,7 +687,7 @@ Verification: $(4-2)^2 + (1-1)^2 = 4 = r^2$. Correct.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -887,16 +887,16 @@ The equation of the common chord is $6x - 8y + 23 = 0$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
 ## Cross-References
 
 - **Quadratics:** The discriminant is used to determine the nature of circle-line intersections. See
-  [Quadratics](/maths/compulsory/3_quadratics/).
+  [Quadratics](/maths/compulsory/quadratics/).
 - **Functions:** Transformations of graphs apply equally to circles and lines. See
-  [Functions Advanced](/maths/compulsory/2_functions-advanced/).
+  [Functions Advanced](/maths/compulsory/functions-advanced/).
 - **Trigonometry:** The angle between two lines uses the tangent formula, which connects to
   trigonometric identities.
 
@@ -910,7 +910,7 @@ For the A-Level treatment of this topic, see
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -927,7 +927,7 @@ Geometry with other DSE mathematics topics to test synthesis under exam conditio
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -936,7 +936,7 @@ Geometry with other DSE mathematics topics to test synthesis under exam conditio
 | Topic                 | Site    | Link                                                                                                            |
 | --------------------- | ------- | --------------------------------------------------------------------------------------------------------------- |
 | [Coordinate Geometry] | A-Level | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/maths/pure-mathematics/04-coordinates-and-geometry) |
-| [Coordinate Geometry] | DSE     | [View](https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry/)                                 |
+| [Coordinate Geometry] | DSE     | [View](https://dse.wyattau.com/maths/compulsory/coordinate-geometry/)                                 |
 
 </div>
 
@@ -974,7 +974,7 @@ values involving square roots should be left in exact form.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -1080,7 +1080,7 @@ This is the perpendicular bisector of $AB$ As expected.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "9_coordinate Geometry", "url": "https://dse.wyattau.com/maths/compulsory/coordinate-geometry"}]
 }
 </script>
 
@@ -1320,7 +1320,7 @@ $\blacksquare$
   A-Level |
   [View](https://alevel-maths-physics.wyattau.com/docs/alevel/maths/pure-mathematics/04-coordinates-and-geometry)
   | | [Coordinate Geometry] | DSE |
-  [View](https://dse.wyattau.com/maths/compulsory/9_coordinate-geometry/) |
+  [View](https://dse.wyattau.com/maths/compulsory/coordinate-geometry/) |
 :::
 
 ## Intuition
@@ -1329,7 +1329,7 @@ Mathematics provides the language for describing patterns, relationships, and ch
 
 ## Related in this track
 
-- [Dispersion](/maths/compulsory/12_dispersion/)
-- [Functions (Advanced)](/maths/compulsory/2_functions-advanced/)
-- [Geometries](/maths/compulsory/8_geometries/)
-- [Inequalities](/maths/compulsory/5_inequalities/)
+- [Dispersion](/maths/compulsory/dispersion/)
+- [Functions (Advanced)](/maths/compulsory/functions-advanced/)
+- [Geometries](/maths/compulsory/geometries/)
+- [Inequalities](/maths/compulsory/inequalities/)

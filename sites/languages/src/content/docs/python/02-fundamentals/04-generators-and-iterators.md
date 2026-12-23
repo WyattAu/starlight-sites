@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/python/02-fundamentals"}, {"name": "04 Generators And Iterators", "url": "https://languages.wyattau.com/python/02-fundamentals/04-generators-and-iterators"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/python/02-fundamentals"}, {"name": "04 Generators And Iterators", "url": "https://languages.wyattau.com/python/02-fundamentals/generators-and-iterators"}]
 }
 </script>
 
@@ -992,7 +992,7 @@ of the parsing process.
 ## itertools Consumption Patterns
 
 For a full reference to the `itertools` module, see
-[Essential Modules](/python/05-standard-library/01-essential-modules/).
+[Essential Modules](/python/05-standard-library/essential-modules/).
 
 ### Built-in Consumers
 
@@ -1354,7 +1354,7 @@ in a `with` statement ensures cleanup happens at the right time regardless of ho
 Consumed.
 
 For more on `contextlib.contextmanager`See
-[Essential Modules](/python/05-standard-library/01-essential-modules/).
+[Essential Modules](/python/05-standard-library/essential-modules/).
 
 ## Summary
 
@@ -1373,14 +1373,14 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [Functions, Closures, and Decorators](/python/02-fundamentals/03-functions/) -- Generators use the same closure mechanics as regular functions, with `yield` replacing `return`.
+- [Functions, Closures, and Decorators](/python/02-fundamentals/functions/) -- Generators use the same closure mechanics as regular functions, with `yield` replacing `return`.
 - [List Comprehensions and Comprehension Expressions](https://computer-science.wyattau.com/1-algorithms/data-structures/) -- List comprehensions create lists eagerly, while generator expressions produce values lazily.
-- [Advanced Type System](/python/08-advanced-topics/01-advanced-typing/) -- Generic iterators and generator return types are expressible using `Iterator[T]` and `Generator[T]`.
-- [Context Managers](/python/08-advanced-topics/03-context-managers/) -- The iterator protocol is the foundation for `with` statement resource management.
+- [Advanced Type System](/python/08-advanced-topics/advanced-typing/) -- Generic iterators and generator return types are expressible using `Iterator[T]` and `Generator[T]`.
+- [Context Managers](/python/08-advanced-topics/context-managers/) -- The iterator protocol is the foundation for `with` statement resource management.
 
 ## Related in this track
 
-- [Control Flow](/python/02-fundamentals/02-control-flow/)
-- [Functions, Closures, and Decorators](/python/02-fundamentals/03-functions/)
-- [Modules and Packages](/python/02-fundamentals/06-modules-and-packages/)
-- [Python Internals](/python/02-fundamentals/05-python-internals/)
+- [Control Flow](/python/02-fundamentals/control-flow/)
+- [Functions, Closures, and Decorators](/python/02-fundamentals/functions/)
+- [Modules and Packages](/python/02-fundamentals/modules-and-packages/)
+- [Python Internals](/python/02-fundamentals/python-internals/)

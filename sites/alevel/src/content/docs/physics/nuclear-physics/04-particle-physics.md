@@ -13,7 +13,7 @@ categories: [Physics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Physics", "url": "https://alevel.wyattau.com/physics"}, {"name": "Nuclear Physics", "url": "https://alevel.wyattau.com/physics/nuclear-physics"}, {"name": "04 Particle Physics", "url": "https://alevel.wyattau.com/physics/nuclear-physics/04-particle-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Physics", "url": "https://alevel.wyattau.com/physics"}, {"name": "Nuclear Physics", "url": "https://alevel.wyattau.com/physics/nuclear-physics"}, {"name": "04 Particle Physics", "url": "https://alevel.wyattau.com/physics/nuclear-physics/particle-physics"}]
 }
 </script>
 
@@ -583,7 +583,7 @@ m). The discrepancy suggests an experimental issue or different scattering geome
 
 | Topic              | Site       | Link                                                                                                                  |
 | ------------------ | ---------- | --------------------------------------------------------------------------------------------------------------------- |
-| [Particle Physics] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/physics/nuclear-physics/04-particle-physics)              |
+| [Particle Physics] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/physics/nuclear-physics/particle-physics)              |
 | [Particle Physics] | University | [View](https://physics.wyattau.com/) |
 
 </div>
@@ -603,5 +603,5 @@ The universe operates through fundamental forces and energy transfers. Forces ar
 ## See Also
 
 - [Nuclear & Quantum Physics](./)
-- [Quantum Physics](/physics/nuclear-physics/03-quantum-physics/)
-- [Radioactivity](/physics/nuclear-physics/01-radioactivity/)
+- [Quantum Physics](/physics/nuclear-physics/quantum-physics/)
+- [Radioactivity](/physics/nuclear-physics/radioactivity/)

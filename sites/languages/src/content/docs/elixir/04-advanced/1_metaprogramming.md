@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "04 Advanced", "url": "https://languages.wyattau.com/elixir/04-advanced"}, {"name": "1_metaprogramming", "url": "https://languages.wyattau.com/elixir/04-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "04 Advanced", "url": "https://languages.wyattau.com/elixir/04-advanced"}, {"name": "1_metaprogramming", "url": "https://languages.wyattau.com/elixir/04-advanced/metaprogramming"}]
 }
 </script>
 
@@ -752,8 +752,8 @@ Elixir's metaprogramming system is powerful but should be used judiciously:
 
 ## Cross-References
 
-- **[Basics and Pattern Matching](/elixir/01-basics/1_basics-and-pattern-matching/):** Pattern matching used in macro dispatch and guard clauses.
-- **[Elixir Introduction](/elixir/00-intro/1_elixir-intro/):** Language overview covering the functional paradigm macros extend.
+- **[Basics and Pattern Matching](/elixir/01-basics/basics-and-pattern-matching/):** Pattern matching used in macro dispatch and guard clauses.
+- **[Elixir Introduction](/elixir/00-intro/elixir-intro/):** Language overview covering the functional paradigm macros extend.
 
 ## Common Mistakes
 

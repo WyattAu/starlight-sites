@@ -625,7 +625,7 @@ Networking connects computers through layered protocols. TCP provides reliable, 
 | ------------------- | ------------------------------------------------------------- |
 | Databases           | [View](/2-systems/databases/)           |
 | Distributed Systems | [View](/2-systems/distributed-systems/) |
-| Operating Systems   | [View](https://alevel.wyattau.com/computer-science/fundamentals/05-operating-systems/)   |
+| Operating Systems   | [View](https://alevel.wyattau.com/computer-science/fundamentals/operating-systems/)   |
 
 </div>
 

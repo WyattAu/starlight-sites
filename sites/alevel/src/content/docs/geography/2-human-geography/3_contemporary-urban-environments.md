@@ -12,7 +12,7 @@ description: "A-Level Geography Contemporary Urban Environments notes covering k
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -35,7 +35,7 @@ governed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -70,7 +70,7 @@ governed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -127,7 +127,7 @@ Dhaka, Lagos, and Kinshasa are among the fastest-growing.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -167,7 +167,7 @@ Dhaka, Lagos, and Kinshasa are among the fastest-growing.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -214,7 +214,7 @@ white British and South Asian populations exceeds 60 at the ward level.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -279,7 +279,7 @@ clean Air Act 1956, introducing smokeless zones and taller chimneys.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -331,7 +331,7 @@ Bank).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -382,7 +382,7 @@ future generations to meet their own needs. Key dimensions:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -451,7 +451,7 @@ on sustained political leadership over decades.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -483,7 +483,7 @@ A city is a living organism with its own metabolism. It breathes in food, water,
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -555,7 +555,7 @@ nights.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -583,7 +583,7 @@ nights.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "3_contemporary Urban Environments", "url": "https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-environments"}]
 }
 </script>
 
@@ -594,11 +594,11 @@ nights.
 ## See Also
 
 - [Human Geography](./)
-- [Changing Places](/geography/2-human-geography/1_changing-places/)
-- [Global Systems and Governance](/geography/2-human-geography/2_global-systems/)
+- [Changing Places](/geography/2-human-geography/changing-places/)
+- [Global Systems and Governance](/geography/2-human-geography/global-systems/)
 
 ## Related in this track
 
-- [Changing Places](/geography/2-human-geography/1_changing-places/)
-- [Global Systems and Governance](/geography/2-human-geography/2_global-systems/)
-- [Population and the Environment](/geography/2-human-geography/4_population-and-environment/)
+- [Changing Places](/geography/2-human-geography/changing-places/)
+- [Global Systems and Governance](/geography/2-human-geography/global-systems/)
+- [Population and the Environment](/geography/2-human-geography/population-and-environment/)

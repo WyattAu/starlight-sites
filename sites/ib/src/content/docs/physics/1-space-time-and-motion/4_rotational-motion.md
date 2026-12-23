@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -71,7 +71,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -110,7 +110,7 @@ separate force on a free-body diagram.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -148,7 +148,7 @@ Always directed toward the centre of the circle.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -225,7 +225,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -286,7 +286,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -320,7 +320,7 @@ up the slope (to prevent sliding down) or down the slope (to prevent sliding up)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -401,7 +401,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -456,7 +456,7 @@ mass.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -523,7 +523,7 @@ This is analogous to linear impulse: $\Delta p = F \cdot \Delta t$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -580,7 +580,7 @@ more mass concentrated near the centre (smaller $I$) roll faster.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -610,7 +610,7 @@ more mass concentrated near the centre (smaller $I$) roll faster.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -738,7 +738,7 @@ She can complete 1 full somersault and is partway through a second.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -776,7 +776,7 @@ different points. For torque problems, identify the pivot and calculate the mome
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -836,7 +836,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -888,7 +888,7 @@ A geostationary satellite:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -920,7 +920,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -1021,7 +1021,7 @@ For the A-Level treatment of this topic, see
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "4_rotational Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion"}]
 }
 </script>
 
@@ -1051,7 +1051,7 @@ Motion with other physics topics to test synthesis under exam conditions.
 | Topic             | Site    | Link                                                                                              |
 | ----------------- | ------- | ------------------------------------------------------------------------------------------------- |
 | [Circular Motion] | A-Level | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/mechanics/06-circular-motion) |
-| [Circular Motion] | IB      | [View](https://ib.wyattau.com/physics/1-space-time-and-motion/4_rotational-motion/)        |
+| [Circular Motion] | IB      | [View](https://ib.wyattau.com/physics/1-space-time-and-motion/rotational-motion/)        |
 
 </div>
 
@@ -1064,5 +1064,5 @@ linked above.
 ## See Also
 
 - [Space Time And Motion](./)
-- [Kinematics](/physics/1-space-time-and-motion/1_kinematics/)
-- [Energy and Conservation](/physics/1-space-time-and-motion/3_energy/)
+- [Kinematics](/physics/1-space-time-and-motion/kinematics/)
+- [Energy and Conservation](/physics/1-space-time-and-motion/energy/)

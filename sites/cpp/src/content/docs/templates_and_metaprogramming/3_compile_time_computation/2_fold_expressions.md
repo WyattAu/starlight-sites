@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming"}, {"name": "3_compile_time_computation", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/3_compile_time_computation"}, {"name": "2_fold_expressions", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/3_compile_time_computation/2_fold_expressions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming"}, {"name": "3_compile_time_computation", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/3_compile_time_computation"}, {"name": "2_fold_expressions", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/3_compile_time_computation/fold_expressions"}]
 }
 </script>
 
@@ -920,9 +920,9 @@ int main() {
 
 ## See Also
 
-- [Parameter Packs and Variadic Templates](/templates_and_metaprogramming/3_compile_time_computation/1_parameter_packs/)
-- [Compile-Time Branching (if constexpr)](/templates_and_metaprogramming/3_compile_time_computation/3_if_constexpr/)
-- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/4_type_traits/)
+- [Parameter Packs and Variadic Templates](/templates_and_metaprogramming/3_compile_time_computation/parameter_packs/)
+- [Compile-Time Branching (if constexpr)](/templates_and_metaprogramming/3_compile_time_computation/if_constexpr/)
+- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/type_traits/)
 
 ```mermaid
 flowchart TD
@@ -968,6 +968,6 @@ Fold expressions reduce a parameter pack using an operator, like folding a map t
 
 ## Related in this track
 
-- [Compile-Time Branching and Constexpr Functions](/templates_and_metaprogramming/3_compile_time_computation/3_if_constexpr/)
-- [Parameter Packs and Variadic Templates](/templates_and_metaprogramming/3_compile_time_computation/1_parameter_packs/)
-- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/4_type_traits/)
+- [Compile-Time Branching and Constexpr Functions](/templates_and_metaprogramming/3_compile_time_computation/if_constexpr/)
+- [Parameter Packs and Variadic Templates](/templates_and_metaprogramming/3_compile_time_computation/parameter_packs/)
+- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/type_traits/)

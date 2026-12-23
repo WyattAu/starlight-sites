@@ -6,28 +6,28 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Intro
 
-- [Haskell Intro](https://haskell.wyattau.com/00-intro/1_haskell-intro/)
+- [Haskell Intro](https://haskell.wyattau.com/00-intro/haskell-intro/)
 
 ## Basics
 
-- [Types And Functions](https://haskell.wyattau.com/01-basics/1_types-and-functions/)
+- [Types And Functions](https://haskell.wyattau.com/01-basics/types-and-functions/)
 
 ## Pattern-Matching
 
-- [Pattern Matching](https://haskell.wyattau.com/02-pattern-matching/1_pattern-matching/)
+- [Pattern Matching](https://haskell.wyattau.com/02-pattern-matching/pattern-matching/)
 
 ## Type-Classes
 
-- [Type Classes](https://haskell.wyattau.com/03-type-classes/1_type-classes/)
+- [Type Classes](https://haskell.wyattau.com/03-type-classes/type-classes/)
 
 ## Monads
 
-- [Monads And Functors](https://haskell.wyattau.com/04-monads/1_monads-and-functors/)
+- [Monads And Functors](https://haskell.wyattau.com/04-monads/monads-and-functors/)
 
 ## Advanced
 
-- [Advanced Types](https://haskell.wyattau.com/05-advanced/1_advanced-types/)
-- [Concurrency](https://haskell.wyattau.com/05-advanced/2_concurrency/)
+- [Advanced Types](https://haskell.wyattau.com/05-advanced/advanced-types/)
+- [Concurrency](https://haskell.wyattau.com/05-advanced/concurrency/)
 
 ## Overview
 

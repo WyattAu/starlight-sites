@@ -11,7 +11,7 @@ description: "is the modern standard for Python project configuration, defined b
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "07 Best Practices", "url": "https://languages.wyattau.com/python/07-best-practices"}, {"name": "04 Packaging Distribution", "url": "https://languages.wyattau.com/python/07-best-practices/04-packaging-distribution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "07 Best Practices", "url": "https://languages.wyattau.com/python/07-best-practices"}, {"name": "04 Packaging Distribution", "url": "https://languages.wyattau.com/python/07-best-practices/packaging-distribution"}]
 }
 </script>
 
@@ -1015,6 +1015,6 @@ practical implementation, and key applications.
 
 ## Related in this track
 
-- [Debugging and Profiling](/python/07-best-practices/02-debugging-and-profiling/)
-- [Error Handling Patterns](/python/07-best-practices/03-error-handling-patterns/)
-- [Style and Idioms](/python/07-best-practices/01-style-and-idioms/)
+- [Debugging and Profiling](/python/07-best-practices/debugging-and-profiling/)
+- [Error Handling Patterns](/python/07-best-practices/error-handling-patterns/)
+- [Style and Idioms](/python/07-best-practices/style-and-idioms/)

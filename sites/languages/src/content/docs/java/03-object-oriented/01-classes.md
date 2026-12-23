@@ -11,7 +11,7 @@ categories: ['java']
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "03 Object Oriented", "url": "https://languages.wyattau.com/java/03-object-oriented"}, {"name": "01 Classes", "url": "https://languages.wyattau.com/java/03-object-oriented/01-classes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "03 Object Oriented", "url": "https://languages.wyattau.com/java/03-object-oriented"}, {"name": "01 Classes", "url": "https://languages.wyattau.com/java/03-object-oriented/classes"}]
 }
 </script>
 
@@ -1496,6 +1496,6 @@ graph TD
 
 - [Java Interfaces](https://go.wyattau.com/intermediate/interfaces/) -- Interfaces define contracts that classes must implement, complementing class inheritance.
 - [Java Generics](https://kotlin.wyattau.com/intermediate/generics/) -- Generic type parameters enable reusable class designs that work with multiple types.
-- [Java Concurrency](https://java.wyattau.com/06-concurrency/01-concurrency/) -- Thread safety and synchronization are essential considerations for mutable class state.
+- [Java Concurrency](https://java.wyattau.com/06-concurrency/concurrency/) -- Thread safety and synchronization are essential considerations for mutable class state.
 - [GraalVM and Modern JVM](/java/graalvm-and-modern-jvm/) -- AOT compilation and native images affect how classes are loaded and instantiated.
 :::

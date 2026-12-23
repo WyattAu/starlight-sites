@@ -591,7 +591,7 @@ When working with tmua preparation, follow a structured approach:
 | TMUA Practice Papers | UAT         | [View](https://uat.ucl.ac.uk/tmua/practice-papers)   |
 | MAT Preparation      | WyattsNotes | [View](/mat-preparation/)  |
 | STEP Preparation     | WyattsNotes | [View](/step-preparation/) |
-| Probability          | WyattsNotes | [View](https://alevel.wyattau.com/maths/statistics/03-probability/)     |
+| Probability          | WyattsNotes | [View](https://alevel.wyattau.com/maths/statistics/probability/)     |
 | Real Analysis        | WyattsNotes | [View](https://mathematics.wyattau.com/3-real-analysis/)   |
 
 </div>

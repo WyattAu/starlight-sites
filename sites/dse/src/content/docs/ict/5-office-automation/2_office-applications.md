@@ -13,7 +13,7 @@ categories: "- DSE - ICT"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -22,7 +22,7 @@ categories: "- DSE - ICT"
 Advanced spreadsheet functions like VLOOKUP and INDEX-MATCH enable relational data lookups within flat spreadsheet structures, bridging the gap between simple grids and database queries. Conditional formatting visualises data patterns through colour, and pivot tables summarise large datasets dynamically. Database normalisation eliminates redundancy by organising data into related tables, while SQL provides a declarative language for querying. Understanding these advanced techniques transforms spreadsheets from simple calculators into powerful data analysis platforms.
 
 This document extends the spreadsheet, database, and office automation topics in
-[../5-office-automation/1_office-automation](/ict/5-office-automation/1_office-automation/) with
+[../5-office-automation/1_office-automation](/ict/5-office-automation/office-automation/) with
 advanced Spreadsheet functions, deeper database operations, and detailed coverage of presentation
 software and Desktop publishing for the DSE ICT practical examination.
 
@@ -33,7 +33,7 @@ software and Desktop publishing for the DSE ICT practical examination.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -301,7 +301,7 @@ This replaces `=IFERROR(VLOOKUP(A1, E1:H20, 4, FALSE), "Not found")` with a clea
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -434,7 +434,7 @@ the Pivot chart updates automatically.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -503,7 +503,7 @@ configured Otherwise).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -558,7 +558,7 @@ Data validation can use formulas for complex validation criteria.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -654,7 +654,7 @@ below the data with bold labels.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -793,7 +793,7 @@ Queries can include calculated fields that do not exist in the underlying table.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -917,7 +917,7 @@ demonstrate:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -981,7 +981,7 @@ demonstrate:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -1030,7 +1030,7 @@ demonstrate:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
@@ -1291,12 +1291,12 @@ depth, including key principles and practical applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/2_office-applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "2_office Applications", "url": "https://dse.wyattau.com/ict/5-office-automation/office-applications"}]
 }
 </script>
 
 ## Cross-References
 
-- [Office Automation](/ict/5-office-automation/1_office-automation/) provides the overview of office automation tools and their deployment in workplace settings.
-- [System Lifecycle](/ict/6-system-lifecycle/1_system-lifecycle/) covers how office applications are selected, implemented, and maintained within an organisation.
-- [Data Representation](/ict/1-data-representation/1_data-representation/) explains how office applications store and process different data formats.
+- [Office Automation](/ict/5-office-automation/office-automation/) provides the overview of office automation tools and their deployment in workplace settings.
+- [System Lifecycle](/ict/6-system-lifecycle/system-lifecycle/) covers how office applications are selected, implemented, and maintained within an organisation.
+- [Data Representation](/ict/1-data-representation/data-representation/) explains how office applications store and process different data formats.

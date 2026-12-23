@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "14 Testing", "url": "https://dart.wyattau.com/14-testing"}, {"name": "01 Testing Fundamentals", "url": "https://dart.wyattau.com/14-testing/01-testing-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "14 Testing", "url": "https://dart.wyattau.com/14-testing"}, {"name": "01 Testing Fundamentals", "url": "https://dart.wyattau.com/14-testing/testing-fundamentals"}]
 }
 </script>
 
@@ -1431,6 +1431,6 @@ Testing is like a safety net under a trapeze artist -- you hope you never need i
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Test doubles and mocks use inheritance and interfaces to simulate dependencies.
-- [Async and Futures](/05-async/01-async-and-futures/) -- Testing asynchronous code requires understanding Futures, streams, and the test framework's async support.
-- [Dependency Injection](/12-dependency-injection/) -- Dependency injection makes code testable by allowing mock objects to replace real implementations.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Test doubles and mocks use inheritance and interfaces to simulate dependencies.
+- [Async and Futures](/05-async/async-and-futures/) -- Testing asynchronous code requires understanding Futures, streams, and the test framework's async support.
+- [Dependency Injection](/dependency-injection/) -- Dependency injection makes code testable by allowing mock objects to replace real implementations.

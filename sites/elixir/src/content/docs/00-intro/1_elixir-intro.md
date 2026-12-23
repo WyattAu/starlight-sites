@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "00 Intro", "url": "https://elixir.wyattau.com/00-intro"}, {"name": "1_elixir Intro", "url": "https://elixir.wyattau.com/00-intro/1_elixir-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "00 Intro", "url": "https://elixir.wyattau.com/00-intro"}, {"name": "1_elixir Intro", "url": "https://elixir.wyattau.com/00-intro/elixir-intro"}]
 }
 </script>
 
@@ -852,6 +852,6 @@ is central to the language.
 
 ## Cross-References
 
-- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/) - Core data types and the pattern matching system that is central to Elixir
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How BEAM processes and supervision trees deliver fault tolerance
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How modules and protocols organize Elixir applications
+- [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/) - Core data types and the pattern matching system that is central to Elixir
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How BEAM processes and supervision trees deliver fault tolerance
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How modules and protocols organize Elixir applications

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
@@ -188,7 +188,7 @@ END FUNCTION
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
@@ -731,7 +731,7 @@ def add(a, b):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
@@ -776,7 +776,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
@@ -849,12 +849,12 @@ practical implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/2_software"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Computer Science", "url": "https://highers.wyattau.com/computer-science"}, {"name": "2 Software", "url": "https://highers.wyattau.com/computer-science/2-software"}, {"name": "2_software", "url": "https://highers.wyattau.com/computer-science/2-software/software"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware/) provides the physical platform that software executes on, including processor and memory architecture.
-- [Databases](https://leaving-cert.wyattau.com/computer-science/3-databases/3_databases/) covers data management software that is a key application of software engineering principles.
-- [Algorithms](/computer-science/4-algorithms/4_algorithms/) defines the computational procedures that software implements to solve problems efficiently.
+- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/) provides the physical platform that software executes on, including processor and memory architecture.
+- [Databases](https://leaving-cert.wyattau.com/computer-science/3-databases/databases/) covers data management software that is a key application of software engineering principles.
+- [Algorithms](/computer-science/4-algorithms/algorithms/) defines the computational procedures that software implements to solve problems efficiently.

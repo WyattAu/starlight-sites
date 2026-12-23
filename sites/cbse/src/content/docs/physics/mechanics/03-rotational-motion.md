@@ -10,7 +10,7 @@ description: "Study notes for Rotational motion with worked examples, practice p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "03 Rotational Motion", "url": "https://cbse.wyattau.com/physics/mechanics/03-rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "03 Rotational Motion", "url": "https://cbse.wyattau.com/physics/mechanics/rotational-motion"}]
 }
 </script>
 
@@ -225,5 +225,5 @@ Angular momentum is conserved only when the net external torque is zero. Student
 
 ## Related in this track
 
-- [Newton's Laws of Motion](/physics/mechanics/01-laws-of-motion/)
-- [Work energy power](/physics/mechanics/02-work-energy-power/)
+- [Newton's Laws of Motion](/physics/mechanics/laws-of-motion/)
+- [Work energy power](/physics/mechanics/work-energy-power/)

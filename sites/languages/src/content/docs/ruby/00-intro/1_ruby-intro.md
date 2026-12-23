@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/ruby/00-intro"}, {"name": "1_ruby Intro", "url": "https://languages.wyattau.com/ruby/00-intro/1_ruby-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/ruby/00-intro"}, {"name": "1_ruby Intro", "url": "https://languages.wyattau.com/ruby/00-intro/ruby-intro"}]
 }
 </script>
 
@@ -754,15 +754,15 @@ Ruby was designed to make programmers happy, which is unusual for a programming 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/ruby/00-intro"}, {"name": "1_ruby Intro", "url": "https://languages.wyattau.com/ruby/00-intro/1_ruby-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/ruby/00-intro"}, {"name": "1_ruby Intro", "url": "https://languages.wyattau.com/ruby/00-intro/ruby-intro"}]
 }
 </script>
 
 ## Cross-References
 
-- [Variables and Types](/ruby/01-basics/1_variables-and-types/) introduces Ruby's dynamic typing and variable conventions covered in this overview.
-- [Control Flow](/ruby/02-control-flow/1_control-flow/) implements the conditional logic and iteration described in this introduction.
-- [Object-Oriented Programming](/ruby/04-oop/1_oop/) extends Ruby's basic concepts into full object-oriented design.
+- [Variables and Types](/ruby/01-basics/variables-and-types/) introduces Ruby's dynamic typing and variable conventions covered in this overview.
+- [Control Flow](/ruby/02-control-flow/control-flow/) implements the conditional logic and iteration described in this introduction.
+- [Object-Oriented Programming](/ruby/04-oop/oop/) extends Ruby's basic concepts into full object-oriented design.
 
 ## Common Mistakes
 

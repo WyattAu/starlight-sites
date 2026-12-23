@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -123,7 +123,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -184,7 +184,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -234,7 +234,7 @@ For $y = kx^n$ with $n = 1$ The graph of $y$ versus $x$ is linear through the or
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -307,7 +307,7 @@ Carboxylic acid.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -366,7 +366,7 @@ Atoms.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -485,7 +485,7 @@ Peaks appear at known positions:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -531,7 +531,7 @@ illustrates the iterative nature of spectral analysis.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -654,7 +654,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -909,7 +909,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -962,7 +962,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
@@ -1017,20 +1017,20 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "11 Measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing"}, {"name": "1_measurement And Data Processing", "url": "https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Atomic theory and electron configurations** → Review
-  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/1_atomic-theory/)
+  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/atomic-theory/)
 - **Organic chemistry spectroscopic identification** → Review
-  [..../10-organic-chemistry/2_organic-chemistry-advanced](/chemistry/10-organic-chemistry/2_organic-chemistry-advanced/)
+  [..../10-organic-chemistry/2_organic-chemistry-advanced](/chemistry/10-organic-chemistry/organic-chemistry-advanced/)
 - **Acid-base calculations and pH** → Review
-  [..../8-acids-and-bases/2_acids-and-bases-advanced](/chemistry/8-acids-and-bases/2_acids-and-bases-advanced/)
+  [..../8-acids-and-bases/2_acids-and-bases-advanced](/chemistry/8-acids-and-bases/acids-and-bases-advanced/)
 - **Equilibrium constant expressions** → Review
-  [..../7-equilibrium/1_equilibrium](/chemistry/7-equilibrium/1_equilibrium/)
+  [..../7-equilibrium/1_equilibrium](/chemistry/7-equilibrium/equilibrium/)
 
 ## Summary
 
@@ -1055,7 +1055,7 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 | Topic                             | Site    | Link                                                                                                                  |
 | --------------------------------- | ------- | --------------------------------------------------------------------------------------------------------------------- |
 | [Measurement and Data Processing] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/quantitative-chemistry)                              |
-| [Measurement and Data Processing] | IB      | [View](https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing/) |
+| [Measurement and Data Processing] | IB      | [View](https://ib.wyattau.com/chemistry/11-measurement-and-data-processing/measurement-and-data-processing/) |
 
 </div>
 :::

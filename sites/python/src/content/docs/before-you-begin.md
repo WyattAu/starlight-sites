@@ -188,7 +188,7 @@ checked once stays checked and a bug can be reproduced exactly.
 ## Where to go next
 
 - [The Python Track](/); the language in full.
-- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/1_measure-theoretic-probability/) -
+- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/measure-theoretic-probability/) -
   the theory whose Monte Carlo checks this page's NumPy idioms implement.
 - [Probabilistic Machine Learning](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/) -
   the course whose examples assume exactly the idioms built here.

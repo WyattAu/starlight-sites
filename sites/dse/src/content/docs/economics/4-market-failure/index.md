@@ -13,7 +13,7 @@ This section covers microeconomic and macroeconomic theory, from market structur
 
 ## Topics
 
-- [1_market Failure And Government Intervention](/economics/4-market-failure/1_market-failure-and-government-intervention/)
+- [1_market Failure And Government Intervention](/economics/4-market-failure/market-failure-and-government-intervention/)
 
 ## Learning Objectives
 
@@ -50,4 +50,4 @@ Use the cross-references to link related concepts across subjects where applicab
 ## See also
 
 - [Market Failure and Government Intervention -- Diagnostic Tests](/economics/diagnostics/diag-market-failure/)
-- [Market Structure and Theory of the Firm](/economics/3-market-structure/1_market-structure/)
+- [Market Structure and Theory of the Firm](/economics/3-market-structure/market-structure/)

@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Platform Integration](/dart/11-networking-and-data/01-platform-integration/)
+- [Platform Integration](/dart/11-networking-and-data/platform-integration/)
 
 ## Learning Objectives
 

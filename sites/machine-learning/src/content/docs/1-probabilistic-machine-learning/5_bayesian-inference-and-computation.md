@@ -12,7 +12,7 @@ description: "Bayesian inference and computation: the posterior as the principal
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "5_bayesian-inference-and-computation", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/5_bayesian-inference-and-computation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "5_bayesian-inference-and-computation", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/bayesian-inference-and-computation"}]
 }
 </script>
 
@@ -62,7 +62,7 @@ $\mathbb{E}[\phi(\theta) \mid x] = \int \phi\,\pi(\theta\mid x)\,d\theta$. Means
 credible intervals, predictions; all integrals against $\pi(\theta \mid x)$.
 
 Two regimes. When the model is *conjugate*; as the Beta–Bernoulli pair on
-[page 2](/1-probabilistic-machine-learning/2_statistical-decision-theory/); the
+[page 2](/1-probabilistic-machine-learning/statistical-decision-theory/); the
 posterior has a closed form and no computation is needed. When it is not, the
 integral must be attacked: analytically via Laplace approximation (a Gaussian
 fit at the mode, asymptotically exact by Bernstein–von Mises), by quadrature in
@@ -349,15 +349,15 @@ Gelman–Rubin statistic requires *dispersed* starting points, and why even $\ha
 
 ## Cross-References
 
-- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)**; the strong law for the ergodic average, and the a.s. mode's caveats.
-- **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; conjugacy, which removes the need for MCMC in the cases it covers.
-- **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; EM, the optimisation cousin: same latent variables, integrate by sampling instead of maximising.
-- **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the other computational attack: approximate the posterior by optimisation rather than by sampling.
+- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/measure-theoretic-probability/)**; the strong law for the ergodic average, and the a.s. mode's caveats.
+- **[Statistical Decision Theory](/1-probabilistic-machine-learning/statistical-decision-theory/)**; conjugacy, which removes the need for MCMC in the cases it covers.
+- **[Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)**; EM, the optimisation cousin: same latent variables, integrate by sampling instead of maximising.
+- **[Variational Inference](/1-probabilistic-machine-learning/variational-inference/)**; the other computational attack: approximate the posterior by optimisation rather than by sampling.
 - **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; why the posterior becomes Gaussian, which is what Laplace's approximation exploits.
 
 ## Related in this track
 
-- [Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)
-- [Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)
-- [Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)
-- [Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)
+- [Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)
+- [Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)
+- [Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)
+- [Linear and Generalised Linear Models](/1-probabilistic-machine-learning/linear-and-generalised-linear-models/)

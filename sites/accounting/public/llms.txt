@@ -7,13 +7,13 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 ## Foundations
 
 - [Index](https://accounting.wyattau.com/1-foundations/)
-- [The Accounting Equation](https://accounting.wyattau.com/1-foundations/1_the-accounting-equation/)
+- [The Accounting Equation](https://accounting.wyattau.com/1-foundations/the-accounting-equation/)
 
 ## The-Accounting-Cycle
 
-- [Full Cycle Worked](https://accounting.wyattau.com/2-the-accounting-cycle/1_full-cycle-worked/)
+- [Full Cycle Worked](https://accounting.wyattau.com/2-the-accounting-cycle/full-cycle-worked/)
 - [Index](https://accounting.wyattau.com/2-the-accounting-cycle/)
-- [The Four Statements](https://accounting.wyattau.com/2-the-accounting-cycle/2_the-four-statements/)
+- [The Four Statements](https://accounting.wyattau.com/2-the-accounting-cycle/the-four-statements/)
 
 ## Overview
 

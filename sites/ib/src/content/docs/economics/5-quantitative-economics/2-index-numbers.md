@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "5 Quantitative Economics", "url": "https://ib.wyattau.com/economics/5-quantitative-economics"}, {"name": "2 Index Numbers", "url": "https://ib.wyattau.com/economics/5-quantitative-economics/2-index-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "5 Quantitative Economics", "url": "https://ib.wyattau.com/economics/5-quantitative-economics"}, {"name": "2 Index Numbers", "url": "https://ib.wyattau.com/economics/5-quantitative-economics/index-numbers"}]
 }
 </script>
 
@@ -735,7 +735,7 @@ success in this subject.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "5 Quantitative Economics", "url": "https://ib.wyattau.com/economics/5-quantitative-economics"}, {"name": "2 Index Numbers", "url": "https://ib.wyattau.com/economics/5-quantitative-economics/2-index-numbers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "5 Quantitative Economics", "url": "https://ib.wyattau.com/economics/5-quantitative-economics"}, {"name": "2 Index Numbers", "url": "https://ib.wyattau.com/economics/5-quantitative-economics/index-numbers"}]
 }
 </script>
 
@@ -761,4 +761,4 @@ The key challenge is weighting: which goods matter most? The Laspeyres index use
 
 - [Quantitative Economics](./)
 - [IB Economics](/)
-- [Descriptive Statistics](/economics/5-quantitative-economics/1-descriptive-statistics/)
+- [Descriptive Statistics](/economics/5-quantitative-economics/descriptive-statistics/)

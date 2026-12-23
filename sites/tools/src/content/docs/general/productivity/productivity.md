@@ -1112,9 +1112,9 @@ key principles and practical applications.
 
 ## Cross-References
 
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/) -- Version control workflows integrate with productivity practices for efficient development.
-- [Pre-commit Framework](/git/05-advanced-topics/09-pre-commit-framework/) -- Automated code quality checks reduce manual review time and improve productivity.
-- [GitHub Actions CI/CD](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/) -- CI/CD automation eliminates repetitive manual testing and deployment tasks.
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/) -- Version control workflows integrate with productivity practices for efficient development.
+- [Pre-commit Framework](/git/05-advanced-topics/pre-commit-framework/) -- Automated code quality checks reduce manual review time and improve productivity.
+- [GitHub Actions CI/CD](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/) -- CI/CD automation eliminates repetitive manual testing and deployment tasks.
 - Code Review -- Effective code review practices complement individual productivity for team outcomes.
 
 ## Intuition

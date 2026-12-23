@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Chemistry", "url": "https://gcse.wyattau.com/chemistry"}, {"name": "3 Quantitative Chemistry", "url": "https://gcse.wyattau.com/chemistry/3-quantitative-chemistry"}, {"name": "3_quantitative Chemistry", "url": "https://gcse.wyattau.com/chemistry/3-quantitative-chemistry/3_quantitative-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Chemistry", "url": "https://gcse.wyattau.com/chemistry"}, {"name": "3 Quantitative Chemistry", "url": "https://gcse.wyattau.com/chemistry/3-quantitative-chemistry"}, {"name": "3_quantitative Chemistry", "url": "https://gcse.wyattau.com/chemistry/3-quantitative-chemistry/quantitative-chemistry"}]
 }
 </script>
 
@@ -1141,6 +1141,6 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 ## Cross-References
 
 - [Chemistry](/chemistry/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
 - [Biology](/biology/)
-- [2 Organisation](/biology/2-organisation/2_organisation/)
+- [2 Organisation](/biology/2-organisation/organisation/)

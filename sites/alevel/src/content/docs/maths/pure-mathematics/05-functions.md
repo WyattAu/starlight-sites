@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "05 Functions", "url": "https://alevel.wyattau.com/maths/pure-mathematics/05-functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "05 Functions", "url": "https://alevel.wyattau.com/maths/pure-mathematics/functions"}]
 }
 </script>
 
@@ -608,7 +608,7 @@ The largest interval containing $0$ on which $f$ is strictly monotonic (hence in
 $[-1, 1]$.
 
 </details>
-<b>If you get this wrong, revise:</b> [Injectivity](#3-inverse-functions) and [Differentiation](/maths/pure-mathematics/10-differentiation/)
+<b>If you get this wrong, revise:</b> [Injectivity](#3-inverse-functions) and [Differentiation](/maths/pure-mathematics/differentiation/)
 
 <hr />
 
@@ -792,7 +792,7 @@ For $(-2, 5)$: new point is
 $\left(\frac{-2+1}{3}, 2 \times 5 + 4\right) = \left(-\frac{1}{3}, 14\right)$.
 
 </details>
-<b>If you get this wrong, revise:</b> [Transformation order](/maths/pure-mathematics/05-functions/)
+<b>If you get this wrong, revise:</b> [Transformation order](/maths/pure-mathematics/functions/)
 
 ---
 
@@ -801,7 +801,7 @@ $\left(\frac{-2+1}{3}, 2 \times 5 + 4\right) = \left(-\frac{1}{3}, 14\right)$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "05 Functions", "url": "https://alevel.wyattau.com/maths/pure-mathematics/05-functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "05 Functions", "url": "https://alevel.wyattau.com/maths/pure-mathematics/functions"}]
 }
 </script>
 
@@ -817,10 +817,10 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Differentiation](/maths/pure-mathematics/10-differentiation/) -- Derivatives describe the rate of change of functions and are used to find stationary points and sketch graphs.
-- [Exponentials and Logarithms](/maths/pure-mathematics/09-exponentials-and-logarithms/) -- The exponential and logarithmic functions are inverses of each other, a key example of function inversion.
-- [Integration](/maths/pure-mathematics/11-integration/) -- Integration finds areas under function curves and reverses the process of differentiation.
-- [Sequences and Series](/maths/pure-mathematics/06-sequences-and-series/) -- Sequences are functions defined on the natural numbers, linking function behaviour to series convergence.
+- [Differentiation](/maths/pure-mathematics/differentiation/) -- Derivatives describe the rate of change of functions and are used to find stationary points and sketch graphs.
+- [Exponentials and Logarithms](/maths/pure-mathematics/exponentials-and-logarithms/) -- The exponential and logarithmic functions are inverses of each other, a key example of function inversion.
+- [Integration](/maths/pure-mathematics/integration/) -- Integration finds areas under function curves and reverses the process of differentiation.
+- [Sequences and Series](/maths/pure-mathematics/sequences-and-series/) -- Sequences are functions defined on the natural numbers, linking function behaviour to series convergence.
 
 ## Common Pitfalls
 
@@ -842,7 +842,7 @@ building a personal test matrix.
 
 ## Related in this track
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/)
-- [Binomial Expansion](/maths/pure-mathematics/07-binomial-expansion/)
-- [Coordinates and Geometry](/maths/pure-mathematics/04-coordinates-and-geometry/)
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/)
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/)
+- [Binomial Expansion](/maths/pure-mathematics/binomial-expansion/)
+- [Coordinates and Geometry](/maths/pure-mathematics/coordinates-and-geometry/)
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/)

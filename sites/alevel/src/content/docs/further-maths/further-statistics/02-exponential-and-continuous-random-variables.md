@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -450,7 +450,7 @@ $E(X) = \left[-xe^{-\lambda x}\right]_0^{\infty} + \int_0^{\infty}e^{-\lambda x}
 $\blacksquare$
 
 **If you get this wrong, revise:**
-[Proof that $E(X) = \frac{1}{\lambda}$](/further-maths/further-statistics/02-exponential-and-continuous-random-variables/), Section 2.3.
+[Proof that $E(X) = \frac{1}{\lambda}$](/further-maths/further-statistics/exponential-and-continuous-random-variables/), Section 2.3.
 
 </details>
 
@@ -847,7 +847,7 @@ $P(1 \lt X \lt 2) = F(2) - F(1) = \dfrac{4}{9} - \dfrac{1}{9} = \dfrac{1}{3}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -997,7 +997,7 @@ $E(X) = \int_0^1 x^2\,dx + \int_1^2 x(2-x)\,dx = \frac{1}{3}+\frac{2}{3} = 1$. â
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -1021,7 +1021,7 @@ $E(X) = \int_0^1 x^2\,dx + \int_1^2 x(2-x)\,dx = \frac{1}{3}+\frac{2}{3} = 1$. â
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -1083,7 +1083,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -1097,13 +1097,13 @@ Poisson and Geometric Distributions.
 ### 11.2 Continuous distributions and integration
 
 Finding CDFs, means, and variances of continuous random variables requires integration. See
-[Further Calculus](/further-maths/pure-mathematics/04-further-calculus/).
+[Further Calculus](/further-maths/pure-mathematics/further-calculus/).
 
 ### 11.3 Normal distribution and the CLT
 
 The Central Limit Theorem connects the exponential and uniform distributions to the normal
 Distribution. See
-[Chi-Squared Tests](/further-maths/further-statistics/03-chi-squared-tests/).
+[Chi-Squared Tests](/further-maths/further-statistics/chi-squared-tests/).
 
 ---
 
@@ -1112,7 +1112,7 @@ Distribution. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -1144,7 +1144,7 @@ Distribution. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -1193,7 +1193,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -1235,7 +1235,7 @@ For $X \sim \mathrm{U}(0,1)$: $X_{(k)} \sim \mathrm{Beta}(k, n-k+1)$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/02-exponential-and-continuous-random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "02 Exponential And Continuous Random Variables", "url": "https://alevel.wyattau.com/further-maths/further-statistics/exponential-and-continuous-random-variables"}]
 }
 </script>
 
@@ -1280,11 +1280,11 @@ This is the CDF of $\mathrm{Exp}(\lambda)$. $\blacksquare$
 
 ## Cross-References
 
-- **[Pure Mathematics](/further-maths/pure-mathematics/04-further-calculus/):** Continuous distributions use calculus
+- **[Pure Mathematics](/further-maths/pure-mathematics/further-calculus/):** Continuous distributions use calculus
 - **[Further Mechanics](/further-maths/further-maths/):** Exponential distributions model time between events
 - **[Pure](/further-maths/further-maths/):** Further stats builds on pure maths foundations
 
 ## Related in this track
 
-- [Chi-Squared Tests](/further-maths/further-statistics/03-chi-squared-tests/)
-- [Poisson and Geometric Distributions](/further-maths/further-statistics/01-poisson-and-geometric-distributions/)
+- [Chi-Squared Tests](/further-maths/further-statistics/chi-squared-tests/)
+- [Poisson and Geometric Distributions](/further-maths/further-statistics/poisson-and-geometric-distributions/)

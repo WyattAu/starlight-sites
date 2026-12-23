@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "4 Heat", "url": "https://leaving-cert.wyattau.com/physics/4-heat"}, {"name": "4_heat", "url": "https://leaving-cert.wyattau.com/physics/4-heat/4_heat"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Physics", "url": "https://leaving-cert.wyattau.com/physics"}, {"name": "4 Heat", "url": "https://leaving-cert.wyattau.com/physics/4-heat"}, {"name": "4_heat", "url": "https://leaving-cert.wyattau.com/physics/4-heat/heat"}]
 }
 </script>
 
@@ -961,7 +961,7 @@ and past paper questions, is essential for success in examinations.
 
 ## Cross-References
 
-- **[Mechanics](/physics/1-mechanics/1_mechanics/):** Covers work, energy, and power concepts that connect to heat transfer and thermodynamic processes.
-- **[Electricity](/physics/3-electricity/3_electricity/):** Explores electrical circuits and energy dissipation, relating to heat generation in resistors.
-- **[Modern Physics](/physics/5-modern-physics/5_modern-physics/):** Covers nuclear physics and radioactivity, connecting to the energy and temperature concepts in thermodynamics.
+- **[Mechanics](/physics/1-mechanics/mechanics/):** Covers work, energy, and power concepts that connect to heat transfer and thermodynamic processes.
+- **[Electricity](/physics/3-electricity/electricity/):** Explores electrical circuits and energy dissipation, relating to heat generation in resistors.
+- **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers nuclear physics and radioactivity, connecting to the energy and temperature concepts in thermodynamics.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering heat, thermodynamics, and other physics topics.

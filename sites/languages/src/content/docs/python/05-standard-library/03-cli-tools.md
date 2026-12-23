@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "05 Standard Library", "url": "https://languages.wyattau.com/python/05-standard-library"}, {"name": "03 Cli Tools", "url": "https://languages.wyattau.com/python/05-standard-library/03-cli-tools"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "05 Standard Library", "url": "https://languages.wyattau.com/python/05-standard-library"}, {"name": "03 Cli Tools", "url": "https://languages.wyattau.com/python/05-standard-library/cli-tools"}]
 }
 </script>
 
@@ -1189,13 +1189,13 @@ Command-line tools are the workhorses of automation: they take inputs, process t
 
 ## Cross-References
 
-- [Essential Modules](/python/05-standard-library/01-essential-modules/) -- argparse and sys modules provide the core functionality for command-line argument parsing.
-- [Context Managers](/python/08-advanced-topics/03-context-managers/) -- CLI tools often use context managers for resource management of files and connections.
-- [Generators and Iterators](/python/02-fundamentals/04-generators-and-iterators/) -- Lazy evaluation patterns in CLI tools process input streams efficiently.
+- [Essential Modules](/python/05-standard-library/essential-modules/) -- argparse and sys modules provide the core functionality for command-line argument parsing.
+- [Context Managers](/python/08-advanced-topics/context-managers/) -- CLI tools often use context managers for resource management of files and connections.
+- [Generators and Iterators](/python/02-fundamentals/generators-and-iterators/) -- Lazy evaluation patterns in CLI tools process input streams efficiently.
 
 ## Related in this track
 
-- [Concurrency Primitives](/python/05-standard-library/05-concurrency-primitives/)
-- [Essential Modules](/python/05-standard-library/01-essential-modules/)
-- [File I/O](/python/05-standard-library/02-file-io/)
-- [Serialization and Data Formats](/python/05-standard-library/04-serialization/)
+- [Concurrency Primitives](/python/05-standard-library/concurrency-primitives/)
+- [Essential Modules](/python/05-standard-library/essential-modules/)
+- [File I/O](/python/05-standard-library/file-io/)
+- [Serialization and Data Formats](/python/05-standard-library/serialization/)

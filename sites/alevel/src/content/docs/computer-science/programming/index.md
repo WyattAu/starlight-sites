@@ -188,5 +188,5 @@ This page includes:
 ## See Also
 
 - [Computer Science](..)
-- [Programming Constructs](/computer-science/programming/01-programming-constructs/)
-- [Object-Oriented Programming](/computer-science/programming/02-object-oriented-programming/)
+- [Programming Constructs](/computer-science/programming/programming-constructs/)
+- [Object-Oriented Programming](/computer-science/programming/object-oriented-programming/)

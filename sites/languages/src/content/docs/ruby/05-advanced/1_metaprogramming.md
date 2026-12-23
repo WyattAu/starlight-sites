@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/ruby/05-advanced"}, {"name": "1_metaprogramming", "url": "https://languages.wyattau.com/ruby/05-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/ruby/05-advanced"}, {"name": "1_metaprogramming", "url": "https://languages.wyattau.com/ruby/05-advanced/metaprogramming"}]
 }
 </script>
 
@@ -944,15 +944,15 @@ emp.job_title  # => "Engineer"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/ruby/05-advanced"}, {"name": "1_metaprogramming", "url": "https://languages.wyattau.com/ruby/05-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/ruby/05-advanced"}, {"name": "1_metaprogramming", "url": "https://languages.wyattau.com/ruby/05-advanced/metaprogramming"}]
 }
 </script>
 
 ## Cross-References
 
-- [Object-Oriented Programming](/ruby/04-oop/1_oop/) provides the class and object foundation that metaprogramming dynamically modifies at runtime.
-- [Methods and Blocks](/ruby/03-methods-blocks/1_methods-and-blocks/) covers the method resolution order and block semantics that metaprogramming hooks into.
-- [Concurrency](https://ruby.wyattau.com/05-advanced/2_concurrency/) addresses thread safety concerns that arise when metaprogramming modifies shared state.
+- [Object-Oriented Programming](/ruby/04-oop/oop/) provides the class and object foundation that metaprogramming dynamically modifies at runtime.
+- [Methods and Blocks](/ruby/03-methods-blocks/methods-and-blocks/) covers the method resolution order and block semantics that metaprogramming hooks into.
+- [Concurrency](https://ruby.wyattau.com/05-advanced/concurrency/) addresses thread safety concerns that arise when metaprogramming modifies shared state.
 
 ## Common Mistakes
 

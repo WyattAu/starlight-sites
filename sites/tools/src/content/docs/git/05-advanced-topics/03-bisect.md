@@ -18,7 +18,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "03 Bisect", "url": "https://tools.wyattau.com/git/05-advanced-topics/03-bisect"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "03 Bisect", "url": "https://tools.wyattau.com/git/05-advanced-topics/bisect"}]
 }
 </script>
 
@@ -127,13 +127,13 @@ The `run` command will:
 
 ## See also
 
-- [Reflog](/git/05-advanced-topics/01-reflog/)
-- [Stash](/git/05-advanced-topics/02-stash/)
-- [Submodules](/git/05-advanced-topics/04-submodules/)
+- [Reflog](/git/05-advanced-topics/reflog/)
+- [Stash](/git/05-advanced-topics/stash/)
+- [Submodules](/git/05-advanced-topics/submodules/)
 
 ## Related in this track
 
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
-- [Git Hooks](/git/05-advanced-topics/07-hooks/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
+- [Git Hooks](/git/05-advanced-topics/hooks/)

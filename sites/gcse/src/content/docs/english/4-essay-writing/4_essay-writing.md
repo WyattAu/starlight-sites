@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "English", "url": "https://gcse.wyattau.com/english"}, {"name": "4 Essay Writing", "url": "https://gcse.wyattau.com/english/4-essay-writing"}, {"name": "4_essay Writing", "url": "https://gcse.wyattau.com/english/4-essay-writing/4_essay-writing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "English", "url": "https://gcse.wyattau.com/english"}, {"name": "4 Essay Writing", "url": "https://gcse.wyattau.com/english/4-essay-writing"}, {"name": "4_essay Writing", "url": "https://gcse.wyattau.com/english/4-essay-writing/essay-writing"}]
 }
 </script>
 

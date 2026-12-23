@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "8 Magnetism", "url": "https://ap.wyattau.com/physics/8-magnetism"}, {"name": "8_magnetism", "url": "https://ap.wyattau.com/physics/8-magnetism/8_magnetism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "8 Magnetism", "url": "https://ap.wyattau.com/physics/8-magnetism"}, {"name": "8_magnetism", "url": "https://ap.wyattau.com/physics/8-magnetism/magnetism"}]
 }
 </script>
 
@@ -755,7 +755,7 @@ linked above.
 
 ## Cross-References
 
-- **[Electrostatics](/physics/6-electrostatics/6_electrostatics/):** Electric charges produce electric fields; moving charges produce magnetic fields.
-- **[Circuits](/physics/7-circuits/7_circuits/):** Inductors store energy in magnetic fields; changing magnetic flux induces EMF in circuits.
-- **[Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Magnetic forces do no work on individual charges but can transfer energy between circuit elements.
-- **[AP Calculus, Integrals](/maths/3-integrals/3_integrals/):** Magnetic flux is computed as a surface integral of the magnetic field, and Faraday's law involves differentiating the flux integral, connecting magnetism to both integration and differentiation.
+- **[Electrostatics](/physics/6-electrostatics/electrostatics/):** Electric charges produce electric fields; moving charges produce magnetic fields.
+- **[Circuits](/physics/7-circuits/circuits/):** Inductors store energy in magnetic fields; changing magnetic flux induces EMF in circuits.
+- **[Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Magnetic forces do no work on individual charges but can transfer energy between circuit elements.
+- **[AP Calculus, Integrals](/maths/3-integrals/integrals/):** Magnetic flux is computed as a surface integral of the magnetic field, and Faraday's law involves differentiating the flux integral, connecting magnetism to both integration and differentiation.

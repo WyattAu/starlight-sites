@@ -180,6 +180,6 @@ sidebar_position: 40
 
 ## Cross-References
 
-- **[Hazards](/geography/1-physical-geography/4_hazards/):** Tectonic activity causes natural hazards
-- **[Coastal Systems](/geography/1-physical-geography/2_coastal-systems/):** Tectonics affect coastal landforms
+- **[Hazards](/geography/1-physical-geography/hazards/):** Tectonic activity causes natural hazards
+- **[Coastal Systems](/geography/1-physical-geography/coastal-systems/):** Tectonics affect coastal landforms
 - **[Physical Geography](/geography/flashcards-physical-geography/):** Tectonics is a physical geography topic

@@ -449,6 +449,6 @@ double-check the logic of the condition to ensure it can eventually evaluate to 
 
 ## Cross-References
 
-- **[Programming](/computer-science/5-programming/5_programming/):** Detailed notes on programming concepts and pseudocode.
-- **[Algorithms](/computer-science/4-algorithms/4_algorithms/):** Covers algorithm design and efficiency that programming implements.
+- **[Programming](/computer-science/5-programming/programming/):** Detailed notes on programming concepts and pseudocode.
+- **[Algorithms](/computer-science/4-algorithms/algorithms/):** Covers algorithm design and efficiency that programming implements.
 - **[Practice Computer Science](/computer-science/practice-computer-science/):** Interactive practice problems covering programming and algorithms.

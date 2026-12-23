@@ -11,7 +11,7 @@ description: "is a Python-based framework for managing and executing Git hooks i
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "09 Pre Commit Framework", "url": "https://tools.wyattau.com/git/05-advanced-topics/09-pre-commit-framework"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "09 Pre Commit Framework", "url": "https://tools.wyattau.com/git/05-advanced-topics/pre-commit-framework"}]
 }
 </script>
 
@@ -1008,14 +1008,14 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [GitHub Actions CI/CD](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/) -- Pre-commit hooks run locally while CI/CD runs remotely; together they provide a complete quality gate.
-- [Branching and Merging](/git/03-branching-and-merging/01-branching/) -- Pre-commit hooks run automatically on each commit, complementing branch protection rules.
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/) -- Git hooks are a core Git feature; pre-commit provides a declarative wrapper around them.
+- [GitHub Actions CI/CD](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/) -- Pre-commit hooks run locally while CI/CD runs remotely; together they provide a complete quality gate.
+- [Branching and Merging](/git/03-branching-and-merging/branching/) -- Pre-commit hooks run automatically on each commit, complementing branch protection rules.
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/) -- Git hooks are a core Git feature; pre-commit provides a declarative wrapper around them.
 - Code Review -- Automated linting via pre-commit reduces review burden by catching style issues before submission.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)

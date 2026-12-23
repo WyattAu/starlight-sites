@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "1 Microeconomics", "url": "https://ib.wyattau.com/economics/1-microeconomics"}, {"name": "2_elasticity", "url": "https://ib.wyattau.com/economics/1-microeconomics/2_elasticity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "1 Microeconomics", "url": "https://ib.wyattau.com/economics/1-microeconomics"}, {"name": "2_elasticity", "url": "https://ib.wyattau.com/economics/1-microeconomics/elasticity"}]
 }
 </script>
 
@@ -205,11 +205,11 @@ Instant noodles are an inferior good ($YED < 0$).
 ## See Also
 
 - [Microeconomics](./)
-- [Supply and Demand](/economics/1-microeconomics/1_supply-and-demand/)
-- [Market Failure](/economics/1-microeconomics/3-market-failure/)
+- [Supply and Demand](/economics/1-microeconomics/supply-and-demand/)
+- [Market Failure](/economics/1-microeconomics/market-failure/)
 
 ## Related in this track
 
-- [Market Failure](/economics/1-microeconomics/3-market-failure/)
-- [Supply and Demand](/economics/1-microeconomics/1_supply-and-demand/)
-- [Theory of the Firm](/economics/1-microeconomics/4-theory-of-the-firm/)
+- [Market Failure](/economics/1-microeconomics/market-failure/)
+- [Supply and Demand](/economics/1-microeconomics/supply-and-demand/)
+- [Theory of the Firm](/economics/1-microeconomics/theory-of-the-firm/)

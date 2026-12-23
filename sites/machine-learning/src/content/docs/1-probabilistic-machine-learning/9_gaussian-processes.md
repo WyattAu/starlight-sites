@@ -12,7 +12,7 @@ description: "Gaussian processes: from finite-dimensional Gaussians to distribut
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "9_gaussian-processes", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/9_gaussian-processes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "9_gaussian-processes", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/gaussian-processes"}]
 }
 </script>
 
@@ -232,15 +232,15 @@ inducing values; an assumption the data can then confirm or refute.
 
 ## Cross-References
 
-- **[Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)**; the same linear model, Bayesianised: the GP is the prior over functions.
+- **[Linear and Generalised Linear Models](/1-probabilistic-machine-learning/linear-and-generalised-linear-models/)**; the same linear model, Bayesianised: the GP is the prior over functions.
 - **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; the Hilbert-space conditioning, of which Gaussian conditioning is the finite-dimensional case, and the RKHS construction.
-- **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; kernels, on the learning-theory side, as capacity control.
-- **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the inducing-point sparse GP as a variational objective.
-- **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; marginal-likelihood maximisation as hyperparameter estimation.
+- **[Statistical Learning Theory](/1-probabilistic-machine-learning/statistical-learning-theory/)**; kernels, on the learning-theory side, as capacity control.
+- **[Variational Inference](/1-probabilistic-machine-learning/variational-inference/)**; the inducing-point sparse GP as a variational objective.
+- **[Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)**; marginal-likelihood maximisation as hyperparameter estimation.
 
 ## Related in this track
 
-- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)
-- [Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)
-- [Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)
-- [Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)
+- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)
+- [Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)
+- [Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)
+- [Linear and Generalised Linear Models](/1-probabilistic-machine-learning/linear-and-generalised-linear-models/)

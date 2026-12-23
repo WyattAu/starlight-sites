@@ -179,8 +179,8 @@ Integration is the reverse of differentiation -- if a derivative gives you the r
 
 ## Cross-References
 
-- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/2_derivatives/) -- differentiation rules and chain rule
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- linear algebra and systems
+- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/derivatives/) -- differentiation rules and chain rule
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- linear algebra and systems
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- work as integral of force, and area under curves
 
 ## Common Mistakes

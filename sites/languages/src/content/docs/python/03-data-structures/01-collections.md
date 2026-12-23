@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "03 Data Structures", "url": "https://languages.wyattau.com/python/03-data-structures"}, {"name": "01 Collections", "url": "https://languages.wyattau.com/python/03-data-structures/01-collections"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "03 Data Structures", "url": "https://languages.wyattau.com/python/03-data-structures"}, {"name": "01 Collections", "url": "https://languages.wyattau.com/python/03-data-structures/collections"}]
 }
 </script>
 
@@ -1079,8 +1079,8 @@ A list in Python is not an array, it is an array of pointers, each pointing to a
 
 ## Cross-References
 
-- [Dicts, Sets, and Collections Deep Dive](/python/03-data-structures/02-dicts-sets-counter/), Dictionaries and sets share the same hash table internals as the collections covered here.
+- [Dicts, Sets, and Collections Deep Dive](/python/03-data-structures/dicts-sets-counter/), Dictionaries and sets share the same hash table internals as the collections covered here.
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/), Understanding Python's type system and reference model is essential for grasping why lists store pointers rather than values.
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), List comprehensions and generator expressions are comprehensions that build on the loop and iteration constructs covered in control flow.
-- [Python Internals](/python/02-fundamentals/05-python-internals/), CPython's reference counting and memory model explain the performance characteristics of list append, dict lookup, and set membership.
+- [Python Internals](/python/02-fundamentals/python-internals/), CPython's reference counting and memory model explain the performance characteristics of list append, dict lookup, and set membership.
 :::

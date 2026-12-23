@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/1_overload_resolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/overload_resolution"}]
 }
 </script>
 
@@ -512,7 +512,7 @@ int main() {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/1_overload_resolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/overload_resolution"}]
 }
 </script>
 
@@ -653,7 +653,7 @@ Relation provides a principled ordering.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/1_overload_resolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/overload_resolution"}]
 }
 </script>
 
@@ -735,7 +735,7 @@ Match vs qualification conversion).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/1_overload_resolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/overload_resolution"}]
 }
 </script>
 
@@ -826,7 +826,7 @@ Class type is present.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/1_overload_resolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/overload_resolution"}]
 }
 </script>
 
@@ -864,7 +864,7 @@ Dispatch (like Java). In C++, accessibility is a post-resolution check, not a pr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/1_overload_resolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "1_overload_resolution", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/overload_resolution"}]
 }
 </script>
 
@@ -897,8 +897,8 @@ Dispatch (like Java). In C++, accessibility is a post-resolution check, not a pr
 
 ## See Also
 
-- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/2_calling_conventions/)
-- [C-Interop and FFI](/function_architecture/1_function_mechanics/5_c_interop/)
+- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/calling_conventions/)
+- [C-Interop and FFI](/function_architecture/1_function_mechanics/c_interop/)
 
 ```mermaid
 flowchart TD
@@ -952,7 +952,7 @@ Overload resolution is the compiler's process of choosing which function to call
 
 ## Related in this track
 
-- [C-Interop and FFI](/function_architecture/1_function_mechanics/5_c_interop/)
-- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/2_calling_conventions/)
-- [Lambda Expressions, Capture Layouts and Closure Types](/function_architecture/1_function_mechanics/3_lambdas/)
-- [Type Erasure, Function Pointers, std::function, std::move_only_function](/function_architecture/1_function_mechanics/4_type_erasure/)
+- [C-Interop and FFI](/function_architecture/1_function_mechanics/c_interop/)
+- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/calling_conventions/)
+- [Lambda Expressions, Capture Layouts and Closure Types](/function_architecture/1_function_mechanics/lambdas/)
+- [Type Erasure, Function Pointers, std::function, std::move_only_function](/function_architecture/1_function_mechanics/type_erasure/)

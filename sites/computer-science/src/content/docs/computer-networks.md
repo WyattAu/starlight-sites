@@ -2015,8 +2015,8 @@ flowchart TD
 
 | Topic                          | Site           | Link                                                          |
 | ------------------------------ | -------------- | ------------------------------------------------------------- |
-| Advanced Computer Networks     | WyattsNotes    | [View](/3-computer-networks/9_computer-networks-advanced/) |
-| Operating Systems              | WyattsNotes    | [View](https://alevel.wyattau.com/computer-science/fundamentals/05-operating-systems/)          |
+| Advanced Computer Networks     | WyattsNotes    | [View](/3-computer-networks/computer-networks-advanced/) |
+| Operating Systems              | WyattsNotes    | [View](https://alevel.wyattau.com/computer-science/fundamentals/operating-systems/)          |
 | Databases                      | WyattsNotes    | [View](/2-systems/databases/)                  |
 | Computer Networking, Stanford | Stanford CS144 | [View](https://cs144.github.io/)                              |
 

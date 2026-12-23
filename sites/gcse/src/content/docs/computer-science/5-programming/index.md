@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [5_programming](/computer-science/5-programming/5_programming/)
+- [5_programming](/computer-science/5-programming/programming/)
 
 ## Learning Objectives
 
@@ -50,4 +50,4 @@ Use the cross-references to link related concepts across subjects where applicab
 ## See also
 
 - [Programming -- Diagnostic Tests](/computer-science/diagnostics/diag-programming/)
-- [Data Representation](/computer-science/1-fundamentals/1_fundamentals/)
+- [Data Representation](/computer-science/1-fundamentals/fundamentals/)

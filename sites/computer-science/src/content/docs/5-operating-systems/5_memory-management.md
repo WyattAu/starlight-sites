@@ -13,7 +13,7 @@ description: "Memory divided into fixed-size partitions at boot. Internal fragme
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "5_memory Management", "url": "https://computer-science.wyattau.com/5-operating-systems/5_memory-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "5_memory Management", "url": "https://computer-science.wyattau.com/5-operating-systems/memory-management"}]
 }
 </script>
 
@@ -433,8 +433,8 @@ just that page.
 ## Cross-References
 
 - Process Management -- Each process has its own address space managed by the operating system's memory management subsystem.
-- [Virtualization](/5-operating-systems/8_virtualization/) -- Memory virtualization extends basic memory management to support multiple virtual machines.
-- [File Systems](/5-operating-systems/6_file-systems/) -- Memory-mapped files blur the boundary between memory management and file system operations.
+- [Virtualization](/5-operating-systems/virtualization/) -- Memory virtualization extends basic memory management to support multiple virtual machines.
+- [File Systems](/5-operating-systems/file-systems/) -- Memory-mapped files blur the boundary between memory management and file system operations.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -453,7 +453,7 @@ just that page.
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)

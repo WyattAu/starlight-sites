@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [1_networks](/computer-science/3-networks/1_networks/)
+- [1_networks](/computer-science/3-networks/networks/)
 
 ## Learning Objectives
 
@@ -50,4 +50,4 @@ Use the cross-references to link related concepts across subjects where applicab
 ## See also
 
 - [IB CS Flashcards: Networks and Databases](/computer-science/flashcards-networks-databases/)
-- [System Design](/computer-science/1-system-fundamentals/1_system-design/)
+- [System Design](/computer-science/1-system-fundamentals/system-design/)

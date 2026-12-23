@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/1_classes-and-structs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/classes-and-structs"}]
 }
 </script>
 
@@ -842,7 +842,7 @@ struct APIClient {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/1_classes-and-structs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/classes-and-structs"}]
 }
 </script>
 
@@ -894,7 +894,7 @@ print(b.count)  // 3 (unchanged)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/1_classes-and-structs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "03 Oop", "url": "https://swift.wyattau.com/03-oop"}, {"name": "1_classes And Structs", "url": "https://swift.wyattau.com/03-oop/classes-and-structs"}]
 }
 </script>
 
@@ -953,6 +953,6 @@ print(stack.pop())       // Optional("third")
 
 ## Cross-References
 
-- [Functions](/02-functions-closures/1_functions/) - How closures and function types define protocol witness tables
-- [Error Handling](/04-advanced/1_error-handling/) - How classes and structs implement throwing initializers and methods
-- [Concurrency](/04-advanced/2_concurrency/) - How actors protect shared mutable state in concurrent class instances
+- [Functions](/02-functions-closures/functions/) - How closures and function types define protocol witness tables
+- [Error Handling](/04-advanced/error-handling/) - How classes and structs implement throwing initializers and methods
+- [Concurrency](/04-advanced/concurrency/) - How actors protect shared mutable state in concurrent class instances

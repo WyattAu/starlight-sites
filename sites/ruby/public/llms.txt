@@ -6,28 +6,28 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Intro
 
-- [Ruby Intro](https://ruby.wyattau.com/00-intro/1_ruby-intro/)
+- [Ruby Intro](https://ruby.wyattau.com/00-intro/ruby-intro/)
 
 ## Basics
 
-- [Variables And Types](https://ruby.wyattau.com/01-basics/1_variables-and-types/)
+- [Variables And Types](https://ruby.wyattau.com/01-basics/variables-and-types/)
 
 ## Control-Flow
 
-- [Control Flow](https://ruby.wyattau.com/02-control-flow/1_control-flow/)
+- [Control Flow](https://ruby.wyattau.com/02-control-flow/control-flow/)
 
 ## Methods-Blocks
 
-- [Methods And Blocks](https://ruby.wyattau.com/03-methods-blocks/1_methods-and-blocks/)
+- [Methods And Blocks](https://ruby.wyattau.com/03-methods-blocks/methods-and-blocks/)
 
 ## Oop
 
-- [Oop](https://ruby.wyattau.com/04-oop/1_oop/)
+- [Oop](https://ruby.wyattau.com/04-oop/oop/)
 
 ## Advanced
 
-- [Concurrency](https://ruby.wyattau.com/05-advanced/2_concurrency/)
-- [Metaprogramming](https://ruby.wyattau.com/05-advanced/1_metaprogramming/)
+- [Concurrency](https://ruby.wyattau.com/05-advanced/concurrency/)
+- [Metaprogramming](https://ruby.wyattau.com/05-advanced/metaprogramming/)
 
 ## Overview
 

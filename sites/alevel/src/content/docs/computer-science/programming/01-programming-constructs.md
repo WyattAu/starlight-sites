@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Programming", "url": "https://alevel.wyattau.com/computer-science/programming"}, {"name": "01 Programming Constructs", "url": "https://alevel.wyattau.com/computer-science/programming/01-programming-constructs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Programming", "url": "https://alevel.wyattau.com/computer-science/programming"}, {"name": "01 Programming Constructs", "url": "https://alevel.wyattau.com/computer-science/programming/programming-constructs"}]
 }
 </script>
 
@@ -513,7 +513,7 @@ def countdown(n):
 </details>
 
 For revision on data structures that use recursion, see
-[Trees](/computer-science/data-structures/04-trees/).
+[Trees](/computer-science/data-structures/trees/).
 
 <hr />
 
@@ -987,11 +987,11 @@ programming, and requires both theoretical knowledge and hands-on practice.
 
 ## Cross-References
 
-- **[OOP](/computer-science/programming/02-object-oriented-programming/):** OOP extends procedural constructs
-- **[Data Structures](/computer-science/data-structures/05-graphs/):** Programming manipulates data structures
-- **[Algorithms](/computer-science/algorithms/03-graph-algorithms/):** Programming implements algorithms
+- **[OOP](/computer-science/programming/object-oriented-programming/):** OOP extends procedural constructs
+- **[Data Structures](/computer-science/data-structures/graphs/):** Programming manipulates data structures
+- **[Algorithms](/computer-science/algorithms/graph-algorithms/):** Programming implements algorithms
 
 ## Related in this track
 
-- [Data Representation in Programming](/computer-science/programming/03-data-representation-in-programming/)
-- [Object-Oriented Programming](/computer-science/programming/02-object-oriented-programming/)
+- [Data Representation in Programming](/computer-science/programming/data-representation-in-programming/)
+- [Object-Oriented Programming](/computer-science/programming/object-oriented-programming/)

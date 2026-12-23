@@ -13,7 +13,7 @@ description: 'The data link layer receives a bit stream and divides it into mana
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "3_data Link Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/3_data-link-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "3_data Link Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/data-link-layer"}]
 }
 </script>
 
@@ -394,13 +394,13 @@ Cannot detect corrupted frames before forwarding them.
 
 ## Cross-References
 
-- **[Network Layer](/3-computer-networks/4_network-layer/):** IP addressing and routing protocols.
-- **[Transport Layer](/3-computer-networks/5_transport-layer/):** TCP and UDP protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** Encryption and authentication at the data link layer.
+- **[Network Layer](/3-computer-networks/network-layer/):** IP addressing and routing protocols.
+- **[Transport Layer](/3-computer-networks/transport-layer/):** TCP and UDP protocols.
+- **[Network Security](/3-computer-networks/network-security/):** Encryption and authentication at the data link layer.
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Network Models](/3-computer-networks/1_network-models/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Network Models](/3-computer-networks/network-models/)

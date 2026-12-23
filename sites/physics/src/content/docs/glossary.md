@@ -142,7 +142,7 @@ tags: [glossary]
 - [Mechanics Problems](https://hsc.wyattau.com/physics/mechanics/)
 - [Thermodynamics Examples](https://alevel.wyattau.com/chemistry/thermodynamics/)
 - [Electromagnetism Guide](https://alevel.wyattau.com/physics/diagnostics/diag-electromagnetism-unification/)
-- [Quantum Physics Overview](https://alevel.wyattau.com/physics/nuclear-physics/03-quantum-physics/)
+- [Quantum Physics Overview](https://alevel.wyattau.com/physics/nuclear-physics/quantum-physics/)
 - [Relativity Introduction](/3-electromagnetism/special-relativity-and-electromagnetism-12/)
 
 ## Detailed Content

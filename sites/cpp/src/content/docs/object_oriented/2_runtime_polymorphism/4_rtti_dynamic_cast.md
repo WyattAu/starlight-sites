@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Object_oriented", "url": "https://cpp.wyattau.com/object_oriented"}, {"name": "2_runtime_polymorphism", "url": "https://cpp.wyattau.com/object_oriented/2_runtime_polymorphism"}, {"name": "4_rtti_dynamic_cast", "url": "https://cpp.wyattau.com/object_oriented/2_runtime_polymorphism/4_rtti_dynamic_cast"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Object_oriented", "url": "https://cpp.wyattau.com/object_oriented"}, {"name": "2_runtime_polymorphism", "url": "https://cpp.wyattau.com/object_oriented/2_runtime_polymorphism"}, {"name": "4_rtti_dynamic_cast", "url": "https://cpp.wyattau.com/object_oriented/2_runtime_polymorphism/rtti_dynamic_cast"}]
 }
 </script>
 
@@ -797,9 +797,9 @@ Type tags.
 
 ## See Also
 
-- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/1_vtables/)
-- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/2_inheritance_slicing/)
-- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
+- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/vtables/)
+- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/inheritance_slicing/)
+- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/devirtualization/)
 
 ```mermaid
 flowchart TD
@@ -833,7 +833,7 @@ including key principles and practical applications.
 
 ## Related in this track
 
-- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/5_deducing_this_crtp/)
-- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/3_devirtualization/)
-- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/2_inheritance_slicing/)
-- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/1_vtables/)
+- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/deducing_this_crtp/)
+- [Devirtualization and Final Specifiers](/object_oriented/2_runtime_polymorphism/devirtualization/)
+- [Inheritance, Object Slicing, and Virtual Destructors](/object_oriented/2_runtime_polymorphism/inheritance_slicing/)
+- [Virtual Functions and vtables](/object_oriented/2_runtime_polymorphism/vtables/)

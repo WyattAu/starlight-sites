@@ -13,7 +13,7 @@ categories: "- DSE - Biology"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -108,7 +108,7 @@ does NOT maintain a constant internal environment.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -195,7 +195,7 @@ threshold**).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -270,7 +270,7 @@ replaced leads to dehydration and reduced blood volume, impairing thermoregulati
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -369,7 +369,7 @@ present. Without this gradient, the kidneys could not produce concentrated urine
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -432,7 +432,7 @@ The kidneys provide a slower but more powerful mechanism for pH regulation (take
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -533,7 +533,7 @@ osmolarity, which stimulates osmoreceptors in the hypothalamus, triggering thirs
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -596,7 +596,7 @@ osmolarity, which stimulates osmoreceptors in the hypothalamus, triggering thirs
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -695,7 +695,7 @@ resolves after childbirth.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -787,7 +787,7 @@ bradycardia.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -798,7 +798,7 @@ bradycardia.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -885,7 +885,7 @@ drought. Common in desert animals (e.g., desert tortoise, African lungfish).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -965,7 +965,7 @@ drought. Common in desert animals (e.g., desert tortoise, African lungfish).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -1055,7 +1055,7 @@ medulla:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -1126,7 +1126,7 @@ medulla:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -1154,7 +1154,7 @@ medulla:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -1237,7 +1237,7 @@ and death.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -1310,7 +1310,7 @@ and death.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/3_homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "3_homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/homeostasis"}]
 }
 </script>
 
@@ -1415,10 +1415,10 @@ linked above.
 ## See Also
 
 - [Human Physiology](./)
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/)
-- [Human Reproduction and Homeostasis](/biology/4-human-physiology/2_human-reproduction-and-homeostasis/)
+- [Human Physiology](/biology/4-human-physiology/human-physiology/)
+- [Human Reproduction and Homeostasis](/biology/4-human-physiology/human-reproduction-and-homeostasis/)
 
 ## Related in this track
 
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/)
-- [Human Reproduction and Homeostasis](/biology/4-human-physiology/2_human-reproduction-and-homeostasis/)
+- [Human Physiology](/biology/4-human-physiology/human-physiology/)
+- [Human Reproduction and Homeostasis](/biology/4-human-physiology/human-reproduction-and-homeostasis/)

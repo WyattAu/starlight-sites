@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Biology", "url": "https://gcse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://gcse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://gcse.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Biology", "url": "https://gcse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://gcse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://gcse.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -935,7 +935,7 @@ and evaluate experimental evidence critically.
 
 ## Cross-References
 
-- [Atomic Structure](https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure/) -- Understanding atoms and elements provides the chemical foundation for cell structure and function.
-- [Algebra](/maths/2-algebra/2_algebra/) -- Mathematical modelling of population growth and enzyme kinetics requires algebraic skills.
-- [Data Representation](/computer-science/1-fundamentals/1_fundamentals/) -- Microscopy and image analysis involve digital data, connecting biology to computer science.
-- [Ratio and Proportion](/maths/3-ratio-proportion/3_ratio-proportion/) -- Dilution calculations and concentration ratios in biology require proportion skills.
+- [Atomic Structure](https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure/) -- Understanding atoms and elements provides the chemical foundation for cell structure and function.
+- [Algebra](/maths/2-algebra/algebra/) -- Mathematical modelling of population growth and enzyme kinetics requires algebraic skills.
+- [Data Representation](/computer-science/1-fundamentals/fundamentals/) -- Microscopy and image analysis involve digital data, connecting biology to computer science.
+- [Ratio and Proportion](/maths/3-ratio-proportion/ratio-proportion/) -- Dilution calculations and concentration ratios in biology require proportion skills.

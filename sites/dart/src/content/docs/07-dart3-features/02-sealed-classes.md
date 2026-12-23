@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "02 Sealed Classes", "url": "https://dart.wyattau.com/07-dart3-features/02-sealed-classes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "02 Sealed Classes", "url": "https://dart.wyattau.com/07-dart3-features/sealed-classes"}]
 }
 </script>
 
@@ -1117,11 +1117,11 @@ Sealed classes are like a locked menu at a restaurant -- you know exactly what d
 
 ## Cross-References
 
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- Sealed classes are designed to be used with pattern matching for exhaustive switch expressions.
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Sealed classes extend the class hierarchy with restricted inheritance for algebraic data types.
-- [Error Handling](/08-error-handling/) -- Sealed classes model error states as typed variants, improving on untyped exception handling.
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- Sealed classes are designed to be used with pattern matching for exhaustive switch expressions.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Sealed classes extend the class hierarchy with restricted inheritance for algebraic data types.
+- [Error Handling](/error-handling/) -- Sealed classes model error states as typed variants, improving on untyped exception handling.
 
 ## Related in this track
 
-- [Class Modifiers](/07-dart3-features/03-class-modifiers/)
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/)
+- [Class Modifiers](/07-dart3-features/class-modifiers/)
+- [Pattern Matching](/07-dart3-features/pattern-matching/)

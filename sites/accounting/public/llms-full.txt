@@ -60,14 +60,14 @@ the invariant visible at each step rather than burying it under procedure.
 ---
 
 ## The Accounting Equation
-URL: https://accounting.wyattau.com/1-foundations/1_the-accounting-equation/
+URL: https://accounting.wyattau.com/1-foundations/the-accounting-equation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "1 Foundations", "url": "https://accounting.wyattau.com/1-foundations"}, {"name": "The Accounting Equation and Double Entry", "url": "https://accounting.wyattau.com/1-foundations/1_the-accounting-equation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "1 Foundations", "url": "https://accounting.wyattau.com/1-foundations"}, {"name": "The Accounting Equation and Double Entry", "url": "https://accounting.wyattau.com/1-foundations/the-accounting-equation"}]
 }
 </script>
 
@@ -182,14 +182,14 @@ accrual principle's adjustments; the equation remains the invariant throughout.
 ---
 
 ## Full Cycle Worked
-URL: https://accounting.wyattau.com/2-the-accounting-cycle/1_full-cycle-worked/
+URL: https://accounting.wyattau.com/2-the-accounting-cycle/full-cycle-worked/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "2 The Accounting Cycle", "url": "https://accounting.wyattau.com/2-the-accounting-cycle"}, {"name": "A Complete Cycle, Worked",  "url": "https://accounting.wyattau.com/2-the-accounting-cycle/1_full-cycle-worked"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "2 The Accounting Cycle", "url": "https://accounting.wyattau.com/2-the-accounting-cycle"}, {"name": "A Complete Cycle, Worked",  "url": "https://accounting.wyattau.com/2-the-accounting-cycle/full-cycle-worked"}]
 }
 </script>
 
@@ -469,17 +469,17 @@ layers named separately.
 ---
 
 ## The Four Statements
-URL: https://accounting.wyattau.com/2-the-accounting-cycle/2_the-four-statements/
+URL: https://accounting.wyattau.com/2-the-accounting-cycle/the-four-statements/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "2 The Accounting Cycle", "url": "https://accounting.wyattau.com/2-the-accounting-cycle"}, {"name": "The Four Statements, Interlocking", "url": "https://accounting.wyattau.com/2-the-accounting-cycle/2_the-four-statements"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "2 The Accounting Cycle", "url": "https://accounting.wyattau.com/2-the-accounting-cycle"}, {"name": "The Four Statements, Interlocking", "url": "https://accounting.wyattau.com/2-the-accounting-cycle/the-four-statements"}]}
 </script>
 
 The four statements are not four reports; they are one system photographed from four angles. This
 page shows the linkage – which accounts feed which statement, where each number travels next, and
 why the whole assembly cannot disagree with itself. Every figure is Ledgerline Consulting's March
-(from [the complete cycle, worked end to end](/2-the-accounting-cycle/1_full-cycle-worked/)), so
+(from [the complete cycle, worked end to end](/2-the-accounting-cycle/full-cycle-worked/)), so
 each claim here can be checked against a traced line there.
 
 ### The sorting rule
@@ -633,9 +633,9 @@ it to the balance sheet's cash line. Two closed loops, one invariant, zero degre
 
 ## Cross-References
 
-- [A Complete Accounting Cycle, Worked End to End](/2-the-accounting-cycle/1_full-cycle-worked/) –
+- [A Complete Accounting Cycle, Worked End to End](/2-the-accounting-cycle/full-cycle-worked/) –
   the source of every number used here
-- [The Accounting Equation and Double Entry](/1-foundations/1_the-accounting-equation/) – the
+- [The Accounting Equation and Double Entry](/1-foundations/the-accounting-equation/) – the
   invariant the balance sheet inherits
 - [Foundations](/1-foundations/) – the track opener
 
@@ -1130,7 +1130,7 @@ built to make the why visible.
 
 ## Start here
 
-- Begin with [The Accounting Equation and Double Entry](/1-foundations/1_the-accounting-equation/): the invariant, the proof that double entry preserves it through all four entry shapes, and a
+- Begin with [The Accounting Equation and Double Entry](/1-foundations/the-accounting-equation/): the invariant, the proof that double entry preserves it through all four entry shapes, and a
   worked example balancing after every event.
 - Then [the cycle](/2-the-accounting-cycle/): the same machinery executed across a full period,
   with adjustments justified by the accrual principle and the statements constructed from the

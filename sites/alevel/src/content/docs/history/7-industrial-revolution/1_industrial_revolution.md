@@ -17,7 +17,7 @@ description: "A-Level History Industrial Revolution notes covering causes, techn
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "7 Industrial Revolution", "url": "https://alevel.wyattau.com/history/7-industrial-revolution"}, {"name": "1_industrial_revolution", "url": "https://alevel.wyattau.com/history/7-industrial-revolution/1_industrial_revolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "7 Industrial Revolution", "url": "https://alevel.wyattau.com/history/7-industrial-revolution"}, {"name": "1_industrial_revolution", "url": "https://alevel.wyattau.com/history/7-industrial-revolution/industrial_revolution"}]
 }
 </script>
 
@@ -232,5 +232,5 @@ whether it was truly revolutionary, and the role of slavery in funding industria
 ## Cross-References
 
 - **[Source Analysis](/history/diagnostics/diag-source-analysis/):** Source analysis skills support historical study
-- **[Essay Techniques](/history/11-essay-techniques/1_essay_techniques/):** Essay writing is essential for history
-- **[Tudor England](/history/2-tudor-england/1_tudor-england/):** Tudor period provides rich historical material
+- **[Essay Techniques](/history/11-essay-techniques/essay_techniques/):** Essay writing is essential for history
+- **[Tudor England](/history/2-tudor-england/tudor-england/):** Tudor period provides rich historical material

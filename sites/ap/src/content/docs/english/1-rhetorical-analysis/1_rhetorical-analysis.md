@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "1 Rhetorical Analysis", "url": "https://ap.wyattau.com/english/1-rhetorical-analysis"}, {"name": "1_rhetorical Analysis", "url": "https://ap.wyattau.com/english/1-rhetorical-analysis/1_rhetorical-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "1 Rhetorical Analysis", "url": "https://ap.wyattau.com/english/1-rhetorical-analysis"}, {"name": "1_rhetorical Analysis", "url": "https://ap.wyattau.com/english/1-rhetorical-analysis/rhetorical-analysis"}]
 }
 </script>
 
@@ -222,5 +222,5 @@ Reading and writing are fundamental to intellectual development. Literature expo
 
 ## Cross-References
 
-- [Argument](/english/2-argument/2_argument/)
-- [Literary Analysis](https://alevel.wyattau.com/english/1-literary-analysis/1_literary-analysis/)
+- [Argument](/english/2-argument/argument/)
+- [Literary Analysis](https://alevel.wyattau.com/english/1-literary-analysis/literary-analysis/)

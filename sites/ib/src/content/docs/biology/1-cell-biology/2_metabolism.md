@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -123,7 +123,7 @@ cysteine residues at allosteric sites.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -178,7 +178,7 @@ reduce the actual Yield to approximately $30$--$32$ ATP per glucose.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -244,7 +244,7 @@ For each G3P (multiply by 2 for the full glucose molecule):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -304,7 +304,7 @@ glucose: 2 turns).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -400,7 +400,7 @@ And the cell must rely on fermentation or anaerobic respiration.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -530,7 +530,7 @@ $\mathrm{CO}_2$ is released for the Calvin cycle.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -585,7 +585,7 @@ aerobic respiration (alternative acceptors have lower reduction potentials than 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -624,7 +624,7 @@ regulation**:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -656,7 +656,7 @@ regulation**:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -836,7 +836,7 @@ $\mathrm{C_4}$ plants outcompete $\mathrm{C_3}$ plants.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -912,7 +912,7 @@ $\approx 10\times$ atmospheric, the carboxylation:oxygenation ratio improves dra
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -939,7 +939,7 @@ $\approx 10\times$ atmospheric, the carboxylation:oxygenation ratio improves dra
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -1043,21 +1043,21 @@ absorption spectrum are similar but not identical.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Molecular biology -- protein structure** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
 - **Cell biology -- membrane transport** --> Review
-  [../1_cell-biology](/biology/1-cell-biology/1_cell-biology/)
+  [../1_cell-biology](/biology/1-cell-biology/cell-biology/)
 - **Plant biology -- transpiration and transport** --> Review
-  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/1_plant-biology/)
+  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/plant-biology/)
 - **Human physiology -- gas exchange** --> Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/)
-- **Genetics -- enzyme genes** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/)
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/)
+- **Genetics -- enzyme genes** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/genetics/)
 
 ---
 
@@ -1066,7 +1066,7 @@ absorption spectrum are similar but not identical.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -1261,7 +1261,7 @@ $= 2(12) + 6(1) + 16 = 46\;\mathrm{g/mol}$. Mass: $15 \times 46 = 690\;\mathrm{g
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -1293,7 +1293,7 @@ $= 2(12) + 6(1) + 16 = 46\;\mathrm{g/mol}$. Mass: $15 \times 46 = 690\;\mathrm{g
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
@@ -1547,29 +1547,29 @@ because:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **Enzyme structure and function**: Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/) for
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/) for
   protein structure, active sites, and enzyme classification.
 - **Membrane transport and proton gradients**: Review
-  [../1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for membrane structure and
+  [../1_cell-biology](/biology/1-cell-biology/cell-biology/) for membrane structure and
   transport proteins.
 - **Plant transport and transpiration**: Review
-  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/1_plant-biology/) for stomatal regulation
+  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/plant-biology/) for stomatal regulation
   and transpiration efficiency.
 - **Gas exchange and haemoglobin**: Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/) for
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/) for
   respiratory physiology and oxygen transport.
 - **ATP and cellular energy**: Review
-  [../1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for mitochondria structure
+  [../1_cell-biology](/biology/1-cell-biology/cell-biology/) for mitochondria structure
   and ATP synthase.
 - **Gene regulation of metabolic enzymes**: Review
-  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/) for operon regulation of
+  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/) for operon regulation of
   metabolic pathways.
 
 ---
@@ -1579,7 +1579,7 @@ because:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "2_metabolism", "url": "https://ib.wyattau.com/biology/1-cell-biology/metabolism"}]
 }
 </script>
 

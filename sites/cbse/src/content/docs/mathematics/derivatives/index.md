@@ -263,8 +263,8 @@ A derivative measures how fast something changes at a single instant. Think of i
 
 ## Cross-References
 
-- [Integrals](https://ap.wyattau.com/maths/3-integrals/3_integrals/) -- the reverse of differentiation
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- linear algebra foundations
+- [Integrals](https://ap.wyattau.com/maths/3-integrals/integrals/) -- the reverse of differentiation
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- linear algebra foundations
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- applications of derivatives in mechanics
 
 ## Common Mistakes

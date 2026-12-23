@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -217,7 +217,7 @@ $AC$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -360,7 +360,7 @@ this matrix represents an enlargement by scale factor 1 (i.e., the identity/no t
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -533,7 +533,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -680,7 +680,7 @@ as columns.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -735,7 +735,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/4_vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Maths", "url": "https://highers.wyattau.com/maths"}, {"name": "4 Vectors", "url": "https://highers.wyattau.com/maths/4-vectors"}, {"name": "4_vectors", "url": "https://highers.wyattau.com/maths/4-vectors/vectors"}]
 }
 </script>
 
@@ -800,6 +800,6 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Algebra and Functions](/maths/1-algebra-functions/1_algebra-functions/) -- Vector operations use algebraic techniques including dot product and cross product.
-- [Trigonometry](/maths/2-trigonometry/2_trigonometry/) -- Angles between vectors are calculated using trigonometric relationships and the dot product formula.
-- [Mechanics](/physics/1-mechanics/1_mechanics/) -- Forces, displacement, and velocity are vector quantities analysed using vector algebra.
+- [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Vector operations use algebraic techniques including dot product and cross product.
+- [Trigonometry](/maths/2-trigonometry/trigonometry/) -- Angles between vectors are calculated using trigonometric relationships and the dot product formula.
+- [Mechanics](/physics/1-mechanics/mechanics/) -- Forces, displacement, and velocity are vector quantities analysed using vector algebra.

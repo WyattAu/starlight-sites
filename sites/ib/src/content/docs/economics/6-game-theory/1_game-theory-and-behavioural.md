@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "6 Game Theory", "url": "https://ib.wyattau.com/economics/6-game-theory"}, {"name": "1_game Theory And Behavioural", "url": "https://ib.wyattau.com/economics/6-game-theory/1_game-theory-and-behavioural"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "6 Game Theory", "url": "https://ib.wyattau.com/economics/6-game-theory"}, {"name": "1_game Theory And Behavioural", "url": "https://ib.wyattau.com/economics/6-game-theory/game-theory-and-behavioural"}]
 }
 </script>
 
@@ -2851,10 +2851,10 @@ success in this subject.
 
 ## Cross-References
 
-- [Theory of the Firm](/economics/1-microeconomics/4-theory-of-the-firm/) -- Oligopoly market structures are directly analysed using game-theoretic models like the prisoner's dilemma.
-- [International Trade](/economics/3-international-economics/1-trade/) -- Strategic trade policy and trade negotiations between countries are applications of game theory.
-- [Supply-Side Policy](/economics/2-macroeconomics/4-supply-side-policy/) -- Behavioural economics challenges the rational actor assumption underlying traditional supply-side analysis.
-- [Descriptive Statistics](/economics/5-quantitative-economics/1-descriptive-statistics/) -- Empirical evidence in behavioural economics relies on statistical methods for analysing decision-making data.
+- [Theory of the Firm](/economics/1-microeconomics/theory-of-the-firm/) -- Oligopoly market structures are directly analysed using game-theoretic models like the prisoner's dilemma.
+- [International Trade](/economics/3-international-economics/trade/) -- Strategic trade policy and trade negotiations between countries are applications of game theory.
+- [Supply-Side Policy](/economics/2-macroeconomics/supply-side-policy/) -- Behavioural economics challenges the rational actor assumption underlying traditional supply-side analysis.
+- [Descriptive Statistics](/economics/5-quantitative-economics/descriptive-statistics/) -- Empirical evidence in behavioural economics relies on statistical methods for analysing decision-making data.
 
 ---
 
@@ -2863,7 +2863,7 @@ success in this subject.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "6 Game Theory", "url": "https://ib.wyattau.com/economics/6-game-theory"}, {"name": "1_game Theory And Behavioural", "url": "https://ib.wyattau.com/economics/6-game-theory/1_game-theory-and-behavioural"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "6 Game Theory", "url": "https://ib.wyattau.com/economics/6-game-theory"}, {"name": "1_game Theory And Behavioural", "url": "https://ib.wyattau.com/economics/6-game-theory/game-theory-and-behavioural"}]
 }
 </script>
 

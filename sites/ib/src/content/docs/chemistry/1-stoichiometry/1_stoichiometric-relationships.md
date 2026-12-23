@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -88,7 +88,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -181,7 +181,7 @@ Formula: CuSO$_4$, $\cdot$5H$\_2$O.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -235,7 +235,7 @@ Net ionic: Ag$^+$(aq) + Cl$^-$ $\to$ AgCl(s)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -295,7 +295,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -404,7 +404,7 @@ Where $a$ accounts for intermolecular attractions and $b$ accounts for molecular
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -508,7 +508,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -603,7 +603,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -637,7 +637,7 @@ volume at STP is 22.7 L/mol and at RTP is 24.8 L/mol.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -709,7 +709,7 @@ The gas is likely O$_2$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -755,7 +755,7 @@ constants, and $m$ is molality.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -799,7 +799,7 @@ Formula: MgSO$_4$, $\cdot$7H$\_2$O (Epsom salt).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -876,7 +876,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -983,7 +983,7 @@ Real gases deviate from ideal behaviour at high pressure and low temperature bec
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "1_stoichiometric Relationships", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships"}]
 }
 </script>
 
@@ -1218,8 +1218,8 @@ For the A-Level treatment of this topic, see
 | Topic           | Site    | Link                                                                                                |
 | --------------- | ------- | --------------------------------------------------------------------------------------------------- |
 | [Stoichiometry] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/quantitative-chemistry)            |
-| [Stoichiometry] | IB      | [View](https://ib.wyattau.com/chemistry/1-stoichiometry/1_stoichiometric-relationships/)     |
-| [Stoichiometry] | DSE     | [View](https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry/) |
+| [Stoichiometry] | IB      | [View](https://ib.wyattau.com/chemistry/1-stoichiometry/stoichiometric-relationships/)     |
+| [Stoichiometry] | DSE     | [View](https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry/) |
 
 </div>
 
@@ -1235,5 +1235,5 @@ linked above.
 ## See Also
 
 - [Stoichiometry](./)
-- [States of Matter](/chemistry/1-stoichiometry/2_states-of-matter/)
+- [States of Matter](/chemistry/1-stoichiometry/states-of-matter/)
 - [IB Chemistry](/)

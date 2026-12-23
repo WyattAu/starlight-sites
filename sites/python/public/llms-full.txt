@@ -1057,8 +1057,8 @@ Python's control flow is built on the idea that code should read like prose. `if
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/)
-- [Generators and Iterators](https://languages.wyattau.com/python/02-fundamentals/04-generators-and-iterators/)
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/)
+- [Generators and Iterators](https://languages.wyattau.com/python/02-fundamentals/generators-and-iterators/)
 
 ## Related in this track
 
@@ -2594,7 +2594,7 @@ import { Citation } from "@components/Citations.astro"
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/)
-- [Object-Oriented Programming](https://java.wyattau.com/03-object-oriented/01-classes/)
+- [Object-Oriented Programming](https://java.wyattau.com/03-object-oriented/classes/)
 
 ## Related in this track
 
@@ -3993,7 +3993,7 @@ Generators are lazy factories: they produce values one at a time instead of buil
 
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/)
 - [Data Structures](https://kotlin.wyattau.com/intermediate/collections/)
-- [Async/Await](https://languages.wyattau.com/python/06-async/01-async-await/)
+- [Async/Await](https://languages.wyattau.com/python/06-async/async-await/)
 
 ## Related in this track
 
@@ -5204,9 +5204,9 @@ Modules are Python's way of organising code into reusable files. Think of a modu
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/)
-- [Packaging and Distribution](https://languages.wyattau.com/python/07-best-practices/04-packaging-distribution/)
-- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/01-essential-modules/)
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/)
+- [Packaging and Distribution](https://languages.wyattau.com/python/07-best-practices/packaging-distribution/)
+- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/essential-modules/)
 
 ## Related in this track
 
@@ -6099,7 +6099,7 @@ Python internals are the machinery beneath the syntax. CPython compiles source t
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
-- [Concurrency Primitives](https://languages.wyattau.com/python/05-standard-library/05-concurrency-primitives/)
+- [Concurrency Primitives](https://languages.wyattau.com/python/05-standard-library/concurrency-primitives/)
 - [Modules and Packages](https://go.wyattau.com/advanced/modules-and-packages/)
 
 ## Related in this track
@@ -7096,7 +7096,7 @@ Python variables are like labelled boxes: the label (name) points to a box (obje
 ## Cross-References
 
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/)
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/)
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/)
 - [Data Structures](https://kotlin.wyattau.com/intermediate/collections/)
 
 ## Related in this track
@@ -8186,9 +8186,9 @@ Python's built-in collections are the workhorses of data manipulation. Lists are
 
 ## Cross-References
 
-- [Dicts, Sets, and Counter](https://languages.wyattau.com/python/03-data-structures/02-dicts-sets-counter/)
+- [Dicts, Sets, and Counter](https://languages.wyattau.com/python/03-data-structures/dicts-sets-counter/)
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
-- [Generators and Iterators](https://languages.wyattau.com/python/02-fundamentals/04-generators-and-iterators/)
+- [Generators and Iterators](https://languages.wyattau.com/python/02-fundamentals/generators-and-iterators/)
 
 ---
 
@@ -9111,7 +9111,7 @@ Dicts are hash tables: they map keys to values with O(1) average lookup time. Th
 
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/)
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/)
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/)
 ## See also
 
 - [Collections](/03-data-structures/01-collections/)
@@ -10184,9 +10184,9 @@ Python's OOP is duck-typed: if a quacks like a duck, it is a duck. You do not ne
 
 ## Cross-References
 
-- [Metaclasses](https://languages.wyattau.com/python/04-object-oriented/02-metaclasses/)
-- [Descriptors](https://languages.wyattau.com/python/04-object-oriented/03-descriptors/)
-- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods/)
+- [Metaclasses](https://languages.wyattau.com/python/04-object-oriented/metaclasses/)
+- [Descriptors](https://languages.wyattau.com/python/04-object-oriented/descriptors/)
+- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods/)
 
 ## Related in this track
 
@@ -11131,9 +11131,9 @@ Descriptors are objects that define `__get__`, `__set__`, or `__delete__` method
 
 ## Cross-References
 
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
-- [Metaclasses](https://languages.wyattau.com/python/04-object-oriented/02-metaclasses/)
-- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
+- [Metaclasses](https://languages.wyattau.com/python/04-object-oriented/metaclasses/)
+- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods/)
 ## See also
 
 - [Classes and Inheritance](/04-object-oriented/01-classes/)
@@ -12056,9 +12056,9 @@ Metaclasses are classes of classes: just as a class defines how instances behave
 
 ## Cross-References
 
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
-- [Descriptors](https://languages.wyattau.com/python/04-object-oriented/03-descriptors/)
-- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
+- [Descriptors](https://languages.wyattau.com/python/04-object-oriented/descriptors/)
+- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods/)
 ## See also
 
 - [Classes and Inheritance](/04-object-oriented/01-classes/)
@@ -13278,9 +13278,9 @@ Building command-line tools in Python is straightforward with `argparse` for arg
 
 ## Cross-References
 
-- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/01-essential-modules/)
-- [File I/O](https://languages.wyattau.com/python/05-standard-library/02-file-io/)
-- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms/)
+- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/essential-modules/)
+- [File I/O](https://languages.wyattau.com/python/05-standard-library/file-io/)
+- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/style-and-idioms/)
 
 ## Related in this track
 
@@ -14260,9 +14260,9 @@ Python's concurrency primitives address the GIL limitation. `threading` works fo
 
 ## Cross-References
 
-- [Async/Await](https://languages.wyattau.com/python/06-async/01-async-await/)
-- [Python Internals](https://languages.wyattau.com/python/02-fundamentals/05-python-internals/)
-- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/02-debugging-and-profiling/)
+- [Async/Await](https://languages.wyattau.com/python/06-async/async-await/)
+- [Python Internals](https://languages.wyattau.com/python/02-fundamentals/python-internals/)
+- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/debugging-and-profiling/)
 
 ## Related in this track
 
@@ -15442,8 +15442,8 @@ Python's standard library is "batteries included": it ships with modules for alm
 
 ## Cross-References
 
-- [File I/O](https://languages.wyattau.com/python/05-standard-library/02-file-io/)
-- [CLI Tools](https://languages.wyattau.com/python/05-standard-library/03-cli-tools/)
+- [File I/O](https://languages.wyattau.com/python/05-standard-library/file-io/)
+- [CLI Tools](https://languages.wyattau.com/python/05-standard-library/cli-tools/)
 - [Modules and Packages](https://go.wyattau.com/advanced/modules-and-packages/)
 
 ## Related in this track
@@ -16731,9 +16731,9 @@ File I/O in Python is about reading from and writing to the outside world. `open
 
 ## Cross-References
 
-- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/01-essential-modules/)
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/)
-- [CLI Tools](https://languages.wyattau.com/python/05-standard-library/03-cli-tools/)
+- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/essential-modules/)
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/)
+- [CLI Tools](https://languages.wyattau.com/python/05-standard-library/cli-tools/)
 
 ## Related in this track
 
@@ -17778,9 +17778,9 @@ Serialization is converting objects to bytes or strings for storage or transmiss
 
 ## Cross-References
 
-- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/01-essential-modules/)
-- [Data Validation](https://languages.wyattau.com/python/08-advanced-topics/02-data-validation/)
-- [File I/O](https://languages.wyattau.com/python/05-standard-library/02-file-io/)
+- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/essential-modules/)
+- [Data Validation](https://languages.wyattau.com/python/08-advanced-topics/data-validation/)
+- [File I/O](https://languages.wyattau.com/python/05-standard-library/file-io/)
 
 ## Related in this track
 
@@ -18827,9 +18827,9 @@ Async/await is Python's way of handling concurrency without threads. An async fu
 
 ## Cross-References
 
-- [Concurrency Primitives](https://languages.wyattau.com/python/05-standard-library/05-concurrency-primitives/)
-- [Generators and Iterators](https://languages.wyattau.com/python/02-fundamentals/04-generators-and-iterators/)
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/)
+- [Concurrency Primitives](https://languages.wyattau.com/python/05-standard-library/concurrency-primitives/)
+- [Generators and Iterators](https://languages.wyattau.com/python/02-fundamentals/generators-and-iterators/)
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/)
 
 ## Best-Practices
 
@@ -20138,9 +20138,9 @@ Debugging in Python is detective work: you gather clues (print statements, loggi
 
 ## Cross-References
 
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/)
-- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms/)
-- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/01-essential-modules/)
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/)
+- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/style-and-idioms/)
+- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/essential-modules/)
 
 ## Related in this track
 
@@ -21032,9 +21032,9 @@ Error handling in Python is about being specific and recoverable. `try`/`except`
 
 ## Cross-References
 
-- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/02-debugging-and-profiling/)
-- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms/)
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/)
+- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/debugging-and-profiling/)
+- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/style-and-idioms/)
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/)
 
 ## Related in this track
 
@@ -22122,8 +22122,8 @@ Packaging turns your code into something others can install and use. `pyproject.
 ## Cross-References
 
 - [Modules and Packages](https://go.wyattau.com/advanced/modules-and-packages/)
-- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/01-essential-modules/)
-- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms/)
+- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/essential-modules/)
+- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/style-and-idioms/)
 
 ## Related in this track
 
@@ -23497,9 +23497,9 @@ Pythonic code is code that looks and feels like Python. PEP 8 is the style guide
 
 ## Cross-References
 
-- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/02-debugging-and-profiling/)
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/)
-- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms/)
+- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/debugging-and-profiling/)
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/)
+- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/style-and-idioms/)
 
 ## Related in this track
 
@@ -24783,9 +24783,9 @@ Advanced typing in Python adds compile-time safety to a dynamically typed langua
 
 ## Cross-References
 
-- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods/)
-- [Data Validation](https://languages.wyattau.com/python/08-advanced-topics/02-data-validation/)
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
+- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods/)
+- [Data Validation](https://languages.wyattau.com/python/08-advanced-topics/data-validation/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
 
 ## Related in this track
 
@@ -25701,9 +25701,9 @@ Context managers are Python's way of ensuring cleanup happens. The `with` statem
 
 ## Cross-References
 
-- [File I/O](https://languages.wyattau.com/python/05-standard-library/02-file-io/)
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/)
-- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods/)
+- [File I/O](https://languages.wyattau.com/python/05-standard-library/file-io/)
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/)
+- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods/)
 
 ## Related in this track
 
@@ -26885,9 +26885,9 @@ Data validation ensures that input data conforms to expected shapes and types. P
 
 ## Cross-References
 
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
-- [Advanced Typing](https://languages.wyattau.com/python/08-advanced-topics/01-advanced-typing/)
-- [Serialization](https://languages.wyattau.com/python/05-standard-library/04-serialization/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
+- [Advanced Typing](https://languages.wyattau.com/python/08-advanced-topics/advanced-typing/)
+- [Serialization](https://languages.wyattau.com/python/05-standard-library/serialization/)
 
 ## Related in this track
 
@@ -27847,9 +27847,9 @@ Protocols are Python's structural subtyping system: if an object has the right m
 
 ## Cross-References
 
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
-- [Descriptors](https://languages.wyattau.com/python/04-object-oriented/03-descriptors/)
-- [Advanced Typing](https://languages.wyattau.com/python/08-advanced-topics/01-advanced-typing/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
+- [Descriptors](https://languages.wyattau.com/python/04-object-oriented/descriptors/)
+- [Advanced Typing](https://languages.wyattau.com/python/08-advanced-topics/advanced-typing/)
 
 ## Related in this track
 
@@ -28158,7 +28158,7 @@ checked once stays checked and a bug can be reproduced exactly.
 ## Where to go next
 
 - [The Python Track](/); the language in full.
-- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/1_measure-theoretic-probability/) -
+- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/measure-theoretic-probability/) -
   the theory whose Monte Carlo checks this page's NumPy idioms implement.
 - [Probabilistic Machine Learning](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/) -
   the course whose examples assume exactly the idioms built here.
@@ -29327,7 +29327,7 @@ Python is the language of readability: code that looks like English pseudocode a
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
 - [Data Structures](https://kotlin.wyattau.com/intermediate/collections/)
-- [Object-Oriented Programming](https://java.wyattau.com/03-object-oriented/01-classes/)
+- [Object-Oriented Programming](https://java.wyattau.com/03-object-oriented/classes/)
 
 ## Related in this track
 

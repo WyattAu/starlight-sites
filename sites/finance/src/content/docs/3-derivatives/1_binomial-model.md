@@ -12,7 +12,7 @@ description: "Option pricing from replication: the one-period binomial model sol
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "3 Derivatives", "url": "https://finance.wyattau.com/3-derivatives"}, {"name": "The Binomial Model", "url": "https://finance.wyattau.com/3-derivatives/1_binomial-model"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "3 Derivatives", "url": "https://finance.wyattau.com/3-derivatives"}, {"name": "The Binomial Model", "url": "https://finance.wyattau.com/3-derivatives/binomial-model"}]
 }
 </script>
 

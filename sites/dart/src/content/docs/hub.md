@@ -67,9 +67,9 @@ Dart is an object-oriented language with C-style syntax. It supports classes, in
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/), var, final, const, late, and type inference
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), var, final, const, late, and type inference
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, switch, for/while loops, and collections
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), optional parameters, named parameters, arrow functions, and closures
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), optional parameters, named parameters, arrow functions, and closures
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, inheritance, mixins, and abstract classes
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), List, Set, Map, and collection operators
 
@@ -111,7 +111,7 @@ Dart provides built-in support for asynchronous programming with Futures, async/
 ### Topic Notes
 
 - [Futures](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/futures_promises/), Future, async/await, and error handling
-- [Streams](https://java.wyattau.com/05-streams/01-streams-api/), Stream, StreamController, and stream operators
+- [Streams](https://java.wyattau.com/05-streams/streams-api/), Stream, StreamController, and stream operators
 - Isolates, concurrent execution without shared memory
 - Async Patterns, parallel requests, debouncing, and throttling
 
@@ -132,10 +132,10 @@ Flutter is Google's UI toolkit for building cross-platform applications from a s
 ### Topic Notes
 
 - Flutter Basics, MaterialApp, Scaffold, runApp, and the widget tree
-- [Navigation](/09-flutter-fundamentals/01-navigation/), Navigator, named routes, and push/pop
-- [Platform Integration](/11-networking-and-data/01-platform-integration/), platform channels, plugins, and native code
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), unit tests, widget tests, and integration tests
-- [Performance](https://alevel.wyattau.com/economics/macro/01-macroeconomic-performance/), DevTools, profiling, and optimization
+- [Navigation](/09-flutter-fundamentals/navigation/), Navigator, named routes, and push/pop
+- [Platform Integration](/11-networking-and-data/platform-integration/), platform channels, plugins, and native code
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), unit tests, widget tests, and integration tests
+- [Performance](https://alevel.wyattau.com/economics/macro/macroeconomic-performance/), DevTools, profiling, and optimization
 
 ### Key Concepts
 
@@ -177,7 +177,7 @@ State management is one of the most important architectural decisions in a Flutt
 
 - Provider, ChangeNotifier, ProxyProvider, and Consumer
 - Riverpod, Provider, StateProvider, and modern dependency injection
-- [BLoC](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/), Business Logic Component, events, and streams
+- [BLoC](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/), Business Logic Component, events, and streams
 - [Other Approaches](https://ib.wyattau.com/psychology/approaches/), GetX, MobX, and Redux
 
 ### Key Concepts
@@ -267,14 +267,14 @@ Use `flutter build` to compile for your target platform. For mobile, use `flutte
 ## Related in this track
 
 - [About This Site](/about/)
-- [Async and Futures](/05-async/01-async-and-futures/)
-- [Best Practices](/04-best-practices/)
-- [Classes and Inheritance](/04-object-oriented/01-classes-and-inheritance/)
-- [Code Generation](/13-code-generation/)
-- [Collections Deep Dive](/06-collections/01-collections-deep-dive/)
+- [Async and Futures](/05-async/async-and-futures/)
+- [Best Practices](/best-practices/)
+- [Classes and Inheritance](/04-object-oriented/classes-and-inheritance/)
+- [Code Generation](/code-generation/)
+- [Collections Deep Dive](/06-collections/collections-deep-dive/)
 - [Dart Glossary, Key Terms and Definitions](/glossary/)
-- [Entry Point](/03-basics/01-entrypoint/)
-- [Installation](/02-setup/01-installation/)
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/)
-- [State Management](/10-state-management/01-state-management/)
-- [Testing Fundamentals](/14-testing/01-testing-fundamentals/)
+- [Entry Point](/03-basics/entrypoint/)
+- [Installation](/02-setup/installation/)
+- [Pattern Matching](/07-dart3-features/pattern-matching/)
+- [State Management](/10-state-management/state-management/)
+- [Testing Fundamentals](/14-testing/testing-fundamentals/)

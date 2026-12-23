@@ -191,8 +191,8 @@ This page includes:
 ## See Also
 
 - [Computer Science](..)
-- [Number Systems](/computer-science/fundamentals/01-number-systems/)
-- [Floating Point Representation](/computer-science/fundamentals/02-floating-point/)
+- [Number Systems](/computer-science/fundamentals/number-systems/)
+- [Floating Point Representation](/computer-science/fundamentals/floating-point/)
 
 ```mermaid
 graph TD

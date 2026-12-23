@@ -10,7 +10,7 @@ description: "Study notes for Electric field with worked examples, practice prob
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Electrostatics", "url": "https://cbse.wyattau.com/physics/electrostatics"}, {"name": "02 Electric Field", "url": "https://cbse.wyattau.com/physics/electrostatics/02-electric-field"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Electrostatics", "url": "https://cbse.wyattau.com/physics/electrostatics"}, {"name": "02 Electric Field", "url": "https://cbse.wyattau.com/physics/electrostatics/electric-field"}]
 }
 </script>
 
@@ -199,7 +199,7 @@ In electrostatic equilibrium, the electric field inside a conductor is always ze
 
 ## Cross-References
 
-- **[Electric Charge (01-electric-charge)](/physics/electrostatics/01-electric-charge/):** Electric fields are created by charges, understanding Coulomb's law is prerequisite to understanding field calculations.
+- **[Electric Charge (01-electric-charge)](/physics/electrostatics/electric-charge/):** Electric fields are created by charges, understanding Coulomb's law is prerequisite to understanding field calculations.
 - **Electrostatics:** Gauss's law and electric potential are closely linked to the electric field concept.
 - **Current Electricity:** Electric fields drive current through conductors, connecting static fields to dynamic flow.
 - **Magnetic Effects:** Moving charges produce magnetic fields, extending the electric field concept to magnetism.

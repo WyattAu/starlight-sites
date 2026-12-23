@@ -11,7 +11,7 @@ description: "This resource is created as a aggregation of best practices in Dar
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "01 Intro", "url": "https://languages.wyattau.com/dart/01-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "01 Intro", "url": "https://languages.wyattau.com/dart/intro"}]
 }
 </script>
 
@@ -124,14 +124,14 @@ development.
 
 ## Cross-References
 
-- [Dart Basics](https://dart.wyattau.com/02-setup/01-installation/) - Setup and installation
-- [Variables and Types](https://dart.wyattau.com/03-basics/02-variables/) - Type system deep dive
+- [Dart Basics](https://dart.wyattau.com/02-setup/installation/) - Setup and installation
+- [Variables and Types](https://dart.wyattau.com/03-basics/variables/) - Type system deep dive
 - [Functions](https://dart.wyattau.com/03-basics/03-functions/) - Function syntax and closures
 - [Flutter Fundamentals](https://dart.wyattau.com/09-flutter-fundamentals/01-widgets/) - UI development with Flutter
 
 ## Related in this track
 
-- [Best Practices](/dart/04-best-practices/)
-- [Code Generation](/dart/13-code-generation/)
-- [Dependency Injection](/dart/12-dependency-injection/)
-- [Error Handling](/dart/08-error-handling/)
+- [Best Practices](/dart/best-practices/)
+- [Code Generation](/dart/code-generation/)
+- [Dependency Injection](/dart/dependency-injection/)
+- [Error Handling](/dart/error-handling/)

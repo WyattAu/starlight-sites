@@ -12,7 +12,7 @@ description: "A-Level Geography Global Systems and Governance notes covering key
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -35,7 +35,7 @@ challenges such as climate change.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -71,7 +71,7 @@ challenges such as climate change.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -148,7 +148,7 @@ borders.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -195,7 +195,7 @@ members), loss of national sovereignty over trade policy, unequal benefits withi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -247,7 +247,7 @@ TNCs influence global systems through:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -301,7 +301,7 @@ restraint would benefit all.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -348,7 +348,7 @@ restraint would benefit all.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -410,7 +410,7 @@ political parties across Europe and was a factor in the UK's Brexit vote (2016).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -441,7 +441,7 @@ Globalisation is like a vast spider web, with TNCs sitting at the centre. Each s
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -510,7 +510,7 @@ affecting households and national accounts.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -535,7 +535,7 @@ affecting households and national accounts.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/2_global-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "2_global Systems", "url": "https://alevel.wyattau.com/geography/2-human-geography/global-systems"}]
 }
 </script>
 
@@ -547,10 +547,10 @@ affecting households and national accounts.
 
 - **[Physical Geography](/geography/flashcards-physical-geography/):** Physical geography studies natural Earth processes
 - **[Human Geography](/geography/flashcards-human-geography/):** Human geography studies people-environment interactions
-- **[Fieldwork](/geography/3-fieldwork/1_fieldwork-methodology/):** Fieldwork methods apply to geographic study
+- **[Fieldwork](/geography/3-fieldwork/fieldwork-methodology/):** Fieldwork methods apply to geographic study
 
 ## Related in this track
 
-- [Changing Places](/geography/2-human-geography/1_changing-places/)
-- [Contemporary Urban Environments](/geography/2-human-geography/3_contemporary-urban-environments/)
-- [Population and the Environment](/geography/2-human-geography/4_population-and-environment/)
+- [Changing Places](/geography/2-human-geography/changing-places/)
+- [Contemporary Urban Environments](/geography/2-human-geography/contemporary-urban-environments/)
+- [Population and the Environment](/geography/2-human-geography/population-and-environment/)

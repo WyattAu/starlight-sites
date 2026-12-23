@@ -83,7 +83,7 @@ The compulsory syllabus is divided into the following major areas:
 - Work, energy, and power
 - Conservation of energy and efficiency
 
-See [./1-mechanics/1_forces-and-motion](/physics/1-mechanics/1_forces-and-motion/) for detailed notes.
+See [./1-mechanics/1_forces-and-motion](/physics/1-mechanics/forces-and-motion/) for detailed notes.
 
 ### II. Waves
 
@@ -96,7 +96,7 @@ See [./1-mechanics/1_forces-and-motion](/physics/1-mechanics/1_forces-and-motion
 - Standing waves and resonance
 - Doppler effect
 
-See [./2-waves/1_waves-and-sound](/physics/2-waves/1_waves-and-sound/) for detailed notes.
+See [./2-waves/1_waves-and-sound](/physics/2-waves/waves-and-sound/) for detailed notes.
 
 ### III. Electricity and Magnetism
 
@@ -113,9 +113,9 @@ See [./2-waves/1_waves-and-sound](/physics/2-waves/1_waves-and-sound/) for detai
 - Domestic electricity
 
 See
-[./3-electricity-and-magnetism/1_electrical-circuits](/physics/3-electricity-and-magnetism/1_electrical-circuits/)
+[./3-electricity-and-magnetism/1_electrical-circuits](/physics/3-electricity-and-magnetism/electrical-circuits/)
 and
-[./3-electricity-and-magnetism/3_magnetism-and-electromagnetism](/physics/3-electricity-and-magnetism/3_magnetism-and-electromagnetism/)
+[./3-electricity-and-magnetism/3_magnetism-and-electromagnetism](/physics/3-electricity-and-magnetism/magnetism-and-electromagnetism/)
 for detailed notes.
 
 ### IV. Thermal Physics
@@ -127,7 +127,7 @@ for detailed notes.
 - Ideal gas equation
 - Kinetic theory of gases
 
-See [./4-thermal-physics/1_heat-and-gases](/physics/4-thermal-physics/1_heat-and-gases/) for detailed notes.
+See [./4-thermal-physics/1_heat-and-gases](/physics/4-thermal-physics/heat-and-gases/) for detailed notes.
 
 ### V. Atomic Physics
 
@@ -142,7 +142,7 @@ See [./4-thermal-physics/1_heat-and-gases](/physics/4-thermal-physics/1_heat-and
 - Energy levels in atoms
 - Emission and absorption spectra
 
-See [./5-nuclear-physics/1_nuclear-physics](/physics/5-nuclear-physics/1_nuclear-physics/) for detailed
+See [./5-nuclear-physics/1_nuclear-physics](/physics/5-nuclear-physics/nuclear-physics/) for detailed
 notes.
 
 ---

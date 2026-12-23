@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "02 Control Flow", "url": "https://languages.wyattau.com/ruby/02-control-flow"}, {"name": "1_control Flow", "url": "https://languages.wyattau.com/ruby/02-control-flow/1_control-flow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "02 Control Flow", "url": "https://languages.wyattau.com/ruby/02-control-flow"}, {"name": "1_control Flow", "url": "https://languages.wyattau.com/ruby/02-control-flow/control-flow"}]
 }
 </script>
 
@@ -1163,15 +1163,15 @@ mode = ENV.key?("DEBUG") ? :debug : :production
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "02 Control Flow", "url": "https://languages.wyattau.com/ruby/02-control-flow"}, {"name": "1_control Flow", "url": "https://languages.wyattau.com/ruby/02-control-flow/1_control-flow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "02 Control Flow", "url": "https://languages.wyattau.com/ruby/02-control-flow"}, {"name": "1_control Flow", "url": "https://languages.wyattau.com/ruby/02-control-flow/control-flow"}]
 }
 </script>
 
 ## Cross-References
 
-- [Variables and Types](/ruby/01-basics/1_variables-and-types/) defines the data types that control flow statements operate on in conditional expressions.
-- [Methods and Blocks](/ruby/03-methods-blocks/1_methods-and-blocks/) shows how control flow interacts with method definitions, blocks, and iteration patterns.
-- [Object-Oriented Programming](/ruby/04-oop/1_oop/) applies control flow within class methods and object behaviour.
+- [Variables and Types](/ruby/01-basics/variables-and-types/) defines the data types that control flow statements operate on in conditional expressions.
+- [Methods and Blocks](/ruby/03-methods-blocks/methods-and-blocks/) shows how control flow interacts with method definitions, blocks, and iteration patterns.
+- [Object-Oriented Programming](/ruby/04-oop/oop/) applies control flow within class methods and object behaviour.
 
 ## Common Mistakes
 

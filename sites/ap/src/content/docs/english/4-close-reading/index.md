@@ -13,7 +13,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [4_close Reading](/english/4-close-reading/4_close-reading/)
+- [4_close Reading](/english/4-close-reading/close-reading/)
 
 ## Learning Objectives
 

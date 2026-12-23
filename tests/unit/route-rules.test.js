@@ -27,10 +27,7 @@ const ROOT = path.join(__dirname, '..', '..')
 
 describe('docsUrlPath: the base derivation', () => {
   it('maps a plain file to its slashed path', () => {
-    assert.equal(
-      docsUrlPath('accounting', '1-foundations/1_the-accounting-equation.md'),
-      '/1-foundations/1_the-accounting-equation/',
-    )
+    assert.equal(docsUrlPath('admissions', 'mat-preparation.md'), '/mat-preparation/')
   })
   it('maps index.md to its directory', () => {
     assert.equal(
@@ -42,7 +39,7 @@ describe('docsUrlPath: the base derivation', () => {
     assert.equal(docsUrlPath('physics', 'index.md'), '/')
   })
   it('does not shorten a non-shortened site', () => {
-    assert.equal(docsUrlPath('accounting', 'x/01_intro.md'), '/x/01_intro/')
+    assert.equal(docsUrlPath('admissions', 'x/01_intro.md'), '/x/01_intro/')
   })
 })
 
@@ -129,8 +126,9 @@ describe('routesOf: the enumerated route set', () => {
     assert.ok(routes.includes('/performance_engineering/the-memory-hierarchy/'))
     assert.ok(!routes.includes('/performance_engineering/01-the-memory-hierarchy/'))
   })
-  it('a non-shortened site keeps prefixed routes', () => {
+  it('no site publishes prefixed file routes after the fleet migration', () => {
     const routes = routesOf(ROOT, 'accounting')
-    assert.ok(routes.some(r => /\/1_the-accounting-equation\//.test(r)))
+    assert.ok(routes.some(r => /\/the-accounting-equation\//.test(r)))
+    assert.ok(!routes.some(r => /\/1_the-accounting-equation\//.test(r)))
   })
 })

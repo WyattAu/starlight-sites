@@ -369,6 +369,6 @@ HDDs remain useful for large-capacity storage where speed is less critical.
 
 ## Cross-References
 
-- **[Computer Systems](/computer-science/1-hardware/1_hardware/):** Detailed notes on hardware components and the Von Neumann architecture covered in these diagnostics.
-- **[Data Representation](/computer-science/3-databases/3_databases/):** Covers data organisation and binary representation that underpins the data representation questions.
+- **[Computer Systems](/computer-science/1-hardware/hardware/):** Detailed notes on hardware components and the Von Neumann architecture covered in these diagnostics.
+- **[Data Representation](/computer-science/3-databases/databases/):** Covers data organisation and binary representation that underpins the data representation questions.
 - **[Flashcards: Computer Science](/flashcards-computer-science/):** Interactive flashcards for quick revision of key computer science terminology.

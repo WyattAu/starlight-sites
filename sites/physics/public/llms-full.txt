@@ -17999,7 +17999,7 @@ Theory](https://mathematics.wyattau.com/12-graduate-analysis/spectral-theory-of-
 | Topic            | Site       | Link                                                                                                             |
 | ---------------- | ---------- | ---------------------------------------------------------------------------------------------------------------- |
 | [Thermodynamics] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/thermal-physics/02-thermodynamics)           |
-| [Thermodynamics] | IB         | [View](https://ib.wyattau.com/physics/2-particulate-nature-of-matter/1_thermodynamics/)                   |
+| [Thermodynamics] | IB         | [View](https://ib.wyattau.com/physics/2-particulate-nature-of-matter/thermodynamics/)                   |
 | [Thermodynamics] | University | [View](https://physics.wyattau.com/) |
 
 </div>
@@ -18303,8 +18303,8 @@ case cannot beat Landauer because erasure is not negotiable.
 | Topic             | Site       | Link                                                                                                       |
 | ----------------- | ---------- | ---------------------------------------------------------------------------------------------------------- |
 | [Thermal Physics] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/thermal-physics/01-thermal-properties) |
-| [Thermal Physics] | IB         | [View](https://ib.wyattau.com/physics/2-particulate-nature-of-matter/1_thermodynamics/)             |
-| [Thermal Physics] | DSE        | [View](https://dse.wyattau.com/physics/4-thermal-physics/1_heat-and-gases/)                        |
+| [Thermal Physics] | IB         | [View](https://ib.wyattau.com/physics/2-particulate-nature-of-matter/thermodynamics/)             |
+| [Thermal Physics] | DSE        | [View](https://dse.wyattau.com/physics/4-thermal-physics/heat-and-gases/)                        |
 | [Thermal Physics] | University | [View](https://physics.wyattau.com/)                    |
 
 </div>
@@ -21638,8 +21638,8 @@ A plasma is not directly an ionised gas; it is a gas where charged particles int
 | Topic              | Site       | Link                                                                                                          |
 | ------------------ | ---------- | ------------------------------------------------------------------------------------------------------------- |
 | [Electromagnetism] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/fields/03-electromagnetism-unification)   |
-| [Electromagnetism] | IB         | [View](https://ib.wyattau.com/physics/4-fields/4_induction/)                                           |
-| [Electromagnetism] | DSE        | [View](https://dse.wyattau.com/physics/3-electricity-and-magnetism/3_magnetism-and-electromagnetism/) |
+| [Electromagnetism] | IB         | [View](https://ib.wyattau.com/physics/4-fields/induction/)                                           |
+| [Electromagnetism] | DSE        | [View](https://dse.wyattau.com/physics/3-electricity-and-magnetism/magnetism-and-electromagnetism/) |
 | [Electromagnetism] | University | [View](https://physics.wyattau.com/) |
 
 </div>
@@ -25654,7 +25654,7 @@ Computational imaging combines optical hardware with algorithmic processing to o
 | Topic                   | Site       | Link                                                                                                                   |
 | ----------------------- | ---------- | ---------------------------------------------------------------------------------------------------------------------- |
 | [Refraction and Optics] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/waves/03-refraction-and-total-internal-reflection) |
-| [Refraction and Optics] | DSE        | [View](https://dse.wyattau.com/physics/2-waves/2_waves-and-optics/)                                            |
+| [Refraction and Optics] | DSE        | [View](https://dse.wyattau.com/physics/2-waves/waves-and-optics/)                                            |
 | [Refraction and Optics] | University | [View](https://physics.wyattau.com/) |
 
 </div>
@@ -31844,7 +31844,7 @@ $\blacksquare$
 | Topic             | Site       | Link                                                                                                       |
 | ----------------- | ---------- | ---------------------------------------------------------------------------------------------------------- |
 | [Quantum Physics] | A-Level    | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/nuclear-physics/03-quantum-physics)    |
-| [Quantum Physics] | IB         | [View](https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/1_quantum-and-nuclear-physics/) |
+| [Quantum Physics] | IB         | [View](https://ib.wyattau.com/physics/5-nuclear-and-quantum-physics/quantum-and-nuclear-physics/) |
 | [Quantum Physics] | University | [View](https://physics.wyattau.com/)                |
 
 </div>
@@ -46497,7 +46497,7 @@ URL: https://physics.wyattau.com/glossary/
 - [Mechanics Problems](https://hsc.wyattau.com/physics/mechanics/)
 - [Thermodynamics Examples](https://alevel.wyattau.com/chemistry/thermodynamics/)
 - [Electromagnetism Guide](https://alevel.wyattau.com/physics/diagnostics/diag-electromagnetism-unification/)
-- [Quantum Physics Overview](https://alevel.wyattau.com/physics/nuclear-physics/03-quantum-physics/)
+- [Quantum Physics Overview](https://alevel.wyattau.com/physics/nuclear-physics/quantum-physics/)
 - [Relativity Introduction](/3-electromagnetism/special-relativity-and-electromagnetism-12/)
 
 ## Detailed Content

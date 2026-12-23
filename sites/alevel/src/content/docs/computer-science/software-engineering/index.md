@@ -180,5 +180,5 @@ This page includes:
 ## See Also
 
 - [Computer Science](..)
-- [Software Development Lifecycle](/computer-science/software-engineering/01-software-development-lifecycle/)
-- [Testing](/computer-science/software-engineering/02-testing/)
+- [Software Development Lifecycle](/computer-science/software-engineering/software-development-lifecycle/)
+- [Testing](/computer-science/software-engineering/testing/)

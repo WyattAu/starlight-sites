@@ -9,7 +9,7 @@ description: "1. All living organisms are composed of one or more cells 2. The c
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -60,7 +60,7 @@ description: "1. All living organisms are composed of one or more cells 2. The c
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -183,7 +183,7 @@ through , while large or charged molecules require transport proteins.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -275,7 +275,7 @@ hormones, neurotransmitters).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -402,7 +402,7 @@ Lipids are organic molecules that are insoluble in water but soluble in organic 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -505,7 +505,7 @@ This is consistent with $Q_{10} \approx 2$ (since $2^2 = 4$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -565,7 +565,7 @@ Glycolysis into the mitochondria. Many textbooks now quote approximately 30-32 A
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -612,7 +612,7 @@ takes 6 $\mathrm{CO}_2$ molecules to produce 1 molecule of glucose (6C).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -647,7 +647,7 @@ takes 6 $\mathrm{CO}_2$ molecules to produce 1 molecule of glucose (6C).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -730,7 +730,7 @@ glucose. In animals, it produces lactate; in yeast, it produces ethanol and $\ma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -823,7 +823,7 @@ with half the number of chromosomes of the parent cell. It is essential for sexu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -877,7 +877,7 @@ Cancer is a disease caused by uncontrolled cell division, resulting in the forma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -912,7 +912,7 @@ $10^9$ base pairs.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -961,7 +961,7 @@ Translation is the process of synthesising a polypeptide chain from the mRNA tem
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1032,7 +1032,7 @@ Chromosomes).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1090,7 +1090,7 @@ Response from a small stimulus.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1183,7 +1183,7 @@ Destroying the pathogen before symptoms develop. This provides active artificial
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1272,7 +1272,7 @@ $\Psi = -974.0 \mathrm{ kPa}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1497,7 +1497,7 @@ features collectively maximise the rate of ATP production through oxidative phos
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1612,7 +1612,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1721,7 +1721,7 @@ into lung epithelial cells.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1794,7 +1794,7 @@ accumulate further mutations, leading to malignant tumour formation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1805,7 +1805,7 @@ accumulate further mutations, leading to malignant tumour formation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1918,7 +1918,7 @@ membrane-bound vesicles.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -1985,7 +1985,7 @@ Biology and Biochemistry with other biology topics to test synthesis under exam 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -2087,7 +2087,7 @@ The cell cycle is controlled by **cyclins** and **cyclin-dependent kinases (CDKs
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -2137,7 +2137,7 @@ The cell cycle is controlled by **cyclins** and **cyclin-dependent kinases (CDKs
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -2162,7 +2162,7 @@ The cell cycle is controlled by **cyclins** and **cyclin-dependent kinases (CDKs
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -2274,7 +2274,7 @@ glycogenolysis when glucose is needed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -2323,7 +2323,7 @@ glycogenolysis when glucose is needed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://dse.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology And Biochemistry", "url": "https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry"}]
 }
 </script>
 
@@ -2381,8 +2381,8 @@ $\blacksquare$
 | Topic          | Site    | Link                                                                                            |
 | -------------- | ------- | ----------------------------------------------------------------------------------------------- |
 | [Cell Biology] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/cells)                           |
-| [Cell Biology] | IB      | [View](https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology/)                    |
-| [Cell Biology] | DSE     | [View](https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry/) |
+| [Cell Biology] | IB      | [View](https://ib.wyattau.com/biology/1-cell-biology/cell-biology/)                    |
+| [Cell Biology] | DSE     | [View](https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry/) |
 
 </div>
 

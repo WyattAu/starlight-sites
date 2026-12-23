@@ -13,7 +13,7 @@ categories: "- DSE - ICT"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
@@ -24,7 +24,7 @@ Office automation tools transform raw data into information through structured m
 This document covers spreadsheet concepts, database usage from an end-user perspective, word
 Processing, presentation software, application integration, and macro basics. Database design and
 SQL are covered in depth in
-[../3-programming-and-databases/2_programming-and-databases](/ict/3-programming-and-databases/2_programming-and-databases/).
+[../3-programming-and-databases/2_programming-and-databases](/ict/3-programming-and-databases/programming-and-databases/).
 
 ---
 
@@ -33,7 +33,7 @@ SQL are covered in depth in
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
@@ -351,14 +351,14 @@ manual sorting.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
 ## Database Concepts -- End-User Perspective
 
 Relational database design, ER diagrams, normalisation, and SQL are covered in
-[../3-programming-and-databases/2_programming-and-databases](/ict/3-programming-and-databases/2_programming-and-databases/).
+[../3-programming-and-databases/2_programming-and-databases](/ict/3-programming-and-databases/programming-and-databases/).
 This section covers database usage From the perspective of an end-user interacting with a DBMS
 application (e.g., Microsoft Access).
 
@@ -477,7 +477,7 @@ Reports present data in a formatted, printable layout suitable for analysis and 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
@@ -533,7 +533,7 @@ professional publications such as brochures, newsletters, magazines, and books.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
@@ -585,7 +585,7 @@ Visual presentations.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
@@ -703,7 +703,7 @@ chart in Word updates automatically.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
@@ -801,7 +801,7 @@ enabling macros in downloaded documents.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
@@ -853,7 +853,7 @@ enabling macros in downloaded documents.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
@@ -1069,12 +1069,12 @@ productivity, including key principles and practical applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/1_office-automation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "5 Office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation"}, {"name": "1_office Automation", "url": "https://dse.wyattau.com/ict/5-office-automation/office-automation"}]
 }
 </script>
 
 ## Cross-References
 
-- [System Lifecycle](/ict/6-system-lifecycle/1_system-lifecycle/) explains the planning and implementation processes used to deploy office automation systems.
-- [Web Development and Multimedia](/ict/7-web-and-multimedia/1_web-development-and-multimedia/) covers more advanced computing applications that build on office automation skills.
-- [Data Representation](/ict/1-data-representation/1_data-representation/) provides the foundational data concepts that office automation software processes and stores.
+- [System Lifecycle](/ict/6-system-lifecycle/system-lifecycle/) explains the planning and implementation processes used to deploy office automation systems.
+- [Web Development and Multimedia](/ict/7-web-and-multimedia/web-development-and-multimedia/) covers more advanced computing applications that build on office automation skills.
+- [Data Representation](/ict/1-data-representation/data-representation/) provides the foundational data concepts that office automation software processes and stores.

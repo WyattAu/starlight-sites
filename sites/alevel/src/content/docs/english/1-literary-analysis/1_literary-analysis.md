@@ -16,7 +16,7 @@ description: "A-Level English Literary Analysis notes covering key definitions, 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "1 Literary Analysis", "url": "https://alevel.wyattau.com/english/1-literary-analysis"}, {"name": "1_literary Analysis", "url": "https://alevel.wyattau.com/english/1-literary-analysis/1_literary-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "1 Literary Analysis", "url": "https://alevel.wyattau.com/english/1-literary-analysis"}, {"name": "1_literary Analysis", "url": "https://alevel.wyattau.com/english/1-literary-analysis/literary-analysis"}]
 }
 </script>
 
@@ -328,4 +328,4 @@ silence.
 
 - [Literary Analysis](./)
 - [A-Level English](/)
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)

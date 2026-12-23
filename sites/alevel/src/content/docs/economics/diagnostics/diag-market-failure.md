@@ -476,7 +476,7 @@ unintended consequences that make the original problem worse.
 
 - **[Demand and Supply](/economics/diagnostics/diag-demand-supply/):** Market failure occurs when allocation is inefficient
 - **[Theory of the Firm](/economics/diagnostics/diag-theory-of-the-firm/):** Firm behaviour relates to market structure
-- **[Fiscal Policy](/economics/macro/04-fiscal-policy/):** Government intervention corrects failures
+- **[Fiscal Policy](/economics/macro/fiscal-policy/):** Government intervention corrects failures
 
 ## Related in this track
 

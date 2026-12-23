@@ -13,7 +13,7 @@ categories: "- DSE - Economics"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -43,7 +43,7 @@ The continuum of market structures runs from perfect competition (maximum compet
 
 This file assumes familiarity with cost curves (`TC`, `ATC`, `AVC`, `MC`) and revenue curves (`TR`
 `AR`, `MR`) from
-[../2-demand-supply-markets/1_demand-supply-and-markets](/economics/2-demand-supply-markets/1_demand-supply-and-markets/).
+[../2-demand-supply-markets/1_demand-supply-and-markets](/economics/2-demand-supply-markets/demand-supply-and-markets/).
 
 ---
 
@@ -52,7 +52,7 @@ This file assumes familiarity with cost curves (`TC`, `ATC`, `AVC`, `MC`) and re
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -104,7 +104,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -319,7 +319,7 @@ The long-run industry supply curve may be:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -510,7 +510,7 @@ It is a pure loss to society.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -595,7 +595,7 @@ Price discrimination is not unambiguously harmful:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -747,7 +747,7 @@ Advertising is a central feature of monopolistic competition. Its effects are de
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -889,7 +889,7 @@ Changes price first, and other firms follow. The leading firm is not necessarily
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -965,7 +965,7 @@ relationship between market structure and dynamic efficiency is complex and cont
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -1012,7 +1012,7 @@ with one firm but perfectly contestable conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -1078,7 +1078,7 @@ with one firm but perfectly contestable conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -1470,7 +1470,7 @@ For `P \gt 0`: `Q = P/10`.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -1687,7 +1687,7 @@ Using the quadratic formula: `Q = (80 \pm \sqrt{6400 - 2400}) / 2 = (80 \pm 63.2
 </details>
 
 If you get this wrong, revise:
-[Natural Monopoly: Detailed Analysis](/economics/3-market-structure/1_market-structure/)
+[Natural Monopoly: Detailed Analysis](/economics/3-market-structure/market-structure/)
 
 ### Problem 8: Contestable Markets
 
@@ -1728,7 +1728,7 @@ If you get this wrong, revise: [Contestable Markets Theory](#contestable-markets
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -1841,7 +1841,7 @@ must optimally respond by producing less. The Leader effectively captures a larg
 
 </details>
 
-If you get this wrong, revise: [Oligopoly Models](/economics/3-market-structure/1_market-structure/)
+If you get this wrong, revise: [Oligopoly Models](/economics/3-market-structure/market-structure/)
 
 ### Problem 11: Natural Monopoly Regulation in Practice
 
@@ -1904,7 +1904,7 @@ regulation, representing a hybrid approach.
 
 </details>
 
-If you get this wrong, revise: [Regulation of Monopoly](/economics/3-market-structure/1_market-structure/)
+If you get this wrong, revise: [Regulation of Monopoly](/economics/3-market-structure/market-structure/)
 
 ### Problem 12: Monopolistic Competition and Advertising
 
@@ -1978,7 +1978,7 @@ If you get this wrong, revise: [Monopolistic Competition](#monopolistic-competit
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/1_market-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "3 Market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure"}, {"name": "1_market Structure", "url": "https://dse.wyattau.com/economics/3-market-structure/market-structure"}]
 }
 </script>
 
@@ -2048,7 +2048,7 @@ more difficult to coordinate; (iv) the probability of detection is lower.
 
 </details>
 
-If you get this wrong, revise: [Oligopoly and Game Theory](/economics/3-market-structure/1_market-structure/)
+If you get this wrong, revise: [Oligopoly and Game Theory](/economics/3-market-structure/market-structure/)
 
 ### Problem 14: Perfect Competition Long-Run Industry Supply
 
@@ -2092,7 +2092,7 @@ prices are unaffected by industry scale.
 
 </details>
 
-If you get this wrong, revise: [Long-Run Supply](/economics/3-market-structure/1_market-structure/)
+If you get this wrong, revise: [Long-Run Supply](/economics/3-market-structure/market-structure/)
 
 ### Problem 15: Monopoly and Price Discrimination in Hong Kong
 
@@ -2165,7 +2165,7 @@ environmental objectives. The HK Electric Scheme of Control includes provisions 
 ensure fairness.
 
 If you get this wrong, revise:
-[Price Discrimination and Regulation](/economics/3-market-structure/1_market-structure/)
+[Price Discrimination and Regulation](/economics/3-market-structure/market-structure/)
 
 </details>
 

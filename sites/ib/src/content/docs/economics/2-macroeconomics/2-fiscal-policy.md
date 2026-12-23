@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "2 Macroeconomics", "url": "https://ib.wyattau.com/economics/2-macroeconomics"}, {"name": "2 Fiscal Policy", "url": "https://ib.wyattau.com/economics/2-macroeconomics/2-fiscal-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "2 Macroeconomics", "url": "https://ib.wyattau.com/economics/2-macroeconomics"}, {"name": "2 Fiscal Policy", "url": "https://ib.wyattau.com/economics/2-macroeconomics/fiscal-policy"}]
 }
 </script>
 
@@ -401,12 +401,12 @@ $200$ billion, full crowding out has occurred and the fiscal policy is ineffecti
 
 ## Cross-References
 
-- **[National Income](/economics/2-macroeconomics/1-national-income/):** Fiscal policy affects national income
-- **[Market Failure](/economics/1-microeconomics/3-market-failure/):** Spending addresses failures
-- **[Exchange Rates](/economics/3-international-economics/2-exchange-rates/):** Policy influences exchange rates
+- **[National Income](/economics/2-macroeconomics/national-income/):** Fiscal policy affects national income
+- **[Market Failure](/economics/1-microeconomics/market-failure/):** Spending addresses failures
+- **[Exchange Rates](/economics/3-international-economics/exchange-rates/):** Policy influences exchange rates
 
 ## Related in this track
 
-- [Monetary Policy](/economics/2-macroeconomics/3-monetary-policy/)
-- [National Income](/economics/2-macroeconomics/1-national-income/)
-- [Supply-Side Policy](/economics/2-macroeconomics/4-supply-side-policy/)
+- [Monetary Policy](/economics/2-macroeconomics/monetary-policy/)
+- [National Income](/economics/2-macroeconomics/national-income/)
+- [Supply-Side Policy](/economics/2-macroeconomics/supply-side-policy/)

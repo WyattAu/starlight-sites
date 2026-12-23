@@ -11,7 +11,7 @@ description: "maps keys to values. It is not part of the hierarchy, it models a 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "04 Collections", "url": "https://java.wyattau.com/04-collections"}, {"name": "02 Maps And Sets", "url": "https://java.wyattau.com/04-collections/02-maps-and-sets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "04 Collections", "url": "https://java.wyattau.com/04-collections"}, {"name": "02 Maps And Sets", "url": "https://java.wyattau.com/04-collections/maps-and-sets"}]
 }
 </script>
 
@@ -999,6 +999,6 @@ Maps associate keys with values, and Sets enforce uniqueness -- both rely on equ
 
 ## Cross-References
 
-- [Collections Framework](/04-collections/01-collections-framework/) -- List, Queue, and collection hierarchy
-- [Concurrency](/06-concurrency/01-concurrency/) -- ConcurrentHashMap and concurrent collections
-- [Streams API](/05-streams/01-streams-api/) -- stream operations on maps and sets
+- [Collections Framework](/04-collections/collections-framework/) -- List, Queue, and collection hierarchy
+- [Concurrency](/06-concurrency/concurrency/) -- ConcurrentHashMap and concurrent collections
+- [Streams API](/05-streams/streams-api/) -- stream operations on maps and sets

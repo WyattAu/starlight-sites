@@ -13,7 +13,7 @@ This section covers microeconomic and macroeconomic theory, from market structur
 
 ## Topics
 
-- [1_fiscal And Monetary Policy](/economics/6-government-policy/1_fiscal-and-monetary-policy/)
+- [1_fiscal And Monetary Policy](/economics/6-government-policy/fiscal-and-monetary-policy/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Market Failure and Government Intervention](/economics/4-market-failure/1_market-failure-and-government-intervention/)
+- [Market Failure and Government Intervention](/economics/4-market-failure/market-failure-and-government-intervention/)
 - [Fiscal and Monetary Policy -- Diagnostic Tests](/economics/diagnostics/diag-fiscal-monetary-policy/)

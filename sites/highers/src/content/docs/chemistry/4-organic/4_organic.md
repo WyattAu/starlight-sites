@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -330,7 +330,7 @@ $\mathrm{CH_3\mathrm{COOCH_2\mathrm{CH_3}}} + \mathrm{NaOH} \to \mathrm{CH_3\mat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -467,7 +467,7 @@ Images that rotate plane-polarised light in opposite directions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -497,7 +497,7 @@ Images that rotate plane-polarised light in opposite directions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -556,7 +556,7 @@ Images that rotate plane-polarised light in opposite directions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -636,7 +636,7 @@ This example illustrates the limitations of certain synthetic routes at Higher l
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -669,7 +669,7 @@ This example illustrates the limitations of certain synthetic routes at Higher l
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -707,7 +707,7 @@ Advantages: renewable, carbon-neutral. Disadvantages: land use competition, lowe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -755,7 +755,7 @@ For $\mathrm{C_3\mathrm{H_6\mathrm{O}}}$ ($M_r = 58$):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -790,7 +790,7 @@ Three proton environments:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -841,7 +841,7 @@ cancelling dipoles.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -905,7 +905,7 @@ carboxylic acid, providing a route to chain-elongated compounds.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/4_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "4 Organic", "url": "https://highers.wyattau.com/chemistry/4-organic"}, {"name": "4_organic", "url": "https://highers.wyattau.com/chemistry/4-organic/organic"}]
 }
 </script>
 
@@ -954,7 +954,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)

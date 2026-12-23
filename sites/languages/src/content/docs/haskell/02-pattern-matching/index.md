@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [1_pattern Matching](/haskell/02-pattern-matching/1_pattern-matching/)
+- [1_pattern Matching](/haskell/02-pattern-matching/pattern-matching/)
 
 ## Learning Objectives
 
@@ -57,5 +57,5 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## See also
 
-- [Pattern Matching](/dart/07-dart3-features/01-pattern-matching/)
-- [Basics and Pattern Matching](/elixir/01-basics/1_basics-and-pattern-matching/)
+- [Pattern Matching](/dart/07-dart3-features/pattern-matching/)
+- [Basics and Pattern Matching](/elixir/01-basics/basics-and-pattern-matching/)

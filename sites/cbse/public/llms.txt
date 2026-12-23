@@ -23,8 +23,8 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Chemistry
 
-- [Colligative Properties](https://cbse.wyattau.com/chemistry/solutions/01-colligative-properties/)
-- [Crystal Structure](https://cbse.wyattau.com/chemistry/solid-state/01-crystal-structure/)
+- [Colligative Properties](https://cbse.wyattau.com/chemistry/solutions/colligative-properties/)
+- [Crystal Structure](https://cbse.wyattau.com/chemistry/solid-state/crystal-structure/)
 - [Index](https://cbse.wyattau.com/chemistry/alcohols/)
 - [Index](https://cbse.wyattau.com/chemistry/aldehydes/)
 - [Index](https://cbse.wyattau.com/chemistry/amines/)
@@ -55,13 +55,13 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Index](https://cbse.wyattau.com/mathematics/matrices/)
 - [Index](https://cbse.wyattau.com/mathematics/probability/)
 - [Index](https://cbse.wyattau.com/mathematics/relations-functions/)
-- [Matrix Operations](https://cbse.wyattau.com/mathematics/matrices/01-matrix-operations/)
-- [Types Of Relations](https://cbse.wyattau.com/mathematics/relations-functions/01-types-of-relations/)
+- [Matrix Operations](https://cbse.wyattau.com/mathematics/matrices/matrix-operations/)
+- [Types Of Relations](https://cbse.wyattau.com/mathematics/relations-functions/types-of-relations/)
 
 ## Physics
 
-- [Electric Charge](https://cbse.wyattau.com/physics/electrostatics/01-electric-charge/)
-- [Electric Field](https://cbse.wyattau.com/physics/electrostatics/02-electric-field/)
+- [Electric Charge](https://cbse.wyattau.com/physics/electrostatics/electric-charge/)
+- [Electric Field](https://cbse.wyattau.com/physics/electrostatics/electric-field/)
 - [Index](https://cbse.wyattau.com/physics/atoms-nuclei/)
 - [Index](https://cbse.wyattau.com/physics/current-electricity/)
 - [Index](https://cbse.wyattau.com/physics/dual-nature/)
@@ -70,6 +70,6 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Index](https://cbse.wyattau.com/physics/mechanics/)
 - [Index](https://cbse.wyattau.com/physics/optics/)
 - [Index](https://cbse.wyattau.com/physics/semiconductor/)
-- [Laws Of Motion](https://cbse.wyattau.com/physics/mechanics/01-laws-of-motion/)
-- [Rotational Motion](https://cbse.wyattau.com/physics/mechanics/03-rotational-motion/)
-- [Work Energy Power](https://cbse.wyattau.com/physics/mechanics/02-work-energy-power/)
+- [Laws Of Motion](https://cbse.wyattau.com/physics/mechanics/laws-of-motion/)
+- [Rotational Motion](https://cbse.wyattau.com/physics/mechanics/rotational-motion/)
+- [Work Energy Power](https://cbse.wyattau.com/physics/mechanics/work-energy-power/)

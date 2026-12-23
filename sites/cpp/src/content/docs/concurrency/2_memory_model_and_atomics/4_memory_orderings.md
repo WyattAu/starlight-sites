@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://cpp.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "4_memory_orderings", "url": "https://cpp.wyattau.com/concurrency/2_memory_model_and_atomics/4_memory_orderings"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "2_memory_model_and_atomics", "url": "https://cpp.wyattau.com/concurrency/2_memory_model_and_atomics"}, {"name": "4_memory_orderings", "url": "https://cpp.wyattau.com/concurrency/2_memory_model_and_atomics/memory_orderings"}]
 }
 </script>
 
@@ -565,7 +565,7 @@ Memory orderings are like traffic rules for data. Relaxed ordering is like a cou
 
 ## Related in this track
 
-- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/3_atomic_operations/)
-- [Cache Coherency (MESI) and False Sharing](/concurrency/2_memory_model_and_atomics/2_cache_coherency/)
-- [Compare-and-Swap (CAS) Loops](/concurrency/2_memory_model_and_atomics/5_cas_loops/)
-- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/1_instruction_reordering/)
+- [Atomic Operations and Lock-Free Programming](/concurrency/2_memory_model_and_atomics/atomic_operations/)
+- [Cache Coherency (MESI) and False Sharing](/concurrency/2_memory_model_and_atomics/cache_coherency/)
+- [Compare-and-Swap (CAS) Loops](/concurrency/2_memory_model_and_atomics/cas_loops/)
+- [Instruction Reordering and Happens-Before](/concurrency/2_memory_model_and_atomics/instruction_reordering/)

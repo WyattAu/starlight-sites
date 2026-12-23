@@ -186,5 +186,5 @@ This page includes:
 ## See Also
 
 - [Computer Science](..)
-- [Network Fundamentals](/computer-science/networks/01-network-fundamentals/)
-- [Network Security](/computer-science/networks/02-network-security/)
+- [Network Fundamentals](/computer-science/networks/network-fundamentals/)
+- [Network Security](/computer-science/networks/network-security/)

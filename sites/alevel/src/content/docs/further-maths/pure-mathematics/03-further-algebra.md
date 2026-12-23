@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -802,7 +802,7 @@ Verification: $(x-1)(x-2)(x-3) = x^3 - 6x^2 + 11x - 6$. ✓
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -936,7 +936,7 @@ Similarly: $y = \dfrac{5}{3}$ and $z = \dfrac{1}{6}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -951,7 +951,7 @@ Partial fractions are the algebraic equivalent of decomposing a complex signal i
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -976,7 +976,7 @@ Partial fractions are the algebraic equivalent of decomposing a complex signal i
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -1088,7 +1088,7 @@ $\boxed{\sqrt{1.02} \approx 1.009950}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -1103,7 +1103,7 @@ The roots of unity and De Moivre's theorem connect algebra to complex numbers. S
 
 Vieta's formulae are closely related to the characteristic equation of a matrix: the sum of
 eigenvalues equals the trace, and the product equals the determinant. See
-[Matrices](/further-maths/pure-mathematics/02-matrices/).
+[Matrices](/further-maths/pure-mathematics/matrices/).
 
 ### 11.3 Series and calculus
 
@@ -1118,7 +1118,7 @@ Used extensively in integration and differentiation. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -1145,7 +1145,7 @@ Used extensively in integration and differentiation. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -1217,7 +1217,7 @@ $\alpha^3 + \beta^3 + \gamma^3 = \boxed{-3q}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -1267,7 +1267,7 @@ either includes or excludes a specific object.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/03-further-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "03 Further Algebra", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-algebra"}]
 }
 </script>
 
@@ -1324,7 +1324,7 @@ $\blacksquare$
 
 ## Related in this track
 
-- [Complex Numbers](/further-maths/pure-mathematics/01-complex-numbers/)
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/)
-- [Matrices](/further-maths/pure-mathematics/02-matrices/)
-- [Vectors in 3D](/further-maths/pure-mathematics/09-vectors-in-3d/)
+- [Complex Numbers](/further-maths/pure-mathematics/complex-numbers/)
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/)
+- [Matrices](/further-maths/pure-mathematics/matrices/)
+- [Vectors in 3D](/further-maths/pure-mathematics/vectors-in-3d/)

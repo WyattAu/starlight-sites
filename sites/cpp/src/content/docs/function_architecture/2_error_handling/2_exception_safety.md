@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "2_error_handling", "url": "https://cpp.wyattau.com/function_architecture/2_error_handling"}, {"name": "2_exception_safety", "url": "https://cpp.wyattau.com/function_architecture/2_error_handling/2_exception_safety"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "2_error_handling", "url": "https://cpp.wyattau.com/function_architecture/2_error_handling"}, {"name": "2_exception_safety", "url": "https://cpp.wyattau.com/function_architecture/2_error_handling/exception_safety"}]
 }
 </script>
 
@@ -674,7 +674,7 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Related in this track
 
-- [Algebraic Error Handling, std::optional and std::variant](/function_architecture/2_error_handling/4_optional_variant/)
-- [Monadic Error Handling, std::expected](/function_architecture/2_error_handling/5_expected/)
-- [The Itanium Exception ABI](/function_architecture/2_error_handling/1_exception_abi/)
-- [The noexcept Specifier](/function_architecture/2_error_handling/3_noexcept/)
+- [Algebraic Error Handling, std::optional and std::variant](/function_architecture/2_error_handling/optional_variant/)
+- [Monadic Error Handling, std::expected](/function_architecture/2_error_handling/expected/)
+- [The Itanium Exception ABI](/function_architecture/2_error_handling/exception_abi/)
+- [The noexcept Specifier](/function_architecture/2_error_handling/noexcept/)

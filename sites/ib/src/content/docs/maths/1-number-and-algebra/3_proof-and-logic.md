@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/3_proof-and-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/proof-and-logic"}]
 }
 </script>
 
@@ -287,7 +287,7 @@ is false (there are infinitely many primes), so the original statement is true.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/3_proof-and-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/proof-and-logic"}]
 }
 </script>
 
@@ -667,7 +667,7 @@ statement is false.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/3_proof-and-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/proof-and-logic"}]
 }
 </script>
 
@@ -910,7 +910,7 @@ substituting back gives the result.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/3_proof-and-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/proof-and-logic"}]
 }
 </script>
 
@@ -1176,7 +1176,7 @@ So $\gcd(252, 105) = 21 = 5 \cdot 105 + (-2) \cdot 252$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/3_proof-and-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/proof-and-logic"}]
 }
 </script>
 
@@ -1362,7 +1362,7 @@ preserved.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/3_proof-and-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/proof-and-logic"}]
 }
 </script>
 
@@ -1441,7 +1441,7 @@ Transitivity of divisibility, $n \mid (a-b)$. Therefore $a \equiv b \pmod{n}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/3_proof-and-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "3_proof And Logic", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/proof-and-logic"}]
 }
 </script>
 
@@ -1489,12 +1489,12 @@ $$x^2 - 1 = 9 \implies x^2 = 10 \implies x = \sqrt{10}$$ (since $x > 1$)
 | Topic             | Site    | Link                                                                                         |
 | ----------------- | ------- | -------------------------------------------------------------------------------------------- |
 | [Proof and Logic] | A-Level | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/maths/pure-mathematics/13-proof) |
-| [Proof and Logic] | IB      | [View](https://ib.wyattau.com/maths/1-number-and-algebra/3_proof-and-logic/)          |
+| [Proof and Logic] | IB      | [View](https://ib.wyattau.com/maths/1-number-and-algebra/proof-and-logic/)          |
 
 </div>
 
 ## See Also
 
 - [Number And Algebra](./)
-- [Number and Algebra](/maths/1-number-and-algebra/1_number-and-algebra/)
-- [Complex Numbers](/maths/1-number-and-algebra/2_complex-numbers/)
+- [Number and Algebra](/maths/1-number-and-algebra/number-and-algebra/)
+- [Complex Numbers](/maths/1-number-and-algebra/complex-numbers/)

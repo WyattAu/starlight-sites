@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [1_databases](/computer-science/6-resource-management/1_databases/)
+- [1_databases](/computer-science/6-resource-management/databases/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Abstraction and Data Management](/computer-science/5-abstract-data-structures/1_abstraction-and-data-management/)
-- [System Design](/computer-science/1-system-fundamentals/1_system-design/)
+- [Abstraction and Data Management](/computer-science/5-abstract-data-structures/abstraction-and-data-management/)
+- [System Design](/computer-science/1-system-fundamentals/system-design/)

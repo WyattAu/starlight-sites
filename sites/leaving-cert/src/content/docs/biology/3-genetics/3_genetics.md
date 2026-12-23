@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://leaving-cert.wyattau.com/biology/3-genetics"}, {"name": "3_genetics", "url": "https://leaving-cert.wyattau.com/biology/3-genetics/3_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Biology", "url": "https://leaving-cert.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://leaving-cert.wyattau.com/biology/3-genetics"}, {"name": "3_genetics", "url": "https://leaving-cert.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -783,7 +783,7 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)

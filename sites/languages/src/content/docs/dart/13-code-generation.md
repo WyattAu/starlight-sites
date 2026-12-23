@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/code-generation"}]
 }
 </script>
 
@@ -64,7 +64,7 @@ Annotations (your code)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/code-generation"}]
 }
 </script>
 
@@ -191,7 +191,7 @@ global_options:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/code-generation"}]
 }
 </script>
 
@@ -396,7 +396,7 @@ class Product with _$Product {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/code-generation"}]
 }
 </script>
 
@@ -677,7 +677,7 @@ class Task {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/code-generation"}]
 }
 </script>
 
@@ -743,7 +743,7 @@ class User with _$User {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/code-generation"}]
 }
 </script>
 
@@ -840,7 +840,7 @@ targets:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/code-generation"}]
 }
 </script>
 
@@ -964,7 +964,7 @@ test: generate
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "13 Code Generation", "url": "https://languages.wyattau.com/dart/code-generation"}]
 }
 </script>
 
@@ -1152,12 +1152,12 @@ implementation, and key applications.
 ## See Also
 
 - [Dart](./)
-- [Introduction to Dart & Flutter](/dart/01-intro/)
-- [Best Practices](/dart/04-best-practices/)
+- [Introduction to Dart & Flutter](/dart/intro/)
+- [Best Practices](/dart/best-practices/)
 
 ## Related in this track
 
-- [Best Practices](/dart/04-best-practices/)
-- [Dependency Injection](/dart/12-dependency-injection/)
-- [Error Handling](/dart/08-error-handling/)
-- [FFI and Advanced Topics](/dart/09-ffi-and-advanced/)
+- [Best Practices](/dart/best-practices/)
+- [Dependency Injection](/dart/dependency-injection/)
+- [Error Handling](/dart/error-handling/)
+- [FFI and Advanced Topics](/dart/ffi-and-advanced/)

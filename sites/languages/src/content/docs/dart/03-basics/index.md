@@ -13,8 +13,8 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Entrypoint](/dart/03-basics/01-entrypoint/)
-- [Variables](/dart/03-basics/02-variables/)
+- [Entrypoint](/dart/03-basics/entrypoint/)
+- [Variables](/dart/03-basics/variables/)
 
 ## Learning Objectives
 

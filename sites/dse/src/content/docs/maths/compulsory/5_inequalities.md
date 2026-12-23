@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/5_inequalities"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/inequalities"}]
 }
 </script>
 
@@ -352,7 +352,7 @@ Intersection: $(-\infty, 3)$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/5_inequalities"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/inequalities"}]
 }
 </script>
 
@@ -531,7 +531,7 @@ Inequalities with other DSE mathematics topics to test synthesis under exam cond
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/5_inequalities"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/inequalities"}]
 }
 </script>
 
@@ -579,7 +579,7 @@ Solution: $(-\infty, -2] \cup (-1, 1]$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/5_inequalities"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/inequalities"}]
 }
 </script>
 
@@ -615,7 +615,7 @@ figures.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/5_inequalities"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/inequalities"}]
 }
 </script>
 
@@ -701,7 +701,7 @@ Intersection: $(0, 5]$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/5_inequalities"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "5_inequalities", "url": "https://dse.wyattau.com/maths/compulsory/inequalities"}]
 }
 </script>
 
@@ -864,7 +864,7 @@ $\blacksquare$
 | Topic                        | Site    | Link                                                                                                              |
 | ---------------------------- | ------- | ----------------------------------------------------------------------------------------------------------------- |
 | [Equations and Inequalities] | A-Level | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/maths/pure-mathematics/03-equations-and-inequalities) |
-| [Equations and Inequalities] | DSE     | [View](https://dse.wyattau.com/maths/compulsory/5_inequalities/)                                          |
+| [Equations and Inequalities] | DSE     | [View](https://dse.wyattau.com/maths/compulsory/inequalities/)                                          |
 
 </div>
 
@@ -882,7 +882,7 @@ Behind every scientific discovery and technological innovation lies mathematics.
 
 ## Related in this track
 
-- [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/)
-- [Dispersion](/maths/compulsory/12_dispersion/)
-- [Functions (Advanced)](/maths/compulsory/2_functions-advanced/)
-- [Geometries](/maths/compulsory/8_geometries/)
+- [Coordinate Geometry](/maths/compulsory/coordinate-geometry/)
+- [Dispersion](/maths/compulsory/dispersion/)
+- [Functions (Advanced)](/maths/compulsory/functions-advanced/)
+- [Geometries](/maths/compulsory/geometries/)

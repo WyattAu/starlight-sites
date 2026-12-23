@@ -11,7 +11,7 @@ description: "The module is the standard way to serialize Python objects to JSON
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "05 Standard Library", "url": "https://languages.wyattau.com/python/05-standard-library"}, {"name": "04 Serialization", "url": "https://languages.wyattau.com/python/05-standard-library/04-serialization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "05 Standard Library", "url": "https://languages.wyattau.com/python/05-standard-library"}, {"name": "04 Serialization", "url": "https://languages.wyattau.com/python/05-standard-library/serialization"}]
 }
 </script>
 
@@ -960,14 +960,14 @@ linked above.
 
 ## Cross-References
 
-- [Essential Modules](/python/05-standard-library/01-essential-modules/): Covers the core Python modules that provide foundational functionality, including data structures used in serialization.
-- [File I/O](/python/05-standard-library/02-file-io/): Shows how to read and write files, which is essential for saving and loading serialized data.
-- [CLI Tools](/python/05-standard-library/03-cli-tools/): Demonstrates how to use command-line interfaces to process and transform serialized data.
-- [Data Validation](/python/08-advanced-topics/02-data-validation/): Explains how to validate serialized data using Pydantic models and other validation techniques.
+- [Essential Modules](/python/05-standard-library/essential-modules/): Covers the core Python modules that provide foundational functionality, including data structures used in serialization.
+- [File I/O](/python/05-standard-library/file-io/): Shows how to read and write files, which is essential for saving and loading serialized data.
+- [CLI Tools](/python/05-standard-library/cli-tools/): Demonstrates how to use command-line interfaces to process and transform serialized data.
+- [Data Validation](/python/08-advanced-topics/data-validation/): Explains how to validate serialized data using Pydantic models and other validation techniques.
 
 ## Related in this track
 
-- [CLI Tools](/python/05-standard-library/03-cli-tools/)
-- [Concurrency Primitives](/python/05-standard-library/05-concurrency-primitives/)
-- [Essential Modules](/python/05-standard-library/01-essential-modules/)
-- [File I/O](/python/05-standard-library/02-file-io/)
+- [CLI Tools](/python/05-standard-library/cli-tools/)
+- [Concurrency Primitives](/python/05-standard-library/concurrency-primitives/)
+- [Essential Modules](/python/05-standard-library/essential-modules/)
+- [File I/O](/python/05-standard-library/file-io/)

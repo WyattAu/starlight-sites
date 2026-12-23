@@ -11,7 +11,7 @@ description: "This resource is created as a aggregation of best practices in Dar
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "01 Intro", "url": "https://dart.wyattau.com/01-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "01 Intro", "url": "https://dart.wyattau.com/intro"}]
 }
 </script>
 
@@ -411,14 +411,14 @@ Dart is a language designed for building user interfaces, particularly with Flut
 
 ## Cross-References
 
-- [Entry Point](/03-basics/01-entrypoint/) -- main() and basic types
-- [Async and Futures](/05-async/01-async-and-futures/) -- Future, Stream, and async/await
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- Dart 3 pattern matching
+- [Entry Point](/03-basics/entrypoint/) -- main() and basic types
+- [Async and Futures](/05-async/async-and-futures/) -- Future, Stream, and async/await
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- Dart 3 pattern matching
 :::
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)

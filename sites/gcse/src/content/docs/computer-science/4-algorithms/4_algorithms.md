@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Computer Science", "url": "https://gcse.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://gcse.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://gcse.wyattau.com/computer-science/4-algorithms/4_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Computer Science", "url": "https://gcse.wyattau.com/computer-science"}, {"name": "4 Algorithms", "url": "https://gcse.wyattau.com/computer-science/4-algorithms"}, {"name": "4_algorithms", "url": "https://gcse.wyattau.com/computer-science/4-algorithms/algorithms"}]
 }
 </script>
 

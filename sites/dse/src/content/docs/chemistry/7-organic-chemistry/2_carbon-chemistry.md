@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -29,7 +29,7 @@ Hydrocarbons are organic compounds containing only carbon and hydrogen.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -120,7 +120,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -195,7 +195,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -227,7 +227,7 @@ the triple bond.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -249,7 +249,7 @@ A homologous series is a family of organic compounds with:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -278,7 +278,7 @@ A homologous series is a family of organic compounds with:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -328,7 +328,7 @@ Name: **2-chlorobutane**
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -387,7 +387,7 @@ Draw and name all the structural isomers of $\mathrm{C_4H_8}$ that are alkenes.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -437,7 +437,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -482,7 +482,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -518,7 +518,7 @@ $\mathrm{CH_3COOC_2H_5}$: ethyl ethanoate
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -584,7 +584,7 @@ Formed from a diol and a dicarboxylic acid.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -655,7 +655,7 @@ Undigested and acts as dietary fibre.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -689,7 +689,7 @@ Undigested and acts as dietary fibre.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -719,7 +719,7 @@ Undigested and acts as dietary fibre.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "2_carbon Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry"}]
 }
 </script>
 
@@ -918,5 +918,5 @@ $$
 ## See Also
 
 - [Organic Chemistry](./)
-- [Organic Chemistry](/chemistry/7-organic-chemistry/1_organic-chemistry/)
+- [Organic Chemistry](/chemistry/7-organic-chemistry/organic-chemistry/)
 - [DSE Chemistry](/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Maths", "url": "https://gcse.wyattau.com/maths"}, {"name": "1 Number", "url": "https://gcse.wyattau.com/maths/1-number"}, {"name": "1_number", "url": "https://gcse.wyattau.com/maths/1-number/1_number"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Maths", "url": "https://gcse.wyattau.com/maths"}, {"name": "1 Number", "url": "https://gcse.wyattau.com/maths/1-number"}, {"name": "1_number", "url": "https://gcse.wyattau.com/maths/1-number/number"}]
 }
 </script>
 

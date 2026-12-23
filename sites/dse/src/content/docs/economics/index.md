@@ -64,28 +64,28 @@ curriculum structure.
 
 ## Microeconomics
 
-- **[Basic Economic Concepts](/economics/1-basic-economic-concepts/1_basic-economic-concepts/)** -- Scarcity,
+- **[Basic Economic Concepts](/economics/1-basic-economic-concepts/basic-economic-concepts/)** -- Scarcity,
   opportunity cost, production possibility frontier, specialisation, division of labour, and
   economic systems
-- **[Demand, Supply, and Markets](/economics/2-demand-supply-markets/1_demand-supply-and-markets/)** -- Demand
+- **[Demand, Supply, and Markets](/economics/2-demand-supply-markets/demand-supply-and-markets/)** -- Demand
   and supply analysis, market equilibrium, elasticity, government intervention, and market failure
-- **[Market Failure and Government Intervention](/economics/4-market-failure/1_market-failure-and-government-intervention/)**
+- **[Market Failure and Government Intervention](/economics/4-market-failure/market-failure-and-government-intervention/)**
   -- Externalities, public goods, information asymmetry, taxation, and regulation
-- **[Market Structure and Theory of the Firm](/economics/3-market-structure/1_market-structure/)** -- Perfect
+- **[Market Structure and Theory of the Firm](/economics/3-market-structure/market-structure/)** -- Perfect
   competition, monopoly, oligopoly, monopolistic competition, and profit maximisation
 
 ## Macroeconomics
 
-- **[National Income and Macroeconomic Indicators](/economics/5-macroeconomic-indicators/1_national-income/)**
+- **[National Income and Macroeconomic Indicators](/economics/5-macroeconomic-indicators/national-income/)**
   -- GDP measurement, inflation, unemployment, economic growth, and living standards
-- **[Fiscal and Monetary Policy](/economics/6-government-policy/1_fiscal-and-monetary-policy/)** -- Government
+- **[Fiscal and Monetary Policy](/economics/6-government-policy/fiscal-and-monetary-policy/)** -- Government
   spending, taxation, money supply, interest rates, inflation, and unemployment
-- **[Money and Banking](/economics/8-money-and-banking/1_money-and-banking/)** -- Functions of money, banking
+- **[Money and Banking](/economics/8-money-and-banking/money-and-banking/)** -- Functions of money, banking
   system, money creation, central bank roles, and monetary policy transmission
 
 ## International Economics
 
-- **[International Trade and Finance](/economics/7-international-trade/1_international-trade-and-finance/)**
+- **[International Trade and Finance](/economics/7-international-trade/international-trade-and-finance/)**
   -- Comparative advantage, trade policies, balance of payments, exchange rates, and trading blocs
 
 ## Related Content

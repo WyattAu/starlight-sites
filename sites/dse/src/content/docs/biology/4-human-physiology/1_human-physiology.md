@@ -11,7 +11,7 @@ categories: [DSE, Biology]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -117,7 +117,7 @@ efficient during intense exercise.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -309,7 +309,7 @@ water.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -444,7 +444,7 @@ Forming carboxyhaemoglobin, which is stable and does not readily release the CO.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -654,7 +654,7 @@ A **left shift** = higher affinity for O$_2$ = less O$_2$ released to tissues.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -805,7 +805,7 @@ rate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -930,7 +930,7 @@ A reflex arc is the pathway taken by nerve impulses in an automatic, involuntary
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1050,7 +1050,7 @@ The skin contains various sensory receptors:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1188,7 +1188,7 @@ solution containing 50 g of glucose. Describe the hormonal response over the nex
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1310,7 +1310,7 @@ The menstrual cycle is approximately 28 days and is controlled by four hormones:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1364,7 +1364,7 @@ The menstrual cycle is approximately 28 days and is controlled by four hormones:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1632,7 +1632,7 @@ vesicles, only the post-synaptic membrane has the specific receptor proteins, an
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1689,7 +1689,7 @@ chemically digest fats. Lipase chemically digests fats.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1741,7 +1741,7 @@ chemically digest fats. Lipase chemically digests fats.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1758,7 +1758,7 @@ Physiology with other biology topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1882,7 +1882,7 @@ arteries, narrowing the lumen and restricting blood flow to the heart muscle.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1942,7 +1942,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -1966,7 +1966,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -2058,7 +2058,7 @@ The mechanism by which glucose is absorbed from the small intestine (and reabsor
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -2102,7 +2102,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/1_human-physiology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "1_human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-physiology"}]
 }
 </script>
 
@@ -2147,12 +2147,12 @@ linked above.
 
 ## Cross-References
 
-- [Human Reproduction and Homeostasis](/biology/4-human-physiology/2_human-reproduction-and-homeostasis/) -- Homeostasis extends the organ system physiology covered here to reproductive and endocrine regulation.
-- [Plant Biology](/biology/5-plant-biology/1_plant-biology/) -- Comparing animal and plant transport systems highlights adaptations to different environments.
-- [Genetics](/biology/3-genetics/1_genetics/) -- Enzyme and protein synthesis underlying physiological processes are encoded by genes.
-- [Organic Chemistry](/chemistry/7-organic-chemistry/1_organic-chemistry/) -- Metabolism of carbohydrates, lipids, and proteins involves organic reaction mechanisms.
+- [Human Reproduction and Homeostasis](/biology/4-human-physiology/human-reproduction-and-homeostasis/) -- Homeostasis extends the organ system physiology covered here to reproductive and endocrine regulation.
+- [Plant Biology](/biology/5-plant-biology/plant-biology/) -- Comparing animal and plant transport systems highlights adaptations to different environments.
+- [Genetics](/biology/3-genetics/genetics/) -- Enzyme and protein synthesis underlying physiological processes are encoded by genes.
+- [Organic Chemistry](/chemistry/7-organic-chemistry/organic-chemistry/) -- Metabolism of carbohydrates, lipids, and proteins involves organic reaction mechanisms.
 
 ## Related in this track
 
-- [Homeostasis](/biology/4-human-physiology/3_homeostasis/)
-- [Human Reproduction and Homeostasis](/biology/4-human-physiology/2_human-reproduction-and-homeostasis/)
+- [Homeostasis](/biology/4-human-physiology/homeostasis/)
+- [Human Reproduction and Homeostasis](/biology/4-human-physiology/human-reproduction-and-homeostasis/)

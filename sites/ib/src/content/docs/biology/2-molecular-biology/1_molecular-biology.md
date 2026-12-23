@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -60,7 +60,7 @@ four hydrogen bonds.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -122,7 +122,7 @@ $\beta$-glucose polymers are straight and form tough structural fibres.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -166,7 +166,7 @@ Salts.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -219,7 +219,7 @@ Causing loss of function. The primary structure (amino acid sequence) is not alt
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -272,7 +272,7 @@ complementary shape of its **active site** to its **substrate**.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -324,7 +324,7 @@ Always pairs with a pyrimidine, maintaining a uniform helix width of $\approx 2\
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -369,7 +369,7 @@ of approximately $10^{-9}$ per base Pair per replication.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -407,7 +407,7 @@ The primary transcript (**pre-mRNA**) undergoes processing:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -455,7 +455,7 @@ A single mRNA can be translated simultaneously by multiple ribosomes, forming a 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -479,7 +479,7 @@ A single mRNA can be translated simultaneously by multiple ribosomes, forming a 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -602,7 +602,7 @@ System (not directly into blood).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -730,7 +730,7 @@ $1400\;\mathrm{bp}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -764,7 +764,7 @@ $1400\;\mathrm{bp}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -899,21 +899,21 @@ $3.5\;\mathrm{J/(g \cdot ^\circ C)}$), calculate: (a) the mass of water evaporat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Cell division and chromosome structure** --> Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/)
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/)
 - **Enzymes in physiological contexts** --> Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/)
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/)
 - **Genetic inheritance and gene expression** --> Review
-  [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/)
+  [.../3-genetics/1_genetics](/biology/3-genetics/genetics/)
 - **Plant biochemistry and photosynthesis** --> Review
-  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/1_plant-biology/)
-- **Evolution and molecular evidence** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/1_ecology/)
+  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/plant-biology/)
+- **Evolution and molecular evidence** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/ecology/)
 
 ---
 
@@ -922,7 +922,7 @@ $3.5\;\mathrm{J/(g \cdot ^\circ C)}$), calculate: (a) the mass of water evaporat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -987,7 +987,7 @@ $\Pi = 2 \times C \times 0.0831 \times T$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -1052,7 +1052,7 @@ Derived from **arachidonic acid** (a 20-carbon polyunsaturated fatty acid) by th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -1132,7 +1132,7 @@ Connective tissues.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -1187,7 +1187,7 @@ repetitive sequences reanneal fastest; unique sequences slowest.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -1253,7 +1253,7 @@ cholesterol and why omega-3 fatty Acids may be beneficial.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -1504,7 +1504,7 @@ and protein folding (hydrophobic core).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -1532,7 +1532,7 @@ and protein folding (hydrophobic core).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -1685,29 +1685,29 @@ microorganisms (bacteria, protozoa) in their digestive tracts that produce cellu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **Enzyme kinetics in detail**: Review
-  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/2_metabolism/) for Michaelis-Menten kinetics,
+  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/metabolism/) for Michaelis-Menten kinetics,
   inhibition types, and enzyme regulation.
 - **DNA replication and transcription**: Review
-  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/) for detailed mechanisms
+  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/) for detailed mechanisms
   of DNA and RNA synthesis.
 - **Cell membranes and lipids**: Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for membrane structure and
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/) for membrane structure and
   the fluid mosaic model.
 - **Protein synthesis**: Review
-  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/) for translation and
+  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/) for translation and
   post-translational modifications.
 - **Immunology and antibody structure**: Review
-  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
   for immunoglobulin structure and antigen-antibody interactions.
 - **Plant biology and carbohydrates**: Review
-  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/1_plant-biology/) for cellulose, starch,
+  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/plant-biology/) for cellulose, starch,
   and transport sugars.
 
 ---
@@ -1717,7 +1717,7 @@ microorganisms (bacteria, protozoa) in their digestive tracts that produce cellu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "2 Molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology"}, {"name": "1_molecular Biology", "url": "https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology"}]
 }
 </script>
 
@@ -1726,7 +1726,7 @@ microorganisms (bacteria, protozoa) in their digestive tracts that produce cellu
 | Topic               | Site    | Link                                                                                   |
 | ------------------- | ------- | -------------------------------------------------------------------------------------- |
 | [Molecular Biology] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/biological-molecules)   |
-| [Molecular Biology] | IB      | [View](https://ib.wyattau.com/biology/2-molecular-biology/1_molecular-biology/) |
+| [Molecular Biology] | IB      | [View](https://ib.wyattau.com/biology/2-molecular-biology/molecular-biology/) |
 
 </div>
 

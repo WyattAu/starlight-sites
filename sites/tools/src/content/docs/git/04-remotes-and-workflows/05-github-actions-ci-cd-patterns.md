@@ -11,7 +11,7 @@ description: "GitHub Actions is an event-driven continuous integration and conti
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -82,7 +82,7 @@ audited for supply-chain security before adoption.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -211,7 +211,7 @@ jobs:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -337,7 +337,7 @@ Behavior at runtime.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -470,7 +470,7 @@ This ensures each PR gets its own concurrency slot, while pushes to the same bra
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -590,7 +590,7 @@ Exceeds 10 GB. Branches can only access caches from the default branch or the sa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -691,7 +691,7 @@ jobs:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -849,7 +849,7 @@ jobs:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -1039,7 +1039,7 @@ jobs:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -1158,7 +1158,7 @@ steps:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -1267,7 +1267,7 @@ Write-only.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -1350,7 +1350,7 @@ Entirely, replacing them with a short-lived token scoped to the specific workflo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -1574,14 +1574,14 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/) -- Understanding Git basics is essential before configuring CI/CD workflows that trigger on commits and branches.
-- [Branching and Merging](/git/03-branching-and-merging/01-branching/) -- Branch protection rules in CI/CD depend on understanding branching strategies and merge workflows.
-- [Pre-commit Framework](/git/05-advanced-topics/09-pre-commit-framework/) -- Pre-commit hooks complement CI/CD by catching issues locally before they reach the pipeline.
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/) -- Understanding Git basics is essential before configuring CI/CD workflows that trigger on commits and branches.
+- [Branching and Merging](/git/03-branching-and-merging/branching/) -- Branch protection rules in CI/CD depend on understanding branching strategies and merge workflows.
+- [Pre-commit Framework](/git/05-advanced-topics/pre-commit-framework/) -- Pre-commit hooks complement CI/CD by catching issues locally before they reach the pipeline.
 - Code Review Practices -- Pull request workflows and review processes integrate with CI checks in GitHub Actions.
 
 ## Related in this track
 
-- [Branching Strategies](/git/04-remotes-and-workflows/02-workflows/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/)
-- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/)
+- [Branching Strategies](/git/04-remotes-and-workflows/workflows/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/)
+- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/transfer-protocols-and-auth/)

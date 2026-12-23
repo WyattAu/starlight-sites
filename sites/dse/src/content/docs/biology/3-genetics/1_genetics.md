@@ -13,7 +13,7 @@ categories: "- DSE - Biology"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -182,7 +182,7 @@ That the parent is homozygous.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -360,7 +360,7 @@ genotype is epistatic because it masks the effect of the B locus.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -461,7 +461,7 @@ Probability that their daughter is a carrier: 1/2.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -501,7 +501,7 @@ gamete Combinations differ between males and females.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -608,7 +608,7 @@ Cross: AaBb x AaBb yields 15 triangular : 1 oval.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -683,7 +683,7 @@ lethal in humans.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -745,7 +745,7 @@ gene per generation. Mutations can be caused by:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -794,7 +794,7 @@ Efficacy and minimise adverse effects.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -920,7 +920,7 @@ identification.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -990,7 +990,7 @@ Different countries have different approaches to GMO regulation:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1060,7 +1060,7 @@ Material within a patient's cells.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1120,7 +1120,7 @@ Material within a patient's cells.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1354,7 +1354,7 @@ a 1-bp insertion in the CFTR gene causes cystic fibrosis).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1475,7 +1475,7 @@ itself is unchanged.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1524,7 +1524,7 @@ zygote has 2n-1 chromosomes (monosomy).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1620,7 +1620,7 @@ these, protein synthesis cannot occur.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1637,7 +1637,7 @@ with other biology topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1703,7 +1703,7 @@ with other biology topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1775,7 +1775,7 @@ with other biology topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1802,7 +1802,7 @@ with other biology topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1898,7 +1898,7 @@ PCR is a technique used to amplify a specific region of DNA in vitro (outside a 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1944,7 +1944,7 @@ PCR is a technique used to amplify a specific region of DNA in vitro (outside a 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://dse.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://dse.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1984,8 +1984,8 @@ and evaluate experimental evidence critically.
 
 ## Cross-References
 
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/) -- Enzyme production and protein synthesis underlying physiological processes are controlled by genes.
-- [Plant Biology](/biology/5-plant-biology/1_plant-biology/) -- Plant breeding and genetic modification connect genetics to agricultural biology.
-- [Organic Chemistry](/chemistry/7-organic-chemistry/1_organic-chemistry/) -- DNA and protein structure are fundamentally organic molecules governed by chemical bonding.
-- [Nuclear Physics](/physics/5-nuclear-physics/1_nuclear-physics/) -- Radiation-induced mutations link nuclear physics to genetic variation.
+- [Human Physiology](/biology/4-human-physiology/human-physiology/) -- Enzyme production and protein synthesis underlying physiological processes are controlled by genes.
+- [Plant Biology](/biology/5-plant-biology/plant-biology/) -- Plant breeding and genetic modification connect genetics to agricultural biology.
+- [Organic Chemistry](/chemistry/7-organic-chemistry/organic-chemistry/) -- DNA and protein structure are fundamentally organic molecules governed by chemical bonding.
+- [Nuclear Physics](/physics/5-nuclear-physics/nuclear-physics/) -- Radiation-induced mutations link nuclear physics to genetic variation.
 :::

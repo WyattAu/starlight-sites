@@ -31,31 +31,31 @@ significant emphasis on mandatory practical activities.
 
 Cell structure, membrane transport, cell division, enzymes, and respiration.
 
-→ **[Full notes](/biology/1-cell/1_cell/)**
+→ **[Full notes](/biology/1-cell/cell/)**
 
 ### Ecology
 
 Ecosystems, food webs, nutrient cycles, population dynamics, and human impact.
 
-→ **[Full notes](/biology/2-ecology/2_ecology/)**
+→ **[Full notes](/biology/2-ecology/ecology/)**
 
 ### Genetics & Evolution
 
 Mendelian genetics, DNA, mutations, natural selection, and evidence for evolution.
 
-→ **[Full notes](/biology/3-genetics/3_genetics/)**
+→ **[Full notes](/biology/3-genetics/genetics/)**
 
 ### Plant Biology
 
 Plant structure, photosynthesis, transport, reproduction, and plant responses.
 
-→ **[Full notes](/biology/4-plant-biology/4_plant-biology/)**
+→ **[Full notes](/biology/4-plant-biology/plant-biology/)**
 
 ### Human Body Systems
 
 Digestive, circulatory, respiratory, nervous, endocrine, and excretory systems.
 
-→ **[Full notes](/biology/5-human-body/5_human-body/)**
+→ **[Full notes](/biology/5-human-body/human-body/)**
 
 ## Study Tips
 
@@ -181,7 +181,7 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)

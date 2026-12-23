@@ -12,7 +12,7 @@ description: "The remedy for endogeneity derived: the IV estimator, two-stage le
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Instrumental Variables and 2SLS", "url": "https://economics.wyattau.com/3-econometrics/4_instrumental-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Instrumental Variables and 2SLS", "url": "https://economics.wyattau.com/3-econometrics/instrumental-variables"}]
 }
 </script>
 
@@ -139,7 +139,7 @@ paper, and the algebra above is the frame it hangs on.
 
 ## Related in this track
 
-- [Consistency and the Failure Modes](/3-econometrics/3_consistency-and-failure-modes/)
-- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/5_inference/)
-- [The Gauss--Markov Theorem](/3-econometrics/2_gauss-markov/)
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/)
+- [Consistency and the Failure Modes](/3-econometrics/consistency-and-failure-modes/)
+- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/inference/)
+- [The Gauss--Markov Theorem](/3-econometrics/gauss-markov/)
+- [The OLS Estimator](/3-econometrics/ols-estimator/)

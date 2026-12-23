@@ -13,7 +13,7 @@ categories: "- DSE - Maths"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -25,9 +25,9 @@ This note assumes the reader is already familiar with:
 - **Linear and quadratic functions**: slopes, intercepts, vertex form, factorisation.
 - **Simple graph transformations**: translation, reflection, and scaling of $y = f(x)$.
 
-These topics are covered in the introductory [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) note. Readers who have completed the DSE compulsory mathematics core should proceed directly; others should review the introductory functions material first.
+These topics are covered in the introductory [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) note. Readers who have completed the DSE compulsory mathematics core should proceed directly; others should review the introductory functions material first.
 
-This note extends the treatment of functions covered in [Functions](/maths/compulsory/1_functions/), focusing on
+This note extends the treatment of functions covered in [Functions](/maths/compulsory/functions/), focusing on
 domain restrictions, composite and inverse functions with non-trivial domains, and graphical
 Transformations.
 
@@ -72,7 +72,7 @@ non-negative: $\mathrm{range}(f) = [0, 2]$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -122,7 +122,7 @@ $\mathrm{dom} = \mathbb{R} \setminus {0}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -166,7 +166,7 @@ Therefore $f^{-1}(x) = \dfrac{x + 3}{2 - x}$ With domain $\mathbb{R} \setminus {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -223,7 +223,7 @@ Domain: $3 - x \geqslant 0 \implies x \leqslant 3$. Range: $[2, \infty)$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -248,7 +248,7 @@ $f(-2) = (-2)^2 = 4$$f(0) = 2(0) + 1 = 1$$f(3) = 2(3) + 1 = 7$$f(5) = 10 - 5 = 5
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -268,7 +268,7 @@ $f(-2) = (-2)^2 = 4$$f(0) = 2(0) + 1 = 1$$f(3) = 2(3) + 1 = 7$$f(5) = 10 - 5 = 5
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -294,7 +294,7 @@ $f(-2) = (-2)^2 = 4$$f(0) = 2(0) + 1 = 1$$f(3) = 2(3) + 1 = 7$$f(5) = 10 - 5 = 5
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -388,7 +388,7 @@ Minimum value: $4$ Attained for all $x \in [-1, 3]$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -555,7 +555,7 @@ Since $f^{-1} = f$ The function is self-inverse.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -598,7 +598,7 @@ Since $f^{-1} = f$ The function is self-inverse.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -787,19 +787,19 @@ Verification: $(f \circ h)(x) = 2\!\left(x + \dfrac{3}{2}\right) - 1 = 2x + 2$. 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
 ## Cross-References
 
-- **Basic Functions:** Foundational definitions and notation are in [Functions](/maths/compulsory/1_functions/).
+- **Basic Functions:** Foundational definitions and notation are in [Functions](/maths/compulsory/functions/).
 - **Quadratics:** Quadratic functions feature heavily in inverse function problems. See
-  [Quadratics](/maths/compulsory/3_quadratics/).
+  [Quadratics](/maths/compulsory/quadratics/).
 - **Inequalities:** Domain restrictions often involve solving inequalities. See the inequalities
   notes.
 - **Coordinate Geometry:** Graphical interpretations of functions and transformations. See
-  [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/).
+  [Coordinate Geometry](/maths/compulsory/coordinate-geometry/).
 
 ---
 
@@ -808,7 +808,7 @@ Verification: $(f \circ h)(x) = 2\!\left(x + \dfrac{3}{2}\right) - 1 = 2x + 2$. 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -825,7 +825,7 @@ the DSE specification for this topic, each with a full worked solution.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -861,7 +861,7 @@ Coordinate answers should be exact where possible. Decimal answers to 3 signific
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -971,7 +971,7 @@ Range: $\left[\dfrac{1}{3},\; 3\right]$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/2_functions-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "2_functions Advanced", "url": "https://dse.wyattau.com/maths/compulsory/functions-advanced"}]
 }
 </script>
 
@@ -1117,7 +1117,7 @@ Behind every scientific discovery and technological innovation lies mathematics.
 
 ## Related in this track
 
-- [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/)
-- [Dispersion](/maths/compulsory/12_dispersion/)
-- [Geometries](/maths/compulsory/8_geometries/)
-- [Inequalities](/maths/compulsory/5_inequalities/)
+- [Coordinate Geometry](/maths/compulsory/coordinate-geometry/)
+- [Dispersion](/maths/compulsory/dispersion/)
+- [Geometries](/maths/compulsory/geometries/)
+- [Inequalities](/maths/compulsory/inequalities/)

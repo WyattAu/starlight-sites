@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -260,7 +260,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -385,7 +385,7 @@ The pH changes by only 0.07 units, demonstrating the buffer"s effectiveness.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -522,7 +522,7 @@ Acid-weak base titrations (equivalence pH below 7), methyl orange is the correct
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -552,7 +552,7 @@ Note that $K_{a1} \gg K_{a2}$: the first dissociation is much stronger than the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -578,7 +578,7 @@ Note that $K_{a1} \gg K_{a2}$: the first dissociation is much stronger than the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -612,7 +612,7 @@ Note that $K_{a1} \gg K_{a2}$: the first dissociation is much stronger than the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -662,7 +662,7 @@ Note that $K_{a1} \gg K_{a2}$: the first dissociation is much stronger than the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -746,7 +746,7 @@ Both ions hydrolyse. The pH depends on the relative strengths of the acid and ba
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -798,7 +798,7 @@ $\mathrm{H^+}$ than the weak acid.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -835,7 +835,7 @@ Key features:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -877,7 +877,7 @@ Dissolution).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -913,7 +913,7 @@ Dissolution).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -981,7 +981,7 @@ Solution, the pH is calculated using only $K_{a1}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/3_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "3 Acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases"}, {"name": "3_acids Bases", "url": "https://highers.wyattau.com/chemistry/3-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -1023,7 +1023,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)

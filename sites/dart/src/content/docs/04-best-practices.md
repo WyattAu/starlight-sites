@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "04 Best Practices", "url": "https://dart.wyattau.com/04-best-practices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "04 Best Practices", "url": "https://dart.wyattau.com/best-practices"}]
 }
 </script>
 
@@ -160,6 +160,6 @@ categories:
 ## Related in this track
 
 - [About This Site](/about/)
-- [Code Generation](/13-code-generation/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 - [Dart Glossary, Key Terms and Definitions](/glossary/)

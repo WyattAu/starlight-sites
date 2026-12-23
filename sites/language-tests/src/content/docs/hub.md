@@ -228,7 +228,7 @@ Writing is often the most challenging skill to improve because it requires pract
 - [Grammar and Accuracy](https://sat.wyattau.com/reading/grammar/) -- common errors, sentence variety, and punctuation
 - [Coherence and Cohesion](https://physics.wyattau.com/4-optics-and-waves/coherence-theory/) -- linking ideas logically with discourse markers
 - Academic Writing Style -- formal register, hedging, and paraphrasing
-- [Graph and Chart Description](https://alevel.wyattau.com/computer-science/data-structures/05-graphs/) -- describing data for IELTS Academic Task 1
+- [Graph and Chart Description](https://alevel.wyattau.com/computer-science/data-structures/graphs/) -- describing data for IELTS Academic Task 1
 
 ### Practice and Review
 
@@ -266,7 +266,7 @@ Speaking is tested face-to-face (IELTS) or via recording (TOEFL, DET). Fluency, 
 - Fluency and Coherence -- speaking without excessive hesitation and linking ideas
 - Pronunciation -- clarity, intonation, and stress patterns
 - Extending Your Answers -- how to give full, detailed responses
-- [Common Speaking Topics](https://computer-science.wyattau.com/2-algorithms-and-data-structures/6_advanced-topics/) -- education, work, technology, environment, and culture
+- [Common Speaking Topics](https://computer-science.wyattau.com/2-algorithms-and-data-structures/advanced-topics/) -- education, work, technology, environment, and culture
 - Part 2 Long Turn -- the 2-minute monologue on an IELTS speaking topic
 
 ### Practice and Review

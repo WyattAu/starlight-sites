@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Macros](/rust/08-macros/)
+- [Macros](/rust/macros/)
 - [Flashcards Rust Basics](/rust/flashcards-rust-basics/)
 - [Intro](/rust/intro/)
 - [Practice Ownership](/rust/practice-ownership/)

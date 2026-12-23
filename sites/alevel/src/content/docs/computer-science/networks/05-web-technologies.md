@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Networks", "url": "https://alevel.wyattau.com/computer-science/networks"}, {"name": "05 Web Technologies", "url": "https://alevel.wyattau.com/computer-science/networks/05-web-technologies"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Networks", "url": "https://alevel.wyattau.com/computer-science/networks"}, {"name": "05 Web Technologies", "url": "https://alevel.wyattau.com/computer-science/networks/web-technologies"}]
 }
 </script>
 
@@ -731,9 +731,9 @@ linked above.
 
 - [Computer Networks -- Diagnostic Tests](/computer-science/diagnostics/diag-networks/)
 - [A-Level CS Flashcards: Networks](/computer-science/flashcards-networks/)
-- [Network Fundamentals](/computer-science/networks/01-network-fundamentals/)
+- [Network Fundamentals](/computer-science/networks/network-fundamentals/)
 
 ## Related in this track
 
-- [Network Fundamentals](/computer-science/networks/01-network-fundamentals/)
-- [Network Security](/computer-science/networks/02-network-security/)
+- [Network Fundamentals](/computer-science/networks/network-fundamentals/)
+- [Network Security](/computer-science/networks/network-security/)

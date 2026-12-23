@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -150,7 +150,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -233,7 +233,7 @@ $Z$ (zusammen). Opposite sides: $E$ (entgegen).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -291,7 +291,7 @@ biological breakdown. Disposal by landfill or incineration creates environmental
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -369,7 +369,7 @@ Strength. Used in body armour, tyres, and aerospace.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -453,7 +453,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -550,7 +550,7 @@ Total protons: $3 + 2 + 3 + 2 = 10 = \mathrm{C}_5\mathrm{H}_{10}\mathrm{O}$. Con
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -807,7 +807,7 @@ Product: propan-2-ol ($\mathrm{CH_3CH(OH)CH_3}$). Minor elimination product: pro
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -857,7 +857,7 @@ Product: propan-2-ol ($\mathrm{CH_3CH(OH)CH_3}$). Minor elimination product: pro
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
@@ -910,20 +910,20 @@ Product: propan-2-ol ($\mathrm{CH_3CH(OH)CH_3}$). Minor elimination product: pro
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "10 Organic Chemistry", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry"}, {"name": "2_organic Chemistry Advanced", "url": "https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **VSEPR geometry and molecular shapes** → Review
-  [..../4-chemical-bonding/2_chemical-bonding-advanced](/chemistry/4-chemical-bonding/2_chemical-bonding-advanced/)
+  [..../4-chemical-bonding/2_chemical-bonding-advanced](/chemistry/4-chemical-bonding/chemical-bonding-advanced/)
 - **IR, MS, and NMR spectroscopy** → Review
-  [..../11-measurement-and-data-processing/1_measurement-and-data-processing](/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing/)
+  [..../11-measurement-and-data-processing/1_measurement-and-data-processing](/chemistry/11-measurement-and-data-processing/measurement-and-data-processing/)
 - **Electron configurations and orbital theory** → Review
-  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/1_atomic-theory/)
+  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/atomic-theory/)
 - **Stoichiometry of polymer reactions** → Review
-  [../../../../../../qualifications/src/content/docs/gcse/chemistry/8-organic-chemistry/8_organic-chemistry.md](https://gcse.wyattau.com/chemistry/8-organic-chemistry/8_organic-chemistry/)
+  [../../../../../../qualifications/src/content/docs/gcse/chemistry/8-organic-chemistry/8_organic-chemistry.md](https://gcse.wyattau.com/chemistry/8-organic-chemistry/organic-chemistry/)
 
 ## Summary
 
@@ -947,8 +947,8 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 
 | Topic                        | Site | Link                                                                                               |
 | ---------------------------- | ---- | -------------------------------------------------------------------------------------------------- |
-| [Advanced Organic Chemistry] | IB   | [View](https://ib.wyattau.com/chemistry/10-organic-chemistry/2_organic-chemistry-advanced/) |
-| [Advanced Organic Chemistry] | DSE  | [View](https://dse.wyattau.com/chemistry/7-organic-chemistry/2_carbon-chemistry/)          |
+| [Advanced Organic Chemistry] | IB   | [View](https://ib.wyattau.com/chemistry/10-organic-chemistry/organic-chemistry-advanced/) |
+| [Advanced Organic Chemistry] | DSE  | [View](https://dse.wyattau.com/chemistry/7-organic-chemistry/carbon-chemistry/)          |
 
 </div>
 :::

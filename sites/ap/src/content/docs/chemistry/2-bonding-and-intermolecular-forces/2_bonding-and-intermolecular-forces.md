@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "2 Bonding And Intermolecular Forces", "url": "https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces"}, {"name": "2_bonding And Intermolecular Forces", "url": "https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces/2_bonding-and-intermolecular-forces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "2 Bonding And Intermolecular Forces", "url": "https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces"}, {"name": "2_bonding And Intermolecular Forces", "url": "https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces/bonding-and-intermolecular-forces"}]
 }
 </script>
 
@@ -923,5 +923,5 @@ Chemistry studies how atoms combine and react to form everything around us. The 
 
 - [Atomic Structure](https://alevel.wyattau.com/chemistry/atomic-structure/)
 - [Bonding](https://alevel.wyattau.com/chemistry/bonding-and-structure/)
-- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)
+- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "1 Algebra", "url": "https://leaving-cert.wyattau.com/maths/1-algebra"}, {"name": "1_algebra", "url": "https://leaving-cert.wyattau.com/maths/1-algebra/1_algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "1 Algebra", "url": "https://leaving-cert.wyattau.com/maths/1-algebra"}, {"name": "1_algebra", "url": "https://leaving-cert.wyattau.com/maths/1-algebra/algebra"}]
 }
 </script>
 

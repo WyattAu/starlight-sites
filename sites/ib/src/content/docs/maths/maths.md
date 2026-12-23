@@ -52,8 +52,8 @@ topics.
   complex numbers), and proof by mathematical induction (extended cases including divisibility and
   inequalities).
 
-> See [Number and Algebra notes](/maths/1-number-and-algebra/1_number-and-algebra/) and
-> [Complex Numbers](/maths/1-number-and-algebra/2_complex-numbers/).
+> See [Number and Algebra notes](/maths/1-number-and-algebra/number-and-algebra/) and
+> [Complex Numbers](/maths/1-number-and-algebra/complex-numbers/).
 
 ### Worked Example: Geometric Series (SL)
 
@@ -176,8 +176,8 @@ identities, and an introduction to vector geometry.
   dimensions, and further trigonometric identities. HL students also study the reciprocal
   trigonometric functions and the inverse trigonometric functions in greater depth.
 
-> See [Vectors notes](/maths/3-geometry-and-trigonometry/2_vectors/) and
-> [Trigonometry notes](/maths/3-geometry-and-trigonometry/1_trigonometry/).
+> See [Vectors notes](/maths/3-geometry-and-trigonometry/vectors/) and
+> [Trigonometry notes](/maths/3-geometry-and-trigonometry/trigonometry/).
 
 ### Worked Example: Sine and Cosine Rules (SL)
 
@@ -301,7 +301,7 @@ heavily weighted topic in the examination and forms the basis for much of the HL
   Euler's method), Maclaurin series, and Taylor series. HL students also study kinematics using
   calculus in greater depth.
 
-> See [Integration notes](/maths/5-calculus/4_integration/).
+> See [Integration notes](/maths/5-calculus/integration/).
 
 ### Worked Example: Differentiation -- Chain Rule (SL)
 
@@ -374,7 +374,7 @@ algorithms.
   including adjacency matrices, walks, paths, circuits, trees, and algorithms (Kruskal's and Prim's
   algorithms for minimum spanning trees, Dijkstra's algorithm for shortest path).
 
-> See [Logic notes](/maths/6-discrete-mathematics/1_logic/).
+> See [Logic notes](/maths/6-discrete-mathematics/logic/).
 
 ---
 

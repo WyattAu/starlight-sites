@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "04 Object Oriented", "url": "https://languages.wyattau.com/dart/04-object-oriented"}, {"name": "01 Classes And Inheritance", "url": "https://languages.wyattau.com/dart/04-object-oriented/01-classes-and-inheritance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "04 Object Oriented", "url": "https://languages.wyattau.com/dart/04-object-oriented"}, {"name": "01 Classes And Inheritance", "url": "https://languages.wyattau.com/dart/04-object-oriented/classes-and-inheritance"}]
 }
 </script>
 
@@ -405,8 +405,8 @@ Syntactic sugar for static function calls. This means they cannot be used polymo
 
 ## Cross-References
 
-- **[Variables](/dart/03-basics/02-variables/):** Field specifiers (`final`, `const`, `late`) used in class declarations.
-- **[Class Modifiers](/dart/07-dart3-features/03-class-modifiers/):** Dart 3 `sealed`, `base`, `interface`, and `final` modifiers for class hierarchies.
-- **[Error Handling](/dart/08-error-handling/):** Custom exception classes using sealed class hierarchies.
-- **[Async and Futures](/dart/05-async/01-async-and-futures/):** Asynchronous factory constructors and mixin patterns in async contexts.
+- **[Variables](/dart/03-basics/variables/):** Field specifiers (`final`, `const`, `late`) used in class declarations.
+- **[Class Modifiers](/dart/07-dart3-features/class-modifiers/):** Dart 3 `sealed`, `base`, `interface`, and `final` modifiers for class hierarchies.
+- **[Error Handling](/dart/error-handling/):** Custom exception classes using sealed class hierarchies.
+- **[Async and Futures](/dart/05-async/async-and-futures/):** Asynchronous factory constructors and mixin patterns in async contexts.
 :::

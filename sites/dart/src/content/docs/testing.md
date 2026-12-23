@@ -769,12 +769,12 @@ Dart testing follows the testing pyramid: many fast unit tests at the base, fewe
 ## See Also
 
 - [Dart](./)
-- [Introduction to Dart & Flutter](/01-intro/)
-- [Best Practices](/04-best-practices/)
+- [Introduction to Dart & Flutter](/intro/)
+- [Best Practices](/best-practices/)
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)

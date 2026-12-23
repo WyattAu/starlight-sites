@@ -11,7 +11,7 @@ description: "provides mutual exclusion with features beyond : fair/unfair order
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "06 Concurrency", "url": "https://java.wyattau.com/06-concurrency"}, {"name": "02 Concurrency Deep Dive", "url": "https://java.wyattau.com/06-concurrency/02-concurrency-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "06 Concurrency", "url": "https://java.wyattau.com/06-concurrency"}, {"name": "02 Concurrency Deep Dive", "url": "https://java.wyattau.com/06-concurrency/concurrency-deep-dive"}]
 }
 </script>
 
@@ -905,6 +905,6 @@ Explicit locks like ReentrantLock extend synchronized with fairness control, tim
 
 ## Cross-References
 
-- [Concurrency](/06-concurrency/01-concurrency/) -- threads, synchronized, and volatile
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/) -- modern concurrency
-- [Streams API](/05-streams/01-streams-api/) -- parallel streams and ForkJoinPool
+- [Concurrency](/06-concurrency/concurrency/) -- threads, synchronized, and volatile
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/) -- modern concurrency
+- [Streams API](/05-streams/streams-api/) -- parallel streams and ForkJoinPool

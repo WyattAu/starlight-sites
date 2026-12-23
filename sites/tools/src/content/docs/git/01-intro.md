@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "01 Intro", "url": "https://tools.wyattau.com/git/01-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "01 Intro", "url": "https://tools.wyattau.com/git/intro"}]
 }
 </script>
 
@@ -75,7 +75,7 @@ This design choice has deep implications:
 
 The cost is that Git's object store can appear larger than a delta-based store for repositories with
 very large files that change frequently. This is why Git added the packfile format (see
-[Internals: Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/)) to
+[Internals: Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/)) to
 Compress objects using delta compression between similar objects.
 
 ### 3. Strong Integrity Guarantees
@@ -145,7 +145,7 @@ git config --global init.defaultBranch main
 # Editor for commit messages and interactive rebase
 git config --global core.editor "vim"
 
-# Default pull strategy: rebase instead of merge (see [Remotes](/git/04-remotes-and-workflows/01-remote-operations/))
+# Default pull strategy: rebase instead of merge (see [Remotes](/git/04-remotes-and-workflows/remote-operations/))
 git config --global pull.rebase true
 
 # Credential helper, avoids typing passwords repeatedly
@@ -205,7 +205,7 @@ flowchart TB
 
 These three areas, **working directory**, **index**, and **repository**, form the foundation of
 every Git operation. Understanding the transitions between them is essential. See
-[The Three Trees](/git/02-fundamentals/01-the-three-trees/) for a deep dive.
+[The Three Trees](/git/02-fundamentals/the-three-trees/) for a deep dive.
 
 ## Guide Structure
 
@@ -215,11 +215,11 @@ This guide is organized into the following sections:
 
 | Section                                                                     | Content                                                   |
 | --------------------------------------------------------------------------- | --------------------------------------------------------- |
-| [Fundamentals](/git/02-fundamentals/01-the-three-trees/)                     | Three-tree architecture, Git objects, references          |
-| [Branching and Merging](/git/03-branching-and-merging/01-branching/)         | Branches, merge strategies, rebasing, conflict resolution |
-| [Remotes and Workflows](/git/04-remotes-and-workflows/01-remote-operations/) | Remote operations, branching strategies, pull requests    |
-| [Advanced Topics](/git/05-advanced-topics/01-reflog/)                        | Reflog, stash, bisect, submodules, worktrees              |
-| [Internals](/git/06-internals/01-git-directory-structure/)                   | `.git` directory layout, pack files, hashing algorithm    |
+| [Fundamentals](/git/02-fundamentals/the-three-trees/)                     | Three-tree architecture, Git objects, references          |
+| [Branching and Merging](/git/03-branching-and-merging/branching/)         | Branches, merge strategies, rebasing, conflict resolution |
+| [Remotes and Workflows](/git/04-remotes-and-workflows/remote-operations/) | Remote operations, branching strategies, pull requests    |
+| [Advanced Topics](/git/05-advanced-topics/reflog/)                        | Reflog, stash, bisect, submodules, worktrees              |
+| [Internals](/git/06-internals/git-directory-structure/)                   | `.git` directory layout, pack files, hashing algorithm    |
 | [Others](/git/Others/gitea-on-truenas/)                                      | Self-hosting, commit history removal                      |
 
 </div>
@@ -256,11 +256,11 @@ Git is a time machine for your code. Every commit is a snapshot you can return t
 
 ## Cross-References
 
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/)
-- [Branching and Merging](/git/03-branching-and-merging/01-branching/)
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/)
+- [Branching and Merging](/git/03-branching-and-merging/branching/)
 - [Advanced Git Commands](/git/advanced-git-commands/)
 
 ## Related in this track
 
 - [Advanced Git Commands](/git/advanced-git-commands/)
-- [Best Practices](/git/07-best-practices/)
+- [Best Practices](/git/best-practices/)

@@ -12,7 +12,7 @@ description: "A-Level Geography Changing Places notes covering key definitions, 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -34,7 +34,7 @@ regeneration strategies and their impacts on different social groups.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -69,7 +69,7 @@ regeneration strategies and their impacts on different social groups.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -126,7 +126,7 @@ ideas, and goods.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -184,7 +184,7 @@ The relationship is dynamic and reciprocal. For example:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -227,7 +227,7 @@ Cultural change in places is driven by:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -265,7 +265,7 @@ Economic change does not affect all residents equally:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -312,7 +312,7 @@ Key evaluation criteria:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -392,7 +392,7 @@ the needs of poorer communities in outer districts.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -423,7 +423,7 @@ A place is not just coordinates on a map, it is a living memory. Think of your o
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -497,7 +497,7 @@ community pride.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -523,7 +523,7 @@ community pride.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/1_changing-places"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "2 Human Geography", "url": "https://alevel.wyattau.com/geography/2-human-geography"}, {"name": "1_changing Places", "url": "https://alevel.wyattau.com/geography/2-human-geography/changing-places"}]
 }
 </script>
 
@@ -535,10 +535,10 @@ community pride.
 
 - **[Physical Geography](/geography/flashcards-physical-geography/):** Physical geography studies natural Earth processes
 - **[Human Geography](/geography/flashcards-human-geography/):** Human geography studies people-environment interactions
-- **[Fieldwork](/geography/3-fieldwork/1_fieldwork-methodology/):** Fieldwork methods apply to geographic study
+- **[Fieldwork](/geography/3-fieldwork/fieldwork-methodology/):** Fieldwork methods apply to geographic study
 
 ## Related in this track
 
-- [Contemporary Urban Environments](/geography/2-human-geography/3_contemporary-urban-environments/)
-- [Global Systems and Governance](/geography/2-human-geography/2_global-systems/)
-- [Population and the Environment](/geography/2-human-geography/4_population-and-environment/)
+- [Contemporary Urban Environments](/geography/2-human-geography/contemporary-urban-environments/)
+- [Global Systems and Governance](/geography/2-human-geography/global-systems/)
+- [Population and the Environment](/geography/2-human-geography/population-and-environment/)

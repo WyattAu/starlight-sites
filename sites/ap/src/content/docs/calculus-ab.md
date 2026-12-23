@@ -488,7 +488,7 @@ Mathematics provides the language for describing patterns, relationships, and ch
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](https://alevel.wyattau.com/further-maths/flashcards-further-statistics/)
-- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/trigonometry/)
 
 ## Related in this track
 

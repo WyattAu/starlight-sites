@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "02 Setup", "url": "https://languages.wyattau.com/dart/02-setup"}, {"name": "02 Dev Enviroment", "url": "https://languages.wyattau.com/dart/02-setup/02-dev-enviroment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "02 Setup", "url": "https://languages.wyattau.com/dart/02-setup"}, {"name": "02 Dev Enviroment", "url": "https://languages.wyattau.com/dart/02-setup/dev-enviroment"}]
 }
 </script>
 
@@ -387,5 +387,5 @@ linked above.
 ## See Also
 
 - [Setup](./)
-- [Installation](/dart/02-setup/01-installation/)
+- [Installation](/dart/02-setup/installation/)
 - [Dart](/)

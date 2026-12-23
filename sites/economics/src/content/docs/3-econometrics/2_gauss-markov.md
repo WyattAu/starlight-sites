@@ -12,7 +12,7 @@ description: "The Gauss--Markov theorem proved in full by completing the square:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "The Gauss--Markov Theorem", "url": "https://economics.wyattau.com/3-econometrics/2_gauss-markov"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "The Gauss--Markov Theorem", "url": "https://economics.wyattau.com/3-econometrics/gauss-markov"}]
 }
 </script>
 
@@ -127,12 +127,12 @@ default is OLS with robust errors rather than GLS.
 
 ### Where to go next
 
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/); the decomposition this proof builds on.
+- [The OLS Estimator](/3-econometrics/ols-estimator/); the decomposition this proof builds on.
 - Consistency and asymptotics; the guarantees that survive weaker exogeneity (next in track).
 
 ## Related in this track
 
-- [Consistency and the Failure Modes](/3-econometrics/3_consistency-and-failure-modes/)
-- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/5_inference/)
-- [Instrumental Variables and 2SLS](/3-econometrics/4_instrumental-variables/)
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/)
+- [Consistency and the Failure Modes](/3-econometrics/consistency-and-failure-modes/)
+- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/inference/)
+- [Instrumental Variables and 2SLS](/3-econometrics/instrumental-variables/)
+- [The OLS Estimator](/3-econometrics/ols-estimator/)

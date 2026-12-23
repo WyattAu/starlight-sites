@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "4 Development Economics", "url": "https://ib.wyattau.com/economics/4-development-economics"}, {"name": "2 Barriers To Growth", "url": "https://ib.wyattau.com/economics/4-development-economics/2-barriers-to-growth"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "4 Development Economics", "url": "https://ib.wyattau.com/economics/4-development-economics"}, {"name": "2 Barriers To Growth", "url": "https://ib.wyattau.com/economics/4-development-economics/barriers-to-growth"}]
 }
 </script>
 
@@ -874,9 +874,9 @@ structural transformation.
 
 ## Cross-References
 
-- **[National Income](/economics/2-macroeconomics/1-national-income/):** Barriers limit income growth
-- **[Market Failure](/economics/1-microeconomics/3-market-failure/):** Failures contribute to underdevelopment
-- **[Exchange Rates](/economics/3-international-economics/2-exchange-rates/):** Exchange instability affects growth
+- **[National Income](/economics/2-macroeconomics/national-income/):** Barriers limit income growth
+- **[Market Failure](/economics/1-microeconomics/market-failure/):** Failures contribute to underdevelopment
+- **[Exchange Rates](/economics/3-international-economics/exchange-rates/):** Exchange instability affects growth
 
 ---
 
@@ -885,7 +885,7 @@ structural transformation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "4 Development Economics", "url": "https://ib.wyattau.com/economics/4-development-economics"}, {"name": "2 Barriers To Growth", "url": "https://ib.wyattau.com/economics/4-development-economics/2-barriers-to-growth"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "4 Development Economics", "url": "https://ib.wyattau.com/economics/4-development-economics"}, {"name": "2 Barriers To Growth", "url": "https://ib.wyattau.com/economics/4-development-economics/barriers-to-growth"}]
 }
 </script>
 
@@ -909,5 +909,5 @@ The Harrod-Domar model captures this directly: growth equals savings divided by 
 
 ## Related in this track
 
-- [Measuring Development](/economics/4-development-economics/1-measuring-development/)
-- [Trade and Aid](/economics/4-development-economics/3-trade-and-aid/)
+- [Measuring Development](/economics/4-development-economics/measuring-development/)
+- [Trade and Aid](/economics/4-development-economics/trade-and-aid/)

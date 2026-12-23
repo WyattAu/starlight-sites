@@ -13,7 +13,7 @@ description: "1. A noiseless channel has bandwidth 8000 Hz. What is the maximum 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "8_problem Set", "url": "https://computer-science.wyattau.com/3-computer-networks/8_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "8_problem Set", "url": "https://computer-science.wyattau.com/3-computer-networks/problem-set"}]
 }
 </script>
 
@@ -190,8 +190,8 @@ $\blacksquare$
 | Topic      | Site       | Link                                                                                                      |
 | ---------- | ---------- | --------------------------------------------------------------------------------------------------------- |
 | [Networks] | A-Level    | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/networks/01-network-fundamentals) |
-| [Networks] | IB         | [View](https://ib.wyattau.com/computer-science/3-networks/1_networks/)                             |
-| [Networks] | DSE        | [View](https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications/) |
+| [Networks] | IB         | [View](https://ib.wyattau.com/computer-science/3-networks/networks/)                             |
+| [Networks] | DSE        | [View](https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications/) |
 | [Networks] | University | [View](https://computer-science.wyattau.com/)             |
 
 </div>
@@ -202,12 +202,12 @@ $\blacksquare$
 ## See Also
 
 - [Computer Networks](./)
-- [Network Models](/3-computer-networks/1_network-models/)
-- [University Computing Flashcards: Computer Networks](/3-computer-networks/10_flashcards-computer-networks/)
+- [Network Models](/3-computer-networks/network-models/)
+- [University Computing Flashcards: Computer Networks](/3-computer-networks/flashcards-computer-networks/)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)

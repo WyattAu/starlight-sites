@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Programming", "url": "https://alevel.wyattau.com/computer-science/programming"}, {"name": "02 Object Oriented Programming", "url": "https://alevel.wyattau.com/computer-science/programming/02-object-oriented-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Programming", "url": "https://alevel.wyattau.com/computer-science/programming"}, {"name": "02 Object Oriented Programming", "url": "https://alevel.wyattau.com/computer-science/programming/object-oriented-programming"}]
 }
 </script>
 
@@ -727,7 +727,7 @@ class Library:
 </details>
 
 For revision on programming fundamentals, see
-[Programming Constructs](/computer-science/programming/01-programming-constructs/).
+[Programming Constructs](/computer-science/programming/programming-constructs/).
 
 ## Common Pitfalls
 
@@ -751,11 +751,11 @@ For revision on programming fundamentals, see
 
 ## Cross-References
 
-- **[Programming Constructs](/computer-science/programming/01-programming-constructs/):** OOP builds on fundamental constructs
-- **[Data Structures](/computer-science/data-structures/05-graphs/):** OOP designs data structure implementations
-- **[Software Engineering](/computer-science/software-engineering/01-software-development-lifecycle/):** OOP supports software engineering
+- **[Programming Constructs](/computer-science/programming/programming-constructs/):** OOP builds on fundamental constructs
+- **[Data Structures](/computer-science/data-structures/graphs/):** OOP designs data structure implementations
+- **[Software Engineering](/computer-science/software-engineering/software-development-lifecycle/):** OOP supports software engineering
 
 ## Related in this track
 
-- [Data Representation in Programming](/computer-science/programming/03-data-representation-in-programming/)
-- [Programming Constructs](/computer-science/programming/01-programming-constructs/)
+- [Data Representation in Programming](/computer-science/programming/data-representation-in-programming/)
+- [Programming Constructs](/computer-science/programming/programming-constructs/)

@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "05 Async", "url": "https://languages.wyattau.com/dart/05-async"}, {"name": "01 Async And Futures", "url": "https://languages.wyattau.com/dart/05-async/01-async-and-futures"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "05 Async", "url": "https://languages.wyattau.com/dart/05-async"}, {"name": "01 Async And Futures", "url": "https://languages.wyattau.com/dart/05-async/async-and-futures"}]
 }
 </script>
 
@@ -475,8 +475,8 @@ implementation, and key applications.
 
 ## Cross-References
 
-- **[Error Handling](/dart/08-error-handling/):** Try-catch patterns for Future errors and zone error handlers.
-- **[Entry Point](/dart/03-basics/01-entrypoint/):** How the event loop initializes from `main()`.
-- **[Variables](/dart/03-basics/02-variables/):** Nullable and late variables in asynchronous code.
-- **[Best Practices](/dart/04-best-practices/):** Recommended patterns for async/await and isolate usage.
+- **[Error Handling](/dart/error-handling/):** Try-catch patterns for Future errors and zone error handlers.
+- **[Entry Point](/dart/03-basics/entrypoint/):** How the event loop initializes from `main()`.
+- **[Variables](/dart/03-basics/variables/):** Nullable and late variables in asynchronous code.
+- **[Best Practices](/dart/best-practices/):** Recommended patterns for async/await and isolate usage.
 :::

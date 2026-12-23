@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -325,7 +325,7 @@ The indicator must change colour within the pH range of the equivalence point.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -441,7 +441,7 @@ $[\mathrm{H^+] \approx \sqrt{K_a \times c}}$ gives essentially the same result.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -483,7 +483,7 @@ A buffer is most effective when:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -519,7 +519,7 @@ The production of $\mathrm{OH^-}$ makes the solution alkaline.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -575,7 +575,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -596,7 +596,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -628,7 +628,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -677,7 +677,7 @@ pair (Lewis base). A dative covalent bond is formed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -769,7 +769,7 @@ Mix solutions, filter the precipitate, wash with distilled water, dry.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -801,7 +801,7 @@ partially dissociated.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -827,7 +827,7 @@ partially dissociated.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -856,7 +856,7 @@ partially dissociated.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -919,7 +919,7 @@ important intracellularly.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "4 Acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases"}, {"name": "4_acids Bases", "url": "https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases"}]
 }
 </script>
 
@@ -992,7 +992,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)

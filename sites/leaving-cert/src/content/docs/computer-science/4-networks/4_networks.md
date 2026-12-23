@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "4 Networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks"}, {"name": "4_networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks/4_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "4 Networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks"}, {"name": "4_networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks/networks"}]
 }
 </script>
 
@@ -856,12 +856,12 @@ ORDER BY average_score DESC;
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "4 Networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks"}, {"name": "4_networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks/4_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "4 Networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks"}, {"name": "4_networks", "url": "https://leaving-cert.wyattau.com/computer-science/4-networks/networks"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hardware](/computer-science/1-hardware/1_hardware/) covers the network interface hardware and communication protocols that enable network connectivity.
-- [Databases](/computer-science/3-databases/3_databases/) explains how databases can be distributed across networked systems using client-server architecture.
-- [Algorithms](/computer-science/5-algorithms/5_algorithms/) provides the routing and graph algorithms that underpin network path finding and optimisation.
+- [Hardware](/computer-science/1-hardware/hardware/) covers the network interface hardware and communication protocols that enable network connectivity.
+- [Databases](/computer-science/3-databases/databases/) explains how databases can be distributed across networked systems using client-server architecture.
+- [Algorithms](/computer-science/5-algorithms/algorithms/) provides the routing and graph algorithms that underpin network path finding and optimisation.

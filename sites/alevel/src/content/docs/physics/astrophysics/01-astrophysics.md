@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Physics", "url": "https://alevel.wyattau.com/physics"}, {"name": "Astrophysics", "url": "https://alevel.wyattau.com/physics/astrophysics"}, {"name": "01 Astrophysics", "url": "https://alevel.wyattau.com/physics/astrophysics/01-astrophysics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Physics", "url": "https://alevel.wyattau.com/physics"}, {"name": "Astrophysics", "url": "https://alevel.wyattau.com/physics/astrophysics"}, {"name": "01 Astrophysics", "url": "https://alevel.wyattau.com/physics/astrophysics/astrophysics"}]
 }
 </script>
 
@@ -930,7 +930,7 @@ Converting to megaparsecs: $d = 4.99 \times 10^{24}/(3.09 \times 10^{22}) = 161$
 
 - [Waves](https://hsc.wyattau.com/physics/waves/), The Doppler effect for light, used in cosmological redshift, is a wave phenomenon.
 - [Thermal Physics](https://ib.wyattau.com/physics/flashcards-thermal-physics/), Black body radiation and the Stefan-Boltzmann law connect stellar temperatures to thermal energy.
-- [Nuclear and Quantum Physics](/physics/nuclear-physics/03-quantum-physics/), Nuclear fusion in stellar cores and the Chandrasekhar limit depend on quantum mechanics.
+- [Nuclear and Quantum Physics](/physics/nuclear-physics/quantum-physics/), Nuclear fusion in stellar cores and the Chandrasekhar limit depend on quantum mechanics.
 - [Mechanics](https://hsc.wyattau.com/physics/mechanics/), Gravitational potential energy and orbital mechanics underpin the formation and evolution of stars.
 
 ## Common Mistakes

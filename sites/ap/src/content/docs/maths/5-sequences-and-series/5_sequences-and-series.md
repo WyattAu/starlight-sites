@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "5 Sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series"}, {"name": "5_sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series/5_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "5 Sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series"}, {"name": "5_sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series/sequences-and-series"}]
 }
 </script>
 
@@ -838,7 +838,7 @@ $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n(n+1)} = \lim_{N \to \infty} \left(1
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "5 Sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series"}, {"name": "5_sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series/5_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "5 Sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series"}, {"name": "5_sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series/sequences-and-series"}]
 }
 </script>
 
@@ -877,8 +877,8 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/) -- Convergence of sequences and series is defined using the same limit concepts as continuity.
-- [Derivatives](/maths/2-derivatives/2_derivatives/) -- Taylor and Maclaurin series express functions as infinite sums of derivative-based terms.
-- [Integrals](/maths/3-integrals/3_integrals/) -- Term-by-term integration of power series connects series convergence to integral calculus.
-- **[AP Physics, Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Series expansions approximate work and energy calculations when closed-form integrals are unavailable.
-- **[AP Physics, Kinematics](/physics/1-kinematics/1_kinematics/):** Taylor series approximate position and velocity functions, enabling linearisation of complex motions near a point.
+- [Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/) -- Convergence of sequences and series is defined using the same limit concepts as continuity.
+- [Derivatives](/maths/2-derivatives/derivatives/) -- Taylor and Maclaurin series express functions as infinite sums of derivative-based terms.
+- [Integrals](/maths/3-integrals/integrals/) -- Term-by-term integration of power series connects series convergence to integral calculus.
+- **[AP Physics, Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Series expansions approximate work and energy calculations when closed-form integrals are unavailable.
+- **[AP Physics, Kinematics](/physics/1-kinematics/kinematics/):** Taylor series approximate position and velocity functions, enabling linearisation of complex motions near a point.

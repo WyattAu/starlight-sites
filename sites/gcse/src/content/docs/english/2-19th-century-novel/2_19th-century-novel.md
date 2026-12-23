@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "English", "url": "https://gcse.wyattau.com/english"}, {"name": "2 19th Century Novel", "url": "https://gcse.wyattau.com/english/2-19th-century-novel"}, {"name": "2_19th Century Novel", "url": "https://gcse.wyattau.com/english/2-19th-century-novel/2_19th-century-novel"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "English", "url": "https://gcse.wyattau.com/english"}, {"name": "2 19th Century Novel", "url": "https://gcse.wyattau.com/english/2-19th-century-novel"}, {"name": "2_19th Century Novel", "url": "https://gcse.wyattau.com/english/2-19th-century-novel/19th-century-novel"}]
 }
 </script>
 

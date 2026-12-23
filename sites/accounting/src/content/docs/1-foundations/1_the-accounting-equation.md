@@ -11,7 +11,7 @@ description: "The accounting equation stated as an invariant, double entry prove
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "1 Foundations", "url": "https://accounting.wyattau.com/1-foundations"}, {"name": "The Accounting Equation and Double Entry", "url": "https://accounting.wyattau.com/1-foundations/1_the-accounting-equation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "1 Foundations", "url": "https://accounting.wyattau.com/1-foundations"}, {"name": "The Accounting Equation and Double Entry", "url": "https://accounting.wyattau.com/1-foundations/the-accounting-equation"}]
 }
 </script>
 

@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -60,7 +60,7 @@ three principles:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -125,7 +125,7 @@ Eukaryotes (animals, plants, fungi, protists) possess a **membrane-bound nucleus
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -215,7 +215,7 @@ Movement against the concentration gradient, requiring ATP directly or indirectl
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -289,7 +289,7 @@ Provides structural support and prevents osmotic lysis.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -387,7 +387,7 @@ Similar to mitosis but with haploid cells:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -415,7 +415,7 @@ Multicellular organisms have differentiated (specialised) cell types:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -439,7 +439,7 @@ Multicellular organisms have differentiated (specialised) cell types:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -553,7 +553,7 @@ Proteins independently of nuclear genes.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -667,7 +667,7 @@ suspension was diluted before loading.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -700,7 +700,7 @@ suspension was diluted before loading.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -829,20 +829,20 @@ Function. Use the concept of surface-area-to-volume ratio in your explanation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
-- **Mitosis and meiosis phases** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/)
+- **Mitosis and meiosis phases** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/genetics/)
 - **DNA replication and chromosome structure** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
 - **Membrane transport and ATP use** --> Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/)
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/)
 - **Osmosis and water potential** --> Review
-  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/1_plant-biology/)
-- **Evolution and natural selection** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/1_ecology/)
+  [.../7-plant-biology/1_plant-biology](/biology/7-plant-biology/plant-biology/)
+- **Evolution and natural selection** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/ecology/)
 
 ---
 
@@ -851,7 +851,7 @@ Function. Use the concept of surface-area-to-volume ratio in your explanation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -967,7 +967,7 @@ Extravasation, and colonisation of distant tissues.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1018,7 +1018,7 @@ When bacteria are inoculated into fresh medium:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1076,7 +1076,7 @@ bilayer And must bind to cell-surface receptors:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1133,7 +1133,7 @@ half-angle of the cone of light entering the objective.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1192,7 +1192,7 @@ during early embryonic development.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1409,7 +1409,7 @@ Specimens Are coated with a thin layer of metal (gold or platinum) to enhance el
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1440,7 +1440,7 @@ Specimens Are coated with a thin layer of metal (gold or platinum) to enhance el
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1569,7 +1569,7 @@ different subsets of Genes. This is controlled by:
    factors establish cell-type-specific gene expression programmes.
 2. **Epigenetic modifications**: DNA methylation and histone modifications create heritable patterns
    of gene activation/silencing that are maintained through cell division (see
-   [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/)).
+   [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/)).
 3. **External signals**: growth factors, hormones, and cell-cell interactions (e.g., Notch
    signalling) activate intracellular signalling cascades that modulate transcription factor
    activity.
@@ -1610,25 +1610,25 @@ activation Of new transcription factors and the silencing of genes for alternati
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **Membrane transport and proteins**: Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/) for
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/) for
   membrane protein structure and fluid mosaic model.
 - **Enzymes and metabolism**: Review
-  [../2_metabolism](/biology/1-cell-biology/2_metabolism/) for ATP, respiration, and
+  [../2_metabolism](/biology/1-cell-biology/metabolism/) for ATP, respiration, and
   photosynthesis in organelles.
-- **Cell division and meiosis**: Review [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/) for
+- **Cell division and meiosis**: Review [.../3-genetics/1_genetics](/biology/3-genetics/genetics/) for
   meiosis and genetic recombination.
 - **DNA replication in organelles**: Review
-  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/) for mitochondrial DNA
+  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/) for mitochondrial DNA
   replication and inheritance.
 - **Immune cells and phagocytosis**: Review
-  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
   for specialised cell types of the immune system.
 
 ---
@@ -1638,7 +1638,7 @@ activation Of new transcription factors and the silencing of genes for alternati
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://ib.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -1647,8 +1647,8 @@ activation Of new transcription factors and the silencing of genes for alternati
 | Topic          | Site    | Link                                                                                            |
 | -------------- | ------- | ----------------------------------------------------------------------------------------------- |
 | [Cell Biology] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/cells)                           |
-| [Cell Biology] | IB      | [View](https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology/)                    |
-| [Cell Biology] | DSE     | [View](https://dse.wyattau.com/biology/1-cell-biology/1_cell-biology-and-biochemistry/) |
+| [Cell Biology] | IB      | [View](https://ib.wyattau.com/biology/1-cell-biology/cell-biology/)                    |
+| [Cell Biology] | DSE     | [View](https://dse.wyattau.com/biology/1-cell-biology/cell-biology-and-biochemistry/) |
 
 </div>
 

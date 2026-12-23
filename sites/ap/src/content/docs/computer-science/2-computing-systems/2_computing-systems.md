@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "2 Computing Systems", "url": "https://ap.wyattau.com/computer-science/2-computing-systems"}, {"name": "2_computing Systems", "url": "https://ap.wyattau.com/computer-science/2-computing-systems/2_computing-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "2 Computing Systems", "url": "https://ap.wyattau.com/computer-science/2-computing-systems"}, {"name": "2_computing Systems", "url": "https://ap.wyattau.com/computer-science/2-computing-systems/computing-systems"}]
 }
 </script>
 
@@ -1035,6 +1035,6 @@ linked above.
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/) -- Abstraction and decomposition principles guide how computing systems are designed and organised.
-- [Algorithms and Programming](/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/) -- Hardware constraints influence algorithm design, connecting system architecture to software efficiency.
-- [Data Analysis](/computer-science/4-data-analysis/4_data-analysis/) -- Data representation formats depend on the underlying hardware and number systems of computing systems.
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/) -- Abstraction and decomposition principles guide how computing systems are designed and organised.
+- [Algorithms and Programming](/computer-science/3-algorithms-and-programming/algorithms-and-programming/) -- Hardware constraints influence algorithm design, connecting system architecture to software efficiency.
+- [Data Analysis](/computer-science/4-data-analysis/data-analysis/) -- Data representation formats depend on the underlying hardware and number systems of computing systems.

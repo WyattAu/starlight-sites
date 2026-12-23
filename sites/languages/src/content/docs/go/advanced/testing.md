@@ -76,7 +76,7 @@ func TestStack(t *testing.T) {
 `t.Helper()` marks a function as a test helper. Failures report the calling line, not the helper:
 
 ```go
-func assertEqual[T comparable](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/) {
+func assertEqual[T comparable](https://alevel.wyattau.com/computer-science/software-engineering/testing/) {
     t.Helper()
     if got != want {
         t.Errorf("got %v, want %v", got, want)

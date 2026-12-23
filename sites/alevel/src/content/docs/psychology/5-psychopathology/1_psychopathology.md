@@ -16,7 +16,7 @@ description: "A-Level Psychology Psychopathology notes covering key definitions,
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "5 Psychopathology", "url": "https://alevel.wyattau.com/psychology/5-psychopathology"}, {"name": "1_psychopathology", "url": "https://alevel.wyattau.com/psychology/5-psychopathology/1_psychopathology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "5 Psychopathology", "url": "https://alevel.wyattau.com/psychology/5-psychopathology"}, {"name": "1_psychopathology", "url": "https://alevel.wyattau.com/psychology/5-psychopathology/psychopathology"}]
 }
 </script>
 
@@ -481,5 +481,5 @@ The mind works like an information processing system. Perception filters raw sen
 ## Cross-References
 
 - [Research Methods](https://ib.wyattau.com/psychology/research-methods/)
-- [Approaches in Psychology](/psychology/6-approaches/1_approaches-in-psychology/)
-- [Biopsychology](/psychology/7-biopsychology/1_biopsychology/)
+- [Approaches in Psychology](/psychology/6-approaches/approaches-in-psychology/)
+- [Biopsychology](/psychology/7-biopsychology/biopsychology/)

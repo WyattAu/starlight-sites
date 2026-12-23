@@ -483,8 +483,8 @@ Association (APA). Key conventions include:
 ## Cross-References
 
 - [Thinking and Decision Making](/psychology/cognitive/thinking-and-decision-making/) applies the research methods discussed here to study cognitive biases and judgement under uncertainty.
-- [Nervous System](https://dse.wyattau.com/biology/7-nervous-system-and-immunology/1_nervous-system/) provides the biological basis for understanding behaviour, which is the primary subject of psychological research.
-- [Cell Biology](/biology/1-cell-biology/1_cell-biology/) covers the cellular mechanisms that underpin the biological processes studied through psychological research methods.
+- [Nervous System](https://dse.wyattau.com/biology/7-nervous-system-and-immunology/nervous-system/) provides the biological basis for understanding behaviour, which is the primary subject of psychological research.
+- [Cell Biology](/biology/1-cell-biology/cell-biology/) covers the cellular mechanisms that underpin the biological processes studied through psychological research methods.
 
 ---
 

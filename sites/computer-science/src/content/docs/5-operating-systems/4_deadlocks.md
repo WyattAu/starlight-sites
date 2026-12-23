@@ -13,7 +13,7 @@ description: "A is a situation where a set of processes are all blocked, each wa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "4_deadlocks", "url": "https://computer-science.wyattau.com/5-operating-systems/4_deadlocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "4_deadlocks", "url": "https://computer-science.wyattau.com/5-operating-systems/deadlocks"}]
 }
 </script>
 
@@ -245,16 +245,16 @@ is Overly restrictive.
 
 ## Cross-References
 
-- **[Synchronisation](/5-operating-systems/3_synchronisation/):** Mutexes, semaphores, and condition variables.
-- **[Process Management](/5-operating-systems/2_process-management/):** Process scheduling and lifecycle.
-- **[I/O Systems](/5-operating-systems/7_i-o-systems/):** I/O resource allocation and deadlock.
+- **[Synchronisation](/5-operating-systems/synchronisation/):** Mutexes, semaphores, and condition variables.
+- **[Process Management](/5-operating-systems/process-management/):** Process scheduling and lifecycle.
+- **[I/O Systems](/5-operating-systems/i-o-systems/):** I/O resource allocation and deadlock.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
-- [Memory Management](/5-operating-systems/5_memory-management/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)
+- [Memory Management](/5-operating-systems/memory-management/)

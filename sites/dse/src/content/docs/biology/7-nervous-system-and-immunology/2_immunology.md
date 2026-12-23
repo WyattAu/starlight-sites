@@ -13,7 +13,7 @@ categories: "- DSE - Biology"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -87,7 +87,7 @@ Pathogens cause disease through several mechanisms:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -193,7 +193,7 @@ destroy pathogens, remove damaged tissue, and initiate tissue repair.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -340,7 +340,7 @@ secondary response.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -415,7 +415,7 @@ infected individual in a fully susceptible population).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -578,7 +578,7 @@ cells). They are all specific to the same antigen.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -636,7 +636,7 @@ quantify specific antigens (or antibodies) in a sample.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -727,7 +727,7 @@ occurred (infection or maternal transfer); "artificial" means the exposure was d
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -820,7 +820,7 @@ provides long-lasting protection (booster doses every 10 years).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -831,7 +831,7 @@ provides long-lasting protection (booster doses every 10 years).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -932,7 +932,7 @@ pregnancy and delivery.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -993,7 +993,7 @@ which covers immune system topics within the DSE specification.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1056,7 +1056,7 @@ Type I hypersensitivity (immediate hypersensitivity) is the mechanism underlying
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1142,7 +1142,7 @@ susceptibility to infections.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1200,7 +1200,7 @@ The lymphatic system is a network of vessels, tissues, and organs that:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1266,7 +1266,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1310,7 +1310,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1383,7 +1383,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "7 Nervous System And Immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology"}]
 }
 </script>
 

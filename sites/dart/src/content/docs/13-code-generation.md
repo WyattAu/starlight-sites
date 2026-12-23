@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -64,7 +64,7 @@ Annotations (your code)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -191,7 +191,7 @@ global_options:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -396,7 +396,7 @@ class Product with _$Product {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -677,7 +677,7 @@ class Task {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -743,7 +743,7 @@ class User with _$User {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -840,7 +840,7 @@ targets:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -964,7 +964,7 @@ test: generate
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/13-code-generation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "13 Code Generation", "url": "https://dart.wyattau.com/code-generation"}]
 }
 </script>
 
@@ -1147,13 +1147,13 @@ Code generation is like a photocopy machine for boilerplate -- you write the ori
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Code generation produces boilerplate classes, extensions, and implementations from annotations.
-- [Dependency Injection](/12-dependency-injection/) -- Code generators like injectable automate dependency injection wiring from annotations.
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- Generated code may use pattern matching and sealed classes for type-safe dispatch.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Code generation produces boilerplate classes, extensions, and implementations from annotations.
+- [Dependency Injection](/dependency-injection/) -- Code generators like injectable automate dependency injection wiring from annotations.
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- Generated code may use pattern matching and sealed classes for type-safe dispatch.
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
+- [Best Practices](/best-practices/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)
 - [Dart Glossary, Key Terms and Definitions](/glossary/)

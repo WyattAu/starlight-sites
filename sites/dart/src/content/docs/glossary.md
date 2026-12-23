@@ -194,6 +194,6 @@ Future<String> fetchData() async {
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)

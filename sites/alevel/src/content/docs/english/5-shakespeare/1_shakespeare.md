@@ -16,7 +16,7 @@ description: "A-Level English Shakespeare notes covering key definitions, core c
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "5 Shakespeare", "url": "https://alevel.wyattau.com/english/5-shakespeare"}, {"name": "1_shakespeare", "url": "https://alevel.wyattau.com/english/5-shakespeare/1_shakespeare"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "5 Shakespeare", "url": "https://alevel.wyattau.com/english/5-shakespeare"}, {"name": "1_shakespeare", "url": "https://alevel.wyattau.com/english/5-shakespeare/shakespeare"}]
 }
 </script>
 

@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "02 Widgets And Lifecycle", "url": "https://dart.wyattau.com/09-flutter-fundamentals/02-widgets-and-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "09 Flutter Fundamentals", "url": "https://dart.wyattau.com/09-flutter-fundamentals"}, {"name": "02 Widgets And Lifecycle", "url": "https://dart.wyattau.com/09-flutter-fundamentals/widgets-and-lifecycle"}]
 }
 </script>
 
@@ -963,6 +963,6 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [State Management](/10-state-management/01-state-management/) -- Widget lifecycle methods manage state creation and disposal, connecting widget building to state patterns.
-- [Navigation](/09-flutter-fundamentals/01-navigation/) -- Widget trees are pushed and popped during navigation, linking the lifecycle to route management.
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Widgets use inheritance and mixins to compose reusable UI components.
+- [State Management](/10-state-management/state-management/) -- Widget lifecycle methods manage state creation and disposal, connecting widget building to state patterns.
+- [Navigation](/09-flutter-fundamentals/navigation/) -- Widget trees are pushed and popped during navigation, linking the lifecycle to route management.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Widgets use inheritance and mixins to compose reusable UI components.

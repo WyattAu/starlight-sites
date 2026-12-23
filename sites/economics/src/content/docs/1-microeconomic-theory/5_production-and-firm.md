@@ -9,7 +9,7 @@ description: "The firm's problem solved: cost minimisation by Lagrangian, condit
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Production, Cost, and the Firm", "url": "https://economics.wyattau.com/1-microeconomic-theory/5_production-and-firm"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "Production, Cost, and the Firm", "url": "https://economics.wyattau.com/1-microeconomic-theory/production-and-firm"}]
 }
 </script>
 
@@ -163,9 +163,9 @@ $\blacksquare$
 2. What is $\lambda$ in the Lagrangian, and which theorem makes that identification? (§2 for
    the FOC; §4's envelope argument for $\lambda = \partial c/\partial y$.)
 3. State the consumer-side analogue of Shephard's lemma. (Roy's identity for the expenditure
-   function; the [consumer page](/1-microeconomic-theory/2_utility-maximisation/) proves the
+   function; the [consumer page](/1-microeconomic-theory/utility-maximisation/) proves the
    same envelope cancellation.)
-4. Why is $c$ concave in $w$ while the [expenditure function](/1-microeconomic-theory/2_utility-maximisation/)
+4. Why is $c$ concave in $w$ while the [expenditure function](/1-microeconomic-theory/utility-maximisation/)
    is convex in $p$? (§5; the cost function is the infimum of linear functions in $w$
    (concave); the expenditure function is the infimum in the consumer's prices (convex; the
    min/max roles swap because the firm minimises what the consumer maximises).)
@@ -179,12 +179,12 @@ $\blacksquare$
   demand, and the fixed-point theorem clears all markets at once.
 - [The Welfare Theorems](/3_welfare-theorems/); the efficiency of the equilibrium, now with
   the firm's technology in the production side.
-- [Econometrics](/3-econometrics/1_ols-estimator/); the cost function's parametric forms are
+- [Econometrics](/3-econometrics/ols-estimator/); the cost function's parametric forms are
   estimated from cost-share data using the Shephard derivatives.
 
 ## Related in this track
 
-- [General Equilibrium](/1-microeconomic-theory/4_general-equilibrium/)
-- [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/)
-- [The Welfare Theorems](/1-microeconomic-theory/3_welfare-theorems/)
-- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/2_utility-maximisation/)
+- [General Equilibrium](/1-microeconomic-theory/general-equilibrium/)
+- [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/)
+- [The Welfare Theorems](/1-microeconomic-theory/welfare-theorems/)
+- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/utility-maximisation/)

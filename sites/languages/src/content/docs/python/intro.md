@@ -127,10 +127,10 @@ Python is the language of readability: code that looks like English pseudocode a
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
 - [Data Structures](https://kotlin.wyattau.com/intermediate/collections/)
-- [Object-Oriented Programming](https://java.wyattau.com/03-object-oriented/01-classes/)
+- [Object-Oriented Programming](https://java.wyattau.com/03-object-oriented/classes/)
 
 ## See also
 
-- [Introduction to Dart & Flutter](/dart/01-intro/)
-- [Introduction to Elixir](/elixir/00-intro/1_elixir-intro/)
+- [Introduction to Dart & Flutter](/dart/intro/)
+- [Introduction to Elixir](/elixir/00-intro/elixir-intro/)
 - [Introduction to Go](/go/intro/)

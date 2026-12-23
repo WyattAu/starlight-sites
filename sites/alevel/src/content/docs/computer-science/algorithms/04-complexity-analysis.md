@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms"}, {"name": "04 Complexity Analysis", "url": "https://alevel.wyattau.com/computer-science/algorithms/04-complexity-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms"}, {"name": "04 Complexity Analysis", "url": "https://alevel.wyattau.com/computer-science/algorithms/complexity-analysis"}]
 }
 </script>
 
@@ -209,7 +209,7 @@ Inputs).
 Compute the total cost of $n$ operations and divide by $n$.
 
 **Example: Dynamic array.** Total cost of $n$ insertions: $O(n)$ (proved in
-[Arrays and Records](/computer-science/data-structures/01-arrays-and-records/)). Amortised
+[Arrays and Records](/computer-science/data-structures/arrays-and-records/)). Amortised
 Cost per insertion: $O(1)$.
 
 #### Accounting Method
@@ -475,8 +475,8 @@ $\square$
 **Corollary.** If $f = O(g)$ Then $O(f + g) = O(g)$.
 
 For revision on specific algorithm complexities, see
-[Sorting Algorithms](/computer-science/algorithms/02-sorting-algorithms/) and
-[Searching Algorithms](/computer-science/algorithms/01-searching-algorithms/).
+[Sorting Algorithms](/computer-science/algorithms/sorting-algorithms/) and
+[Searching Algorithms](/computer-science/algorithms/searching-algorithms/).
 
 </details>
 
@@ -914,6 +914,6 @@ Complexity for large inputs.
 
 ## Related in this track
 
-- [Graph Algorithms](/computer-science/algorithms/03-graph-algorithms/)
-- [Searching Algorithms](/computer-science/algorithms/01-searching-algorithms/)
-- [Sorting Algorithms](/computer-science/algorithms/02-sorting-algorithms/)
+- [Graph Algorithms](/computer-science/algorithms/graph-algorithms/)
+- [Searching Algorithms](/computer-science/algorithms/searching-algorithms/)
+- [Sorting Algorithms](/computer-science/algorithms/sorting-algorithms/)

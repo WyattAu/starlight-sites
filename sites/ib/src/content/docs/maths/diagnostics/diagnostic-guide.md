@@ -454,8 +454,8 @@ the Coverage Map (Section 7).
 
 ## Cross-References
 
-- **[Number and Algebra](/maths/1-number-and-algebra/1_number-and-algebra/):** Diagnostics assess core skills
-- **[Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/):** Functions are tested
+- **[Number and Algebra](/maths/1-number-and-algebra/number-and-algebra/):** Diagnostics assess core skills
+- **[Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/):** Functions are tested
 - **[Calculus](https://hsc.wyattau.com/mathematics/calculus/):** Calculus diagnostics cover differentiation
 
 ## Related in this track

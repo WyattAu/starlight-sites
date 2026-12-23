@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "4 Close Reading", "url": "https://ap.wyattau.com/english/4-close-reading"}, {"name": "4_close Reading", "url": "https://ap.wyattau.com/english/4-close-reading/4_close-reading"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "4 Close Reading", "url": "https://ap.wyattau.com/english/4-close-reading"}, {"name": "4_close Reading", "url": "https://ap.wyattau.com/english/4-close-reading/close-reading"}]
 }
 </script>
 
@@ -245,7 +245,7 @@ Close reading is about **what the text actually says and how it says it**, not w
 
 ## Cross-References
 
-- [Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/): Builds directly on close reading skills to analyze how authors use language to achieve specific purposes and effects.
-- [Argument Essay](/english/2-argument/2_argument/): Applies close reading techniques to evaluate the strength and effectiveness of arguments in written texts.
+- [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/): Builds directly on close reading skills to analyze how authors use language to achieve specific purposes and effects.
+- [Argument Essay](/english/2-argument/argument/): Applies close reading techniques to evaluate the strength and effectiveness of arguments in written texts.
 - [Synthesis Essay](https://chemistry.wyattau.com/2-organic-chemistry/synthesis/): Uses close reading to evaluate and integrate multiple sources into a coherent argument.
 - [AP English Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your close reading abilities and provides practice with exam-style questions requiring careful textual analysis.

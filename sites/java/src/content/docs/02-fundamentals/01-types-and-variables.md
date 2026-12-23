@@ -11,7 +11,7 @@ categories: ['java']
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "01 Types And Variables", "url": "https://java.wyattau.com/02-fundamentals/01-types-and-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "01 Types And Variables", "url": "https://java.wyattau.com/02-fundamentals/types-and-variables"}]
 }
 </script>
 
@@ -940,11 +940,11 @@ Java's type system is built on two pillars: primitives for speed and objects for
 ## Cross-References
 
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/) -- if/else, switch, and loops
-- [Classes and Inheritance](/03-object-oriented/01-classes/) -- object-oriented foundations
-- [Collections Framework](/04-collections/01-collections-framework/) -- generics and type safety
+- [Classes and Inheritance](/03-object-oriented/classes/) -- object-oriented foundations
+- [Collections Framework](/04-collections/collections-framework/) -- generics and type safety
 :::
 
 ## Related in this track
 
-- [Control Flow](/02-fundamentals/02-control-flow/)
-- [Strings and Text Processing](/02-fundamentals/03-strings/)
+- [Control Flow](/02-fundamentals/control-flow/)
+- [Strings and Text Processing](/02-fundamentals/strings/)

@@ -274,5 +274,5 @@ The identity $\sin^{-1}x + \cos^{-1}x = \pi/2$ is extremely useful for convertin
 - Calculus -- Differentiation and integration of inverse trigonometric functions are key applications in calculus.
 ## See also
 
-- [Types of relations](/mathematics/relations-functions/01-types-of-relations/)
+- [Types of relations](/mathematics/relations-functions/types-of-relations/)
 - [Relations and Functions](/mathematics/relations-functions/)

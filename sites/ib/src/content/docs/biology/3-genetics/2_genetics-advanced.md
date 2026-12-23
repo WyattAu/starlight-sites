@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -117,7 +117,7 @@ Cells, stem cells, and most cancer cells but is inactive in most somatic cells.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -196,7 +196,7 @@ polyadenylation Signal (AAUAAA), and the polymerase dissociates.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -305,7 +305,7 @@ After translation, polypeptides may undergo:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -399,7 +399,7 @@ Sequence.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -464,7 +464,7 @@ Is then amplified by PCR. Used to measure gene expression (quantitative RT-PCR, 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -522,7 +522,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -550,7 +550,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -763,7 +763,7 @@ Chromatography or antibody-based methods.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -827,7 +827,7 @@ that most human genes consist predominantly of non-coding intronic sequence.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -850,7 +850,7 @@ that most human genes consist predominantly of non-coding intronic sequence.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -919,22 +919,22 @@ $25$. How does this affect the probability for a random mating?
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Molecular biology -- DNA and proteins** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
 - **Cell biology -- organelles** --> Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/)
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/)
 - **Enzyme kinetics and metabolism** --> Review
-  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/2_metabolism/)
+  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/metabolism/)
 - **Evolution and population genetics** --> Review
-  [.../5-evolution-and-biodiversity/1_evolution](/biology/5-evolution-and-biodiversity/1_evolution/)
+  [.../5-evolution-and-biodiversity/1_evolution](/biology/5-evolution-and-biodiversity/evolution/)
 - **Immunology and antibodies** --> Review
-  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
 
 ---
 
@@ -943,7 +943,7 @@ $25$. How does this affect the probability for a random mating?
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -1221,7 +1221,7 @@ there IS an affected son, this is **autosomal dominant**.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -1248,7 +1248,7 @@ there IS an affected son, this is **autosomal dominant**.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -1626,28 +1626,28 @@ which has multiple Isoforms with different adhesive properties.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **DNA structure and mutations**: Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/) for base
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/) for base
   pairing, DNA structure, and mutation types.
 - **Cell division and chromosomes**: Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for mitosis, meiosis
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/) for mitosis, meiosis
   overview, and chromosome structure.
 - **Mendelian genetics and inheritance**: Review
-  [../1_genetics](/biology/3-genetics/1_genetics/) for monohybrid and dihybrid crosses, sex
+  [../1_genetics](/biology/3-genetics/genetics/) for monohybrid and dihybrid crosses, sex
   linkage.
 - **Evolution and population genetics**: Review
-  [.../5-evolution-and-biodiversity/1_evolution](/biology/5-evolution-and-biodiversity/1_evolution/) for
+  [.../5-evolution-and-biodiversity/1_evolution](/biology/5-evolution-and-biodiversity/evolution/) for
   Hardy-Weinberg equilibrium, selection, and genetic drift.
-- **Enzyme kinetics**: Review [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/2_metabolism/) for
+- **Enzyme kinetics**: Review [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/metabolism/) for
   Michaelis-Menten kinetics applied to restriction enzymes and polymerases.
 - **Immunology and antibody diversity**: Review
-  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
   for V(D)J recombination as a mechanism of generating diversity through DNA rearrangement.
 
 ---
@@ -1657,7 +1657,7 @@ which has multiple Isoforms with different adhesive properties.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "2_genetics Advanced", "url": "https://ib.wyattau.com/biology/3-genetics/genetics-advanced"}]
 }
 </script>
 
@@ -1666,7 +1666,7 @@ which has multiple Isoforms with different adhesive properties.
 | Topic               | Site    | Link                                                                              |
 | ------------------- | ------- | --------------------------------------------------------------------------------- |
 | [Advanced Genetics] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/genetics-advanced) |
-| [Advanced Genetics] | IB      | [View](https://ib.wyattau.com/biology/3-genetics/2_genetics-advanced/)     |
+| [Advanced Genetics] | IB      | [View](https://ib.wyattau.com/biology/3-genetics/genetics-advanced/)     |
 
 </div>
 

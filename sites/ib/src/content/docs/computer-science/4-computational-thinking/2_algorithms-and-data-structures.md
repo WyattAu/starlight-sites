@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "2_algorithms And Data Structures", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/2_algorithms-and-data-structures"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "2_algorithms And Data Structures", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/algorithms-and-data-structures"}]
 }
 </script>
 
@@ -2686,7 +2686,7 @@ Order: $O(\log n) \lt O(n) \lt O(n \log n) \lt O(n^2) \lt O(n^3) \lt O(2^n)$.
 </details>
 
 _If you get this wrong, revise:
-[Big-O Notation: Formal Definition](/computer-science/4-computational-thinking/2_algorithms-and-data-structures/)_
+[Big-O Notation: Formal Definition](/computer-science/4-computational-thinking/algorithms-and-data-structures/)_
 
 ### Problem 10: Linked List Insertion and Deletion
 
@@ -2948,7 +2948,7 @@ _If you get this wrong, revise: [Queues](#queues) and
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "2_algorithms And Data Structures", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/2_algorithms-and-data-structures"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "2_algorithms And Data Structures", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/algorithms-and-data-structures"}]
 }
 </script>
 
@@ -2978,7 +2978,7 @@ _If you get this wrong, revise: [Queues](#queues) and
 
 | Topic                                       | Site       | Link                                                                                                                    |
 | ------------------------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------- |
-| [Algorithms and Data Structures (Advanced)] | IB         | [View](https://ib.wyattau.com/computer-science/4-computational-thinking/2_algorithms-and-data-structures/)       |
+| [Algorithms and Data Structures (Advanced)] | IB         | [View](https://ib.wyattau.com/computer-science/4-computational-thinking/algorithms-and-data-structures/)       |
 | [Algorithms and Data Structures (Advanced)] | University | [View](https://computer-science.wyattau.com/) |
 
 </div>
@@ -3001,5 +3001,5 @@ flowchart TD
 ## See Also
 
 - [Computational Thinking](./)
-- [Boolean Logic](/computer-science/4-computational-thinking/1_boolean-logic/)
+- [Boolean Logic](/computer-science/4-computational-thinking/boolean-logic/)
 - [IB Computer Science](/)

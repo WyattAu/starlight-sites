@@ -10,7 +10,7 @@ description: "Study notes for Inheritance and Polymorphism with worked examples,
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "03 Object Oriented", "url": "https://java.wyattau.com/03-object-oriented"}, {"name": "02 Inheritance Polymorphism", "url": "https://java.wyattau.com/03-object-oriented/02-inheritance-polymorphism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "03 Object Oriented", "url": "https://java.wyattau.com/03-object-oriented"}, {"name": "02 Inheritance Polymorphism", "url": "https://java.wyattau.com/03-object-oriented/inheritance-polymorphism"}]
 }
 </script>
 
@@ -945,7 +945,7 @@ Inheritance establishes an is-a relationship where a subclass inherits fields an
 
 ## Cross-References
 
-- [Classes and Inheritance](/03-object-oriented/01-classes/) -- class declarations and access modifiers
-- [Streams API](/05-streams/01-streams-api/) -- functional interfaces and lambdas
-- [Concurrency](/06-concurrency/01-concurrency/) -- thread safety and synchronization
+- [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and access modifiers
+- [Streams API](/05-streams/streams-api/) -- functional interfaces and lambdas
+- [Concurrency](/06-concurrency/concurrency/) -- thread safety and synchronization
 :::

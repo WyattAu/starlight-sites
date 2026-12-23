@@ -11,7 +11,7 @@ categories: [DSE, ICT]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -99,7 +99,7 @@ SSDs are faster with no moving parts but more expensive per GB.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -141,7 +141,7 @@ SSDs are faster with no moving parts but more expensive per GB.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -180,7 +180,7 @@ SSDs are faster with no moving parts but more expensive per GB.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -275,7 +275,7 @@ von Neumann model externally.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -344,7 +344,7 @@ Given memory starting at address 100:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -443,7 +443,7 @@ Competing for insufficient RAM.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -548,7 +548,7 @@ $185_{10} = 000110000101_{BCD}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -732,7 +732,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 
@@ -775,7 +775,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "2 Computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems"}, {"name": "1_computer Systems", "url": "https://dse.wyattau.com/ict/2-computer-systems/computer-systems"}]
 }
 </script>
 

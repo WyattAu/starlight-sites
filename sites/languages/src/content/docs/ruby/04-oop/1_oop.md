@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "04 Oop", "url": "https://languages.wyattau.com/ruby/04-oop"}, {"name": "1_oop", "url": "https://languages.wyattau.com/ruby/04-oop/1_oop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "04 Oop", "url": "https://languages.wyattau.com/ruby/04-oop"}, {"name": "1_oop", "url": "https://languages.wyattau.com/ruby/04-oop/oop"}]
 }
 </script>
 
@@ -911,15 +911,15 @@ Child.new.greet
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "04 Oop", "url": "https://languages.wyattau.com/ruby/04-oop"}, {"name": "1_oop", "url": "https://languages.wyattau.com/ruby/04-oop/1_oop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "04 Oop", "url": "https://languages.wyattau.com/ruby/04-oop"}, {"name": "1_oop", "url": "https://languages.wyattau.com/ruby/04-oop/oop"}]
 }
 </script>
 
 ## Cross-References
 
-- [Variables and Types](/ruby/01-basics/1_variables-and-types/) defines the instance variables and data types used within object-oriented class definitions.
-- [Methods and Blocks](/ruby/03-methods-blocks/1_methods-and-blocks/) covers the method definitions and block passing that are central to Ruby's OOP style.
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) uses Ruby's OOP features to dynamically define classes and methods at runtime.
+- [Variables and Types](/ruby/01-basics/variables-and-types/) defines the instance variables and data types used within object-oriented class definitions.
+- [Methods and Blocks](/ruby/03-methods-blocks/methods-and-blocks/) covers the method definitions and block passing that are central to Ruby's OOP style.
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) uses Ruby's OOP features to dynamically define classes and methods at runtime.
 
 ## Common Mistakes
 

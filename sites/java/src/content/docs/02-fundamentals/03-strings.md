@@ -11,7 +11,7 @@ description: "is the most used class in the Java platform. It is Implements And 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "03 Strings", "url": "https://java.wyattau.com/02-fundamentals/03-strings"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "02 Fundamentals", "url": "https://java.wyattau.com/02-fundamentals"}, {"name": "03 Strings", "url": "https://java.wyattau.com/02-fundamentals/strings"}]
 }
 </script>
 
@@ -1016,11 +1016,11 @@ Strings in Java are immutable sequences of UTF-16 code units. Every operation th
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- String immutability and the pool
-- [Collections Framework](/04-collections/01-collections-framework/) -- using Strings as keys
-- [Streams API](/05-streams/01-streams-api/) -- string processing with streams
+- [Collections Framework](/04-collections/collections-framework/) -- using Strings as keys
+- [Streams API](/05-streams/streams-api/) -- string processing with streams
 :::
 
 ## Related in this track
 
-- [Control Flow](/02-fundamentals/02-control-flow/)
-- [Types and Variables](/02-fundamentals/01-types-and-variables/)
+- [Control Flow](/02-fundamentals/control-flow/)
+- [Types and Variables](/02-fundamentals/types-and-variables/)

@@ -1531,7 +1531,7 @@ import { Citation } from "@components/Citations.astro"
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/)
-- [Object-Oriented Programming](https://java.wyattau.com/03-object-oriented/01-classes/)
+- [Object-Oriented Programming](https://java.wyattau.com/03-object-oriented/classes/)
 
 ## Related in this track
 

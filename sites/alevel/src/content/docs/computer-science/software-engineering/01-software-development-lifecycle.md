@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Software Engineering", "url": "https://alevel.wyattau.com/computer-science/software-engineering"}, {"name": "01 Software Development Lifecycle", "url": "https://alevel.wyattau.com/computer-science/software-engineering/01-software-development-lifecycle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Software Engineering", "url": "https://alevel.wyattau.com/computer-science/software-engineering"}, {"name": "01 Software Development Lifecycle", "url": "https://alevel.wyattau.com/computer-science/software-engineering/software-development-lifecycle"}]
 }
 </script>
 
@@ -507,7 +507,7 @@ Actors and at least five use cases.
 - Admin is associated with Manage Inventory, Generate Reports
 - Payment System is associated with Process Payment
 
-For revision on testing, see [Testing](/computer-science/software-engineering/02-testing/).
+For revision on testing, see [Testing](/computer-science/software-engineering/testing/).
 
 </details>
 
@@ -787,6 +787,6 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- **[OOP](/computer-science/programming/02-object-oriented-programming/):** OOP supports modular software design
-- **[Programming Constructs](/computer-science/programming/01-programming-constructs/):** SDLC requires programming skills
-- **[Data Structures](/computer-science/data-structures/05-graphs/):** Software engineering uses data structures
+- **[OOP](/computer-science/programming/object-oriented-programming/):** OOP supports modular software design
+- **[Programming Constructs](/computer-science/programming/programming-constructs/):** SDLC requires programming skills
+- **[Data Structures](/computer-science/data-structures/graphs/):** Software engineering uses data structures

@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -77,7 +77,7 @@ $\Delta H_f^\circ$ of O$_2$(g) = 0, $\Delta H_f^\circ$ of C(graphite) = 0.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -169,7 +169,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -228,7 +228,7 @@ Note the reversed order compared to formation enthalpies.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -295,7 +295,7 @@ gases.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -366,7 +366,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -415,7 +415,7 @@ The positive $\Delta S$ is expected because a gas is produced from a solid.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -494,7 +494,7 @@ The reaction is spontaneous above $1109\mathrm{ K}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -568,7 +568,7 @@ H$_2$O(l) $\to$ Ca(OH)$_2$(s) D. N$_2$(g) + 3H$_2$(g) $\to$ 2NH$_3$(g)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -600,7 +600,7 @@ $\Delta S$ is in J/(mol$\cdot$K), so convert one before combining.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -667,7 +667,7 @@ Coulomb's law). Additionally, Mg$^{2+}$ is smaller than Na$^+$Further increasing
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -710,7 +710,7 @@ The large negative $\Delta S$ is expected: 3 moles of gas produce 2 moles of liq
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -759,7 +759,7 @@ Since $K \gt 1$ Products are favoured at equilibrium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -846,7 +846,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -943,7 +943,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "5 Energetics", "url": "https://ib.wyattau.com/chemistry/5-energetics"}, {"name": "1_thermochemistry", "url": "https://ib.wyattau.com/chemistry/5-energetics/thermochemistry"}]
 }
 </script>
 
@@ -1180,8 +1180,8 @@ For the A-Level treatment of this topic, see
 | Topic                        | Site    | Link                                                                                               |
 | ---------------------------- | ------- | -------------------------------------------------------------------------------------------------- |
 | [Thermodynamics (Chemistry)] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/thermodynamics)                   |
-| [Thermodynamics (Chemistry)] | IB      | [View](https://ib.wyattau.com/chemistry/5-energetics/1_thermochemistry/)                    |
-| [Thermodynamics (Chemistry)] | DSE     | [View](https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/2_energetics/) |
+| [Thermodynamics (Chemistry)] | IB      | [View](https://ib.wyattau.com/chemistry/5-energetics/thermochemistry/)                    |
+| [Thermodynamics (Chemistry)] | DSE     | [View](https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/energetics/) |
 
 </div>
 

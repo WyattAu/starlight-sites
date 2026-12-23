@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "03 Class Modifiers", "url": "https://dart.wyattau.com/07-dart3-features/03-class-modifiers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "03 Class Modifiers", "url": "https://dart.wyattau.com/07-dart3-features/class-modifiers"}]
 }
 </script>
 
@@ -95,7 +95,7 @@ class MyListenable implements Listenable {
 ## `sealed`
 
 Restricts all subtyping (extend, implement, mixin) to the same library. This is covered in detail in
-[sealed-classes.md](/07-dart3-features/02-sealed-classes/).
+[sealed-classes.md](/07-dart3-features/sealed-classes/).
 
 ### Brief Recap
 
@@ -969,11 +969,11 @@ Class modifiers are like traffic signs on a highway -- they tell other drivers (
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Class modifiers like final, sealed, and abstract control inheritance and instantiation.
-- [Sealed Classes](/07-dart3-features/02-sealed-classes/) -- The sealed modifier restricts which classes can extend a class, enabling exhaustive pattern matching.
-- [Error Handling](/08-error-handling/) -- Abstract classes define error hierarchies that concrete error types implement.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Class modifiers like final, sealed, and abstract control inheritance and instantiation.
+- [Sealed Classes](/07-dart3-features/sealed-classes/) -- The sealed modifier restricts which classes can extend a class, enabling exhaustive pattern matching.
+- [Error Handling](/error-handling/) -- Abstract classes define error hierarchies that concrete error types implement.
 
 ## Related in this track
 
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/)
-- [Sealed Classes](/07-dart3-features/02-sealed-classes/)
+- [Pattern Matching](/07-dart3-features/pattern-matching/)
+- [Sealed Classes](/07-dart3-features/sealed-classes/)

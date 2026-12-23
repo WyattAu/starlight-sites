@@ -17,7 +17,7 @@ description: "A-Level History source analysis notes covering OPVL framework, int
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "10 Source Analysis", "url": "https://alevel.wyattau.com/history/10-source-analysis"}, {"name": "1_source_analysis", "url": "https://alevel.wyattau.com/history/10-source-analysis/1_source_analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "10 Source Analysis", "url": "https://alevel.wyattau.com/history/10-source-analysis"}, {"name": "1_source_analysis", "url": "https://alevel.wyattau.com/history/10-source-analysis/source_analysis"}]
 }
 </script>
 
@@ -243,4 +243,4 @@ balanced judgement.
 
 - [Source Analysis](./)
 - [A-Level History](/)
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)

@@ -13,7 +13,7 @@ description: "A consists of a set of vertices and a set of edges Comprehensive e
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "5_graph Theory", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/5_graph-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "1 Discrete Mathematics", "url": "https://computer-science.wyattau.com/1-discrete-mathematics"}, {"name": "5_graph Theory", "url": "https://computer-science.wyattau.com/1-discrete-mathematics/graph-theory"}]
 }
 </script>
 
@@ -392,12 +392,12 @@ Graph theory studies networks of vertices connected by edges. Paths, cycles, and
 ## See Also
 
 - [Discrete Mathematics](./)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
-- [Sets, Relations, and Functions](/1-discrete-mathematics/2_sets-relations-and-functions/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)
+- [Sets, Relations, and Functions](/1-discrete-mathematics/sets-relations-and-functions/)
 
 ## Related in this track
 
-- [Combinatorics](/1-discrete-mathematics/4_combinatorics/)
-- [Problem Set](/1-discrete-mathematics/7_problem-set/)
-- [Proof Techniques](/1-discrete-mathematics/3_proof-techniques/)
-- [Propositional and Predicate Logic](/1-discrete-mathematics/1_propositional-and-predicate-logic/)
+- [Combinatorics](/1-discrete-mathematics/combinatorics/)
+- [Problem Set](/1-discrete-mathematics/problem-set/)
+- [Proof Techniques](/1-discrete-mathematics/proof-techniques/)
+- [Propositional and Predicate Logic](/1-discrete-mathematics/propositional-and-predicate-logic/)

@@ -6,24 +6,24 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Intro
 
-- [Elixir Intro](https://elixir.wyattau.com/00-intro/1_elixir-intro/)
+- [Elixir Intro](https://elixir.wyattau.com/00-intro/elixir-intro/)
 
 ## Basics
 
-- [Basics And Pattern Matching](https://elixir.wyattau.com/01-basics/1_basics-and-pattern-matching/)
+- [Basics And Pattern Matching](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/)
 
 ## Functions-Modules
 
-- [Functions And Modules](https://elixir.wyattau.com/02-functions-modules/1_functions-and-modules/)
+- [Functions And Modules](https://elixir.wyattau.com/02-functions-modules/functions-and-modules/)
 
 ## Concurrency
 
-- [Concurrency Otp](https://elixir.wyattau.com/03-concurrency/1_concurrency-otp/)
+- [Concurrency Otp](https://elixir.wyattau.com/03-concurrency/concurrency-otp/)
 
 ## Advanced
 
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/)
-- [Testing And Deployment](https://elixir.wyattau.com/04-advanced/2_testing-and-deployment/)
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/)
+- [Testing And Deployment](https://elixir.wyattau.com/04-advanced/testing-and-deployment/)
 
 ## Overview
 

@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "05 Streams", "url": "https://languages.wyattau.com/java/05-streams"}, {"name": "01 Streams Api", "url": "https://languages.wyattau.com/java/05-streams/01-streams-api"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "05 Streams", "url": "https://languages.wyattau.com/java/05-streams"}, {"name": "01 Streams Api", "url": "https://languages.wyattau.com/java/05-streams/streams-api"}]
 }
 </script>
 
@@ -1177,9 +1177,9 @@ linked above.
 
 ## Cross-References
 
-- [Collections Framework](/java/04-collections/01-collections-framework/) -- Streams are created from collections using stream(), connecting the collections API to functional processing.
+- [Collections Framework](/java/04-collections/collections-framework/) -- Streams are created from collections using stream(), connecting the collections API to functional processing.
 - [Generics](https://kotlin.wyattau.com/intermediate/generics/) -- Stream operations use generic type parameters for type-safe transformations and predicates.
-- [Concurrency](/java/06-concurrency/01-concurrency/) -- Parallel streams use the ForkJoinPool for concurrent processing of large data sets.
+- [Concurrency](/java/06-concurrency/concurrency/) -- Parallel streams use the ForkJoinPool for concurrent processing of large data sets.
 
 ## Intuition
 

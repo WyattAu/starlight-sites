@@ -992,7 +992,7 @@ Python variables are like labelled boxes: the label (name) points to a box (obje
 ## Cross-References
 
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/)
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/)
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/)
 - [Data Structures](https://kotlin.wyattau.com/intermediate/collections/)
 
 ## Related in this track

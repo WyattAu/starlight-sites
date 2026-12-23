@@ -13,7 +13,7 @@ description: 'A is an organised collection of structured data, managed by a . A 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "1_introduction To Database Systems", "url": "https://computer-science.wyattau.com/4-databases/1_introduction-to-database-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "1_introduction To Database Systems", "url": "https://computer-science.wyattau.com/4-databases/introduction-to-database-systems"}]
 }
 </script>
 
@@ -157,13 +157,13 @@ A database is a organised collection of data designed for efficient retrieval. T
 
 ## Cross-References
 
-- [Relational Model](/4-databases/2_relational-model/)
-- [SQL](/4-databases/3_sql/)
-- [Normalisation](/4-databases/4_normalisation/)
+- [Relational Model](/4-databases/relational-model/)
+- [SQL](/4-databases/sql/)
+- [Normalisation](/4-databases/normalisation/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)

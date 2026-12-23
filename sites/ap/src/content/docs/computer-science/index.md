@@ -32,11 +32,11 @@ course framework and big ideas.
 
 ## Topics
 
-- **[1. Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)**
-- **[2. Computing Systems](/computer-science/2-computing-systems/2_computing-systems/)**
-- **[3. Algorithms and Programming](/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/)**
-- **[4. Data Analysis](/computer-science/4-data-analysis/4_data-analysis/)**
-- **[5. Networks and the Internet](/computer-science/5-networks-and-the-internet/5_networks-and-the-internet/)**
+- **[1. Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)**
+- **[2. Computing Systems](/computer-science/2-computing-systems/computing-systems/)**
+- **[3. Algorithms and Programming](/computer-science/3-algorithms-and-programming/algorithms-and-programming/)**
+- **[4. Data Analysis](/computer-science/4-data-analysis/data-analysis/)**
+- **[5. Networks and the Internet](/computer-science/5-networks-and-the-internet/networks-and-the-internet/)**
 
 ## Topics Covered
 
@@ -132,6 +132,6 @@ The digital world runs on algorithms and data. From search engines to social med
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)
 - [Data Analysis](https://sat.wyattau.com/mathematics/data-analysis/)
-- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)

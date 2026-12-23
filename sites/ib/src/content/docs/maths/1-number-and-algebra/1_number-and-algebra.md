@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "1_number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/1_number-and-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "1 Number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra"}, {"name": "1_number And Algebra", "url": "https://ib.wyattau.com/maths/1-number-and-algebra/number-and-algebra"}]
 }
 </script>
 
@@ -860,5 +860,5 @@ key theorems, methods, and problem-solving approaches.
 ## See Also
 
 - [Number And Algebra](./)
-- [Proof and Logic](/maths/1-number-and-algebra/3_proof-and-logic/)
-- [Complex Numbers](/maths/1-number-and-algebra/2_complex-numbers/)
+- [Proof and Logic](/maths/1-number-and-algebra/proof-and-logic/)
+- [Complex Numbers](/maths/1-number-and-algebra/complex-numbers/)

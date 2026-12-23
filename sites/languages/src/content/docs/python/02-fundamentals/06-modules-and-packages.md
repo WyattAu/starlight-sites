@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/python/02-fundamentals"}, {"name": "06 Modules And Packages", "url": "https://languages.wyattau.com/python/02-fundamentals/06-modules-and-packages"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/python/02-fundamentals"}, {"name": "06 Modules And Packages", "url": "https://languages.wyattau.com/python/02-fundamentals/modules-and-packages"}]
 }
 </script>
 
@@ -1134,13 +1134,13 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Essential Modules](/python/05-standard-library/01-essential-modules/) -- Understanding modules is prerequisite to using the standard library effectively.
-- [Generators and Iterators](/python/02-fundamentals/04-generators-and-iterators/) -- Modules can define generator functions and iterator classes that other modules import.
-- [Object-Oriented Programming](/python/04-object-oriented/01-classes/) -- Packages organise classes into namespaces, connecting module structure to OOP design.
+- [Essential Modules](/python/05-standard-library/essential-modules/) -- Understanding modules is prerequisite to using the standard library effectively.
+- [Generators and Iterators](/python/02-fundamentals/generators-and-iterators/) -- Modules can define generator functions and iterator classes that other modules import.
+- [Object-Oriented Programming](/python/04-object-oriented/classes/) -- Packages organise classes into namespaces, connecting module structure to OOP design.
 
 ## Related in this track
 
-- [Control Flow](/python/02-fundamentals/02-control-flow/)
-- [Functions, Closures, and Decorators](/python/02-fundamentals/03-functions/)
-- [Generators and Iterators](/python/02-fundamentals/04-generators-and-iterators/)
-- [Python Internals](/python/02-fundamentals/05-python-internals/)
+- [Control Flow](/python/02-fundamentals/control-flow/)
+- [Functions, Closures, and Decorators](/python/02-fundamentals/functions/)
+- [Generators and Iterators](/python/02-fundamentals/generators-and-iterators/)
+- [Python Internals](/python/02-fundamentals/python-internals/)

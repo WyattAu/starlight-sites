@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -286,7 +286,7 @@ Single JVM or integrating with legacy APIs.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -586,7 +586,7 @@ Handles leak. It follows symlinks by default, which can loop if a symlink points
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -888,7 +888,7 @@ Key concepts:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -1028,7 +1028,7 @@ try (FileChannel ch = FileChannel.open(Path.of("data.db"),
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/01-io-nio"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "10 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio"}, {"name": "01 Io Nio", "url": "https://languages.wyattau.com/java/10-io-nio/io-nio"}]
 }
 </script>
 
@@ -1087,6 +1087,6 @@ public class Example {
 
 ## Cross-References
 
-- **[NIO Deep Dive](/java/10-io-nio/02-nio-deep-dive/):** Advanced NIO channels, selectors, and non-blocking I/O patterns.
-- **[Concurrency Deep Dive](/java/06-concurrency/02-concurrency-deep-dive/):** Thread-safe I/O operations and buffer pooling in concurrent contexts.
-- **[Garbage Collection](/java/09-jvm-internals/03-garbage-collection/):** Direct buffer management and GC interaction with NIO memory.
+- **[NIO Deep Dive](/java/10-io-nio/nio-deep-dive/):** Advanced NIO channels, selectors, and non-blocking I/O patterns.
+- **[Concurrency Deep Dive](/java/06-concurrency/concurrency-deep-dive/):** Thread-safe I/O operations and buffer pooling in concurrent contexts.
+- **[Garbage Collection](/java/09-jvm-internals/garbage-collection/):** Direct buffer management and GC interaction with NIO memory.

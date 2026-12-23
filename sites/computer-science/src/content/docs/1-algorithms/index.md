@@ -106,7 +106,7 @@ Each section includes:
 
 ## Cross-References
 
-- **[Algorithm Analysis](../2-algorithms-and-data-structures/1_algorithm-analysis):** Formal complexity analysis for the algorithms studied here.
+- **[Algorithm Analysis](../2-algorithms-and-data-structures/algorithm-analysis):** Formal complexity analysis for the algorithms studied here.
 - **Discrete Mathematics:** Graph theory and combinatorics foundations for algorithm design.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)

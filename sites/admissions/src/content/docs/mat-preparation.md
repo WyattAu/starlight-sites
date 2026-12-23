@@ -759,7 +759,7 @@ When working with mat preparation, follow a structured approach:
 | TMUA Preparation | WyattsNotes  | [View](/tmua-preparation/)                                    |
 | STEP Preparation | WyattsNotes  | [View](/step-preparation/)                                    |
 | Real Analysis    | WyattsNotes  | [View](https://mathematics.wyattau.com/3-real-analysis/)                                      |
-| Probability      | WyattsNotes  | [View](https://alevel.wyattau.com/maths/statistics/03-probability/)                                        |
+| Probability      | WyattsNotes  | [View](https://alevel.wyattau.com/maths/statistics/probability/)                                        |
 
 </div>
 

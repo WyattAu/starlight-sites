@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Classes And Inheritance](/dart/04-object-oriented/01-classes-and-inheritance/)
+- [Classes And Inheritance](/dart/04-object-oriented/classes-and-inheritance/)
 
 ## Learning Objectives
 
@@ -57,5 +57,5 @@ Begin with the introductory material before progressing to advanced topics. Use 
 
 ## See also
 
-- [Classes and Inheritance](/java/03-object-oriented/01-classes/)
-- [Inheritance and Polymorphism](/java/03-object-oriented/02-inheritance-polymorphism/)
+- [Classes and Inheritance](/java/03-object-oriented/classes/)
+- [Inheritance and Polymorphism](/java/03-object-oriented/inheritance-polymorphism/)

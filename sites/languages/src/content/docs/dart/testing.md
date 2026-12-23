@@ -773,12 +773,12 @@ than no test at all.
 ## See Also
 
 - [Dart](./)
-- [Introduction to Dart & Flutter](/dart/01-intro/)
-- [Best Practices](/dart/04-best-practices/)
+- [Introduction to Dart & Flutter](/dart/intro/)
+- [Best Practices](/dart/best-practices/)
 
 ## Related in this track
 
-- [Best Practices](/dart/04-best-practices/)
-- [Code Generation](/dart/13-code-generation/)
-- [Dependency Injection](/dart/12-dependency-injection/)
-- [Error Handling](/dart/08-error-handling/)
+- [Best Practices](/dart/best-practices/)
+- [Code Generation](/dart/code-generation/)
+- [Dependency Injection](/dart/dependency-injection/)
+- [Error Handling](/dart/error-handling/)

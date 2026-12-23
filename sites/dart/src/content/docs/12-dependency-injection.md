@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -83,7 +83,7 @@ Clarity.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -226,7 +226,7 @@ class NotificationService {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -298,7 +298,7 @@ The service locator pattern is commonly accepted in Flutter applications for:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -434,7 +434,7 @@ void main() {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -657,7 +657,7 @@ abstract class RegisterModule {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -878,7 +878,7 @@ void testWidgets('user screen shows data', (tester) async {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -1084,7 +1084,7 @@ class OrderFactory {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -1115,7 +1115,7 @@ class OrderFactory {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/12-dependency-injection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "12 Dependency Injection", "url": "https://dart.wyattau.com/dependency-injection"}]
 }
 </script>
 
@@ -1255,13 +1255,13 @@ Dependency injection is like ordering food delivery instead of cooking -- you sp
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- Dependency injection relies on interfaces and abstract classes to decouple implementations.
-- [Testing Fundamentals](/14-testing/01-testing-fundamentals/) -- DI makes unit testing easier by allowing mock dependencies to be injected during testing.
-- [Code Generation](/13-code-generation/) -- Code generation tools like injectable automate the creation of dependency injection wiring.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Dependency injection relies on interfaces and abstract classes to decouple implementations.
+- [Testing Fundamentals](/14-testing/testing-fundamentals/) -- DI makes unit testing easier by allowing mock dependencies to be injected during testing.
+- [Code Generation](/code-generation/) -- Code generation tools like injectable automate the creation of dependency injection wiring.
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)

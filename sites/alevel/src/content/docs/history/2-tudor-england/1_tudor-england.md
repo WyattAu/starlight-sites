@@ -16,7 +16,7 @@ description: "A-Level History Tudor England 1485-1603 notes covering key definit
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "2 Tudor England", "url": "https://alevel.wyattau.com/history/2-tudor-england"}, {"name": "1_tudor England", "url": "https://alevel.wyattau.com/history/2-tudor-england/1_tudor-england"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "2 Tudor England", "url": "https://alevel.wyattau.com/history/2-tudor-england"}, {"name": "1_tudor England", "url": "https://alevel.wyattau.com/history/2-tudor-england/tudor-england"}]
 }
 </script>
 
@@ -303,5 +303,5 @@ attention to religious bias, propaganda, and the political purposes behind all t
 ## Cross-References
 
 - **[Source Analysis](/history/diagnostics/diag-source-analysis/):** Source analysis skills support historical study
-- **[Essay Techniques](/history/11-essay-techniques/1_essay_techniques/):** Essay writing is essential for history
-- **[Tudor England](/history/2-tudor-england/1_tudor-england/):** Tudor period provides rich historical material
+- **[Essay Techniques](/history/11-essay-techniques/essay_techniques/):** Essay writing is essential for history
+- **[Tudor England](/history/2-tudor-england/tudor-england/):** Tudor period provides rich historical material

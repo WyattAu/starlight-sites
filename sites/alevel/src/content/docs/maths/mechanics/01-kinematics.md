@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "01 Kinematics", "url": "https://alevel.wyattau.com/maths/mechanics/01-kinematics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "01 Kinematics", "url": "https://alevel.wyattau.com/maths/mechanics/kinematics"}]
 }
 </script>
 
@@ -907,7 +907,7 @@ $w\,\Delta t = u^2\sin^2\theta / (2g)$ for some $\Delta t \gt 0$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "01 Kinematics", "url": "https://alevel.wyattau.com/maths/mechanics/01-kinematics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "01 Kinematics", "url": "https://alevel.wyattau.com/maths/mechanics/kinematics"}]
 }
 </script>
 
@@ -944,14 +944,14 @@ Kinematics describes motion without considering its causes. The SUVAT equations 
 
 ## Cross-References
 
-- [Forces and Newton's Laws](/maths/mechanics/02-forces-and-newtons-laws/) -- Forces cause the accelerations described by kinematic equations; Newton's second law connects the two topics.
+- [Forces and Newton's Laws](/maths/mechanics/forces-and-newtons-laws/) -- Forces cause the accelerations described by kinematic equations; Newton's second law connects the two topics.
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/) -- The extended dynamics treatment applies Newton's laws to connected particles, friction, and inclined planes.
-- [Energy and Work](/maths/mechanics/04-energy-and-work/) -- The work-energy theorem relates forces and displacement to changes in kinetic energy, linking dynamics to kinematics.
-- [Differentiation](/maths/pure-mathematics/10-differentiation/) -- Velocity is the derivative of displacement and acceleration is the derivative of velocity, connecting calculus to motion.
+- [Energy and Work](/maths/mechanics/energy-and-work/) -- The work-energy theorem relates forces and displacement to changes in kinetic energy, linking dynamics to kinematics.
+- [Differentiation](/maths/pure-mathematics/differentiation/) -- Velocity is the derivative of displacement and acceleration is the derivative of velocity, connecting calculus to motion.
 
 ## Related in this track
 
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/)
-- [Energy and Work](/maths/mechanics/04-energy-and-work/)
+- [Energy and Work](/maths/mechanics/energy-and-work/)
 - [Energy and Work (Extended)](/maths/mechanics/energy-and-work-depth/)
-- [Forces and Newton's Laws](/maths/mechanics/02-forces-and-newtons-laws/)
+- [Forces and Newton's Laws](/maths/mechanics/forces-and-newtons-laws/)

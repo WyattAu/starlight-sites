@@ -12,7 +12,7 @@ description: "Measure-theoretic probability from first principles: probability s
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "1_measure-theoretic-probability", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/1_measure-theoretic-probability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "1_measure-theoretic-probability", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/measure-theoretic-probability"}]
 }
 </script>
 
@@ -401,12 +401,12 @@ $2\operatorname{Cov}(e^U, e^{1-U}) = 6e - e^2 - 1 - 2(e-1)^2 < 0$.
 
 - **[Measure Theory](https://mathematics.wyattau.com/10-measure-theory/)**; σ-algebras, Carathéodory, $L^p$ completeness.
 - **[Introduction to Algebraic Topology](https://mathematics.wyattau.com/9-topology/introduction-to-algebraic-topology/)**; Borel–Cantelli's "infinitely often", the same limsup sets.
-- **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the next page: risks, rules, and sufficiency.
+- **[Statistical Decision Theory](/1-probabilistic-machine-learning/statistical-decision-theory/)**; the next page: risks, rules, and sufficiency.
 - **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the LAN machinery, of which the CLT is the special case.
 
 ## Related in this track
 
-- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)
-- [Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)
-- [Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)
-- [Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)
+- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)
+- [Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)
+- [Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)
+- [Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)

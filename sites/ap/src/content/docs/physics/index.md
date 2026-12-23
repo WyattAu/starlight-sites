@@ -30,14 +30,14 @@ to prepare you for both the multiple-choice and free-response sections.
 
 ## Topics
 
-- **[1. Kinematics](/physics/1-kinematics/1_kinematics/)**
-- **[2. Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/)**
-- **[3. Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/)**
-- **[4. Momentum and Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/)**
-- **[5. Rotational Motion](/physics/5-rotational-motion/5_rotational-motion/)**
-- **[6. Electrostatics](/physics/6-electrostatics/6_electrostatics/)**
-- **[7. Circuits](/physics/7-circuits/7_circuits/)**
-- **[8. Magnetism](/physics/8-magnetism/8_magnetism/)**
+- **[1. Kinematics](/physics/1-kinematics/kinematics/)**
+- **[2. Newton's Laws](/physics/2-newtons-laws/newtons-laws/)**
+- **[3. Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/)**
+- **[4. Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/)**
+- **[5. Rotational Motion](/physics/5-rotational-motion/rotational-motion/)**
+- **[6. Electrostatics](/physics/6-electrostatics/electrostatics/)**
+- **[7. Circuits](/physics/7-circuits/circuits/)**
+- **[8. Magnetism](/physics/8-magnetism/magnetism/)**
 
 ## Topics Covered
 

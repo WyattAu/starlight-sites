@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "05 Standard Library", "url": "https://languages.wyattau.com/python/05-standard-library"}, {"name": "01 Essential Modules", "url": "https://languages.wyattau.com/python/05-standard-library/01-essential-modules"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "05 Standard Library", "url": "https://languages.wyattau.com/python/05-standard-library"}, {"name": "01 Essential Modules", "url": "https://languages.wyattau.com/python/05-standard-library/essential-modules"}]
 }
 </script>
 
@@ -1154,13 +1154,13 @@ linked above.
 
 ## Cross-References
 
-- [Types and Variables](/python/02-fundamentals/01-types-and-variables/) -- Standard library modules work with Python's built-in types including lists, dicts, and strings.
-- [File I/O](/python/05-standard-library/02-file-io/) -- The os and pathlib modules provide file system interaction beyond basic file reading and writing.
-- [Context Managers](/python/08-advanced-topics/03-context-managers/) -- Many standard library resources support the context manager protocol for safe resource management.
+- [Types and Variables](/python/02-fundamentals/types-and-variables/) -- Standard library modules work with Python's built-in types including lists, dicts, and strings.
+- [File I/O](/python/05-standard-library/file-io/) -- The os and pathlib modules provide file system interaction beyond basic file reading and writing.
+- [Context Managers](/python/08-advanced-topics/context-managers/) -- Many standard library resources support the context manager protocol for safe resource management.
 
 ## Related in this track
 
-- [CLI Tools](/python/05-standard-library/03-cli-tools/)
-- [Concurrency Primitives](/python/05-standard-library/05-concurrency-primitives/)
-- [File I/O](/python/05-standard-library/02-file-io/)
-- [Serialization and Data Formats](/python/05-standard-library/04-serialization/)
+- [CLI Tools](/python/05-standard-library/cli-tools/)
+- [Concurrency Primitives](/python/05-standard-library/concurrency-primitives/)
+- [File I/O](/python/05-standard-library/file-io/)
+- [Serialization and Data Formats](/python/05-standard-library/serialization/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -375,7 +375,7 @@ Images.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -410,7 +410,7 @@ Priority order (highest first): carboxylic acid, aldehyde, ketone, alcohol, alke
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -449,7 +449,7 @@ Placing the positive charge on the more substituted (more stable) carbon.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -520,7 +520,7 @@ Minor product: but-1-ene.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -558,7 +558,7 @@ specific carbonyl compound.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -590,7 +590,7 @@ is stabilised by resonance delocalisation of the negative charge over two oxygen
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -622,7 +622,7 @@ Acid).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -676,7 +676,7 @@ Groups ($\mathrm{H}$ and $\mathrm{H}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -709,7 +709,7 @@ Favours $\mathrm{CH_3\mathrm{Cl}}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -740,7 +740,7 @@ Favours $\mathrm{CH_3\mathrm{Cl}}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -767,7 +767,7 @@ Favours $\mathrm{CH_3\mathrm{Cl}}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -796,7 +796,7 @@ Favours $\mathrm{CH_3\mathrm{Cl}}$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -858,7 +858,7 @@ Polymers derived from renewable resources that can be broken down by microorgani
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -887,7 +887,7 @@ Alcohol
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "5 Organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic"}, {"name": "5_organic", "url": "https://leaving-cert.wyattau.com/chemistry/5-organic/organic"}]
 }
 </script>
 
@@ -953,7 +953,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)

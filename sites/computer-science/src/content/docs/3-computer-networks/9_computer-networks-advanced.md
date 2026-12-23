@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "9_computer Networks Advanced", "url": "https://computer-science.wyattau.com/3-computer-networks/9_computer-networks-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "9_computer Networks Advanced", "url": "https://computer-science.wyattau.com/3-computer-networks/computer-networks-advanced"}]
 }
 </script>
 
@@ -1504,16 +1504,16 @@ flowchart TD
 
 ## Cross-References
 
-- [Network Models](/3-computer-networks/1_network-models/) -- Advanced networking topics extend the OSI and TCP/IP models discussed in the fundamentals.
-- [Network Security](/3-computer-networks/7_network-security/) -- Advanced topics include intrusion detection and prevention systems that build on basic security concepts.
-- [Transport Layer](/3-computer-networks/5_transport-layer/) -- TCP congestion control and advanced protocols extend the reliable transport mechanisms.
+- [Network Models](/3-computer-networks/network-models/) -- Advanced networking topics extend the OSI and TCP/IP models discussed in the fundamentals.
+- [Network Security](/3-computer-networks/network-security/) -- Advanced topics include intrusion detection and prevention systems that build on basic security concepts.
+- [Transport Layer](/3-computer-networks/transport-layer/) -- TCP congestion control and advanced protocols extend the reliable transport mechanisms.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Network Models](/3-computer-networks/1_network-models/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Network Models](/3-computer-networks/network-models/)

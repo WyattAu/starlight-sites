@@ -439,7 +439,7 @@ Complexity theory classifies problems by their inherent difficulty. P contains p
 | ------- | ------ |
 | Algorithm Design | [View](/1-algorithms/algorithm-design/) |
 | Data Structures | [View](/1-algorithms/data-structures/) |
-| Graph Algorithms | [View](https://alevel.wyattau.com/computer-science/algorithms/03-graph-algorithms/) |
+| Graph Algorithms | [View](https://alevel.wyattau.com/computer-science/algorithms/graph-algorithms/) |
 
 </div>
 

@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "08 Modern Java", "url": "https://java.wyattau.com/08-modern-java"}, {"name": "01 Records Sealed Patterns", "url": "https://java.wyattau.com/08-modern-java/01-records-sealed-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "08 Modern Java", "url": "https://java.wyattau.com/08-modern-java"}, {"name": "01 Records Sealed Patterns", "url": "https://java.wyattau.com/08-modern-java/records-sealed-patterns"}]
 }
 </script>
 
@@ -709,13 +709,13 @@ Always prefer arrow syntax unless you deliberately need fall-through.
 
 ## See Also
 
-- [Concurrency](/06-concurrency/01-concurrency/) -- pattern matching and sealed classes
+- [Concurrency](/06-concurrency/concurrency/) -- pattern matching and sealed classes
   integrate with concurrent data structures
-- [Collections Framework](/04-collections/01-collections-framework/) -- records as collection
+- [Collections Framework](/04-collections/collections-framework/) -- records as collection
   element types
-- [Style and Patterns](/07-best-practices/01-style-and-patterns/) -- when to use records vs
+- [Style and Patterns](/07-best-practices/style-and-patterns/) -- when to use records vs
   regular classes in production code
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/)
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/)
   -- modern concurrency features
 
 ## Summary
@@ -739,6 +739,6 @@ Records are concise data carriers where the compiler generates the constructor, 
 
 ## Cross-References
 
-- [Classes and Inheritance](/03-object-oriented/01-classes/) -- class declarations and Object methods
-- [Inheritance and Polymorphism](/03-object-oriented/02-inheritance-polymorphism/) -- abstract classes and interfaces
+- [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and Object methods
+- [Inheritance and Polymorphism](/03-object-oriented/inheritance-polymorphism/) -- abstract classes and interfaces
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/) -- switch expressions and pattern matching

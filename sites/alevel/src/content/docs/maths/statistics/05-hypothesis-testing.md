@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "05 Hypothesis Testing", "url": "https://alevel.wyattau.com/maths/statistics/05-hypothesis-testing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "05 Hypothesis Testing", "url": "https://alevel.wyattau.com/maths/statistics/hypothesis-testing"}]
 }
 </script>
 
@@ -822,7 +822,7 @@ Section 3.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "05 Hypothesis Testing", "url": "https://alevel.wyattau.com/maths/statistics/05-hypothesis-testing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "05 Hypothesis Testing", "url": "https://alevel.wyattau.com/maths/statistics/hypothesis-testing"}]
 }
 </script>
 
@@ -850,10 +850,10 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Probability](/maths/statistics/03-probability/), The probability theory and distributions used as test statistics are developed in the probability topic.
-- [Statistical Distributions](/maths/statistics/04-statistical-distributions/), Binomial and normal distributions provide the test statistics for hypothesis testing.
-- [Data Representation](/maths/statistics/01-data-representation/), Summary statistics from data representation are the inputs for significance tests and confidence intervals.
-- [Correlation and Regression](/maths/statistics/02-correlation-and-regression/), Hypothesis tests on PMCC and regression coefficients use the methods from this topic.
+- [Probability](/maths/statistics/probability/), The probability theory and distributions used as test statistics are developed in the probability topic.
+- [Statistical Distributions](/maths/statistics/statistical-distributions/), Binomial and normal distributions provide the test statistics for hypothesis testing.
+- [Data Representation](/maths/statistics/data-representation/), Summary statistics from data representation are the inputs for significance tests and confidence intervals.
+- [Correlation and Regression](/maths/statistics/correlation-and-regression/), Hypothesis tests on PMCC and regression coefficients use the methods from this topic.
 
 ## Summary
 
@@ -865,7 +865,7 @@ linked above.
 
 ## Related in this track
 
-- [Correlation and Regression](/maths/statistics/02-correlation-and-regression/)
+- [Correlation and Regression](/maths/statistics/correlation-and-regression/)
 - [Correlation and Regression (Extended)](/maths/statistics/correlation-and-regression-depth/)
-- [Data Representation](/maths/statistics/01-data-representation/)
+- [Data Representation](/maths/statistics/data-representation/)
 - [Hypothesis Testing (Extended)](/maths/statistics/hypothesis-testing-depth/)

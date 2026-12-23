@@ -386,7 +386,7 @@ Human behaviour emerges from the interaction of biological, cognitive, and socia
 
 - [Research Methods](/psychology/research-methods/)
 - [Approaches in Psychology](/psychology/approaches/)
-- [Biopsychology](https://alevel.wyattau.com/psychology/7-biopsychology/1_biopsychology/)
+- [Biopsychology](https://alevel.wyattau.com/psychology/7-biopsychology/biopsychology/)
 
 ## Related in this track
 

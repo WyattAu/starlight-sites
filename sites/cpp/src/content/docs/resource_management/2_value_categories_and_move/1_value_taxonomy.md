@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Resource_management", "url": "https://cpp.wyattau.com/resource_management"}, {"name": "2_value_categories_and_move", "url": "https://cpp.wyattau.com/resource_management/2_value_categories_and_move"}, {"name": "1_value_taxonomy", "url": "https://cpp.wyattau.com/resource_management/2_value_categories_and_move/1_value_taxonomy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Resource_management", "url": "https://cpp.wyattau.com/resource_management"}, {"name": "2_value_categories_and_move", "url": "https://cpp.wyattau.com/resource_management/2_value_categories_and_move"}, {"name": "1_value_taxonomy", "url": "https://cpp.wyattau.com/resource_management/2_value_categories_and_move/value_taxonomy"}]
 }
 </script>
 
@@ -199,8 +199,8 @@ Traits or SFINAE constraints.
 
 ## See Also
 
-- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/2_reference_collapsing/)
-- [Temporary Materialization](/resource_management/2_value_categories_and_move/3_temporary_materialization/)
+- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/reference_collapsing/)
+- [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/)
 
 ## 3.1 Expression Classification Rules
 
@@ -800,7 +800,7 @@ Outcomes.
 
 In C++17 and later, a prvalue is **materialized** into a temporary object when it needs an identity
 (address, lifetime, or to bind to a reference). After materialization, the expression becomes an
-Xvalue [N4950 S7.3.5]. See [Temporary Materialization](/resource_management/2_value_categories_and_move/3_temporary_materialization/) for details.
+Xvalue [N4950 S7.3.5]. See [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/) for details.
 
 ### Lvalue-to-Rvalue Conversion
 
@@ -886,10 +886,10 @@ S obj = make_s();  // C++17: prvalue is directly materialized into obj (zero cop
 
 ## See Also
 
-- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/2_reference_collapsing/)
-- [Temporary Materialization](/resource_management/2_value_categories_and_move/3_temporary_materialization/)
-- [Move Constructors and RVO](/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
-- [Return Value Optimization](/resource_management/2_value_categories_and_move/5_return_value_optimization/)
+- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/reference_collapsing/)
+- [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/)
+- [Move Constructors and RVO](/resource_management/2_value_categories_and_move/move_constructors_rvo/)
+- [Return Value Optimization](/resource_management/2_value_categories_and_move/return_value_optimization/)
 
 ## Worked Examples
 
@@ -915,7 +915,7 @@ C++ value categories determine how expressions are treated: lvalues have identit
 
 ## Related in this track
 
-- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
-- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/2_reference_collapsing/)
-- [Return Value Optimization (RVO) and NRVO](/resource_management/2_value_categories_and_move/5_return_value_optimization/)
-- [Temporary Materialization](/resource_management/2_value_categories_and_move/3_temporary_materialization/)
+- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/move_constructors_rvo/)
+- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/reference_collapsing/)
+- [Return Value Optimization (RVO) and NRVO](/resource_management/2_value_categories_and_move/return_value_optimization/)
+- [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/)

@@ -185,10 +185,10 @@ ten.
 ## Where to go next
 
 - [The C++ Track](/); compilation model, toolchain, concurrency, and the rest.
-- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/1_measure-theoretic-probability/) -
+- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/measure-theoretic-probability/) -
   the Monte Carlo experiments whose C++ implementations this page prepares you
   to read.
-- [Gaussian Processes](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/9_gaussian-processes/) -
+- [Gaussian Processes](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/gaussian-processes/) -
   the kernel-trick timing, where the memory-layout claim is a C++ claim.
 
 ## Related in this track

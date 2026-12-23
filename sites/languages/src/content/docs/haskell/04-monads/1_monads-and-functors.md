@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "04 Monads", "url": "https://languages.wyattau.com/haskell/04-monads"}, {"name": "1_monads And Functors", "url": "https://languages.wyattau.com/haskell/04-monads/1_monads-and-functors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "04 Monads", "url": "https://languages.wyattau.com/haskell/04-monads"}, {"name": "1_monads And Functors", "url": "https://languages.wyattau.com/haskell/04-monads/monads-and-functors"}]
 }
 </script>
 
@@ -706,9 +706,9 @@ runApp config state action =
 
 ## Cross-References
 
-- **[Types and Functions](/haskell/01-basics/1_types-and-functions/):** Type classes and function composition underlying functor and monad operations.
-- **[Pattern Matching](/haskell/02-pattern-matching/1_pattern-matching/):** Pattern matching on Maybe, Either, and list constructors in monadic code.
-- **[Advanced Types](/haskell/05-advanced/1_advanced-types/):** Type families and GADTs used to implement custom monad transformers.
+- **[Types and Functions](/haskell/01-basics/types-and-functions/):** Type classes and function composition underlying functor and monad operations.
+- **[Pattern Matching](/haskell/02-pattern-matching/pattern-matching/):** Pattern matching on Maybe, Either, and list constructors in monadic code.
+- **[Advanced Types](/haskell/05-advanced/advanced-types/):** Type families and GADTs used to implement custom monad transformers.
 
 ## Common Mistakes
 

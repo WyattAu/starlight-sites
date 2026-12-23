@@ -11,7 +11,7 @@ description: "provides mutual exclusion with features beyond : fair/unfair order
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "06 Concurrency", "url": "https://languages.wyattau.com/java/06-concurrency"}, {"name": "02 Concurrency Deep Dive", "url": "https://languages.wyattau.com/java/06-concurrency/02-concurrency-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "06 Concurrency", "url": "https://languages.wyattau.com/java/06-concurrency"}, {"name": "02 Concurrency Deep Dive", "url": "https://languages.wyattau.com/java/06-concurrency/concurrency-deep-dive"}]
 }
 </script>
 
@@ -909,6 +909,6 @@ implementation, and key applications.
 
 ## Cross-References
 
-- **[Types and Variables](/java/02-fundamentals/01-types-and-variables/):** Thread-safe variable access using volatile and final.
-- **[Garbage Collection](/java/09-jvm-internals/03-garbage-collection/):** GC interaction with concurrent collections and memory visibility.
-- **[Generics](/java/11-generics-reflection/01-generics/):** Generic concurrent data structures and type-safe synchronization.
+- **[Types and Variables](/java/02-fundamentals/types-and-variables/):** Thread-safe variable access using volatile and final.
+- **[Garbage Collection](/java/09-jvm-internals/garbage-collection/):** GC interaction with concurrent collections and memory visibility.
+- **[Generics](/java/11-generics-reflection/generics/):** Generic concurrent data structures and type-safe synchronization.

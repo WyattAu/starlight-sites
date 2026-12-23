@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "06 Legal Ethical Moral", "url": "https://alevel.wyattau.com/computer-science/fundamentals/06-legal-ethical-moral"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "06 Legal Ethical Moral", "url": "https://alevel.wyattau.com/computer-science/fundamentals/legal-ethical-moral"}]
 }
 </script>
 
@@ -1592,7 +1592,7 @@ Continuous integration, responsible disclosure of vulnerabilities).
 
 ## Cross-References
 
-- [Data Representation](/maths/statistics/01-data-representation/) -- Understanding binary data and encoding is essential for evaluating privacy and data protection legislation.
+- [Data Representation](/maths/statistics/data-representation/) -- Understanding binary data and encoding is essential for evaluating privacy and data protection legislation.
 - [Communication and Networking](https://computer-science.wyattau.com/2-systems/networking/) -- Internet governance and cybersecurity laws directly relate to network protocols and data transmission.
 - [Programming Paradigms](https://programming.wyattau.com/fundamentals/programming-paradigms/) -- Software development practices raise ethical questions about AI, automation, and algorithmic bias.
 - Data Types and Structures -- Data storage and processing techniques have legal implications under data protection regulations.
@@ -1601,11 +1601,11 @@ Continuous integration, responsible disclosure of vulnerabilities).
 
 - [Fundamentals -- Diagnostic Tests](/computer-science/diagnostics/diag-fundamentals/)
 - [A-Level CS Flashcards: Fundamentals](/computer-science/flashcards-fundamentals/)
-- [Number Systems](/computer-science/fundamentals/01-number-systems/)
+- [Number Systems](/computer-science/fundamentals/number-systems/)
 
 ## Related in this track
 
-- [Boolean Algebra](/computer-science/fundamentals/03-boolean-algebra/)
-- [Computer Architecture](/computer-science/fundamentals/04-computer-architecture/)
-- [Floating Point Representation](/computer-science/fundamentals/02-floating-point/)
-- [Number Systems](/computer-science/fundamentals/01-number-systems/)
+- [Boolean Algebra](/computer-science/fundamentals/boolean-algebra/)
+- [Computer Architecture](/computer-science/fundamentals/computer-architecture/)
+- [Floating Point Representation](/computer-science/fundamentals/floating-point/)
+- [Number Systems](/computer-science/fundamentals/number-systems/)

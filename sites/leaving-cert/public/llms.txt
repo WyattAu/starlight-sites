@@ -19,11 +19,11 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Biology
 
-- [Cell](https://leaving-cert.wyattau.com/biology/1-cell/1_cell/)
+- [Cell](https://leaving-cert.wyattau.com/biology/1-cell/cell/)
 - [Diag Cell Biology](https://leaving-cert.wyattau.com/biology/diagnostics/diag-cell-biology/)
-- [Ecology](https://leaving-cert.wyattau.com/biology/2-ecology/2_ecology/)
-- [Genetics](https://leaving-cert.wyattau.com/biology/3-genetics/3_genetics/)
-- [Human Body](https://leaving-cert.wyattau.com/biology/5-human-body/5_human-body/)
+- [Ecology](https://leaving-cert.wyattau.com/biology/2-ecology/ecology/)
+- [Genetics](https://leaving-cert.wyattau.com/biology/3-genetics/genetics/)
+- [Human Body](https://leaving-cert.wyattau.com/biology/5-human-body/human-body/)
 - [Index](https://leaving-cert.wyattau.com/biology/1-cell/)
 - [Index](https://leaving-cert.wyattau.com/biology/2-ecology/)
 - [Index](https://leaving-cert.wyattau.com/biology/3-genetics/)
@@ -31,14 +31,14 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Index](https://leaving-cert.wyattau.com/biology/5-human-body/)
 - [Index](https://leaving-cert.wyattau.com/biology/diagnostics/)
 - [Index](https://leaving-cert.wyattau.com/biology/)
-- [Plant Biology](https://leaving-cert.wyattau.com/biology/4-plant-biology/4_plant-biology/)
+- [Plant Biology](https://leaving-cert.wyattau.com/biology/4-plant-biology/plant-biology/)
 - [Practice Biology](https://leaving-cert.wyattau.com/biology/practice-biology/)
 
 ## Chemistry
 
-- [Acids Bases](https://leaving-cert.wyattau.com/chemistry/4-acids-bases/4_acids-bases/)
-- [Atomic Structure](https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure/)
-- [Bonding](https://leaving-cert.wyattau.com/chemistry/2-bonding/2_bonding/)
+- [Acids Bases](https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases/)
+- [Atomic Structure](https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure/)
+- [Bonding](https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding/)
 - [Diag Atomic Structure](https://leaving-cert.wyattau.com/chemistry/diagnostics/diag-atomic-structure/)
 - [Index](https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/)
 - [Index](https://leaving-cert.wyattau.com/chemistry/2-bonding/)
@@ -47,16 +47,16 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Index](https://leaving-cert.wyattau.com/chemistry/5-organic/)
 - [Index](https://leaving-cert.wyattau.com/chemistry/diagnostics/)
 - [Index](https://leaving-cert.wyattau.com/chemistry/)
-- [Organic](https://leaving-cert.wyattau.com/chemistry/5-organic/5_organic/)
+- [Organic](https://leaving-cert.wyattau.com/chemistry/5-organic/organic/)
 - [Practice Chemistry](https://leaving-cert.wyattau.com/chemistry/practice-chemistry/)
-- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)
+- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 
 ## Computer-Science
 
-- [Algorithms](https://leaving-cert.wyattau.com/computer-science/5-algorithms/5_algorithms/)
-- [Databases](https://leaving-cert.wyattau.com/computer-science/3-databases/3_databases/)
+- [Algorithms](https://leaving-cert.wyattau.com/computer-science/5-algorithms/algorithms/)
+- [Databases](https://leaving-cert.wyattau.com/computer-science/3-databases/databases/)
 - [Diag Systems](https://leaving-cert.wyattau.com/computer-science/diagnostics/diag-systems/)
-- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/1_hardware/)
+- [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/)
 - [Index](https://leaving-cert.wyattau.com/computer-science/1-hardware/)
 - [Index](https://leaving-cert.wyattau.com/computer-science/2-programming/)
 - [Index](https://leaving-cert.wyattau.com/computer-science/3-databases/)
@@ -64,26 +64,26 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Index](https://leaving-cert.wyattau.com/computer-science/5-algorithms/)
 - [Index](https://leaving-cert.wyattau.com/computer-science/diagnostics/)
 - [Index](https://leaving-cert.wyattau.com/computer-science/)
-- [Networks](https://leaving-cert.wyattau.com/computer-science/4-networks/4_networks/)
+- [Networks](https://leaving-cert.wyattau.com/computer-science/4-networks/networks/)
 - [Practice Computer Science](https://leaving-cert.wyattau.com/computer-science/practice-computer-science/)
-- [Programming](https://leaving-cert.wyattau.com/computer-science/2-programming/2_programming/)
+- [Programming](https://leaving-cert.wyattau.com/computer-science/2-programming/programming/)
 
 ## Maths
 
-- [Algebra](https://leaving-cert.wyattau.com/maths/1-algebra/1_algebra/)
-- [Calculus](https://leaving-cert.wyattau.com/maths/2-calculus/2_calculus/)
+- [Algebra](https://leaving-cert.wyattau.com/maths/1-algebra/algebra/)
+- [Calculus](https://leaving-cert.wyattau.com/maths/2-calculus/calculus/)
 - [Diag Algebra](https://leaving-cert.wyattau.com/maths/diagnostics/diag-algebra/)
-- [Geometry Trig](https://leaving-cert.wyattau.com/maths/3-geometry-trig/3_geometry-trig/)
+- [Geometry Trig](https://leaving-cert.wyattau.com/maths/3-geometry-trig/geometry-trig/)
 - [Index](https://leaving-cert.wyattau.com/maths/)
-- [Number Sequences](https://leaving-cert.wyattau.com/maths/5-number-sequences/5_number-sequences/)
+- [Number Sequences](https://leaving-cert.wyattau.com/maths/5-number-sequences/number-sequences/)
 - [Practice Maths](https://leaving-cert.wyattau.com/maths/practice-maths/)
-- [Probability Statistics](https://leaving-cert.wyattau.com/maths/4-probability-statistics/4_probability-statistics/)
+- [Probability Statistics](https://leaving-cert.wyattau.com/maths/4-probability-statistics/probability-statistics/)
 
 ## Physics
 
 - [Diag Mechanics](https://leaving-cert.wyattau.com/physics/diagnostics/diag-mechanics/)
-- [Electricity](https://leaving-cert.wyattau.com/physics/3-electricity/3_electricity/)
-- [Heat](https://leaving-cert.wyattau.com/physics/4-heat/4_heat/)
+- [Electricity](https://leaving-cert.wyattau.com/physics/3-electricity/electricity/)
+- [Heat](https://leaving-cert.wyattau.com/physics/4-heat/heat/)
 - [Index](https://leaving-cert.wyattau.com/physics/1-mechanics/)
 - [Index](https://leaving-cert.wyattau.com/physics/2-waves/)
 - [Index](https://leaving-cert.wyattau.com/physics/3-electricity/)
@@ -91,7 +91,7 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Index](https://leaving-cert.wyattau.com/physics/5-modern-physics/)
 - [Index](https://leaving-cert.wyattau.com/physics/diagnostics/)
 - [Index](https://leaving-cert.wyattau.com/physics/)
-- [Mechanics](https://leaving-cert.wyattau.com/physics/1-mechanics/1_mechanics/)
-- [Modern Physics](https://leaving-cert.wyattau.com/physics/5-modern-physics/5_modern-physics/)
+- [Mechanics](https://leaving-cert.wyattau.com/physics/1-mechanics/mechanics/)
+- [Modern Physics](https://leaving-cert.wyattau.com/physics/5-modern-physics/modern-physics/)
 - [Practice Physics](https://leaving-cert.wyattau.com/physics/practice-physics/)
-- [Waves](https://leaving-cert.wyattau.com/physics/2-waves/2_waves/)
+- [Waves](https://leaving-cert.wyattau.com/physics/2-waves/waves/)

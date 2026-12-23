@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "07 Dart3 Features", "url": "https://languages.wyattau.com/dart/07-dart3-features"}, {"name": "03 Class Modifiers", "url": "https://languages.wyattau.com/dart/07-dart3-features/03-class-modifiers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "07 Dart3 Features", "url": "https://languages.wyattau.com/dart/07-dart3-features"}, {"name": "03 Class Modifiers", "url": "https://languages.wyattau.com/dart/07-dart3-features/class-modifiers"}]
 }
 </script>
 
@@ -95,7 +95,7 @@ class MyListenable implements Listenable {
 ## `sealed`
 
 Restricts all subtyping (extend, implement, mixin) to the same library. This is covered in detail in
-[sealed-classes.md](/dart/07-dart3-features/02-sealed-classes/).
+[sealed-classes.md](/dart/07-dart3-features/sealed-classes/).
 
 ### Brief Recap
 
@@ -973,12 +973,12 @@ implementation, and key applications.
 
 ## Cross-References
 
-- **[Classes and Inheritance](/dart/04-object-oriented/01-classes-and-inheritance/):** Foundational OOP concepts that class modifiers extend and restrict.
-- **[Error Handling](/dart/08-error-handling/):** Sealed class hierarchies for exhaustive exception handling patterns.
-- **[Variables](/dart/03-basics/02-variables/):** Type specifiers and null safety concepts underlying modifier design.
-- **[Best Practices](/dart/04-best-practices/):** API boundary best practices that motivate modifier usage.
+- **[Classes and Inheritance](/dart/04-object-oriented/classes-and-inheritance/):** Foundational OOP concepts that class modifiers extend and restrict.
+- **[Error Handling](/dart/error-handling/):** Sealed class hierarchies for exhaustive exception handling patterns.
+- **[Variables](/dart/03-basics/variables/):** Type specifiers and null safety concepts underlying modifier design.
+- **[Best Practices](/dart/best-practices/):** API boundary best practices that motivate modifier usage.
 
 ## Related in this track
 
-- [Pattern Matching](/dart/07-dart3-features/01-pattern-matching/)
-- [Sealed Classes](/dart/07-dart3-features/02-sealed-classes/)
+- [Pattern Matching](/dart/07-dart3-features/pattern-matching/)
+- [Sealed Classes](/dart/07-dart3-features/sealed-classes/)

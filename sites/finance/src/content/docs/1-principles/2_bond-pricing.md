@@ -9,7 +9,7 @@ description: "Bond pricing from present value: the bond pricing formula derived,
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "1 Principles", "url": "https://finance.wyattau.com/1-principles"}, {"name": "Bond Pricing and the Term Structure", "url": "https://finance.wyattau.com/1-principles/2_bond-pricing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "1 Principles", "url": "https://finance.wyattau.com/1-principles"}, {"name": "Bond Pricing and the Term Structure", "url": "https://finance.wyattau.com/1-principles/bond-pricing"}]
 }
 </script>
 
@@ -154,7 +154,7 @@ and the reinvestment gain is larger. $\blacksquare$
 
 ### Where to go next
 
-- [No-Arbitrage](/1-principles/1_no-arbitrage/) - the principle underlying the bond pricing
+- [No-Arbitrage](/1-principles/no-arbitrage/) - the principle underlying the bond pricing
   formula.
-- [Portfolio Theory](/2-portfolio-theory/1_mean-variance-and-capm/) - bonds in a multi-asset
+- [Portfolio Theory](/2-portfolio-theory/mean-variance-and-capm/) - bonds in a multi-asset
   portfolio context.

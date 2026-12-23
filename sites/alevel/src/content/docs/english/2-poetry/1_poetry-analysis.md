@@ -16,7 +16,7 @@ description: "A-Level English Poetry Analysis notes covering key definitions, co
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "2 Poetry", "url": "https://alevel.wyattau.com/english/2-poetry"}, {"name": "1_poetry Analysis", "url": "https://alevel.wyattau.com/english/2-poetry/1_poetry-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "2 Poetry", "url": "https://alevel.wyattau.com/english/2-poetry"}, {"name": "1_poetry Analysis", "url": "https://alevel.wyattau.com/english/2-poetry/poetry-analysis"}]
 }
 </script>
 
@@ -331,5 +331,5 @@ hubris.
 ## Cross-References
 
 - **[Literary Terms](/english/flashcards-literary-terms/):** Poetry uses many literary devices
-- **[Twentieth Century](/english/10-twentieth-century/1_twentieth_century/):** Modern poetry spans twentieth-century movements
+- **[Twentieth Century](/english/10-twentieth-century/twentieth_century/):** Modern poetry spans twentieth-century movements
 - **[Practice](/english/practice-literary-analysis/):** Poetry analysis practice develops close reading

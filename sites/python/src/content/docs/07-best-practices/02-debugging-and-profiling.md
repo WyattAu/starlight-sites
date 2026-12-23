@@ -1310,9 +1310,9 @@ Debugging in Python is detective work: you gather clues (print statements, loggi
 
 ## Cross-References
 
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/)
-- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms/)
-- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/01-essential-modules/)
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/)
+- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/style-and-idioms/)
+- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/essential-modules/)
 
 ## Related in this track
 

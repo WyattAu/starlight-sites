@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "04 Advanced", "url": "https://languages.wyattau.com/swift/04-advanced"}, {"name": "1_error Handling", "url": "https://languages.wyattau.com/swift/04-advanced/1_error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "04 Advanced", "url": "https://languages.wyattau.com/swift/04-advanced"}, {"name": "1_error Handling", "url": "https://languages.wyattau.com/swift/04-advanced/error-handling"}]
 }
 </script>
 
@@ -622,5 +622,5 @@ Swift's error handling is explicit and type-safe. Functions marked with throws c
 ## See Also
 
 - [Advanced](./)
-- [Concurrency](/swift/04-advanced/2_concurrency/)
+- [Concurrency](/swift/04-advanced/concurrency/)
 - [Swift](/)

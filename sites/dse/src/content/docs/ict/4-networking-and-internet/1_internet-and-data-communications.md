@@ -11,7 +11,7 @@ categories: [DSE, ICT]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -126,7 +126,7 @@ topology. Star is the most common in modern LANs due to ease of management and f
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -166,7 +166,7 @@ topology. Star is the most common in modern LANs due to ease of management and f
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -204,7 +204,7 @@ topology. Star is the most common in modern LANs due to ease of management and f
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -344,7 +344,7 @@ Fundamental principle of web development.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -420,7 +420,7 @@ CIDR notation: `/24` means 24 bits for the network, 8 bits for the host.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -469,7 +469,7 @@ To register a domain:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -512,7 +512,7 @@ Pair is the cheapest but has the lowest bandwidth and is susceptible to EMI.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -559,7 +559,7 @@ Pair is the cheapest but has the lowest bandwidth and is susceptible to EMI.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -597,7 +597,7 @@ Include:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -641,7 +641,7 @@ A protocol is a set of rules governing data communication between devices.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -689,7 +689,7 @@ Transport, Network, Data Link, Physical).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -733,7 +733,7 @@ A VPN creates an encrypted tunnel over a public network (the internet), providin
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -834,7 +834,7 @@ Practices to reduce the environmental impact of computing:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -881,7 +881,7 @@ Practices to reduce the environmental impact of computing:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
@@ -1280,12 +1280,12 @@ The internet is a network of networks, like a postal system where every neighbor
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "4 Networking And Internet", "url": "https://dse.wyattau.com/ict/4-networking-and-internet"}, {"name": "1_internet And Data Communications", "url": "https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications"}]
 }
 </script>
 
 ## Cross-References
 
-- [Network Security](/ict/8-network-security/1_network-security-and-social-implications/) applies security protocols to protect the networks and data communications covered here.
-- [Web Development and Multimedia](/ict/7-web-and-multimedia/1_web-development-and-multimedia/) uses internet infrastructure to deliver web content and multimedia services.
-- [Data Representation](/ict/1-data-representation/1_data-representation/) explains how data is encoded for transmission across networks.
+- [Network Security](/ict/8-network-security/network-security-and-social-implications/) applies security protocols to protect the networks and data communications covered here.
+- [Web Development and Multimedia](/ict/7-web-and-multimedia/web-development-and-multimedia/) uses internet infrastructure to deliver web content and multimedia services.
+- [Data Representation](/ict/1-data-representation/data-representation/) explains how data is encoded for transmission across networks.

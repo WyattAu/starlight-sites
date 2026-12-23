@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "12 Vectors", "url": "https://alevel.wyattau.com/maths/pure-mathematics/12-vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "12 Vectors", "url": "https://alevel.wyattau.com/maths/pure-mathematics/vectors"}]
 }
 </script>
 
@@ -882,7 +882,7 @@ The adjacent sides are not perpendicular, so $ABCD$ is **not** a rectangle.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "12 Vectors", "url": "https://alevel.wyattau.com/maths/pure-mathematics/12-vectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "12 Vectors", "url": "https://alevel.wyattau.com/maths/pure-mathematics/vectors"}]
 }
 </script>
 
@@ -915,9 +915,9 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Coordinates and Geometry](/maths/pure-mathematics/04-coordinates-and-geometry/), The distance formula, perpendicular lines, and circle equations are expressed using vector notation.
-- [Proof](/maths/pure-mathematics/13-proof/), Vector methods provide elegant alternative proofs for geometric results such as collinearity and perpendicularity.
-- [Trigonometry](/maths/pure-mathematics/08-trigonometry/), The angle between two vectors uses the cosine rule and direction cosines from trigonometry.
+- [Coordinates and Geometry](/maths/pure-mathematics/coordinates-and-geometry/), The distance formula, perpendicular lines, and circle equations are expressed using vector notation.
+- [Proof](/maths/pure-mathematics/proof/), Vector methods provide elegant alternative proofs for geometric results such as collinearity and perpendicularity.
+- [Trigonometry](/maths/pure-mathematics/trigonometry/), The angle between two vectors uses the cosine rule and direction cosines from trigonometry.
 - [Mechanics](https://hsc.wyattau.com/physics/mechanics/), Velocity and acceleration vectors in mechanics are particular applications of the vector concept.
 
 ## Summary
@@ -926,7 +926,7 @@ building a personal test matrix.
 
 ## Related in this track
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/)
-- [Binomial Expansion](/maths/pure-mathematics/07-binomial-expansion/)
-- [Coordinates and Geometry](/maths/pure-mathematics/04-coordinates-and-geometry/)
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/)
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/)
+- [Binomial Expansion](/maths/pure-mathematics/binomial-expansion/)
+- [Coordinates and Geometry](/maths/pure-mathematics/coordinates-and-geometry/)
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/)

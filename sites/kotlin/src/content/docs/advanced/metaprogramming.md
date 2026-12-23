@@ -412,7 +412,7 @@ Reflection lets you inspect and manipulate types at runtime when compile-time in
 ## Cross-References
 
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- extension functions and higher-order functions
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and higher-order functions
 - [Coroutines](/intermediate/coroutines/) -- suspend functions and structured concurrency
 
 ## Related in this track

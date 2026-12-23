@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -736,7 +736,7 @@ $D = \dfrac{3}{\sqrt{6}} = \dfrac{3\sqrt{6}}{6} = \boxed{\dfrac{\sqrt{6}}{2}}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -891,7 +891,7 @@ Taking square roots gives the result.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -900,18 +900,18 @@ Taking square roots gives the result.
 ### 12.1 Vectors and matrices
 
 The cross product $\mathbf{a}\times\mathbf{b}$ can be computed as a $3 \times 3$ determinant. See
-[Matrices](/further-maths/pure-mathematics/02-matrices/).
+[Matrices](/further-maths/pure-mathematics/matrices/).
 
 ### 12.2 Vectors and mechanics
 
 Vector methods are essential in mechanics for resolving forces, moments, and angular momentum. The
 moment of a force $\mathbf{F}$ about point $O$ is $\mathbf{r}\times\mathbf{F}$. See
-[Projectile Motion](/further-maths/further-mechanics/01-projectile-motion/).
+[Projectile Motion](/further-maths/further-mechanics/projectile-motion/).
 
 ### 12.3 Planes and coordinate geometry
 
 The equation of a plane and the distance formula connect vectors to 3D coordinate geometry. See
-[Polar Coordinates](/further-maths/pure-mathematics/05-polar-coordinates/).
+[Polar Coordinates](/further-maths/pure-mathematics/polar-coordinates/).
 
 ---
 
@@ -920,7 +920,7 @@ The equation of a plane and the distance formula connect vectors to 3D coordinat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -1056,7 +1056,7 @@ two swaps return to the original sign. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -1065,18 +1065,18 @@ two swaps return to the original sign. $\blacksquare$
 ### 14.1 Vectors and matrices
 
 The cross product and scalar triple product can be expressed as determinants. See
-[Matrices](/further-maths/pure-mathematics/02-matrices/).
+[Matrices](/further-maths/pure-mathematics/matrices/).
 
 ### 14.2 Vectors and mechanics
 
 Vector methods are essential for resolving forces, computing moments
 ($\mathbf{M} = \mathbf{r} \times \mathbf{F}$), and angular momentum. See
-[Projectile Motion](/further-maths/further-mechanics/01-projectile-motion/).
+[Projectile Motion](/further-maths/further-mechanics/projectile-motion/).
 
 ### 14.3 Planes and coordinate geometry
 
 The equation of a plane connects vectors to 3D geometry. See
-[Polar Coordinates](/further-maths/pure-mathematics/05-polar-coordinates/) for parametric
+[Polar Coordinates](/further-maths/pure-mathematics/polar-coordinates/) for parametric
 Representations of curves.
 
 ---
@@ -1086,7 +1086,7 @@ Representations of curves.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -1115,7 +1115,7 @@ Representations of curves.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -1203,7 +1203,7 @@ $D = \dfrac{2}{\sqrt{3}} = \boxed{\dfrac{2\sqrt{3}}{3}}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -1243,7 +1243,7 @@ This identity is extensively used in mechanics (e.g., angular momentum, moments)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -1288,7 +1288,7 @@ Since the cross product gives $(2,1,-3)$ The line is parallel to this vector. $\
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -1338,7 +1338,7 @@ The normal is $\mathbf{n} = \mathbf{b}\times\mathbf{c}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
@@ -1402,20 +1402,20 @@ The lines intersect at $\boxed{(1,0,0)}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/09-vectors-in-3d"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "09 Vectors In 3d", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/vectors-in-3d"}]
 }
 </script>
 
 ## Cross-References
 
-- [Matrices](/further-maths/pure-mathematics/02-matrices/) provides the determinant and linear transformation methods used to compute cross products and scalar triple products.
-- [Projectile Motion](/further-maths/further-mechanics/01-projectile-motion/) applies vector resolution techniques to analyse motion under gravity in two and three dimensions.
-- [Polar Coordinates](/further-maths/pure-mathematics/05-polar-coordinates/) connects vector geometry to parametric representations of curves and surfaces in different coordinate systems.
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/) supplies the integration and differentiation methods used in deriving volume formulas from the scalar triple product.
+- [Matrices](/further-maths/pure-mathematics/matrices/) provides the determinant and linear transformation methods used to compute cross products and scalar triple products.
+- [Projectile Motion](/further-maths/further-mechanics/projectile-motion/) applies vector resolution techniques to analyse motion under gravity in two and three dimensions.
+- [Polar Coordinates](/further-maths/pure-mathematics/polar-coordinates/) connects vector geometry to parametric representations of curves and surfaces in different coordinate systems.
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/) supplies the integration and differentiation methods used in deriving volume formulas from the scalar triple product.
 
 ## Related in this track
 
-- [Complex Numbers](/further-maths/pure-mathematics/01-complex-numbers/)
-- [Further Algebra](/further-maths/pure-mathematics/03-further-algebra/)
-- [Further Calculus](/further-maths/pure-mathematics/04-further-calculus/)
-- [Matrices](/further-maths/pure-mathematics/02-matrices/)
+- [Complex Numbers](/further-maths/pure-mathematics/complex-numbers/)
+- [Further Algebra](/further-maths/pure-mathematics/further-algebra/)
+- [Further Calculus](/further-maths/pure-mathematics/further-calculus/)
+- [Matrices](/further-maths/pure-mathematics/matrices/)

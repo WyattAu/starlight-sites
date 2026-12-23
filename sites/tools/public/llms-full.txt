@@ -891,10 +891,10 @@ Not necessarily. Docker adds complexity that is only justified when you need con
 - [About This Site](/about/)
 - [Developer Tools Glossary, Key Terms and Definitions](/glossary/)
 - [Kubernetes and Docker](/kubernetes-docker/)
-- [Introduction to Git](/git/01-intro/)
+- [Introduction to Git](/git/intro/)
 - [Introduction to General Notes](/general/intro/)
 - [Introduction to Licensing](/licensing/intro/)
-- [Introduction to Probabilistic ML](/probabilisticml/0_intro/)
+- [Introduction to Probabilistic ML](/probabilisticml/intro/)
 
 ---
 
@@ -992,27 +992,27 @@ This resource is created not based on any curriculum, but a amalgamation of what
 Git is a (DVCS) designed to track changes in source code During software development. Unlike cent...
 
 <CardGrid>
-<a href="/git/02-fundamentals/01-the-three-trees/" class="landing-card">
+<a href="/git/02-fundamentals/the-three-trees/" class="landing-card">
 <Card title="Fundamentals" icon="document">
     Understanding the three trees in Git terminology.
   </Card>
 </a>
-<a href="/git/03-branching-and-merging/01-branching/" class="landing-card">
+<a href="/git/03-branching-and-merging/branching/" class="landing-card">
 <Card title="Branching And Merging" icon="document">
     Branching is the mechanism that enables, multiple developers (or a single developer working on m...
   </Card>
 </a>
-<a href="/git/04-remotes-and-workflows/01-remote-operations/" class="landing-card">
+<a href="/git/04-remotes-and-workflows/remote-operations/" class="landing-card">
 <Card title="Remotes And Workflows" icon="document">
     for any other. In practice, one
   </Card>
 </a>
-<a href="/git/05-advanced-topics/01-reflog/" class="landing-card">
+<a href="/git/05-advanced-topics/reflog/" class="landing-card">
 <Card title="Advanced Topics" icon="open-book">
     Git reflog and reference logging.
   </Card>
 </a>
-<a href="/git/06-internals/01-git-directory-structure/" class="landing-card">
+<a href="/git/06-internals/git-directory-structure/" class="landing-card">
 <Card title="Internals" icon="document">
     The directory is the heart of a Git repository. It contains all metadata, object data, configurat...
   </Card>
@@ -1022,12 +1022,12 @@ Git is a (DVCS) designed to track changes in source code During software develop
     1. Since there is built in support for Gitea with TrueCharts, install Gitea using . Assign a dedi...
   </Card>
 </a>
-<a href="/git/01-intro/" class="landing-card">
+<a href="/git/intro/" class="landing-card">
 <Card title="Intro" icon="document">
     Git is a (DVCS) designed to track changes in source code During software development. Unlike cent...
   </Card>
 </a>
-<a href="/git/07-best-practices/" class="landing-card">
+<a href="/git/best-practices/" class="landing-card">
 <Card title="Best Practices" icon="document">
     git config --global user.name
   </Card>
@@ -1054,12 +1054,12 @@ Every piece of software you write, compile, or deploy is subject to copyright la
 ## Probabilisticml
 
 <CardGrid>
-<a href="/probabilisticml/1_fundamentals/1_supervised_learning/" class="landing-card">
+<a href="/probabilisticml/1_fundamentals/supervised_learning/" class="landing-card">
 <Card title="1_fundamentals" icon="document">
     Supervised learning is the field of training models to act as a mapping between a set of inputs t...
   </Card>
 </a>
-<a href="/probabilisticml/0_intro/" class="landing-card">
+<a href="/probabilisticml/intro/" class="landing-card">
 <Card title="0_intro" icon="document">
     Introduction to probabilistic machine learning concepts and methods.
   </Card>
@@ -21648,9 +21648,9 @@ key principles and practical applications.
 
 ## Cross-References
 
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/) -- Version control workflows integrate with productivity practices for efficient development.
-- [Pre-commit Framework](/git/05-advanced-topics/09-pre-commit-framework/) -- Automated code quality checks reduce manual review time and improve productivity.
-- [GitHub Actions CI/CD](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/) -- CI/CD automation eliminates repetitive manual testing and deployment tasks.
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/) -- Version control workflows integrate with productivity practices for efficient development.
+- [Pre-commit Framework](/git/05-advanced-topics/pre-commit-framework/) -- Automated code quality checks reduce manual review time and improve productivity.
+- [GitHub Actions CI/CD](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/) -- CI/CD automation eliminates repetitive manual testing and deployment tasks.
 - Code Review -- Effective code review practices complement individual productivity for team outcomes.
 
 ## Intuition
@@ -24678,25 +24678,25 @@ $\blacksquare$
 ## See Also
 
 - [Git](./)
-- [Introduction to Git](/git/01-intro/)
-- [Best Practices](/git/07-best-practices/)
+- [Introduction to Git](/git/intro/)
+- [Best Practices](/git/best-practices/)
 
 ## Related in this track
 
-- [Best Practices](/git/07-best-practices/)
-- [Introduction to Git](/git/01-intro/)
+- [Best Practices](/git/best-practices/)
+- [Introduction to Git](/git/intro/)
 
 ---
 
 ## Best Practices
-URL: https://tools.wyattau.com/git/07-best-practices/
+URL: https://tools.wyattau.com/git/best-practices/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "07 Best Practices", "url": "https://tools.wyattau.com/git/07-best-practices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "07 Best Practices", "url": "https://tools.wyattau.com/git/best-practices"}]
 }
 </script>
 
@@ -25022,25 +25022,25 @@ git config --global alias.save "stash push -m"
 ## See Also
 
 - [Git](./)
-- [Introduction to Git](/git/01-intro/)
+- [Introduction to Git](/git/intro/)
 - [Advanced Git Commands](/git/advanced-git-commands/)
 
 ## Related in this track
 
 - [Advanced Git Commands](/git/advanced-git-commands/)
-- [Introduction to Git](/git/01-intro/)
+- [Introduction to Git](/git/intro/)
 
 ---
 
 ## Bisect
-URL: https://tools.wyattau.com/git/05-advanced-topics/03-bisect/
+URL: https://tools.wyattau.com/git/05-advanced-topics/bisect/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "03 Bisect", "url": "https://tools.wyattau.com/git/05-advanced-topics/03-bisect"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "03 Bisect", "url": "https://tools.wyattau.com/git/05-advanced-topics/bisect"}]
 }
 </script>
 
@@ -25149,28 +25149,28 @@ The `run` command will:
 
 ## See also
 
-- [Reflog](/git/05-advanced-topics/01-reflog/)
-- [Stash](/git/05-advanced-topics/02-stash/)
-- [Submodules](/git/05-advanced-topics/04-submodules/)
+- [Reflog](/git/05-advanced-topics/reflog/)
+- [Stash](/git/05-advanced-topics/stash/)
+- [Submodules](/git/05-advanced-topics/submodules/)
 
 ## Related in this track
 
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
-- [Git Hooks](/git/05-advanced-topics/07-hooks/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
+- [Git Hooks](/git/05-advanced-topics/hooks/)
 
 ---
 
 ## Branching
-URL: https://tools.wyattau.com/git/03-branching-and-merging/01-branching/
+URL: https://tools.wyattau.com/git/03-branching-and-merging/branching/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "01 Branching", "url": "https://tools.wyattau.com/git/03-branching-and-merging/01-branching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "01 Branching", "url": "https://tools.wyattau.com/git/03-branching-and-merging/branching"}]
 }
 </script>
 
@@ -25479,7 +25479,7 @@ This leads to merge conflicts when you eventually merge. To rebase your feature 
 git rebase main
 ```
 
-See [Rebasing](/git/03-branching-and-merging/03-rebasing/) for the full treatment.
+See [Rebasing](/git/03-branching-and-merging/rebasing/) for the full treatment.
 
 ### 3. Accumulating Merged Branches
 
@@ -25519,26 +25519,26 @@ Branching in Git is like creating a parallel universe: you can experiment freely
 ## Cross-References
 
 - [Introduction to Git](/zh/algorithms/intro/)
-- [Merging](/git/03-branching-and-merging/02-merging/)
-- [Git Workflows](/git/04-remotes-and-workflows/02-workflows/)
+- [Merging](/git/03-branching-and-merging/merging/)
+- [Git Workflows](/git/04-remotes-and-workflows/workflows/)
 
 ## Related in this track
 
-- [Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/)
-- [Merging](/git/03-branching-and-merging/02-merging/)
-- [Rebasing](/git/03-branching-and-merging/03-rebasing/)
+- [Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/)
+- [Merging](/git/03-branching-and-merging/merging/)
+- [Rebasing](/git/03-branching-and-merging/rebasing/)
 
 ---
 
 ## Cherry Pick
-URL: https://tools.wyattau.com/git/05-advanced-topics/06-cherry-pick/
+URL: https://tools.wyattau.com/git/05-advanced-topics/cherry-pick/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "06 Cherry Pick", "url": "https://tools.wyattau.com/git/05-advanced-topics/06-cherry-pick"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "06 Cherry Pick", "url": "https://tools.wyattau.com/git/05-advanced-topics/cherry-pick"}]
 }
 </script>
 
@@ -26240,34 +26240,34 @@ implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "06 Cherry Pick", "url": "https://tools.wyattau.com/git/05-advanced-topics/06-cherry-pick"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "06 Cherry Pick", "url": "https://tools.wyattau.com/git/05-advanced-topics/cherry-pick"}]
 }
 </script>
 
 ## Cross-References
 
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) shows how cherry-picked commits are pushed to shared branches after selective application.
-- [Branching](/git/03-branching-and-merging/01-branching/) provides the branch context in which cherry-pick operations target specific commits.
-- [Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/) addresses the merge conflicts that can arise when cherry-picked commits overlap with other changes.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) shows how cherry-picked commits are pushed to shared branches after selective application.
+- [Branching](/git/03-branching-and-merging/branching/) provides the branch context in which cherry-pick operations target specific commits.
+- [Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/) addresses the merge conflicts that can arise when cherry-picked commits overlap with other changes.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
-- [Git Hooks](/git/05-advanced-topics/07-hooks/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
+- [Git Hooks](/git/05-advanced-topics/hooks/)
 
 ---
 
 ## Commit Signing
-URL: https://tools.wyattau.com/git/05-advanced-topics/08-commit-signing/
+URL: https://tools.wyattau.com/git/05-advanced-topics/commit-signing/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "08 Commit Signing", "url": "https://tools.wyattau.com/git/05-advanced-topics/08-commit-signing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "08 Commit Signing", "url": "https://tools.wyattau.com/git/05-advanced-topics/commit-signing"}]
 }
 </script>
 
@@ -27144,34 +27144,34 @@ implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "08 Commit Signing", "url": "https://tools.wyattau.com/git/05-advanced-topics/08-commit-signing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "08 Commit Signing", "url": "https://tools.wyattau.com/git/05-advanced-topics/commit-signing"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hooks](/git/05-advanced-topics/07-hooks/) can be configured to enforce commit signing policies automatically before accepting commits.
-- [Branching](/git/03-branching-and-merging/01-branching/) shows how signed commits maintain integrity across branch operations and merges.
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) explains how signed commits are verified during push and pull operations with remote repositories.
+- [Hooks](/git/05-advanced-topics/hooks/) can be configured to enforce commit signing policies automatically before accepting commits.
+- [Branching](/git/03-branching-and-merging/branching/) shows how signed commits maintain integrity across branch operations and merges.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) explains how signed commits are verified during push and pull operations with remote repositories.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
-- [Git Hooks](/git/05-advanced-topics/07-hooks/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
+- [Git Hooks](/git/05-advanced-topics/hooks/)
 
 ---
 
 ## Conflict Resolution
-URL: https://tools.wyattau.com/git/03-branching-and-merging/04-conflict-resolution/
+URL: https://tools.wyattau.com/git/03-branching-and-merging/conflict-resolution/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "04 Conflict Resolution", "url": "https://tools.wyattau.com/git/03-branching-and-merging/04-conflict-resolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "04 Conflict Resolution", "url": "https://tools.wyattau.com/git/03-branching-and-merging/conflict-resolution"}]
 }
 </script>
 
@@ -27519,27 +27519,27 @@ linked above.
 
 ## Cross-References
 
-- **[Merging](/git/03-branching-and-merging/02-merging/):** Integration strategy that can produce conflicts requiring resolution.
-- **[Rebasing](/git/03-branching-and-merging/03-rebasing/):** Alternative integration strategy that avoids merge commits but replays commits.
-- **[Branching](/git/03-branching-and-merging/01-branching/):** Branch creation and management fundamentals that lead to parallel development.
+- **[Merging](/git/03-branching-and-merging/merging/):** Integration strategy that can produce conflicts requiring resolution.
+- **[Rebasing](/git/03-branching-and-merging/rebasing/):** Alternative integration strategy that avoids merge commits but replays commits.
+- **[Branching](/git/03-branching-and-merging/branching/):** Branch creation and management fundamentals that lead to parallel development.
 
 ## Related in this track
 
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [Merging](/git/03-branching-and-merging/02-merging/)
-- [Rebasing](/git/03-branching-and-merging/03-rebasing/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [Merging](/git/03-branching-and-merging/merging/)
+- [Rebasing](/git/03-branching-and-merging/rebasing/)
 
 ---
 
 ## Filter Repo
-URL: https://tools.wyattau.com/git/05-advanced-topics/10-filter-repo/
+URL: https://tools.wyattau.com/git/05-advanced-topics/filter-repo/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "10 Filter Repo", "url": "https://tools.wyattau.com/git/05-advanced-topics/10-filter-repo"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "10 Filter Repo", "url": "https://tools.wyattau.com/git/05-advanced-topics/filter-repo"}]
 }
 </script>
 
@@ -28343,34 +28343,34 @@ practical implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "10 Filter Repo", "url": "https://tools.wyattau.com/git/05-advanced-topics/10-filter-repo"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "10 Filter Repo", "url": "https://tools.wyattau.com/git/05-advanced-topics/filter-repo"}]
 }
 </script>
 
 ## Cross-References
 
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) explains how rewritten history must be force-pushed to update remote repositories.
-- [Git Objects](/git/02-fundamentals/02-git-objects/) covers the object model that filter-repo rewrites when removing or modifying commits.
-- [Reflog](/git/05-advanced-topics/01-reflog/) provides a safety net for recovering references after history rewriting operations.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) explains how rewritten history must be force-pushed to update remote repositories.
+- [Git Objects](/git/02-fundamentals/git-objects/) covers the object model that filter-repo rewrites when removing or modifying commits.
+- [Reflog](/git/05-advanced-topics/reflog/) provides a safety net for recovering references after history rewriting operations.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Git Hooks](/git/05-advanced-topics/07-hooks/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Git Hooks](/git/05-advanced-topics/hooks/)
 
 ---
 
 ## Git Directory Structure
-URL: https://tools.wyattau.com/git/06-internals/01-git-directory-structure/
+URL: https://tools.wyattau.com/git/06-internals/git-directory-structure/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "01 Git Directory Structure", "url": "https://tools.wyattau.com/git/06-internals/01-git-directory-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "01 Git Directory Structure", "url": "https://tools.wyattau.com/git/06-internals/git-directory-structure"}]
 }
 </script>
 
@@ -28483,7 +28483,7 @@ tracked):
 ## The Object Store (`.git/objects/`)
 
 The object store is the content-addressable filesystem at the core of Git. It contains four types of
-objects: blobs, trees, commits, and tags. See [Git Objects](/git/02-fundamentals/02-git-objects/)
+objects: blobs, trees, commits, and tags. See [Git Objects](/git/02-fundamentals/git-objects/)
 for the full treatment.
 
 ### Loose Objects
@@ -28529,7 +28529,7 @@ The pack format stores objects more efficiently than loose objects by:
 2. **Single file**: All objects in one file, reducing filesystem overhead.
 3. **Index file**: A binary index (.idx) enables $O(1)$ object lookup by SHA-1.
 
-See [Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/) for details.
+See [Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/) for details.
 
 ## The Hooks Directory (`.git/hooks/`)
 
@@ -28586,7 +28586,7 @@ hooks in the repository) or a symlink to a tracked scripts directory.
 
 ## The Refs Directory (`.git/refs/`)
 
-See [References](/git/02-fundamentals/03-references/) for the full treatment. In summary:
+See [References](/git/02-fundamentals/references/) for the full treatment. In summary:
 
 - `.git/refs/heads/`branch references
 - `.git/refs/tags/`tag references
@@ -28616,20 +28616,20 @@ $ git gc --prune=now
 
 ## Related in this track
 
-- [Hash Algorithm](/git/06-internals/03-hash-algorithm/)
-- [Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/)
+- [Hash Algorithm](/git/06-internals/hash-algorithm/)
+- [Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/)
 
 ---
 
 ## Git Objects
-URL: https://tools.wyattau.com/git/02-fundamentals/02-git-objects/
+URL: https://tools.wyattau.com/git/02-fundamentals/git-objects/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "02 Git Objects", "url": "https://tools.wyattau.com/git/02-fundamentals/02-git-objects"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "02 Git Objects", "url": "https://tools.wyattau.com/git/02-fundamentals/git-objects"}]
 }
 </script>
 
@@ -28888,7 +28888,7 @@ fields.
 
 An object is **reachable** if there exists a path from at least one reference (branch, tag, HEAD,
 stash, reflog entry) to that object. Unreachable objects are candidates for garbage collection (see
-[Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/)).
+[Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/)).
 
 ```bash
 # Show all objects reachable from HEAD
@@ -28974,7 +28974,7 @@ contains the remaining 38 characters as a suffix:
 
 When the number of loose objects exceeds a threshold (configurable via `gc.auto`Default 6700), Git
 packs them into a **packfile** (`.git/objects/pack/pack-<hash>.pack`) with delta compression. See
-[Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/) for details.
+[Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/) for details.
 
 ## Practical Implications
 
@@ -29052,14 +29052,14 @@ linked above.
 
 ## Cross-References
 
-- **[References](/git/02-fundamentals/03-references/):** Covers Git refs including branches and tags that point to commit objects.
-- **[The Three Trees](/git/02-fundamentals/01-the-three-trees/):** Explains the working directory, staging area, and repository where objects are stored.
-- **[Branching](/git/03-branching-and-merging/01-branching/):** Branch creation and management that relies on the commit object model.
+- **[References](/git/02-fundamentals/references/):** Covers Git refs including branches and tags that point to commit objects.
+- **[The Three Trees](/git/02-fundamentals/the-three-trees/):** Explains the working directory, staging area, and repository where objects are stored.
+- **[Branching](/git/03-branching-and-merging/branching/):** Branch creation and management that relies on the commit object model.
 
 ## Related in this track
 
-- [References](/git/02-fundamentals/03-references/)
-- [The Three Trees](/git/02-fundamentals/01-the-three-trees/)
+- [References](/git/02-fundamentals/references/)
+- [The Three Trees](/git/02-fundamentals/the-three-trees/)
 
 ---
 
@@ -29208,21 +29208,21 @@ incorrect redirect URLs, verify these headers are passed through correctly.
 
 ## Cross-References
 
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) covers the standard Git remote commands used to interact with a self-hosted Gitea instance.
-- [Workflows](/git/04-remotes-and-workflows/02-workflows/) defines team collaboration patterns that a Gitea server enables for self-hosted teams.
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/) describes the code review process that Gitea supports natively.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) covers the standard Git remote commands used to interact with a self-hosted Gitea instance.
+- [Workflows](/git/04-remotes-and-workflows/workflows/) defines team collaboration patterns that a Gitea server enables for self-hosted teams.
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) describes the code review process that Gitea supports natively.
 
 ---
 
 ## Github Actions Ci Cd Patterns
-URL: https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/
+URL: https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -29293,7 +29293,7 @@ audited for supply-chain security before adoption.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -29422,7 +29422,7 @@ jobs:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -29548,7 +29548,7 @@ Behavior at runtime.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -29681,7 +29681,7 @@ This ensures each PR gets its own concurrency slot, while pushes to the same bra
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -29801,7 +29801,7 @@ Exceeds 10 GB. Branches can only access caches from the default branch or the sa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -29902,7 +29902,7 @@ jobs:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -30060,7 +30060,7 @@ jobs:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -30250,7 +30250,7 @@ jobs:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -30369,7 +30369,7 @@ steps:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -30478,7 +30478,7 @@ Write-only.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -30561,7 +30561,7 @@ Entirely, replacing them with a short-lived token scoped to the specific workflo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "05 Github Actions Ci Cd Patterns", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/github-actions-ci-cd-patterns"}]
 }
 </script>
 
@@ -30785,29 +30785,29 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/) -- Understanding Git basics is essential before configuring CI/CD workflows that trigger on commits and branches.
-- [Branching and Merging](/git/03-branching-and-merging/01-branching/) -- Branch protection rules in CI/CD depend on understanding branching strategies and merge workflows.
-- [Pre-commit Framework](/git/05-advanced-topics/09-pre-commit-framework/) -- Pre-commit hooks complement CI/CD by catching issues locally before they reach the pipeline.
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/) -- Understanding Git basics is essential before configuring CI/CD workflows that trigger on commits and branches.
+- [Branching and Merging](/git/03-branching-and-merging/branching/) -- Branch protection rules in CI/CD depend on understanding branching strategies and merge workflows.
+- [Pre-commit Framework](/git/05-advanced-topics/pre-commit-framework/) -- Pre-commit hooks complement CI/CD by catching issues locally before they reach the pipeline.
 - Code Review Practices -- Pull request workflows and review processes integrate with CI checks in GitHub Actions.
 
 ## Related in this track
 
-- [Branching Strategies](/git/04-remotes-and-workflows/02-workflows/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/)
-- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/)
+- [Branching Strategies](/git/04-remotes-and-workflows/workflows/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/)
+- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/transfer-protocols-and-auth/)
 
 ---
 
 ## Hash Algorithm
-URL: https://tools.wyattau.com/git/06-internals/03-hash-algorithm/
+URL: https://tools.wyattau.com/git/06-internals/hash-algorithm/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "03 Hash Algorithm", "url": "https://tools.wyattau.com/git/06-internals/03-hash-algorithm"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "03 Hash Algorithm", "url": "https://tools.wyattau.com/git/06-internals/hash-algorithm"}]
 }
 </script>
 
@@ -30985,25 +30985,25 @@ Hashing is like a fingerprint for data. Just as a fingerprint uniquely identifie
 
 ## Cross-References
 
-- [Git Directory Structure](/git/06-internals/01-git-directory-structure/) - How hashed objects are stored in the .git directory
-- [Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/) - How Git manages object lifecycle using hashes
+- [Git Directory Structure](/git/06-internals/git-directory-structure/) - How hashed objects are stored in the .git directory
+- [Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/) - How Git manages object lifecycle using hashes
 
 ## Related in this track
 
-- [Git Directory Structure](/git/06-internals/01-git-directory-structure/)
-- [Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/)
+- [Git Directory Structure](/git/06-internals/git-directory-structure/)
+- [Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/)
 
 ---
 
 ## Hooks
-URL: https://tools.wyattau.com/git/05-advanced-topics/07-hooks/
+URL: https://tools.wyattau.com/git/05-advanced-topics/hooks/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "07 Hooks", "url": "https://tools.wyattau.com/git/05-advanced-topics/07-hooks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "07 Hooks", "url": "https://tools.wyattau.com/git/05-advanced-topics/hooks"}]
 }
 </script>
 
@@ -31952,22 +31952,22 @@ implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "07 Hooks", "url": "https://tools.wyattau.com/git/05-advanced-topics/07-hooks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "07 Hooks", "url": "https://tools.wyattau.com/git/05-advanced-topics/hooks"}]
 }
 </script>
 
 ## Cross-References
 
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/) extends hooks by adding cryptographic verification to the commit process that hooks can enforce.
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/) selectively applies commits where hooks may trigger on the newly applied changes.
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) shows how hooks interact with server-side workflows during push and receive operations.
+- [Commit Signing](/git/05-advanced-topics/commit-signing/) extends hooks by adding cryptographic verification to the commit process that hooks can enforce.
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/) selectively applies commits where hooks may trigger on the newly applied changes.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) shows how hooks interact with server-side workflows during push and receive operations.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
 
 ---
 
@@ -31982,11 +31982,11 @@ This section provides study materials and resources for remotes and workflows. W
 
 ## Topics
 
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/)
-- [Workflows](/git/04-remotes-and-workflows/02-workflows/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Transfer Protocols And Auth](/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/)
-- [Github Actions Ci Cd Patterns](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/)
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/)
+- [Workflows](/git/04-remotes-and-workflows/workflows/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Transfer Protocols And Auth](/git/04-remotes-and-workflows/transfer-protocols-and-auth/)
+- [Github Actions Ci Cd Patterns](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/)
 
 ## Learning Objectives
 
@@ -32027,18 +32027,18 @@ This section provides study materials and resources for advanced topics. The Git
 
 ## Topics
 
-- [Reflog](/git/05-advanced-topics/01-reflog/)
-- [Stash](/git/05-advanced-topics/02-stash/)
-- [Bisect](/git/05-advanced-topics/03-bisect/)
-- [Submodules](/git/05-advanced-topics/04-submodules/)
-- [Worktrees](/git/05-advanced-topics/05-worktrees/)
-- [Cherry Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Hooks](/git/05-advanced-topics/07-hooks/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Pre Commit Framework](/git/05-advanced-topics/09-pre-commit-framework/)
-- [Filter Repo](/git/05-advanced-topics/10-filter-repo/)
-- [Sparse Checkout And Partial Clone](/git/05-advanced-topics/11-sparse-checkout-and-partial-clone/)
-- [Subtrees](/git/05-advanced-topics/12-subtrees/)
+- [Reflog](/git/05-advanced-topics/reflog/)
+- [Stash](/git/05-advanced-topics/stash/)
+- [Bisect](/git/05-advanced-topics/bisect/)
+- [Submodules](/git/05-advanced-topics/submodules/)
+- [Worktrees](/git/05-advanced-topics/worktrees/)
+- [Cherry Pick](/git/05-advanced-topics/cherry-pick/)
+- [Hooks](/git/05-advanced-topics/hooks/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Pre Commit Framework](/git/05-advanced-topics/pre-commit-framework/)
+- [Filter Repo](/git/05-advanced-topics/filter-repo/)
+- [Sparse Checkout And Partial Clone](/git/05-advanced-topics/sparse-checkout-and-partial-clone/)
+- [Subtrees](/git/05-advanced-topics/subtrees/)
 
 ## Learning Objectives
 
@@ -32065,14 +32065,14 @@ Use the cross-references to link related concepts across subjects where applicab
 ---
 
 ## Intro
-URL: https://tools.wyattau.com/git/01-intro/
+URL: https://tools.wyattau.com/git/intro/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "01 Intro", "url": "https://tools.wyattau.com/git/01-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "01 Intro", "url": "https://tools.wyattau.com/git/intro"}]
 }
 </script>
 
@@ -32131,7 +32131,7 @@ This design choice has deep implications:
 
 The cost is that Git's object store can appear larger than a delta-based store for repositories with
 very large files that change frequently. This is why Git added the packfile format (see
-[Internals: Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/)) to
+[Internals: Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/)) to
 Compress objects using delta compression between similar objects.
 
 ### 3. Strong Integrity Guarantees
@@ -32201,7 +32201,7 @@ git config --global init.defaultBranch main
 # Editor for commit messages and interactive rebase
 git config --global core.editor "vim"
 
-# Default pull strategy: rebase instead of merge (see [Remotes](/git/04-remotes-and-workflows/01-remote-operations/))
+# Default pull strategy: rebase instead of merge (see [Remotes](/git/04-remotes-and-workflows/remote-operations/))
 git config --global pull.rebase true
 
 # Credential helper, avoids typing passwords repeatedly
@@ -32261,7 +32261,7 @@ flowchart TB
 
 These three areas, **working directory**, **index**, and **repository**, form the foundation of
 every Git operation. Understanding the transitions between them is essential. See
-[The Three Trees](/git/02-fundamentals/01-the-three-trees/) for a deep dive.
+[The Three Trees](/git/02-fundamentals/the-three-trees/) for a deep dive.
 
 ## Guide Structure
 
@@ -32271,11 +32271,11 @@ This guide is organized into the following sections:
 
 | Section                                                                     | Content                                                   |
 | --------------------------------------------------------------------------- | --------------------------------------------------------- |
-| [Fundamentals](/git/02-fundamentals/01-the-three-trees/)                     | Three-tree architecture, Git objects, references          |
-| [Branching and Merging](/git/03-branching-and-merging/01-branching/)         | Branches, merge strategies, rebasing, conflict resolution |
-| [Remotes and Workflows](/git/04-remotes-and-workflows/01-remote-operations/) | Remote operations, branching strategies, pull requests    |
-| [Advanced Topics](/git/05-advanced-topics/01-reflog/)                        | Reflog, stash, bisect, submodules, worktrees              |
-| [Internals](/git/06-internals/01-git-directory-structure/)                   | `.git` directory layout, pack files, hashing algorithm    |
+| [Fundamentals](/git/02-fundamentals/the-three-trees/)                     | Three-tree architecture, Git objects, references          |
+| [Branching and Merging](/git/03-branching-and-merging/branching/)         | Branches, merge strategies, rebasing, conflict resolution |
+| [Remotes and Workflows](/git/04-remotes-and-workflows/remote-operations/) | Remote operations, branching strategies, pull requests    |
+| [Advanced Topics](/git/05-advanced-topics/reflog/)                        | Reflog, stash, bisect, submodules, worktrees              |
+| [Internals](/git/06-internals/git-directory-structure/)                   | `.git` directory layout, pack files, hashing algorithm    |
 | [Others](/git/Others/gitea-on-truenas/)                                      | Self-hosting, commit history removal                      |
 
 </div>
@@ -32312,26 +32312,26 @@ Git is a time machine for your code. Every commit is a snapshot you can return t
 
 ## Cross-References
 
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/)
-- [Branching and Merging](/git/03-branching-and-merging/01-branching/)
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/)
+- [Branching and Merging](/git/03-branching-and-merging/branching/)
 - [Advanced Git Commands](/git/advanced-git-commands/)
 
 ## Related in this track
 
 - [Advanced Git Commands](/git/advanced-git-commands/)
-- [Best Practices](/git/07-best-practices/)
+- [Best Practices](/git/best-practices/)
 
 ---
 
 ## Merging
-URL: https://tools.wyattau.com/git/03-branching-and-merging/02-merging/
+URL: https://tools.wyattau.com/git/03-branching-and-merging/merging/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "02 Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging/02-merging"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "02 Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging/merging"}]
 }
 </script>
 
@@ -32647,7 +32647,7 @@ gitGraph
 **Rebase**: Rewrites history to create a linear sequence. The original commits `C` and `D` are
 Replaced by new commits `C'` and `D'` with different hashes.
 
-See [Rebasing](/git/03-branching-and-merging/03-rebasing/) for the complete treatment.
+See [Rebasing](/git/03-branching-and-merging/rebasing/) for the complete treatment.
 
 ## Best Practices
 
@@ -32661,7 +32661,7 @@ git switch feature-auth
 git merge main
 ```
 
-Or use rebase (see [Rebasing](/git/03-branching-and-merging/03-rebasing/)):
+Or use rebase (see [Rebasing](/git/03-branching-and-merging/rebasing/)):
 
 ```bash
 git rebase main
@@ -32732,27 +32732,27 @@ Merging combines two branches' histories into one. A fast-forward merge is a sim
 
 ## Cross-References
 
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/)
-- [Rebasing](/git/03-branching-and-merging/03-rebasing/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/)
+- [Rebasing](/git/03-branching-and-merging/rebasing/)
 
 ## Related in this track
 
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/)
-- [Rebasing](/git/03-branching-and-merging/03-rebasing/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/)
+- [Rebasing](/git/03-branching-and-merging/rebasing/)
 
 ---
 
 ## Packing And Garbage Collection
-URL: https://tools.wyattau.com/git/06-internals/02-packing-and-garbage-collection/
+URL: https://tools.wyattau.com/git/06-internals/packing-and-garbage-collection/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "02 Packing And Garbage Collection", "url": "https://tools.wyattau.com/git/06-internals/02-packing-and-garbage-collection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "06 Internals", "url": "https://tools.wyattau.com/git/06-internals"}, {"name": "02 Packing And Garbage Collection", "url": "https://tools.wyattau.com/git/06-internals/packing-and-garbage-collection"}]
 }
 </script>
 
@@ -32878,20 +32878,20 @@ $ git gc --prune=now
 
 ## Related in this track
 
-- [Git Directory Structure](/git/06-internals/01-git-directory-structure/)
-- [Hash Algorithm](/git/06-internals/03-hash-algorithm/)
+- [Git Directory Structure](/git/06-internals/git-directory-structure/)
+- [Hash Algorithm](/git/06-internals/hash-algorithm/)
 
 ---
 
 ## Pre Commit Framework
-URL: https://tools.wyattau.com/git/05-advanced-topics/09-pre-commit-framework/
+URL: https://tools.wyattau.com/git/05-advanced-topics/pre-commit-framework/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "09 Pre Commit Framework", "url": "https://tools.wyattau.com/git/05-advanced-topics/09-pre-commit-framework"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "09 Pre Commit Framework", "url": "https://tools.wyattau.com/git/05-advanced-topics/pre-commit-framework"}]
 }
 </script>
 
@@ -33888,29 +33888,29 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [GitHub Actions CI/CD](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/) -- Pre-commit hooks run locally while CI/CD runs remotely; together they provide a complete quality gate.
-- [Branching and Merging](/git/03-branching-and-merging/01-branching/) -- Pre-commit hooks run automatically on each commit, complementing branch protection rules.
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/) -- Git hooks are a core Git feature; pre-commit provides a declarative wrapper around them.
+- [GitHub Actions CI/CD](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/) -- Pre-commit hooks run locally while CI/CD runs remotely; together they provide a complete quality gate.
+- [Branching and Merging](/git/03-branching-and-merging/branching/) -- Pre-commit hooks run automatically on each commit, complementing branch protection rules.
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/) -- Git hooks are a core Git feature; pre-commit provides a declarative wrapper around them.
 - Code Review -- Automated linting via pre-commit reduces review burden by catching style issues before submission.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
 
 ---
 
 ## Pull Requests
-URL: https://tools.wyattau.com/git/04-remotes-and-workflows/03-pull-requests/
+URL: https://tools.wyattau.com/git/04-remotes-and-workflows/pull-requests/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "03 Pull Requests", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/03-pull-requests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "03 Pull Requests", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/pull-requests"}]
 }
 </script>
 
@@ -34173,34 +34173,34 @@ linked above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "03 Pull Requests", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/03-pull-requests"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "03 Pull Requests", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/pull-requests"}]
 }
 </script>
 
 ## Cross-References
 
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) provides the push and fetch mechanics that underpin pull request creation and merging.
-- [Workflows](/git/04-remotes-and-workflows/02-workflows/) defines the team conventions within which pull requests operate as the review mechanism.
-- [Merging](/git/03-branching-and-merging/02-merging/) covers the merge strategies used when integrating pull request branches.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) provides the push and fetch mechanics that underpin pull request creation and merging.
+- [Workflows](/git/04-remotes-and-workflows/workflows/) defines the team conventions within which pull requests operate as the review mechanism.
+- [Merging](/git/03-branching-and-merging/merging/) covers the merge strategies used when integrating pull request branches.
 
 ## Related in this track
 
-- [Branching Strategies](/git/04-remotes-and-workflows/02-workflows/)
-- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/)
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/)
-- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/)
+- [Branching Strategies](/git/04-remotes-and-workflows/workflows/)
+- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/)
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/)
+- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/transfer-protocols-and-auth/)
 
 ---
 
 ## Rebasing
-URL: https://tools.wyattau.com/git/03-branching-and-merging/03-rebasing/
+URL: https://tools.wyattau.com/git/03-branching-and-merging/rebasing/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "03 Rebasing", "url": "https://tools.wyattau.com/git/03-branching-and-merging/03-rebasing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "03 Rebasing", "url": "https://tools.wyattau.com/git/03-branching-and-merging/rebasing"}]
 }
 </script>
 
@@ -34625,27 +34625,27 @@ linked above.
 
 ## Cross-References
 
-- **[Merging](/git/03-branching-and-merging/02-merging/):** Alternative integration strategy to rebasing, preserving full branch history.
-- **[Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/):** Handles merge conflicts that arise during both merging and rebasing.
-- **[Branching](/git/03-branching-and-merging/01-branching/):** Branch creation and management fundamentals that underpin rebasing workflows.
+- **[Merging](/git/03-branching-and-merging/merging/):** Alternative integration strategy to rebasing, preserving full branch history.
+- **[Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/):** Handles merge conflicts that arise during both merging and rebasing.
+- **[Branching](/git/03-branching-and-merging/branching/):** Branch creation and management fundamentals that underpin rebasing workflows.
 
 ## Related in this track
 
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/)
-- [Merging](/git/03-branching-and-merging/02-merging/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/)
+- [Merging](/git/03-branching-and-merging/merging/)
 
 ---
 
 ## References
-URL: https://tools.wyattau.com/git/02-fundamentals/03-references/
+URL: https://tools.wyattau.com/git/02-fundamentals/references/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "03 References", "url": "https://tools.wyattau.com/git/02-fundamentals/03-references"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "03 References", "url": "https://tools.wyattau.com/git/02-fundamentals/references"}]
 }
 </script>
 
@@ -34778,7 +34778,7 @@ Saving the commit hash.
 ### Tags
 
 Tags are references stored at `.git/refs/tags/<tag-name>`. Unlike branches, tags **do not move**
-When new commits are created, they are static pointers. See [Git Objects](/git/02-fundamentals/02-git-objects/) for
+When new commits are created, they are static pointers. See [Git Objects](/git/02-fundamentals/git-objects/) for
 the distinction between lightweight and annotated tags.
 
 ### Remote References
@@ -34929,7 +34929,7 @@ $ git config gc.reflogExpire 30.days
 $ git reflog --date=iso
 ```
 
-See [Reflog](/git/05-advanced-topics/01-reflog/) for a deeper treatment.
+See [Reflog](/git/05-advanced-topics/reflog/) for a deeper treatment.
 
 ## Symbolic References
 
@@ -35008,19 +35008,19 @@ linked above.
 
 ## Cross-References
 
-- **[Git Objects](/git/02-fundamentals/02-git-objects/):** Covers the underlying object model (commits, trees, blobs) that references point to.
-- **[The Three Trees](/git/02-fundamentals/01-the-three-trees/):** Explains the working directory, staging area, and repository lifecycle.
-- **[Branching](/git/03-branching-and-merging/01-branching/):** Branch creation and management that uses references to track commit history.
+- **[Git Objects](/git/02-fundamentals/git-objects/):** Covers the underlying object model (commits, trees, blobs) that references point to.
+- **[The Three Trees](/git/02-fundamentals/the-three-trees/):** Explains the working directory, staging area, and repository lifecycle.
+- **[Branching](/git/03-branching-and-merging/branching/):** Branch creation and management that uses references to track commit history.
 
 ## Related in this track
 
-- [Git Objects](/git/02-fundamentals/02-git-objects/)
-- [The Three Trees](/git/02-fundamentals/01-the-three-trees/)
+- [Git Objects](/git/02-fundamentals/git-objects/)
+- [The Three Trees](/git/02-fundamentals/the-three-trees/)
 
 ---
 
 ## Reflog
-URL: https://tools.wyattau.com/git/05-advanced-topics/01-reflog/
+URL: https://tools.wyattau.com/git/05-advanced-topics/reflog/
 
 ## What is the Reflog
 
@@ -35210,22 +35210,22 @@ $ git gc --prune=now
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
 
 ---
 
 ## Remote Operations
-URL: https://tools.wyattau.com/git/04-remotes-and-workflows/01-remote-operations/
+URL: https://tools.wyattau.com/git/04-remotes-and-workflows/remote-operations/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "01 Remote Operations", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/01-remote-operations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "01 Remote Operations", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/remote-operations"}]
 }
 </script>
 
@@ -35439,7 +35439,7 @@ gitGraph
 
 :::caution
 those commits to a shared branch. If you have, see the
-[Golden Rule of Rebasing](/git/03-branching-and-merging/03-rebasing/#the-golden-rule-of-rebasing).
+[Golden Rule of Rebasing](/git/03-branching-and-merging/rebasing/#the-golden-rule-of-rebasing).
 
 ## Push
 
@@ -35691,22 +35691,22 @@ linked above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "01 Remote Operations", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/01-remote-operations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "01 Remote Operations", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/remote-operations"}]
 }
 </script>
 
 ## Cross-References
 
-- [Branching](/git/03-branching-and-merging/01-branching/) covers the local branching operations that determine what gets pushed to remotes.
-- [Workflows](/git/04-remotes-and-workflows/02-workflows/) defines the team conventions for how remote operations are structured and coordinated.
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/) extends remote operations into code review and collaborative merge processes.
+- [Branching](/git/03-branching-and-merging/branching/) covers the local branching operations that determine what gets pushed to remotes.
+- [Workflows](/git/04-remotes-and-workflows/workflows/) defines the team conventions for how remote operations are structured and coordinated.
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) extends remote operations into code review and collaborative merge processes.
 
 ## Related in this track
 
-- [Branching Strategies](/git/04-remotes-and-workflows/02-workflows/)
-- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/)
+- [Branching Strategies](/git/04-remotes-and-workflows/workflows/)
+- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/transfer-protocols-and-auth/)
 
 ---
 
@@ -35878,21 +35878,21 @@ Force-pushing to shared branches disrupts all collaborators. Before rewriting hi
 
 ## Cross-References
 
-- [Filter Repo](/git/05-advanced-topics/10-filter-repo/) is the modern recommended tool for the history rewriting operations this guide covers.
-- [Git Objects](/git/02-fundamentals/02-git-objects/) explains the object model that must be reconstructed when commit history is removed.
-- [Reflog](/git/05-advanced-topics/01-reflog/) shows how to recover from accidental history rewrites using the reference log.
+- [Filter Repo](/git/05-advanced-topics/filter-repo/) is the modern recommended tool for the history rewriting operations this guide covers.
+- [Git Objects](/git/02-fundamentals/git-objects/) explains the object model that must be reconstructed when commit history is removed.
+- [Reflog](/git/05-advanced-topics/reflog/) shows how to recover from accidental history rewrites using the reference log.
 
 ---
 
 ## Sparse Checkout And Partial Clone
-URL: https://tools.wyattau.com/git/05-advanced-topics/11-sparse-checkout-and-partial-clone/
+URL: https://tools.wyattau.com/git/05-advanced-topics/sparse-checkout-and-partial-clone/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "11 Sparse Checkout And Partial Clone", "url": "https://tools.wyattau.com/git/05-advanced-topics/11-sparse-checkout-and-partial-clone"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "11 Sparse Checkout And Partial Clone", "url": "https://tools.wyattau.com/git/05-advanced-topics/sparse-checkout-and-partial-clone"}]
 }
 </script>
 
@@ -36738,34 +36738,34 @@ theory, practical implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "11 Sparse Checkout And Partial Clone", "url": "https://tools.wyattau.com/git/05-advanced-topics/11-sparse-checkout-and-partial-clone"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "11 Sparse Checkout And Partial Clone", "url": "https://tools.wyattau.com/git/05-advanced-topics/sparse-checkout-and-partial-clone"}]
 }
 </script>
 
 ## Cross-References
 
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) covers the clone and fetch commands that sparse checkout and partial clone modify.
-- [Git Objects](/git/02-fundamentals/02-git-objects/) explains the object storage model that partial clone selectively downloads.
-- [Branching](/git/03-branching-and-merging/01-branching/) shows how sparse checkout works with branch-specific directory filtering.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) covers the clone and fetch commands that sparse checkout and partial clone modify.
+- [Git Objects](/git/02-fundamentals/git-objects/) explains the object storage model that partial clone selectively downloads.
+- [Branching](/git/03-branching-and-merging/branching/) shows how sparse checkout works with branch-specific directory filtering.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
 
 ---
 
 ## Stash
-URL: https://tools.wyattau.com/git/05-advanced-topics/02-stash/
+URL: https://tools.wyattau.com/git/05-advanced-topics/stash/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "02 Stash", "url": "https://tools.wyattau.com/git/05-advanced-topics/02-stash"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "02 Stash", "url": "https://tools.wyattau.com/git/05-advanced-topics/stash"}]
 }
 </script>
 
@@ -36844,27 +36844,27 @@ git stash pop
 
 ## Cross-References
 
-- [Git Fundamentals](/git/02-fundamentals/01-the-three-trees/) - Basic Git commands
-- [Git Branching](/git/03-branching-and-merging/01-branching/) - Branch management
+- [Git Fundamentals](/git/02-fundamentals/the-three-trees/) - Basic Git commands
+- [Git Branching](/git/03-branching-and-merging/branching/) - Branch management
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
 
 ---
 
 ## Submodules
-URL: https://tools.wyattau.com/git/05-advanced-topics/04-submodules/
+URL: https://tools.wyattau.com/git/05-advanced-topics/submodules/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "04 Submodules", "url": "https://tools.wyattau.com/git/05-advanced-topics/04-submodules"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "04 Submodules", "url": "https://tools.wyattau.com/git/05-advanced-topics/submodules"}]
 }
 </script>
 
@@ -36950,22 +36950,22 @@ $ git submodule update --init --recursive
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
 
 ---
 
 ## Subtrees
-URL: https://tools.wyattau.com/git/05-advanced-topics/12-subtrees/
+URL: https://tools.wyattau.com/git/05-advanced-topics/subtrees/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "12 Subtrees", "url": "https://tools.wyattau.com/git/05-advanced-topics/12-subtrees"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "12 Subtrees", "url": "https://tools.wyattau.com/git/05-advanced-topics/subtrees"}]
 }
 </script>
 
@@ -37581,35 +37581,35 @@ implementation, and key applications.
 
 ## Cross-References
 
-- **[Submodules](/git/05-advanced-topics/04-submodules/):** Alternative approach to managing external dependencies within a Git repository.
-- **[Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/):** Selective commit application technique that complements subtree operations.
-- **[Worktrees](/git/05-advanced-topics/05-worktrees/):** Multiple working directories for parallel development alongside subtree management.
+- **[Submodules](/git/05-advanced-topics/submodules/):** Alternative approach to managing external dependencies within a Git repository.
+- **[Cherry-Pick](/git/05-advanced-topics/cherry-pick/):** Selective commit application technique that complements subtree operations.
+- **[Worktrees](/git/05-advanced-topics/worktrees/):** Multiple working directories for parallel development alongside subtree management.
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
 
 ---
 
 ## The Three Trees
-URL: https://tools.wyattau.com/git/02-fundamentals/01-the-three-trees/
+URL: https://tools.wyattau.com/git/02-fundamentals/the-three-trees/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "01 The Three Trees", "url": "https://tools.wyattau.com/git/02-fundamentals/01-the-three-trees"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "01 The Three Trees", "url": "https://tools.wyattau.com/git/02-fundamentals/the-three-trees"}]
 }
 </script>
 
 ## Overview
 
 Git manipulates three distinct data structures, conventionally called **trees** (though "tree" is
-overloaded in Git terminology, see [Git Objects](/git/02-fundamentals/02-git-objects/)). These are:
+overloaded in Git terminology, see [Git Objects](/git/02-fundamentals/git-objects/)). These are:
 
 1. **The Working Directory** (also called the **working tree**). The actual files on disk.
 2. **The Index** (also called the **staging area** or **cache**). A binary file at `.git/index`
@@ -37922,25 +37922,25 @@ Git's three trees are the working directory (your desk), the staging area (your 
 ## Cross-References
 
 - [Introduction to Git](/zh/algorithms/intro/)
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [References](/git/02-fundamentals/03-references/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [References](/git/02-fundamentals/references/)
 
 ## Related in this track
 
-- [Git Objects](/git/02-fundamentals/02-git-objects/)
-- [References](/git/02-fundamentals/03-references/)
+- [Git Objects](/git/02-fundamentals/git-objects/)
+- [References](/git/02-fundamentals/references/)
 
 ---
 
 ## Transfer Protocols And Auth
-URL: https://tools.wyattau.com/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/
+URL: https://tools.wyattau.com/git/04-remotes-and-workflows/transfer-protocols-and-auth/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "04 Transfer Protocols And Auth", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/04-transfer-protocols-and-auth"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "04 Transfer Protocols And Auth", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/transfer-protocols-and-auth"}]
 }
 </script>
 
@@ -38799,7 +38799,7 @@ $ echo "!id_*.pub" >> .gitignore   # Allow public keys
 ```
 
 If a private key was committed, treat it as a full security incident: rotate the key on all hosting
-Platforms, revoke the old public key, and use [filter-repo](/git/05-advanced-topics/10-filter-repo/)
+Platforms, revoke the old public key, and use [filter-repo](/git/05-advanced-topics/filter-repo/)
 To remove it from history.
 
 ### Using git-credential-store on Shared Machines
@@ -38908,28 +38908,28 @@ theory, practical implementation, and key applications.
 
 ## Cross-References
 
-- **[Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/):** Core remote commands like push, pull, and fetch that use these protocols.
-- **[Workflows](/git/04-remotes-and-workflows/02-workflows/):** Team collaboration workflows that rely on remote access and authentication.
-- **[Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/):** Code review process that uses remote repositories and access controls.
+- **[Remote Operations](/git/04-remotes-and-workflows/remote-operations/):** Core remote commands like push, pull, and fetch that use these protocols.
+- **[Workflows](/git/04-remotes-and-workflows/workflows/):** Team collaboration workflows that rely on remote access and authentication.
+- **[Pull Requests](/git/04-remotes-and-workflows/pull-requests/):** Code review process that uses remote repositories and access controls.
 
 ## Related in this track
 
-- [Branching Strategies](/git/04-remotes-and-workflows/02-workflows/)
-- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/)
+- [Branching Strategies](/git/04-remotes-and-workflows/workflows/)
+- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/)
 
 ---
 
 ## Workflows
-URL: https://tools.wyattau.com/git/04-remotes-and-workflows/02-workflows/
+URL: https://tools.wyattau.com/git/04-remotes-and-workflows/workflows/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "02 Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/02-workflows"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "02 Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/workflows"}]
 }
 </script>
 
@@ -39313,34 +39313,34 @@ linked above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "02 Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/02-workflows"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "02 Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/workflows"}]
 }
 </script>
 
 ## Cross-References
 
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) provides the fundamental fetch, pull, and push commands that workflows are built upon.
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/) implements the collaborative review process that many workflows centre around.
-- [Branching](/git/03-branching-and-merging/01-branching/) defines the branching strategies (Git flow, GitHub flow) that structure team workflows.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) provides the fundamental fetch, pull, and push commands that workflows are built upon.
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) implements the collaborative review process that many workflows centre around.
+- [Branching](/git/03-branching-and-merging/branching/) defines the branching strategies (Git flow, GitHub flow) that structure team workflows.
 
 ## Related in this track
 
-- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/)
-- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/)
+- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/)
+- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/transfer-protocols-and-auth/)
 
 ---
 
 ## Worktrees
-URL: https://tools.wyattau.com/git/05-advanced-topics/05-worktrees/
+URL: https://tools.wyattau.com/git/05-advanced-topics/worktrees/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "05 Worktrees", "url": "https://tools.wyattau.com/git/05-advanced-topics/05-worktrees"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "05 Worktrees", "url": "https://tools.wyattau.com/git/05-advanced-topics/worktrees"}]
 }
 </script>
 
@@ -39605,15 +39605,15 @@ Worktrees are like having multiple desks in the same office. Instead of clearing
 
 ## Cross-References
 
-- [Stash](/git/05-advanced-topics/02-stash/) - The simpler alternative for brief interruptions
-- [Submodules](/git/05-advanced-topics/04-submodules/) - How submodules interact with worktrees
+- [Stash](/git/05-advanced-topics/stash/) - The simpler alternative for brief interruptions
+- [Submodules](/git/05-advanced-topics/submodules/) - How submodules interact with worktrees
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)
 
 ## Licensing
 
@@ -40831,14 +40831,14 @@ Software licensing is like choosing how to share a recipe. Permissive licenses a
 ---
 
 ## Definitions
-URL: https://tools.wyattau.com/probabilisticml/1_fundamentals/2_definitions/
+URL: https://tools.wyattau.com/probabilisticml/1_fundamentals/definitions/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "1_fundamentals", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals"}, {"name": "2_definitions", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals/2_definitions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "1_fundamentals", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals"}, {"name": "2_definitions", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals/definitions"}]
 }
 </script>
 
@@ -42746,20 +42746,20 @@ vocabulary they draw on.
 
 ## Cross-References
 
-- [Supervised Learning](/probabilisticml/1_fundamentals/1_supervised_learning/) - How probability theory is applied to training predictive models
-- [Probabilistic ML Introduction](/probabilisticml/0_intro/) - Overview of probabilistic approaches to machine learning
+- [Supervised Learning](/probabilisticml/1_fundamentals/supervised_learning/) - How probability theory is applied to training predictive models
+- [Probabilistic ML Introduction](/probabilisticml/intro/) - Overview of probabilistic approaches to machine learning
 
 ---
 
 ## Intro
-URL: https://tools.wyattau.com/probabilisticml/0_intro/
+URL: https://tools.wyattau.com/probabilisticml/intro/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "0_intro", "url": "https://tools.wyattau.com/probabilisticml/0_intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "0_intro", "url": "https://tools.wyattau.com/probabilisticml/intro"}]
 }
 </script>
 
@@ -42964,20 +42964,20 @@ finance.
 
 ## Cross-References
 
-- [Supervised Learning](/probabilisticml/1_fundamentals/1_supervised_learning/) - The foundation of predictive modeling that probabilistic methods extend
-- [Definitions](/probabilisticml/1_fundamentals/2_definitions/) - Mathematical foundations for probability and statistics
+- [Supervised Learning](/probabilisticml/1_fundamentals/supervised_learning/) - The foundation of predictive modeling that probabilistic methods extend
+- [Definitions](/probabilisticml/1_fundamentals/definitions/) - Mathematical foundations for probability and statistics
 
 ---
 
 ## Supervised Learning
-URL: https://tools.wyattau.com/probabilisticml/1_fundamentals/1_supervised_learning/
+URL: https://tools.wyattau.com/probabilisticml/1_fundamentals/supervised_learning/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "1_fundamentals", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals"}, {"name": "1_supervised_learning", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals/1_supervised_learning"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "1_fundamentals", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals"}, {"name": "1_supervised_learning", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals/supervised_learning"}]
 }
 </script>
 
@@ -43192,8 +43192,8 @@ rather than penalty terms.
 
 ## Cross-References
 
-- [Definitions](/probabilisticml/1_fundamentals/2_definitions/) - Formal mathematical definitions for the concepts used in supervised learning
-- [Probabilistic ML Introduction](/probabilisticml/0_intro/) - Overview of probabilistic approaches to machine learning
+- [Definitions](/probabilisticml/1_fundamentals/definitions/) - Formal mathematical definitions for the concepts used in supervised learning
+- [Probabilistic ML Introduction](/probabilisticml/intro/) - Overview of probabilistic approaches to machine learning
 
 ## Zh
 

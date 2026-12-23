@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -83,7 +83,7 @@ $K_a \approx 1.0 \times 10^{-2}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -206,7 +206,7 @@ This gives $x \approx 0.0045$ So $[\mathrm{H}^+] \approx 0.0145$ and $\mathrm{pH
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -359,7 +359,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -404,7 +404,7 @@ is still **neutral** because $[\mathrm{H}^+] = [\mathrm{OH}^-]$. Neutral does no
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -446,7 +446,7 @@ Removing a proton from an increasingly negative ion requires more energy.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -499,7 +499,7 @@ titration (where pH changes most steeply).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -545,7 +545,7 @@ Example: HCl + NH$_3$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -702,7 +702,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -831,7 +831,7 @@ This is a general result: at the half-equivalence point, $\mathrm{pH} = \mathrm{
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -878,7 +878,7 @@ This is a general result: at the half-equivalence point, $\mathrm{pH} = \mathrm{
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -1151,7 +1151,7 @@ Note: The second and third dissociations contribute negligible H$^+$ since $K_{a
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "8 Acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases"}, {"name": "1_acids And Bases", "url": "https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases"}]
 }
 </script>
 
@@ -1185,8 +1185,8 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 | Topic             | Site    | Link                                                                                                |
 | ----------------- | ------- | --------------------------------------------------------------------------------------------------- |
 | [Acids and Bases] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/acids-bases)                       |
-| [Acids and Bases] | IB      | [View](https://ib.wyattau.com/chemistry/8-acids-and-bases/1_acids-and-bases/)                |
-| [Acids and Bases] | DSE     | [View](https://dse.wyattau.com/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry/) |
+| [Acids and Bases] | IB      | [View](https://ib.wyattau.com/chemistry/8-acids-and-bases/acids-and-bases/)                |
+| [Acids and Bases] | DSE     | [View](https://dse.wyattau.com/chemistry/5-acids-bases/acids-bases-and-electrochemistry/) |
 
 </div>
 
@@ -1195,5 +1195,5 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 ## See Also
 
 - [Acids And Bases](./)
-- [Acids and Bases (Advanced)](/chemistry/8-acids-and-bases/2_acids-and-bases-advanced/)
+- [Acids and Bases (Advanced)](/chemistry/8-acids-and-bases/acids-and-bases-advanced/)
 - [IB Chemistry](/)

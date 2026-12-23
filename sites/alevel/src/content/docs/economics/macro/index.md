@@ -187,5 +187,5 @@ This page includes:
 ## See Also
 
 - [Economics](..)
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/)
-- [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/)
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/)
+- [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)

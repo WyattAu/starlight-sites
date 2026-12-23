@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -401,7 +401,7 @@ Substituting $k = r-1$:
 $= \lambda e^{-\lambda}\sum_{k=0}^{\infty}\dfrac{\lambda^k}{k!} = \lambda e^{-\lambda}\cdot e^{\lambda} = \lambda$.
 $\blacksquare$
 
-**If you get this wrong, revise:** [Proof that $E(X) = \lambda$](/further-maths/further-statistics/01-poisson-and-geometric-distributions/),
+**If you get this wrong, revise:** [Proof that $E(X) = \lambda$](/further-maths/further-statistics/poisson-and-geometric-distributions/),
 Section 1.3.
 
 </details>
@@ -535,7 +535,7 @@ $E(X^2) = E(X(X-1)) + E(X) = \dfrac{2q}{p^2} + \dfrac{1}{p} = \dfrac{2q+p}{p^2} 
 $\mathrm{Var}(X) = \dfrac{2-p}{p^2} - \dfrac{1}{p^2} = \dfrac{1-p}{p^2}$. $\blacksquare$
 
 **If you get this wrong, revise:**
-[Proof that $\mathrm{Var}(X) = \frac{1-p}{p^2}$](/further-maths/further-statistics/01-poisson-and-geometric-distributions/), Section
+[Proof that $\mathrm{Var}(X) = \frac{1-p}{p^2}$](/further-maths/further-statistics/poisson-and-geometric-distributions/), Section
 2.3.
 
 </details>
@@ -547,7 +547,7 @@ $\mathrm{Var}(X) = \dfrac{2-p}{p^2} - \dfrac{1}{p^2} = \dfrac{1-p}{p^2}$. $\blac
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -713,7 +713,7 @@ Therefore $P(X = k) \to \dfrac{e^{-\lambda}\lambda^k}{k!}$. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -729,13 +729,13 @@ Exponential and Continuous Random Variables.
 
 The probability generating function $G_X(t) = \dfrac{pt}{1-qt}$ of the geometric distribution
 Connects to the summation of geometric series. See
-[Further Algebra](/further-maths/pure-mathematics/03-further-algebra/).
+[Further Algebra](/further-maths/pure-mathematics/further-algebra/).
 
 ### 8.3 Poisson and hypothesis testing
 
 Goodness-of-fit tests using the chi-squared statistic compare observed and expected (Poisson)
 Frequencies. See
-[Chi-Squared Tests](/further-maths/further-statistics/03-chi-squared-tests/).
+[Chi-Squared Tests](/further-maths/further-statistics/chi-squared-tests/).
 
 ---
 
@@ -744,7 +744,7 @@ Frequencies. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -862,7 +862,7 @@ $P(X = 3) = \dfrac{e^{-2.9}(2.9)^3}{6} = \dfrac{24.389 \cdot e^{-2.9}}{6} \appro
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -983,7 +983,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1007,7 +1007,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1070,7 +1070,7 @@ $P(X > 3) = 0.75^3 = \boxed{0.4219}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1091,7 +1091,7 @@ $\lambda = np$.
 
 The chi-squared goodness-of-fit test is used to test whether data follows a Poisson or geometric
 Distribution. See
-[Chi-Squared Tests](/further-maths/further-statistics/03-chi-squared-tests/).
+[Chi-Squared Tests](/further-maths/further-statistics/chi-squared-tests/).
 
 ---
 
@@ -1100,7 +1100,7 @@ Distribution. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1133,7 +1133,7 @@ Distribution. See
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1180,7 +1180,7 @@ $\mathrm{Var}(X) = E(X^2)-[E(X)]^2 = \lambda^2+\lambda-\lambda^2 = \boxed{\lambd
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1215,7 +1215,7 @@ Which have PDF/PMF of the form $f(x;\theta) = h(x)\exp(\eta(\theta)T(x) - A(\the
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1264,7 +1264,7 @@ This is $\mathrm{Geo}(1-(1-p)^2)$ with success probability $q = 1-(1-p)^2$. $\bl
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1316,7 +1316,7 @@ To test whether data follows $\mathrm{Po}(\lambda)$:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/01-poisson-and-geometric-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Further Statistics", "url": "https://alevel.wyattau.com/further-maths/further-statistics"}, {"name": "01 Poisson And Geometric Distributions", "url": "https://alevel.wyattau.com/further-maths/further-statistics/poisson-and-geometric-distributions"}]
 }
 </script>
 
@@ -1359,11 +1359,11 @@ This converges when $|(1-p)e^t| < 1$ I.e., $t < -\ln(1-p)$. $\blacksquare$
 
 ## Cross-References
 
-- [Exponential and Continuous Random Variables](/further-maths/further-statistics/02-exponential-and-continuous-random-variables/) -- The inter-arrival times of a Poisson process follow the exponential distribution, linking discrete and continuous modelling.
-- [Chi-Squared Tests](/further-maths/further-statistics/03-chi-squared-tests/) -- Goodness-of-fit tests using the chi-squared statistic compare observed frequencies with Poisson or geometric expected values.
-- [Binomial Distribution](/further-maths/pure-mathematics/01-complex-numbers/) -- The Poisson distribution arises as a limiting case of the binomial when n is large and p is small.
+- [Exponential and Continuous Random Variables](/further-maths/further-statistics/exponential-and-continuous-random-variables/) -- The inter-arrival times of a Poisson process follow the exponential distribution, linking discrete and continuous modelling.
+- [Chi-Squared Tests](/further-maths/further-statistics/chi-squared-tests/) -- Goodness-of-fit tests using the chi-squared statistic compare observed frequencies with Poisson or geometric expected values.
+- [Binomial Distribution](/further-maths/pure-mathematics/complex-numbers/) -- The Poisson distribution arises as a limiting case of the binomial when n is large and p is small.
 
 ## Related in this track
 
-- [Chi-Squared Tests](/further-maths/further-statistics/03-chi-squared-tests/)
-- [Exponential Distribution and Continuous Random Variables](/further-maths/further-statistics/02-exponential-and-continuous-random-variables/)
+- [Chi-Squared Tests](/further-maths/further-statistics/chi-squared-tests/)
+- [Exponential Distribution and Continuous Random Variables](/further-maths/further-statistics/exponential-and-continuous-random-variables/)

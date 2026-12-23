@@ -16,7 +16,7 @@ description: "A-Level Approaches in Psychology notes covering key definitions, c
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "6 Approaches", "url": "https://alevel.wyattau.com/psychology/6-approaches"}, {"name": "1_approaches In Psychology", "url": "https://alevel.wyattau.com/psychology/6-approaches/1_approaches-in-psychology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "6 Approaches", "url": "https://alevel.wyattau.com/psychology/6-approaches"}, {"name": "1_approaches In Psychology", "url": "https://alevel.wyattau.com/psychology/6-approaches/approaches-in-psychology"}]
 }
 </script>
 
@@ -614,4 +614,4 @@ The mind works like an information processing system. Perception filters raw sen
 ## Cross-References
 
 - [Research Methods](https://ib.wyattau.com/psychology/research-methods/)
-- [Biopsychology](/psychology/7-biopsychology/1_biopsychology/)
+- [Biopsychology](/psychology/7-biopsychology/biopsychology/)

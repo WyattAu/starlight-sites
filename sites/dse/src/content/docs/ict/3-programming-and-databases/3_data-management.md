@@ -13,14 +13,14 @@ categories: "- DSE - ICT"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
 This document covers data management topics for the DSE ICT examination, including data structures,
 Database models, data integrity, security, privacy legislation, backup strategies, big data, and
 data Ethics. Database design and SQL are covered in
-[../3-programming-and-databases/2_programming-and-databases](/ict/3-programming-and-databases/2_programming-and-databases/).
+[../3-programming-and-databases/2_programming-and-databases](/ict/3-programming-and-databases/programming-and-databases/).
 
 ---
 
@@ -29,7 +29,7 @@ data Ethics. Database design and SQL are covered in
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -101,7 +101,7 @@ Access: `matrix[1][2]` returns `6`.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -224,7 +224,7 @@ An extension of the hierarchical model that allows many-to-many relationships th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -337,7 +337,7 @@ To verify: sum all 13 digits with weights. The total should be divisible by 10.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -398,7 +398,7 @@ To verify: sum all 13 digits with weights. The total should be divisible by 10.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -470,7 +470,7 @@ privacy Commissioner for Personal Data (PCPD).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -546,7 +546,7 @@ RPO Is 1 hour, backups must be taken at least every hour.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -620,7 +620,7 @@ Traditional data processing methods.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -676,7 +676,7 @@ Extend beyond legal compliance:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -728,7 +728,7 @@ Extend beyond legal compliance:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "3_data Management", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/data-management"}]
 }
 </script>
 
@@ -962,5 +962,5 @@ Data management is the art of keeping information organized, accessible, and sec
 
 ## Related in this track
 
-- [ICT - Programming and Databases](/ict/3-programming-and-databases/2_programming-and-databases/)
-- [Programming Fundamentals](/ict/3-programming-and-databases/1_programming-fundamentals/)
+- [ICT - Programming and Databases](/ict/3-programming-and-databases/programming-and-databases/)
+- [Programming Fundamentals](/ict/3-programming-and-databases/programming-fundamentals/)

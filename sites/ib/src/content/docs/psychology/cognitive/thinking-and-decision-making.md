@@ -319,8 +319,8 @@ For an overview of cognitive topics, see
 ## Cross-References
 
 - [Research Methods](/psychology/research-methods/) provides the experimental methodology used to study cognitive biases and decision-making processes.
-- [Nervous System](https://dse.wyattau.com/biology/7-nervous-system-and-immunology/1_nervous-system/) explains the neural mechanisms underlying perception, memory, and the cognitive processes studied in decision-making research.
-- [Cell Biology](/biology/1-cell-biology/1_cell-biology/) covers the cellular foundations of neural function that enable the cognitive processes examined in thinking and judgement.
+- [Nervous System](https://dse.wyattau.com/biology/7-nervous-system-and-immunology/nervous-system/) explains the neural mechanisms underlying perception, memory, and the cognitive processes studied in decision-making research.
+- [Cell Biology](/biology/1-cell-biology/cell-biology/) covers the cellular foundations of neural function that enable the cognitive processes examined in thinking and judgement.
 
 ## Intuition
 

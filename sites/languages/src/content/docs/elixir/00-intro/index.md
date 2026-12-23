@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [1_elixir Intro](/elixir/00-intro/1_elixir-intro/)
+- [1_elixir Intro](/elixir/00-intro/elixir-intro/)
 
 ## Learning Objectives
 

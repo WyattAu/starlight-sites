@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -298,7 +298,7 @@ hydrogenation of ethene is $-137 \mathrm{ kJ/mol}$ Showing that the bond enthalp
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -423,7 +423,7 @@ Left charge: $-2 + 2 = 0$. Right charge: $2(+3) + 3(-2) = 0$. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -450,7 +450,7 @@ Left charge: $-2 + 2 = 0$. Right charge: $2(+3) + 3(-2) = 0$. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -484,7 +484,7 @@ Left charge: $-2 + 2 = 0$. Right charge: $2(+3) + 3(-2) = 0$. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -531,7 +531,7 @@ Left charge: $-2 + 2 = 0$. Right charge: $2(+3) + 3(-2) = 0$. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -636,7 +636,7 @@ Improved properties.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -671,7 +671,7 @@ molecules $\mathrm{Al_2\mathrm{Cl_6}}$ in the gas phase.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -697,7 +697,7 @@ polar.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -737,7 +737,7 @@ polar.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -789,7 +789,7 @@ silicon atoms, forming a giant covalent network similar to diamond.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -834,7 +834,7 @@ attraction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -868,7 +868,7 @@ $\mathrm{CuSO_4}$ (oxidation).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -906,7 +906,7 @@ Charge: $-1 + 5(-1) + 6(+1) = 0$ left, $0$ right. Balanced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/1_structure-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "1 Structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding"}, {"name": "1_structure Bonding", "url": "https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding"}]
 }
 </script>
 
@@ -963,7 +963,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)

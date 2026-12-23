@@ -412,17 +412,17 @@ Manipulation.
 
 ### Links to Existing Content
 
-- [Number and Algebra](/maths/1-number-and-algebra/1_number-and-algebra/) -- arithmetic and geometric
+- [Number and Algebra](/maths/1-number-and-algebra/number-and-algebra/) -- arithmetic and geometric
   sequences, sigma notation, binomial theorem
-- [Complex Numbers](/maths/1-number-and-algebra/2_complex-numbers/) -- complex numbers in Cartesian,
+- [Complex Numbers](/maths/1-number-and-algebra/complex-numbers/) -- complex numbers in Cartesian,
   polar, and Euler form; De Moivre's theorem; roots of polynomials
-- [Trigonometry](/maths/3-geometry-and-trigonometry/1_trigonometry/) -- trigonometric functions,
+- [Trigonometry](/maths/3-geometry-and-trigonometry/trigonometry/) -- trigonometric functions,
   identities, sine and cosine rules
-- [Vectors](/maths/3-geometry-and-trigonometry/2_vectors/) -- vector operations, scalar and cross
+- [Vectors](/maths/3-geometry-and-trigonometry/vectors/) -- vector operations, scalar and cross
   products, lines and planes
-- [Integration](/maths/5-calculus/4_integration/) -- antiderivatives, definite integration, area,
+- [Integration](/maths/5-calculus/integration/) -- antiderivatives, definite integration, area,
   integration techniques
-- [Logic (Discrete Maths)](/maths/6-discrete-mathematics/1_logic/) -- propositional logic, truth tables,
+- [Logic (Discrete Maths)](/maths/6-discrete-mathematics/logic/) -- propositional logic, truth tables,
   proof
 - [Maths Index](/maths/maths/) -- overview of all mathematics notes
 

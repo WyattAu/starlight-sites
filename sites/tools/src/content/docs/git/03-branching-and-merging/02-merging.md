@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "02 Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging/02-merging"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "02 Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging/merging"}]
 }
 </script>
 
@@ -332,7 +332,7 @@ gitGraph
 **Rebase**: Rewrites history to create a linear sequence. The original commits `C` and `D` are
 Replaced by new commits `C'` and `D'` with different hashes.
 
-See [Rebasing](/git/03-branching-and-merging/03-rebasing/) for the complete treatment.
+See [Rebasing](/git/03-branching-and-merging/rebasing/) for the complete treatment.
 
 ## Best Practices
 
@@ -346,7 +346,7 @@ git switch feature-auth
 git merge main
 ```
 
-Or use rebase (see [Rebasing](/git/03-branching-and-merging/03-rebasing/)):
+Or use rebase (see [Rebasing](/git/03-branching-and-merging/rebasing/)):
 
 ```bash
 git rebase main
@@ -417,12 +417,12 @@ Merging combines two branches' histories into one. A fast-forward merge is a sim
 
 ## Cross-References
 
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/)
-- [Rebasing](/git/03-branching-and-merging/03-rebasing/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/)
+- [Rebasing](/git/03-branching-and-merging/rebasing/)
 
 ## Related in this track
 
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/)
-- [Rebasing](/git/03-branching-and-merging/03-rebasing/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/)
+- [Rebasing](/git/03-branching-and-merging/rebasing/)

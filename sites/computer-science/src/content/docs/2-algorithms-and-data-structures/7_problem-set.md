@@ -13,7 +13,7 @@ description: "Problem Set: comprehensive educational content notes with precise 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/7_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "7_problem Set", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/problem-set"}]
 }
 </script>
 
@@ -179,7 +179,7 @@ TSP cost (since optimal TSP minus one edge is a spanning tree).
 
 | Topic                                       | Site       | Link                                                                                                                    |
 | ------------------------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------- |
-| [Algorithms and Data Structures (Advanced)] | IB         | [View](https://ib.wyattau.com/computer-science/4-computational-thinking/2_algorithms-and-data-structures/)       |
+| [Algorithms and Data Structures (Advanced)] | IB         | [View](https://ib.wyattau.com/computer-science/4-computational-thinking/algorithms-and-data-structures/)       |
 | [Algorithms and Data Structures (Advanced)] | University | [View](https://computer-science.wyattau.com/) |
 
 </div>
@@ -190,12 +190,12 @@ TSP cost (since optimal TSP minus one edge is a spanning tree).
 ## See Also
 
 - [Algorithms and Data Structures](./)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)

@@ -283,5 +283,5 @@ When dielectrics or plate separations change, students often treat capacitors as
 - Modern Physics -- Atomic structure depends on electrostatic attraction between nucleus and electrons, connecting macroscopic charge behaviour to quantum models.
 ## See also
 
-- [Electric charge](/physics/electrostatics/01-electric-charge/)
-- [Electric field](/physics/electrostatics/02-electric-field/)
+- [Electric charge](/physics/electrostatics/electric-charge/)
+- [Electric field](/physics/electrostatics/electric-field/)

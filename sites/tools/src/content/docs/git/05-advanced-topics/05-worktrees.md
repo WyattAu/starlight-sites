@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "05 Worktrees", "url": "https://tools.wyattau.com/git/05-advanced-topics/05-worktrees"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "05 Advanced Topics", "url": "https://tools.wyattau.com/git/05-advanced-topics"}, {"name": "05 Worktrees", "url": "https://tools.wyattau.com/git/05-advanced-topics/worktrees"}]
 }
 </script>
 
@@ -282,12 +282,12 @@ Worktrees are like having multiple desks in the same office. Instead of clearing
 
 ## Cross-References
 
-- [Stash](/git/05-advanced-topics/02-stash/) - The simpler alternative for brief interruptions
-- [Submodules](/git/05-advanced-topics/04-submodules/) - How submodules interact with worktrees
+- [Stash](/git/05-advanced-topics/stash/) - The simpler alternative for brief interruptions
+- [Submodules](/git/05-advanced-topics/submodules/) - How submodules interact with worktrees
 
 ## Related in this track
 
-- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/03-bisect/)
-- [Cherry-Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/10-filter-repo/)
+- [Bisect | Tools - Wyatt's Notes](/git/05-advanced-topics/bisect/)
+- [Cherry-Pick](/git/05-advanced-topics/cherry-pick/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Filter-Repo (History Rewriting)](/git/05-advanced-topics/filter-repo/)

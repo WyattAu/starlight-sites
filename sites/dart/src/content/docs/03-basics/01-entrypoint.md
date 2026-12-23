@@ -16,7 +16,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "03 Basics", "url": "https://dart.wyattau.com/03-basics"}, {"name": "01 Entrypoint", "url": "https://dart.wyattau.com/03-basics/01-entrypoint"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "03 Basics", "url": "https://dart.wyattau.com/03-basics"}, {"name": "01 Entrypoint", "url": "https://dart.wyattau.com/03-basics/entrypoint"}]
 }
 </script>
 
@@ -135,6 +135,6 @@ the `args` parameter, and should contain the primary application logic.
 
 ## Cross-References
 
-- [Introduction to Dart](/01-intro/) - Language overview
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - Function syntax and closures
-- [Variables and Types](/03-basics/02-variables/) - Type system deep dive
+- [Introduction to Dart](/intro/) - Language overview
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Function syntax and closures
+- [Variables and Types](/03-basics/variables/) - Type system deep dive

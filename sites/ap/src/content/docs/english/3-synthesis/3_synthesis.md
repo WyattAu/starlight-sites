@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "3 Synthesis", "url": "https://ap.wyattau.com/english/3-synthesis"}, {"name": "3_synthesis", "url": "https://ap.wyattau.com/english/3-synthesis/3_synthesis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "3 Synthesis", "url": "https://ap.wyattau.com/english/3-synthesis"}, {"name": "3_synthesis", "url": "https://ap.wyattau.com/english/3-synthesis/synthesis"}]
 }
 </script>
 
@@ -232,7 +232,7 @@ Synthesis is about **weaving multiple sources into a coherent argument**, not ju
 
 ## Cross-References
 
-- [Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/): Develops skills in analyzing how authors use language strategies, which enhances your ability to evaluate source credibility and argumentation in synthesis essays.
-- [Argument Essay](/english/2-argument/2_argument/): Builds on the thesis development and evidence integration techniques central to synthesis writing.
-- [Close Reading](/english/4-close-reading/4_close-reading/): Strengthens your ability to analyze texts carefully, a skill essential for understanding and evaluating the sources provided in synthesis prompts.
+- [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/): Develops skills in analyzing how authors use language strategies, which enhances your ability to evaluate source credibility and argumentation in synthesis essays.
+- [Argument Essay](/english/2-argument/argument/): Builds on the thesis development and evidence integration techniques central to synthesis writing.
+- [Close Reading](/english/4-close-reading/close-reading/): Strengthens your ability to analyze texts carefully, a skill essential for understanding and evaluating the sources provided in synthesis prompts.
 - [AP English Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your understanding of synthesis concepts and identifies areas for improvement in source integration and argumentation.

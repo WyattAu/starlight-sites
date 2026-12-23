@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "05 Streams", "url": "https://java.wyattau.com/05-streams"}, {"name": "01 Streams Api", "url": "https://java.wyattau.com/05-streams/01-streams-api"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "05 Streams", "url": "https://java.wyattau.com/05-streams"}, {"name": "01 Streams Api", "url": "https://java.wyattau.com/05-streams/streams-api"}]
 }
 </script>
 
@@ -1177,7 +1177,7 @@ Streams are pipelines that describe computations over data without modifying the
 
 ## Cross-References
 
-- [Collections Framework](/04-collections/01-collections-framework/) -- creating streams from collections
-- [Concurrency](/06-concurrency/01-concurrency/) -- parallel streams and ForkJoinPool
-- [Classes and Inheritance](/03-object-oriented/01-classes/) -- functional interfaces and lambdas
+- [Collections Framework](/04-collections/collections-framework/) -- creating streams from collections
+- [Concurrency](/06-concurrency/concurrency/) -- parallel streams and ForkJoinPool
+- [Classes and Inheritance](/03-object-oriented/classes/) -- functional interfaces and lambdas
 :::

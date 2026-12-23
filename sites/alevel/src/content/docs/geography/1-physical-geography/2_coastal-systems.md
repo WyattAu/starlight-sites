@@ -12,7 +12,7 @@ description: "A-Level Geography Coastal Systems and Landscapes notes covering ke
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -33,7 +33,7 @@ approximately 40% of the global population lives within 100 km of a coast.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -68,7 +68,7 @@ approximately 40% of the global population lives within 100 km of a coast.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -152,7 +152,7 @@ Deposition occurs when wave energy is insufficient to transport sediment. This h
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -196,7 +196,7 @@ Deposition occurs when wave energy is insufficient to transport sediment. This h
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -235,7 +235,7 @@ subsidence compounds eustatic rise.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -287,7 +287,7 @@ in England and Wales. Four policy options:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -358,7 +358,7 @@ intrusion into freshwater aquifers.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -373,7 +373,7 @@ Imagine the coast as a tug-of-war between the ocean and the land. Waves are the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -399,7 +399,7 @@ Imagine the coast as a tug-of-war between the ocean and the land. Waves are the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -462,7 +462,7 @@ Holderness Coast is a well-known example, extending approximately 5.5 km across 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -487,7 +487,7 @@ Holderness Coast is a well-known example, extending approximately 5.5 km across 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/2_coastal-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "2_coastal Systems", "url": "https://alevel.wyattau.com/geography/1-physical-geography/coastal-systems"}]
 }
 </script>
 
@@ -499,10 +499,10 @@ Holderness Coast is a well-known example, extending approximately 5.5 km across 
 
 - **[Physical Geography](/geography/flashcards-physical-geography/):** Physical geography studies natural Earth processes
 - **[Human Geography](/geography/flashcards-human-geography/):** Human geography studies people-environment interactions
-- **[Fieldwork](/geography/3-fieldwork/1_fieldwork-methodology/):** Fieldwork methods apply to geographic study
+- **[Fieldwork](/geography/3-fieldwork/fieldwork-methodology/):** Fieldwork methods apply to geographic study
 
 ## Related in this track
 
-- [Glacial Systems and Landscapes](/geography/1-physical-geography/3_glacial-systems/)
-- [Hazards](/geography/1-physical-geography/4_hazards/)
-- [Water and Carbon Cycles](/geography/1-physical-geography/1_water-and-carbon-cycles/)
+- [Glacial Systems and Landscapes](/geography/1-physical-geography/glacial-systems/)
+- [Hazards](/geography/1-physical-geography/hazards/)
+- [Water and Carbon Cycles](/geography/1-physical-geography/water-and-carbon-cycles/)

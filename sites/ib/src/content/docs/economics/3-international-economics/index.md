@@ -13,9 +13,9 @@ This section covers microeconomic and macroeconomic theory, from market structur
 
 ## Topics
 
-- [Trade](/economics/3-international-economics/1-trade/)
-- [Exchange Rates](/economics/3-international-economics/2-exchange-rates/)
-- [Balance Of Payments](/economics/3-international-economics/3-balance-of-payments/)
+- [Trade](/economics/3-international-economics/trade/)
+- [Exchange Rates](/economics/3-international-economics/exchange-rates/)
+- [Balance Of Payments](/economics/3-international-economics/balance-of-payments/)
 
 ## Learning Objectives
 

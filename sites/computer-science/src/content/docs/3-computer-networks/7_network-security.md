@@ -13,7 +13,7 @@ description: "uses the same secret key for both encryption and decryption. Both 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "7_network Security", "url": "https://computer-science.wyattau.com/3-computer-networks/7_network-security"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "7_network Security", "url": "https://computer-science.wyattau.com/3-computer-networks/network-security"}]
 }
 </script>
 
@@ -261,16 +261,16 @@ Network security is a layered defense strategy: encryption hides the message, au
 
 ## Cross-References
 
-- **[Transport Layer](/3-computer-networks/5_transport-layer/):** TLS handshake and encryption.
-- **[Network Layer](/3-computer-networks/4_network-layer/):** IPsec and network security.
-- **[Application Layer](/3-computer-networks/6_application-layer/):** HTTPS and certificate management.
+- **[Transport Layer](/3-computer-networks/transport-layer/):** TLS handshake and encryption.
+- **[Network Layer](/3-computer-networks/network-layer/):** IPsec and network security.
+- **[Application Layer](/3-computer-networks/application-layer/):** HTTPS and certificate management.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)

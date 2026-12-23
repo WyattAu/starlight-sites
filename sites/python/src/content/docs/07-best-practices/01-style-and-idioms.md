@@ -1371,9 +1371,9 @@ Pythonic code is code that looks and feels like Python. PEP 8 is the style guide
 
 ## Cross-References
 
-- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/02-debugging-and-profiling/)
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/)
-- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms/)
+- [Debugging and Profiling](https://languages.wyattau.com/python/07-best-practices/debugging-and-profiling/)
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/)
+- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/style-and-idioms/)
 
 ## Related in this track
 

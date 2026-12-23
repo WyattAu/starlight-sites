@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "10 State Management", "url": "https://dart.wyattau.com/10-state-management"}, {"name": "01 State Management", "url": "https://dart.wyattau.com/10-state-management/01-state-management"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "10 State Management", "url": "https://dart.wyattau.com/10-state-management"}, {"name": "01 State Management", "url": "https://dart.wyattau.com/10-state-management/state-management"}]
 }
 </script>
 
@@ -1326,6 +1326,6 @@ State management is like the nervous system of a Flutter app -- it senses change
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/01-classes-and-inheritance/) -- State management patterns use classes and inheritance to encapsulate and expose application state.
-- [Async and Futures](/05-async/01-async-and-futures/) -- State changes often trigger asynchronous operations that update the UI through streams and futures.
-- [Widgets and Lifecycle](/09-flutter-fundamentals/02-widgets-and-lifecycle/) -- Stateful widgets have lifecycle methods that manage state creation, update, and disposal.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- State management patterns use classes and inheritance to encapsulate and expose application state.
+- [Async and Futures](/05-async/async-and-futures/) -- State changes often trigger asynchronous operations that update the UI through streams and futures.
+- [Widgets and Lifecycle](/09-flutter-fundamentals/widgets-and-lifecycle/) -- Stateful widgets have lifecycle methods that manage state creation, update, and disposal.

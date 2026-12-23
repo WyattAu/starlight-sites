@@ -66,13 +66,13 @@ Core Java covers the language fundamentals that every Java developer must master
 
 ### Topic Notes
 
-- [Types and Variables](/02-fundamentals/01-types-and-variables/), primitive types, reference types, boxing, and type conversion
-- [Control Flow](/02-fundamentals/02-control-flow/), if/else, switch expressions, for/while loops, and pattern matching
+- [Types and Variables](/02-fundamentals/types-and-variables/), primitive types, reference types, boxing, and type conversion
+- [Control Flow](/02-fundamentals/control-flow/), if/else, switch expressions, for/while loops, and pattern matching
 - Methods and Scope, parameter passing, method overloading, and variable scope
-- [Exceptions](/12-exceptions/01-exceptions/), checked vs unchecked exceptions, try-with-resources, and exception hierarchies
+- [Exceptions](/12-exceptions/exceptions/), checked vs unchecked exceptions, try-with-resources, and exception hierarchies
 - [Generics](https://kotlin.wyattau.com/intermediate/generics/), type parameters, bounded types, wildcards, and type erasure
-- [Generics and Type Erasure](/11-generics-reflection/01-generics/), generic classes and methods, wildcards, and how erasure works
-- [I/O, NIO, and the Path API](/10-io-nio/01-io-nio/), byte and character streams, channels, buffers, and file access with Path
+- [Generics and Type Erasure](/11-generics-reflection/generics/), generic classes and methods, wildcards, and how erasure works
+- [I/O, NIO, and the Path API](/10-io-nio/io-nio/), byte and character streams, channels, buffers, and file access with Path
 
 ### Key Concepts
 
@@ -90,13 +90,13 @@ Java is fundamentally an object-oriented language. Understanding class design, i
 
 ### Topic Notes
 
-- [Classes and Inheritance](/03-object-oriented/01-classes/), classes, objects, inheritance, and polymorphism
+- [Classes and Inheritance](/03-object-oriented/classes/), classes, objects, inheritance, and polymorphism
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, fields, methods, and the `this` reference
 - Inheritance and Polymorphism, extends, method overriding, super, and dynamic dispatch
 - [Interfaces and Abstract Classes](https://go.wyattau.com/intermediate/interfaces/), interface design, default methods, and the IS-A relationship
-- [Sealed Classes and Records](https://dart.wyattau.com/07-dart3-features/02-sealed-classes/), Java 17+ features for modeling closed hierarchies and immutable data
+- [Sealed Classes and Records](https://dart.wyattau.com/07-dart3-features/sealed-classes/), Java 17+ features for modeling closed hierarchies and immutable data
 - Design Principles, SOLID principles, composition over inheritance, and clean code practices
-- [Style and Patterns](/07-best-practices/01-style-and-patterns/), idiomatic Java style, common patterns, and maintainable code
+- [Style and Patterns](/07-best-practices/style-and-patterns/), idiomatic Java style, common patterns, and maintainable code
 
 ### Key Concepts
 
@@ -114,12 +114,12 @@ The Java Collections Framework provides the data structures and algorithms that 
 
 ### Topic Notes
 
-- [Collections Framework](/04-collections/01-collections-framework/), the framework's interfaces, implementations, and algorithms
+- [Collections Framework](/04-collections/collections-framework/), the framework's interfaces, implementations, and algorithms
 - [Collection Interfaces](https://go.wyattau.com/intermediate/interfaces/), Collection, List, Set, Map, and their contracts
 - Implementations, ArrayList, LinkedList, HashMap, TreeMap, HashSet, and when to use each
 - Iterators and Streams, Iterator, ListIterator, the Stream API, and lazy evaluation
-- [Streams API](/05-streams/01-streams-api/), intermediate and terminal operations, collectors, and lazy pipelines
-- [Concurrency-Safe Collections](/06-concurrency/01-concurrency/), ConcurrentHashMap, CopyOnWriteArrayList, and blocking queues
+- [Streams API](/05-streams/streams-api/), intermediate and terminal operations, collectors, and lazy pipelines
+- [Concurrency-Safe Collections](/06-concurrency/concurrency/), ConcurrentHashMap, CopyOnWriteArrayList, and blocking queues
 - [Sorting and Searching](https://tools.wyattau.com/algorithms/05-sorting/sorting/), Comparable, Comparator, Collections.sort, and Arrays.sort
 
 ### Key Concepts
@@ -142,8 +142,8 @@ Java's concurrency model is one of its greatest strengths. The language provides
 - Synchronized and Locks, intrinsic locks, ReentrantLock, ReadWriteLock, and deadlock prevention
 - Atomics and Memory Model, volatile, AtomicReference, happens-before, and memory ordering
 - Executor Framework, thread pools, ScheduledExecutorService, and CompletableFuture
-- [Virtual Threads](/08-modern-java/02-virtual-threads-structured-concurrency/), Project Loom, structured concurrency, and lightweight threading
-- [Class Loading and Memory Model](/09-jvm-internals/01-class-loading-memory/), class loaders, JVM memory areas, and garbage collection
+- [Virtual Threads](/08-modern-java/virtual-threads-structured-concurrency/), Project Loom, structured concurrency, and lightweight threading
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/), class loaders, JVM memory areas, and garbage collection
 
 ### Key Concepts
 
@@ -165,7 +165,7 @@ Spring is the dominant framework for building Java applications. Spring Boot sim
 - Spring MVC, controllers, request mapping, validation, and REST APIs
 - Spring Data, repositories, JPA, query methods, and transactions
 - Spring Security, authentication, authorization, and JWT
-- [Testing in Spring](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), @SpringBootTest, MockMvc, and TestContainers
+- [Testing in Spring](https://alevel.wyattau.com/computer-science/software-engineering/testing/), @SpringBootTest, MockMvc, and TestContainers
 - [Testing in Java](/14-testing/testing/), JUnit 5, assertions, test lifecycle, and mocking
 - [Build Tools and Dependency Management](/13-build-tools/build-tools/), Maven, Gradle, dependency resolution, and build lifecycles
 

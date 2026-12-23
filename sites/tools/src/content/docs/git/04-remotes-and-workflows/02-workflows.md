@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "02 Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/02-workflows"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "02 Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/workflows"}]
 }
 </script>
 
@@ -400,19 +400,19 @@ linked above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "02 Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/02-workflows"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "02 Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/workflows"}]
 }
 </script>
 
 ## Cross-References
 
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/) provides the fundamental fetch, pull, and push commands that workflows are built upon.
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/) implements the collaborative review process that many workflows centre around.
-- [Branching](/git/03-branching-and-merging/01-branching/) defines the branching strategies (Git flow, GitHub flow) that structure team workflows.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) provides the fundamental fetch, pull, and push commands that workflows are built upon.
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) implements the collaborative review process that many workflows centre around.
+- [Branching](/git/03-branching-and-merging/branching/) defines the branching strategies (Git flow, GitHub flow) that structure team workflows.
 
 ## Related in this track
 
-- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/)
-- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/04-transfer-protocols-and-auth/)
+- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/)
+- [Transfer Protocols and Authentication](/git/04-remotes-and-workflows/transfer-protocols-and-auth/)

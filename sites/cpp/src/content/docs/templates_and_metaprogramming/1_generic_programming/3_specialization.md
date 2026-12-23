@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "3_specialization", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/1_generic_programming/3_specialization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "3_specialization", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/1_generic_programming/specialization"}]
 }
 </script>
 
@@ -856,10 +856,10 @@ Template specialization is like having a general recipe and a special version fo
 
 ## See Also
 
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
-- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/)
-- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/4_type_traits/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)
+- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/)
+- [Type Traits and Static Reflection Patterns](/templates_and_metaprogramming/3_compile_time_computation/type_traits/)
 
 ```mermaid
 flowchart TD
@@ -900,7 +900,7 @@ theory, practical implementation, and key applications.
 
 ## Related in this track
 
-- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/4_dependent_names/)
-- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/5_explicit_instantiation/)
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
+- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Dependent Names and Two-Phase Lookup](/templates_and_metaprogramming/1_generic_programming/dependent_names/)
+- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/explicit_instantiation/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)

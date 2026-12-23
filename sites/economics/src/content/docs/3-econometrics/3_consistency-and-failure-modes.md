@@ -12,7 +12,7 @@ description: "What survives when the finite-sample assumptions weaken: consisten
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Consistency and the Failure Modes", "url": "https://economics.wyattau.com/3-econometrics/3_consistency-and-failure-modes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Consistency and the Failure Modes", "url": "https://economics.wyattau.com/3-econometrics/consistency-and-failure-modes"}]
 }
 </script>
 
@@ -164,7 +164,7 @@ Remedies chosen before step 3 are decoration.
 
 ## Related in this track
 
-- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/5_inference/)
-- [Instrumental Variables and 2SLS](/3-econometrics/4_instrumental-variables/)
-- [The Gauss--Markov Theorem](/3-econometrics/2_gauss-markov/)
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/)
+- [Inference: Standard Errors, t-Tests, and Robust Variance](/3-econometrics/inference/)
+- [Instrumental Variables and 2SLS](/3-econometrics/instrumental-variables/)
+- [The Gauss--Markov Theorem](/3-econometrics/gauss-markov/)
+- [The OLS Estimator](/3-econometrics/ols-estimator/)

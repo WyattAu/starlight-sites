@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/1_computer-organization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/computer-organization"}]
 }
 </script>
 
@@ -567,7 +567,7 @@ Consider the following simple program stored in memory:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/1_computer-organization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/computer-organization"}]
 }
 </script>
 
@@ -631,7 +631,7 @@ The cache reduces total access time by approximately 82%.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/1_computer-organization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/computer-organization"}]
 }
 </script>
 
@@ -709,7 +709,7 @@ discarded), which incurs a performance penalty.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/1_computer-organization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/computer-organization"}]
 }
 </script>
 
@@ -744,7 +744,7 @@ discarded), which incurs a performance penalty.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/1_computer-organization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/computer-organization"}]
 }
 </script>
 
@@ -779,7 +779,7 @@ discarded), which incurs a performance penalty.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/1_computer-organization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "2 Computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization"}, {"name": "1_computer Organization", "url": "https://ib.wyattau.com/computer-science/2-computer-organization/computer-organization"}]
 }
 </script>
 
@@ -956,8 +956,8 @@ practical implementation, and key applications.
 | Topic                   | Site    | Link                                                                                                           |
 | ----------------------- | ------- | -------------------------------------------------------------------------------------------------------------- |
 | [Computer Architecture] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/fundamentals/04-computer-architecture) |
-| [Computer Architecture] | IB      | [View](https://ib.wyattau.com/computer-science/2-computer-organization/1_computer-organization/)        |
-| [Computer Architecture] | DSE     | [View](https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems/)                             |
+| [Computer Architecture] | IB      | [View](https://ib.wyattau.com/computer-science/2-computer-organization/computer-organization/)        |
+| [Computer Architecture] | DSE     | [View](https://dse.wyattau.com/ict/2-computer-systems/computer-systems/)                             |
 
 </div>
 
@@ -967,4 +967,4 @@ practical implementation, and key applications.
 
 - [Computer Organization](./)
 - [IB Computer Science](/)
-- [System In Organizations](/computer-science/1-system-fundamentals/2_system-organization/)
+- [System In Organizations](/computer-science/1-system-fundamentals/system-organization/)

@@ -350,9 +350,9 @@ exists for oversized responses).
 
 ## Cross-References
 
-- **[Number Systems](/computer-science/fundamentals/01-number-systems/):** Binary and hexadecimal are essential for computing
-- **[Boolean Algebra](/computer-science/fundamentals/03-boolean-algebra/):** Logic gates implement Boolean operations
-- **[Graph Algorithms](/computer-science/algorithms/03-graph-algorithms/):** Algorithm design is central to computer science
+- **[Number Systems](/computer-science/fundamentals/number-systems/):** Binary and hexadecimal are essential for computing
+- **[Boolean Algebra](/computer-science/fundamentals/boolean-algebra/):** Logic gates implement Boolean operations
+- **[Graph Algorithms](/computer-science/algorithms/graph-algorithms/):** Algorithm design is central to computer science
 
 ## Related in this track
 

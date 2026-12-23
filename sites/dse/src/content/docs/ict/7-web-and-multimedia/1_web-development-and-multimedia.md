@@ -13,7 +13,7 @@ categories: "- DSE - ICT"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -24,7 +24,7 @@ Web development separates concerns into three layers: HTML provides structure li
 This document provides in-depth coverage of web development (HTML, CSS, JavaScript), web hosting,
 Client-side vs server-side processing, multimedia applications, and user interface design. A brief
 Introduction to HTML, CSS, and JavaScript is available in
-[../4-networking-and-internet/1_internet-and-data-communications](/ict/4-networking-and-internet/1_internet-and-data-communications/).
+[../4-networking-and-internet/1_internet-and-data-communications](/ict/4-networking-and-internet/internet-and-data-communications/).
 
 ---
 
@@ -33,7 +33,7 @@ Introduction to HTML, CSS, and JavaScript is available in
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -241,7 +241,7 @@ Forms collect user input and submit it to a server for processing.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -507,7 +507,7 @@ External stylesheets are the recommended approach for maintainability, caching, 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -719,7 +719,7 @@ scores.sort(function (a, b) {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -774,7 +774,7 @@ scores.sort(function (a, b) {
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -829,7 +829,7 @@ When a user submits a login form:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -905,7 +905,7 @@ When a user submits a login form:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -984,7 +984,7 @@ Interface design.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -1036,7 +1036,7 @@ Interface design.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
@@ -1288,12 +1288,12 @@ marks in geography assessments.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/1_web-development-and-multimedia"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "7 Web And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia"}, {"name": "1_web Development And Multimedia", "url": "https://dse.wyattau.com/ict/7-web-and-multimedia/web-development-and-multimedia"}]
 }
 </script>
 
 ## Cross-References
 
-- [Internet and Data Communications](/ict/4-networking-and-internet/1_internet-and-data-communications/) explains the network protocols that enable web technologies and multimedia delivery.
-- [Network Security](/ict/8-network-security/1_network-security-and-social-implications/) covers the security measures needed to protect web applications and user data.
-- [Office Automation](/ict/5-office-automation/1_office-automation/) provides the foundational computing skills that web development builds upon.
+- [Internet and Data Communications](/ict/4-networking-and-internet/internet-and-data-communications/) explains the network protocols that enable web technologies and multimedia delivery.
+- [Network Security](/ict/8-network-security/network-security-and-social-implications/) covers the security measures needed to protect web applications and user data.
+- [Office Automation](/ict/5-office-automation/office-automation/) provides the foundational computing skills that web development builds upon.

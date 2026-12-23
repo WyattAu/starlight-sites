@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "08 Modern Java", "url": "https://languages.wyattau.com/java/08-modern-java"}, {"name": "02 Virtual Threads Structured Concurrency", "url": "https://languages.wyattau.com/java/08-modern-java/02-virtual-threads-structured-concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "08 Modern Java", "url": "https://languages.wyattau.com/java/08-modern-java"}, {"name": "02 Virtual Threads Structured Concurrency", "url": "https://languages.wyattau.com/java/08-modern-java/virtual-threads-structured-concurrency"}]
 }
 </script>
 
@@ -849,13 +849,13 @@ public UserData fetchUserData(String userId) throws Exception {
 
 ## See Also
 
-- [Concurrency](/java/06-concurrency/01-concurrency/) -- traditional concurrency primitives,
+- [Concurrency](/java/06-concurrency/concurrency/) -- traditional concurrency primitives,
   `ReentrantLock`, `CompletableFuture`
-- [Collections Framework](/java/04-collections/01-collections-framework/) -- thread-safe collections
+- [Collections Framework](/java/04-collections/collections-framework/) -- thread-safe collections
   for concurrent access
-- [Records, Sealed Classes, and Pattern Matching](/java/08-modern-java/01-records-sealed-patterns/)
+- [Records, Sealed Classes, and Pattern Matching](/java/08-modern-java/records-sealed-patterns/)
   -- pattern matching used in structured concurrency
-- [Class Loading and Memory Model](/java/09-jvm-internals/01-class-loading-memory/) -- how the JVM
+- [Class Loading and Memory Model](/java/09-jvm-internals/class-loading-memory/) -- how the JVM
   manages threads and memory
 
 ## Summary

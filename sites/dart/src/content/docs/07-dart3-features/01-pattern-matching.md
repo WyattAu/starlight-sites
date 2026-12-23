@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "01 Pattern Matching", "url": "https://dart.wyattau.com/07-dart3-features/01-pattern-matching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "07 Dart3 Features", "url": "https://dart.wyattau.com/07-dart3-features"}, {"name": "01 Pattern Matching", "url": "https://dart.wyattau.com/07-dart3-features/pattern-matching"}]
 }
 </script>
 
@@ -1195,11 +1195,11 @@ Pattern matching in Dart 3 is a compile-time mechanism for decomposing and inspe
 
 ## Cross-References
 
-- [Classes and Inheritance](/04-object-oriented/01-classes-and-inheritance/) -- sealed classes and class hierarchies
-- [Variables](/03-basics/02-variables/) -- records and destructuring
-- [Error Handling](/08-error-handling/) -- sealed exception hierarchies and pattern matching
+- [Classes and Inheritance](/04-object-oriented/classes-and-inheritance/) -- sealed classes and class hierarchies
+- [Variables](/03-basics/variables/) -- records and destructuring
+- [Error Handling](/error-handling/) -- sealed exception hierarchies and pattern matching
 
 ## Related in this track
 
-- [Class Modifiers](/07-dart3-features/03-class-modifiers/)
-- [Sealed Classes](/07-dart3-features/02-sealed-classes/)
+- [Class Modifiers](/07-dart3-features/class-modifiers/)
+- [Sealed Classes](/07-dart3-features/sealed-classes/)

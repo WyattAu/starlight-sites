@@ -13,7 +13,7 @@ description: "Turing Machines: comprehensive educational content notes with prec
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "4_turing Machines", "url": "https://computer-science.wyattau.com/6-theory-of-computation/4_turing-machines"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "4_turing Machines", "url": "https://computer-science.wyattau.com/6-theory-of-computation/turing-machines"}]
 }
 </script>
 
@@ -231,7 +231,7 @@ verifies one pair. If any pair mismatches, the string is not of the form $w\#w^R
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)

@@ -91,7 +91,7 @@ For questions, corrections, or suggestions, visit [wyattsnotes.wyattau.com](http
 ## See Also
 
 - [Rust](./)
-- [Macros](/08-macros/)
+- [Macros](/macros/)
 - [Rust Flashcards: Fundamentals](/flashcards-rust-basics/)
 
 ## Detailed Content
@@ -112,5 +112,5 @@ For questions, corrections, or suggestions, visit [wyattsnotes.wyattau.com](http
 
 - [Complete Rust Programming Study Guide](/hub/)
 - [Introduction to Rust](/intro/)
-- [Macros | Rust - Wyatt's Notes](/08-macros/)
+- [Macros | Rust - Wyatt's Notes](/macros/)
 - [Rust Glossary, Key Terms and Definitions](/glossary/)

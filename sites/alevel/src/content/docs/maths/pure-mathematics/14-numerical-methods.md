@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "14 Numerical Methods", "url": "https://alevel.wyattau.com/maths/pure-mathematics/14-numerical-methods"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "14 Numerical Methods", "url": "https://alevel.wyattau.com/maths/pure-mathematics/numerical-methods"}]
 }
 </script>
 
@@ -518,7 +518,7 @@ $f(x) = x^3 - 2x - 5$. $f(2) = 8-4-5 = -1 \lt 0$$f(3) = 27-6-5 = 16 \gt 0$.
 Since $f$ is continuous and changes sign on $[2,3]$ By the sign change theorem there is a root in
 $(2,3)$.
 
-**If you get this wrong, revise:** [Sign Change Theorem](/maths/pure-mathematics/14-numerical-methods/), Section
+**If you get this wrong, revise:** [Sign Change Theorem](/maths/pure-mathematics/numerical-methods/), Section
 1.1.
 
 </details>
@@ -614,7 +614,7 @@ $f(x) \to \infty$ as $x \to \pm\infty$ So $f(x) = 0$ has exactly two roots.
 $f(0) = 1 \gt 0$$f(1) = e-3 \lt 0$: root in $(0,1)$. $f(1) \lt 0$$f(2) = e^2-6 \gt 0$: Root in
 $(1,2)$.
 
-**If you get this wrong, revise:** [Sign Change Theorem](/maths/pure-mathematics/14-numerical-methods/), Section 1.
+**If you get this wrong, revise:** [Sign Change Theorem](/maths/pure-mathematics/numerical-methods/), Section 1.
 
 </details>
 
@@ -938,7 +938,7 @@ Section 3.4.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "14 Numerical Methods", "url": "https://alevel.wyattau.com/maths/pure-mathematics/14-numerical-methods"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "14 Numerical Methods", "url": "https://alevel.wyattau.com/maths/pure-mathematics/numerical-methods"}]
 }
 </script>
 
@@ -954,10 +954,10 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Differentiation](/maths/pure-mathematics/10-differentiation/) -- Newton-Raphson requires the derivative, and convergence analysis relies on Taylor's theorem from differentiation.
-- [Integration](/maths/pure-mathematics/11-integration/) -- The trapezium rule and Simpson's rule are numerical approximations of definite integrals.
-- [Exponentials and Logarithms](/maths/pure-mathematics/09-exponentials-and-logarithms/) -- Many root-finding problems involve exponential equations solved iteratively.
-- [Proof](/maths/pure-mathematics/13-proof/) -- Convergence proofs use logical deduction techniques such as contradiction and induction.
+- [Differentiation](/maths/pure-mathematics/differentiation/) -- Newton-Raphson requires the derivative, and convergence analysis relies on Taylor's theorem from differentiation.
+- [Integration](/maths/pure-mathematics/integration/) -- The trapezium rule and Simpson's rule are numerical approximations of definite integrals.
+- [Exponentials and Logarithms](/maths/pure-mathematics/exponentials-and-logarithms/) -- Many root-finding problems involve exponential equations solved iteratively.
+- [Proof](/maths/pure-mathematics/proof/) -- Convergence proofs use logical deduction techniques such as contradiction and induction.
 
 ## Common Pitfalls
 
@@ -979,7 +979,7 @@ building a personal test matrix.
 
 ## Related in this track
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/)
-- [Binomial Expansion](/maths/pure-mathematics/07-binomial-expansion/)
-- [Coordinates and Geometry](/maths/pure-mathematics/04-coordinates-and-geometry/)
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/)
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/)
+- [Binomial Expansion](/maths/pure-mathematics/binomial-expansion/)
+- [Coordinates and Geometry](/maths/pure-mathematics/coordinates-and-geometry/)
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/)

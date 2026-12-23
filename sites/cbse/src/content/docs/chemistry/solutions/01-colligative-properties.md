@@ -10,7 +10,7 @@ description: "Study notes for Colligative properties with worked examples, pract
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Chemistry", "url": "https://cbse.wyattau.com/chemistry"}, {"name": "Solutions", "url": "https://cbse.wyattau.com/chemistry/solutions"}, {"name": "01 Colligative Properties", "url": "https://cbse.wyattau.com/chemistry/solutions/01-colligative-properties"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Chemistry", "url": "https://cbse.wyattau.com/chemistry"}, {"name": "Solutions", "url": "https://cbse.wyattau.com/chemistry/solutions"}, {"name": "01 Colligative Properties", "url": "https://cbse.wyattau.com/chemistry/solutions/colligative-properties"}]
 }
 </script>
 

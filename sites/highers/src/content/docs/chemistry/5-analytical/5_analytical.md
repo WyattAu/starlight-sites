@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -298,7 +298,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -369,7 +369,7 @@ far. Therefore, substance A is more polar than substance B.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -428,7 +428,7 @@ $\mathrm{CH_2}$ is adjacent to a carbonyl group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -463,7 +463,7 @@ $\mathrm{CH_2}$ is adjacent to a carbonyl group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -518,7 +518,7 @@ $\mathrm{CH_2}$ is adjacent to a carbonyl group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -574,7 +574,7 @@ Carbons. The pattern is consistent with butanoic acid
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -635,7 +635,7 @@ Checking with molecular mass information).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -687,7 +687,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -716,7 +716,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -747,7 +747,7 @@ precision of the measurements used.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -784,7 +784,7 @@ Identify the compound and assign all spectral features.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -830,7 +830,7 @@ Heteroatom.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -878,7 +878,7 @@ Where $R_s > 1.5$ indicates baseline separation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/5_analytical"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Chemistry", "url": "https://highers.wyattau.com/chemistry"}, {"name": "5 Analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical"}, {"name": "5_analytical", "url": "https://highers.wyattau.com/chemistry/5-analytical/analytical"}]
 }
 </script>
 
@@ -934,7 +934,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)

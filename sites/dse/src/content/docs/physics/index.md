@@ -47,41 +47,41 @@ efficient revision.
 
 ## Mechanics
 
-- **[Mechanics](/physics/1-mechanics/2_mechanics-depth/)** -- Kinematics, dynamics, work and energy,
+- **[Mechanics](/physics/1-mechanics/mechanics-depth/)** -- Kinematics, dynamics, work and energy,
   momentum, and circular motion
-- **[Forces and Motion](/physics/1-mechanics/1_forces-and-motion/)** -- Newton's laws, friction, projectile
+- **[Forces and Motion](/physics/1-mechanics/forces-and-motion/)** -- Newton's laws, friction, projectile
   motion, circular motion, momentum, and impulse
-- **[Energy and Work](/physics/1-mechanics/3_energy-and-work/)** -- Work done, kinetic energy, potential
+- **[Energy and Work](/physics/1-mechanics/energy-and-work/)** -- Work done, kinetic energy, potential
   energy, conservation of energy, power, and efficiency
 
 ## Waves and Optics
 
-- **[Waves and Optics](/physics/2-waves/2_waves-and-optics/)** -- Wave properties, sound, light,
+- **[Waves and Optics](/physics/2-waves/waves-and-optics/)** -- Wave properties, sound, light,
   electromagnetic spectrum, reflection, refraction, and interference
-- **[Waves and Sound](/physics/2-waves/1_waves-and-sound/)** -- Transverse and longitudinal waves, sound
+- **[Waves and Sound](/physics/2-waves/waves-and-sound/)** -- Transverse and longitudinal waves, sound
   waves, Doppler effect, and standing waves
-- **[Optics](/physics/2-waves/3_optics/)** -- Reflection, refraction, total internal reflection, lenses,
+- **[Optics](/physics/2-waves/optics/)** -- Reflection, refraction, total internal reflection, lenses,
   optical instruments, and the electromagnetic spectrum
 
 ## Electricity and Magnetism
 
-- **[Electricity and Magnetism](/physics/3-electricity-and-magnetism/2_electricity-and-magnetism/)** --
+- **[Electricity and Magnetism](/physics/3-electricity-and-magnetism/electricity-and-magnetism/)** --
   Electric fields, potential, capacitance, magnetic fields, electromagnetic induction, and AC
   circuits
-- **[Electrical Circuits](/physics/3-electricity-and-magnetism/1_electrical-circuits/)** -- Ohm's law,
+- **[Electrical Circuits](/physics/3-electricity-and-magnetism/electrical-circuits/)** -- Ohm's law,
   series and parallel circuits, resistance, Kirchhoff's laws, and electrical energy and power
-- **[Magnetism and Electromagnetism](/physics/3-electricity-and-magnetism/3_magnetism-and-electromagnetism/)**
+- **[Magnetism and Electromagnetism](/physics/3-electricity-and-magnetism/magnetism-and-electromagnetism/)**
   -- Magnetic fields, electromagnetic induction, transformers, motors, generators, and magnetic
   materials
 
 ## Thermal Physics
 
-- **[Heat and Gases](/physics/4-thermal-physics/1_heat-and-gases/)** -- Temperature scales, specific heat
+- **[Heat and Gases](/physics/4-thermal-physics/heat-and-gases/)** -- Temperature scales, specific heat
   capacity, latent heat, ideal gas laws, kinetic theory, and thermodynamic processes
 
 ## Nuclear Physics
 
-- **[Nuclear Physics](/physics/5-nuclear-physics/1_nuclear-physics/)** -- Radioactivity, alpha beta gamma
+- **[Nuclear Physics](/physics/5-nuclear-physics/nuclear-physics/)** -- Radioactivity, alpha beta gamma
   radiation, half-life, nuclear reactions, fission, fusion, and binding energy
 
 ## Syllabus Overview

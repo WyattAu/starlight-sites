@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/swift/01-basics"}, {"name": "1_variables And Types", "url": "https://languages.wyattau.com/swift/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/swift/01-basics"}, {"name": "1_variables And Types", "url": "https://languages.wyattau.com/swift/01-basics/variables-and-types"}]
 }
 </script>
 

@@ -12,7 +12,7 @@ description: "Statistical learning theory: the PAC framework, VC dimension with 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "7_statistical-learning-theory", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/7_statistical-learning-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "7_statistical-learning-theory", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/statistical-learning-theory"}]
 }
 </script>
 
@@ -350,15 +350,15 @@ for depth in [1, 3, 6, None]:                # None = unlimited depth
 
 ## Cross-References
 
-- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)**; Hoeffding's inequality and the i.i.d. assumption, used from §2.
-- **[Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)**; the union bound and multiple testing, which symmetrisation replaces.
-- **[Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)**; ridge and lasso, the capacity-control recipe instantiated.
-- **[Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)**; the Bayesian route to the same capacity control, through priors rather than penalties.
+- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/measure-theoretic-probability/)**; Hoeffding's inequality and the i.i.d. assumption, used from §2.
+- **[Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)**; the union bound and multiple testing, which symmetrisation replaces.
+- **[Linear and Generalised Linear Models](/1-probabilistic-machine-learning/linear-and-generalised-linear-models/)**; ridge and lasso, the capacity-control recipe instantiated.
+- **[Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)**; the Bayesian route to the same capacity control, through priors rather than penalties.
 - **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/sobolev-spaces/)**; the smoothness scale behind nonparametric rates.
 
 ## Related in this track
 
-- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)
-- [Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)
-- [Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)
-- [Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)
+- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)
+- [Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)
+- [Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)
+- [Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)

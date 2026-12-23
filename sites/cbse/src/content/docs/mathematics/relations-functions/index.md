@@ -244,5 +244,5 @@ Students sometimes compute $(f \circ g)(x)$ as $f(x) \cdot g(x)$ instead of $f(g
 - Calculus -- Derivatives measure rates of change of functions, connecting function theory to differential calculus.
 ## See also
 
-- [Types of relations](/mathematics/relations-functions/01-types-of-relations/)
+- [Types of relations](/mathematics/relations-functions/types-of-relations/)
 - [Inverse Trigonometric Functions](/mathematics/-inverse-trig/)

@@ -1279,9 +1279,9 @@ Advanced typing in Python adds compile-time safety to a dynamically typed langua
 
 ## Cross-References
 
-- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods/)
-- [Data Validation](https://languages.wyattau.com/python/08-advanced-topics/02-data-validation/)
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
+- [Protocols and Dunder Methods](https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods/)
+- [Data Validation](https://languages.wyattau.com/python/08-advanced-topics/data-validation/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
 
 ## Related in this track
 

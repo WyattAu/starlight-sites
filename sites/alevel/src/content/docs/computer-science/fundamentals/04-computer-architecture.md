@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "04 Computer Architecture", "url": "https://alevel.wyattau.com/computer-science/fundamentals/04-computer-architecture"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "04 Computer Architecture", "url": "https://alevel.wyattau.com/computer-science/fundamentals/computer-architecture"}]
 }
 </script>
 
@@ -680,12 +680,12 @@ With 8-bit opcode: $2^8 = 256$ possible opcodes.
 ## See Also
 
 - [Fundamentals](./)
-- [Number Systems](/computer-science/fundamentals/01-number-systems/)
-- [Floating Point Representation](/computer-science/fundamentals/02-floating-point/)
+- [Number Systems](/computer-science/fundamentals/number-systems/)
+- [Floating Point Representation](/computer-science/fundamentals/floating-point/)
 
 ## Related in this track
 
-- [Boolean Algebra](/computer-science/fundamentals/03-boolean-algebra/)
-- [Floating Point Representation](/computer-science/fundamentals/02-floating-point/)
-- [Legal, Ethical, and Moral Issues](/computer-science/fundamentals/06-legal-ethical-moral/)
-- [Number Systems](/computer-science/fundamentals/01-number-systems/)
+- [Boolean Algebra](/computer-science/fundamentals/boolean-algebra/)
+- [Floating Point Representation](/computer-science/fundamentals/floating-point/)
+- [Legal, Ethical, and Moral Issues](/computer-science/fundamentals/legal-ethical-moral/)
+- [Number Systems](/computer-science/fundamentals/number-systems/)

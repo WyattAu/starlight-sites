@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/swift/00-intro"}, {"name": "1_swift Intro", "url": "https://languages.wyattau.com/swift/00-intro/1_swift-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "00 Intro", "url": "https://languages.wyattau.com/swift/00-intro"}, {"name": "1_swift Intro", "url": "https://languages.wyattau.com/swift/00-intro/swift-intro"}]
 }
 </script>
 
@@ -533,4 +533,4 @@ Swift is Apple's answer to the question: can we have C++ performance with Python
 
 - [Intro](./)
 - [Swift](/)
-- [Introduction to Dart & Flutter](/dart/01-intro/)
+- [Introduction to Dart & Flutter](/dart/intro/)

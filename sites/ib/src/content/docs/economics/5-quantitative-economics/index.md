@@ -13,8 +13,8 @@ This section covers microeconomic and macroeconomic theory, from market structur
 
 ## Topics
 
-- [Descriptive Statistics](/economics/5-quantitative-economics/1-descriptive-statistics/)
-- [Index Numbers](/economics/5-quantitative-economics/2-index-numbers/)
+- [Descriptive Statistics](/economics/5-quantitative-economics/descriptive-statistics/)
+- [Index Numbers](/economics/5-quantitative-economics/index-numbers/)
 
 ## Learning Objectives
 

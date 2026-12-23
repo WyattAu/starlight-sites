@@ -2645,7 +2645,7 @@ flowchart TD
 | Topic                                 | Site        | Link                                                            |
 | ------------------------------------- | ----------- | --------------------------------------------------------------- |
 | Probability and Statistics (Overview) | WyattsNotes | [View](/8-probability-and-statistics/) |
-| Probability                           | WyattsNotes | [View](https://alevel.wyattau.com/maths/statistics/03-probability/)                |
+| Probability                           | WyattsNotes | [View](https://alevel.wyattau.com/maths/statistics/probability/)                |
 | Real Analysis                         | WyattsNotes | [View](/3-real-analysis/)              |
 | Probability, Harvard Stat 110        | Harvard     | [View](https://stat110.com/)                                    |
 

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms"}, {"name": "01 Searching Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms"}, {"name": "01 Searching Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms"}]
 }
 </script>
 
@@ -419,7 +419,7 @@ correct form is `mid = low + (high - low) / 2`. Which cannot overflow since `hig
 non-negative and less than `INT_MAX`.
 
 For revision on sorting, see
-[Sorting Algorithms](/computer-science/algorithms/02-sorting-algorithms/).
+[Sorting Algorithms](/computer-science/algorithms/sorting-algorithms/).
 
 </details>
 
@@ -811,6 +811,6 @@ In practice, the choice between algorithms depends on context. For small dataset
 
 ## Related in this track
 
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
-- [Graph Algorithms](/computer-science/algorithms/03-graph-algorithms/)
-- [Sorting Algorithms](/computer-science/algorithms/02-sorting-algorithms/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)
+- [Graph Algorithms](/computer-science/algorithms/graph-algorithms/)
+- [Sorting Algorithms](/computer-science/algorithms/sorting-algorithms/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "5 Networks And The Internet", "url": "https://ap.wyattau.com/computer-science/5-networks-and-the-internet"}, {"name": "5_networks And The Internet", "url": "https://ap.wyattau.com/computer-science/5-networks-and-the-internet/5_networks-and-the-internet"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "5 Networks And The Internet", "url": "https://ap.wyattau.com/computer-science/5-networks-and-the-internet"}, {"name": "5_networks And The Internet", "url": "https://ap.wyattau.com/computer-science/5-networks-and-the-internet/networks-and-the-internet"}]
 }
 </script>
 
@@ -1031,6 +1031,6 @@ Computer science combines mathematical logic with engineering实践. Algorithms 
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)
 - [Data Analysis](https://sat.wyattau.com/mathematics/data-analysis/)
-- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)

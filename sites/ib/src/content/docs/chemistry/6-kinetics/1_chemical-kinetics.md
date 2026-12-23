@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -77,7 +77,7 @@ Methods for measuring reaction rate:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -147,7 +147,7 @@ A catalyst:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -254,7 +254,7 @@ A plot of $\dfrac{1}{[\mathrm{A}]}$ vs $t$ gives a straight line with gradient $
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -317,7 +317,7 @@ Time. The shape of the curve indicates the order.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -389,7 +389,7 @@ Increase in temperature (for reactions with typical activation energies near roo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -447,7 +447,7 @@ The overall order is 2 (first order in NO$_2$First order in F$_2$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -500,7 +500,7 @@ Catalysts provide an alternative pathway with lower activation energy:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -609,7 +609,7 @@ alternative reaction pathway with lower activation energy. D. They change the eq
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -642,7 +642,7 @@ Equilibrium approximations.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -757,7 +757,7 @@ Cutting a cube into 8 smaller cubes doubles the surface area, doubling the rate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -805,7 +805,7 @@ Where:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -911,7 +911,7 @@ $= k[\mathrm{A}]^2$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -1013,7 +1013,7 @@ A catalyst provides an alternative pathway with a lower $E_a$:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -1304,7 +1304,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "6 Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics"}, {"name": "1_chemical Kinetics", "url": "https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics"}]
 }
 </script>
 
@@ -1336,8 +1336,8 @@ $$
 | Topic               | Site    | Link                                                                                                      |
 | ------------------- | ------- | --------------------------------------------------------------------------------------------------------- |
 | [Chemical Kinetics] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/kinetics)                                |
-| [Chemical Kinetics] | IB      | [View](https://ib.wyattau.com/chemistry/6-kinetics/1_chemical-kinetics/)                           |
-| [Chemical Kinetics] | DSE     | [View](https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/1_chemical-kinetics/) |
+| [Chemical Kinetics] | IB      | [View](https://ib.wyattau.com/chemistry/6-kinetics/chemical-kinetics/)                           |
+| [Chemical Kinetics] | DSE     | [View](https://dse.wyattau.com/chemistry/3-chemical-kinetics-and-energetics/chemical-kinetics/) |
 
 </div>
 
@@ -1351,4 +1351,4 @@ linked above.
 
 - [Kinetics](./)
 - [IB Chemistry](/)
-- [Chemical Bonding and Structure](/chemistry/4-chemical-bonding/1_chemical-bonding/)
+- [Chemical Bonding and Structure](/chemistry/4-chemical-bonding/chemical-bonding/)

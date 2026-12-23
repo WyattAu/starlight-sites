@@ -13,7 +13,7 @@ description: "The theory of computation provides the mathematical foundations fo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "1_introduction", "url": "https://computer-science.wyattau.com/6-theory-of-computation/1_introduction"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "1_introduction", "url": "https://computer-science.wyattau.com/6-theory-of-computation/introduction"}]
 }
 </script>
 
@@ -151,16 +151,16 @@ Theory of computation asks: what can computers do, and how efficiently? The hier
 
 ## Cross-References
 
-- [Regular Languages](/6-theory-of-computation/2_regular-languages/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Turing Machines](/6-theory-of-computation/4_turing-machines/)
+- [Regular Languages](/6-theory-of-computation/regular-languages/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Turing Machines](/6-theory-of-computation/turing-machines/)
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Complexity Theory](/6-theory-of-computation/6_complexity-theory/)
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Problem Set](/6-theory-of-computation/7_problem-set/)
+- [Complexity Theory](/6-theory-of-computation/complexity-theory/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Problem Set](/6-theory-of-computation/problem-set/)

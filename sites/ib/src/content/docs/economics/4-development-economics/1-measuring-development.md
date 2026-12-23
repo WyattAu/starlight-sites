@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "4 Development Economics", "url": "https://ib.wyattau.com/economics/4-development-economics"}, {"name": "1 Measuring Development", "url": "https://ib.wyattau.com/economics/4-development-economics/1-measuring-development"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "4 Development Economics", "url": "https://ib.wyattau.com/economics/4-development-economics"}, {"name": "1 Measuring Development", "url": "https://ib.wyattau.com/economics/4-development-economics/measuring-development"}]
 }
 </script>
 
@@ -1040,10 +1040,10 @@ success in this subject.
 ## See Also
 
 - [Development Economics](./)
-- [Barriers to Growth](/economics/4-development-economics/2-barriers-to-growth/)
-- [Trade and Aid](/economics/4-development-economics/3-trade-and-aid/)
+- [Barriers to Growth](/economics/4-development-economics/barriers-to-growth/)
+- [Trade and Aid](/economics/4-development-economics/trade-and-aid/)
 
 ## Related in this track
 
-- [Barriers to Growth](/economics/4-development-economics/2-barriers-to-growth/)
-- [Trade and Aid](/economics/4-development-economics/3-trade-and-aid/)
+- [Barriers to Growth](/economics/4-development-economics/barriers-to-growth/)
+- [Trade and Aid](/economics/4-development-economics/trade-and-aid/)

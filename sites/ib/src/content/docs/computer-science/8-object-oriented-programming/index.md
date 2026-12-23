@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [1_object Oriented Programming](/computer-science/8-object-oriented-programming/1_object-oriented-programming/)
+- [1_object Oriented Programming](/computer-science/8-object-oriented-programming/object-oriented-programming/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Programming Fundamentals](/computer-science/7-control/1_programming-fundamentals/)
+- [Programming Fundamentals](/computer-science/7-control/programming-fundamentals/)
 - [IB CS Flashcards: Programming and OOP](/computer-science/flashcards-programming-oop/)

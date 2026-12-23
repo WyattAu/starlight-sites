@@ -12,7 +12,7 @@ description: "The first and second welfare theorems proved: competitive equilibr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "The Welfare Theorems", "url": "https://economics.wyattau.com/1-microeconomic-theory/3_welfare-theorems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "1 Microeconomic Theory", "url": "https://economics.wyattau.com/1-microeconomic-theory"}, {"name": "The Welfare Theorems", "url": "https://economics.wyattau.com/1-microeconomic-theory/welfare-theorems"}]
 }
 </script>
 
@@ -126,14 +126,14 @@ hyperplane need not exist, and efficient allocations can be unreachable by any p
 
 ### Where to go next
 
-- [The OLS estimator](/3-econometrics/1_ols-estimator/); the empirical machinery for testing
+- [The OLS estimator](/3-econometrics/ols-estimator/); the empirical machinery for testing
   which theorem's hypotheses a real market violates.
 - Production and general equilibrium (next in track); the firm's profit maximisation joins the
   consumer's, and the fixed-point machinery from the game-theory track returns for existence.
 
 ## Related in this track
 
-- [General Equilibrium](/1-microeconomic-theory/4_general-equilibrium/)
-- [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/)
-- [Production, Cost, and the Firm](/1-microeconomic-theory/5_production-and-firm/)
-- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/2_utility-maximisation/)
+- [General Equilibrium](/1-microeconomic-theory/general-equilibrium/)
+- [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/)
+- [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/)
+- [Utility Maximisation, Expenditure Functions, and Slutsky](/1-microeconomic-theory/utility-maximisation/)

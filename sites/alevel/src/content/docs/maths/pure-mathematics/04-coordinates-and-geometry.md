@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "04 Coordinates And Geometry", "url": "https://alevel.wyattau.com/maths/pure-mathematics/04-coordinates-and-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "04 Coordinates And Geometry", "url": "https://alevel.wyattau.com/maths/pure-mathematics/coordinates-and-geometry"}]
 }
 </script>
 
@@ -693,7 +693,7 @@ $$
 Intersection: $\left(\frac{9}{5}, \frac{4}{5}\right)$.
 
 </details>
-<b>If you get this wrong, revise:</b> [Linear simultaneous equations](/maths/pure-mathematics/03-equations-and-inequalities/)
+<b>If you get this wrong, revise:</b> [Linear simultaneous equations](/maths/pure-mathematics/equations-and-inequalities/)
 
 <hr />
 
@@ -1101,7 +1101,7 @@ The two tangent lines are $y = 0$ and $12x - 5y = 0$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "04 Coordinates And Geometry", "url": "https://alevel.wyattau.com/maths/pure-mathematics/04-coordinates-and-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "04 Coordinates And Geometry", "url": "https://alevel.wyattau.com/maths/pure-mathematics/coordinates-and-geometry"}]
 }
 </script>
 
@@ -1130,10 +1130,10 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/), Completing the square and factorisation are used to find centres and radii of circles.
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/), Simultaneous equations and discriminant analysis determine intersections of lines and circles.
-- [Vectors](/maths/pure-mathematics/12-vectors/), The vector equation of a line and the dot product are applied in coordinate geometry proofs.
-- [Trigonometry](/maths/pure-mathematics/08-trigonometry/), Parametric equations of a circle use sine and cosine functions from trigonometry.
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/), Completing the square and factorisation are used to find centres and radii of circles.
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/), Simultaneous equations and discriminant analysis determine intersections of lines and circles.
+- [Vectors](/maths/pure-mathematics/vectors/), The vector equation of a line and the dot product are applied in coordinate geometry proofs.
+- [Trigonometry](/maths/pure-mathematics/trigonometry/), Parametric equations of a circle use sine and cosine functions from trigonometry.
 
 ## Summary
 
@@ -1145,7 +1145,7 @@ linked above.
 
 ## Related in this track
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/)
-- [Binomial Expansion](/maths/pure-mathematics/07-binomial-expansion/)
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/)
-- [Functions](/maths/pure-mathematics/05-functions/)
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/)
+- [Binomial Expansion](/maths/pure-mathematics/binomial-expansion/)
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/)
+- [Functions](/maths/pure-mathematics/functions/)

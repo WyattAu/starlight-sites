@@ -1554,7 +1554,7 @@ Mathematics provides the language for describing patterns, relationships, and ch
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](https://alevel.wyattau.com/further-maths/flashcards-further-statistics/)
-- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/trigonometry/)
 
 ## Related in this track
 
@@ -2100,17 +2100,17 @@ These notes align to the AP Course and Exam Descriptions (CEDs) and cover the fo
 
 - **AP Calculus AB/BC** -- Limits, derivatives, integrals, differential equations, and sequences and
   series (BC only). See
-  [Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/).
+  [Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/).
 - **AP Physics 1/2/C** -- Mechanics, electromagnetism, thermodynamics, fluids, and modern physics.
-  See [Kinematics](/physics/1-kinematics/1_kinematics/).
+  See [Kinematics](/physics/1-kinematics/kinematics/).
 - **AP Chemistry** -- Atomic structure, bonding, stoichiometry, thermodynamics, kinetics, and
   equilibrium. See
-  [Atomic Structure and Periodicity](/chemistry/1-atomic-structure-and-periodicity/1_atomic-structure-and-periodicity/).
+  [Atomic Structure and Periodicity](/chemistry/1-atomic-structure-and-periodicity/atomic-structure-and-periodicity/).
 - **AP Biology** -- Biochemistry, cell biology, energetics, genetics, and evolution. See
-  [Chemistry of Life](/biology/1-chemistry-of-life/1_chemistry-of-life/).
+  [Chemistry of Life](/biology/1-chemistry-of-life/chemistry-of-life/).
 - **AP Computer Science A/Principles** -- Programming in Java, algorithms, data structures,
   abstraction, and the internet. See
-  [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/).
+  [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/).
 
 ## Exam Structure
 
@@ -2887,9 +2887,9 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Cross-References
 
-- **[Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/):** Limits are the foundation, understanding behaviour near points.
-- **[Derivatives](/maths/2-derivatives/2_derivatives/):** Instantaneous rates of change and slope of tangent lines.
-- **[Integrals](/maths/3-integrals/3_integrals/):** Accumulation, area under curves, and the Fundamental Theorem of Calculus.
+- **[Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/):** Limits are the foundation, understanding behaviour near points.
+- **[Derivatives](/maths/2-derivatives/derivatives/):** Instantaneous rates of change and slope of tangent lines.
+- **[Integrals](/maths/3-integrals/integrals/):** Accumulation, area under curves, and the Fundamental Theorem of Calculus.
 
 ## Detailed Content
 
@@ -2987,9 +2987,9 @@ Differential equations describe how quantities change in relation to each other.
 
 ## Cross-References
 
-- **[Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/):** The foundation of all calculus, limits, continuity, and L'Hopital's rule.
-- **[Derivatives](/maths/2-derivatives/2_derivatives/):** Differentiation rules, chain rule, and applications.
-- **[Integrals](/maths/3-integrals/3_integrals/):** FTC, u-substitution, and area under curves.
+- **[Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/):** The foundation of all calculus, limits, continuity, and L'Hopital's rule.
+- **[Derivatives](/maths/2-derivatives/derivatives/):** Differentiation rules, chain rule, and applications.
+- **[Integrals](/maths/3-integrals/integrals/):** FTC, u-substitution, and area under curves.
 
 ## Detailed Content
 
@@ -3159,9 +3159,9 @@ $$
 
 ## Cross-References
 
-- **[Kinematics](/physics/1-kinematics/1_kinematics/):** Position, velocity, acceleration, and projectile motion.
-- **[Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/):** Forces, free-body diagrams, and Newton's three laws.
-- **[Work, Energy, Power](/physics/3-work-energy-power/3_work-energy-power/):** Work-energy theorem and conservation of energy.
+- **[Kinematics](/physics/1-kinematics/kinematics/):** Position, velocity, acceleration, and projectile motion.
+- **[Newton's Laws](/physics/2-newtons-laws/newtons-laws/):** Forces, free-body diagrams, and Newton's three laws.
+- **[Work, Energy, Power](/physics/3-work-energy-power/work-energy-power/):** Work-energy theorem and conservation of energy.
 
 ---
 
@@ -4287,14 +4287,14 @@ A Type I error is rejecting a true null hypothesis (false positive). A Type II e
 ---
 
 ## Cell Structure And Function
-URL: https://ap.wyattau.com/biology/2-cell-structure-and-function/2_cell-structure-and-function/
+URL: https://ap.wyattau.com/biology/2-cell-structure-and-function/cell-structure-and-function/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "2 Cell Structure And Function", "url": "https://ap.wyattau.com/biology/2-cell-structure-and-function"}, {"name": "2_cell Structure And Function", "url": "https://ap.wyattau.com/biology/2-cell-structure-and-function/2_cell-structure-and-function"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "2 Cell Structure And Function", "url": "https://ap.wyattau.com/biology/2-cell-structure-and-function"}, {"name": "2_cell Structure And Function", "url": "https://ap.wyattau.com/biology/2-cell-structure-and-function/cell-structure-and-function"}]
 }
 </script>
 
@@ -5189,19 +5189,19 @@ Behind every scientific discovery and technological innovation lies mathematics.
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](https://alevel.wyattau.com/further-maths/flashcards-further-statistics/)
-- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/trigonometry/)
 
 ---
 
 ## Cellular Energetics
-URL: https://ap.wyattau.com/biology/3-cellular-energetics/3_cellular-energetics/
+URL: https://ap.wyattau.com/biology/3-cellular-energetics/cellular-energetics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "3 Cellular Energetics", "url": "https://ap.wyattau.com/biology/3-cellular-energetics"}, {"name": "3_cellular Energetics", "url": "https://ap.wyattau.com/biology/3-cellular-energetics/3_cellular-energetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "3 Cellular Energetics", "url": "https://ap.wyattau.com/biology/3-cellular-energetics"}, {"name": "3_cellular Energetics", "url": "https://ap.wyattau.com/biology/3-cellular-energetics/cellular-energetics"}]
 }
 </script>
 
@@ -6101,21 +6101,21 @@ Living organisms are remarkably organised systems. Cells function as factories w
 
 ## Cross-References
 
-- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
-- [Heredity](/biology/4-heredity/4_heredity/)
-- [Natural Selection](/biology/5-natural-selection/5_natural-selection/)
+- [Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)
+- [Heredity](/biology/4-heredity/heredity/)
+- [Natural Selection](/biology/5-natural-selection/natural-selection/)
 
 ---
 
 ## Chemistry Of Life
-URL: https://ap.wyattau.com/biology/1-chemistry-of-life/1_chemistry-of-life/
+URL: https://ap.wyattau.com/biology/1-chemistry-of-life/chemistry-of-life/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "1 Chemistry Of Life", "url": "https://ap.wyattau.com/biology/1-chemistry-of-life"}, {"name": "1_chemistry Of Life", "url": "https://ap.wyattau.com/biology/1-chemistry-of-life/1_chemistry-of-life"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "1 Chemistry Of Life", "url": "https://ap.wyattau.com/biology/1-chemistry-of-life"}, {"name": "1_chemistry Of Life", "url": "https://ap.wyattau.com/biology/1-chemistry-of-life/chemistry-of-life"}]
 }
 </script>
 
@@ -7062,9 +7062,9 @@ Biology explores how living things work, interact, and evolve. Cells are the bas
 
 ## Cross-References
 
-- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
-- [Heredity](/biology/4-heredity/4_heredity/)
-- [Natural Selection](/biology/5-natural-selection/5_natural-selection/)
+- [Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)
+- [Heredity](/biology/4-heredity/heredity/)
+- [Natural Selection](/biology/5-natural-selection/natural-selection/)
 
 ---
 
@@ -7106,7 +7106,7 @@ the results to prioritise which topic pages to revise.
 
 export const handleComplete = (results) => { console.log('Diagnostic test completed:', results); };
 
-<DiagnosticTest client:only="solid-js" subject="AP Biology" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic               | Questions | Revision Guide                                                                                | | ------------------- | --------- | --------------------------------------------------------------------------------------------- | | Chemistry of Life   | 4         | [Chemistry of Life](/biology/1-chemistry-of-life/1_chemistry-of-life/)                     | | Cell Structure      | 4         | [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/) | | Cellular Energetics | 4         | [Cellular Energetics](/biology/3-cellular-energetics/3_cellular-energetics/)                 | | Heredity            | 4         | [Heredity](/biology/4-heredity/4_heredity/)                                       | | Natural Selection   | 4         | [Natural Selection](/biology/5-natural-selection/5_natural-selection/)                     |
+<DiagnosticTest client:only="solid-js" subject="AP Biology" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic               | Questions | Revision Guide                                                                                | | ------------------- | --------- | --------------------------------------------------------------------------------------------- | | Chemistry of Life   | 4         | [Chemistry of Life](/biology/1-chemistry-of-life/chemistry-of-life/)                     | | Cell Structure      | 4         | [Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/) | | Cellular Energetics | 4         | [Cellular Energetics](/biology/3-cellular-energetics/cellular-energetics/)                 | | Heredity            | 4         | [Heredity](/biology/4-heredity/heredity/)                                       | | Natural Selection   | 4         | [Natural Selection](/biology/5-natural-selection/natural-selection/)                     |
 
 ## Overview
 
@@ -7154,21 +7154,21 @@ This content is regularly updated to reflect the latest specification changes an
 
 ## Cross-References
 
-- **[Chemistry of Life](/biology/1-chemistry-of-life/1_chemistry-of-life/):** The molecular foundations of biology, water, macromolecules, and enzymes.
-- **[Cell Structure](/biology/2-cell-structure-and-function/2_cell-structure-and-function/):** Prokaryotic vs eukaryotic cells, membrane transport, and organelles.
-- **[Cellular Energetics](/biology/3-cellular-energetics/3_cellular-energetics/):** Cellular respiration, photosynthesis, and enzyme kinetics.
+- **[Chemistry of Life](/biology/1-chemistry-of-life/chemistry-of-life/):** The molecular foundations of biology, water, macromolecules, and enzymes.
+- **[Cell Structure](/biology/2-cell-structure-and-function/cell-structure-and-function/):** Prokaryotic vs eukaryotic cells, membrane transport, and organelles.
+- **[Cellular Energetics](/biology/3-cellular-energetics/cellular-energetics/):** Cellular respiration, photosynthesis, and enzyme kinetics.
 
 ---
 
 ## Heredity
-URL: https://ap.wyattau.com/biology/4-heredity/4_heredity/
+URL: https://ap.wyattau.com/biology/4-heredity/heredity/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "4 Heredity", "url": "https://ap.wyattau.com/biology/4-heredity"}, {"name": "4_heredity", "url": "https://ap.wyattau.com/biology/4-heredity/4_heredity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "4 Heredity", "url": "https://ap.wyattau.com/biology/4-heredity"}, {"name": "4_heredity", "url": "https://ap.wyattau.com/biology/4-heredity/heredity"}]
 }
 </script>
 
@@ -8136,8 +8136,8 @@ Biology explores how living things work, interact, and evolve. Cells are the bas
 
 ## Cross-References
 
-- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
-- [Natural Selection](/biology/5-natural-selection/5_natural-selection/)
+- [Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)
+- [Natural Selection](/biology/5-natural-selection/natural-selection/)
 
 ---
 
@@ -8152,7 +8152,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [1_chemistry Of Life](/biology/1-chemistry-of-life/1_chemistry-of-life/)
+- [1_chemistry Of Life](/biology/1-chemistry-of-life/chemistry-of-life/)
 
 ## Learning Objectives
 
@@ -8207,7 +8207,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [2_cell Structure And Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
+- [2_cell Structure And Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)
 
 ## Learning Objectives
 
@@ -8262,7 +8262,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [3_cellular Energetics](/biology/3-cellular-energetics/3_cellular-energetics/)
+- [3_cellular Energetics](/biology/3-cellular-energetics/cellular-energetics/)
 
 ## Learning Objectives
 
@@ -8317,7 +8317,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [4_heredity](/biology/4-heredity/4_heredity/)
+- [4_heredity](/biology/4-heredity/heredity/)
 
 ## Learning Objectives
 
@@ -8372,7 +8372,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Topics
 
-- [5_natural Selection](/biology/5-natural-selection/5_natural-selection/)
+- [5_natural Selection](/biology/5-natural-selection/natural-selection/)
 
 ## Learning Objectives
 
@@ -8443,11 +8443,11 @@ topics.
 
 ## Topics
 
-- **[1. Chemistry of Life](/biology/1-chemistry-of-life/1_chemistry-of-life/)**
-- **[2. Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)**
-- **[3. Cellular Energetics](/biology/3-cellular-energetics/3_cellular-energetics/)**
-- **[4. Heredity](/biology/4-heredity/4_heredity/)**
-- **[5. Natural Selection](/biology/5-natural-selection/5_natural-selection/)**
+- **[1. Chemistry of Life](/biology/1-chemistry-of-life/chemistry-of-life/)**
+- **[2. Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)**
+- **[3. Cellular Energetics](/biology/3-cellular-energetics/cellular-energetics/)**
+- **[4. Heredity](/biology/4-heredity/heredity/)**
+- **[5. Natural Selection](/biology/5-natural-selection/natural-selection/)**
 
 ## Topics Covered
 
@@ -8543,21 +8543,21 @@ Biology explores how living things work, interact, and evolve. Cells are the bas
 
 ## Cross-References
 
-- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
-- [Heredity](/biology/4-heredity/4_heredity/)
-- [Natural Selection](/biology/5-natural-selection/5_natural-selection/)
+- [Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)
+- [Heredity](/biology/4-heredity/heredity/)
+- [Natural Selection](/biology/5-natural-selection/natural-selection/)
 
 ---
 
 ## Natural Selection
-URL: https://ap.wyattau.com/biology/5-natural-selection/5_natural-selection/
+URL: https://ap.wyattau.com/biology/5-natural-selection/natural-selection/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "5 Natural Selection", "url": "https://ap.wyattau.com/biology/5-natural-selection"}, {"name": "5_natural Selection", "url": "https://ap.wyattau.com/biology/5-natural-selection/5_natural-selection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Biology", "url": "https://ap.wyattau.com/biology"}, {"name": "5 Natural Selection", "url": "https://ap.wyattau.com/biology/5-natural-selection"}, {"name": "5_natural Selection", "url": "https://ap.wyattau.com/biology/5-natural-selection/natural-selection"}]
 }
 </script>
 
@@ -9448,8 +9448,8 @@ Biology explores how living things work, interact, and evolve. Cells are the bas
 
 ## Cross-References
 
-- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
-- [Heredity](/biology/4-heredity/4_heredity/)
+- [Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)
+- [Heredity](/biology/4-heredity/heredity/)
 
 ---
 
@@ -9562,9 +9562,9 @@ Step 6: $1.92 < 3.84$, so we **fail to reject** the null hypothesis. The data ar
 
 ## Cross-References
 
-- **[Chemistry of Life](/biology/1-chemistry-of-life/1_chemistry-of-life/):** Water, macromolecules, and enzyme fundamentals.
-- **[Cell Structure](/biology/2-cell-structure-and-function/2_cell-structure-and-function/):** Cell organelles, membrane transport, and surface-area-to-volume ratio.
-- **[Heredity](/biology/4-heredity/4_heredity/):** Mendelian genetics, Punnett squares, and chi-square tests.
+- **[Chemistry of Life](/biology/1-chemistry-of-life/chemistry-of-life/):** Water, macromolecules, and enzyme fundamentals.
+- **[Cell Structure](/biology/2-cell-structure-and-function/cell-structure-and-function/):** Cell organelles, membrane transport, and surface-area-to-volume ratio.
+- **[Heredity](/biology/4-heredity/heredity/):** Mendelian genetics, Punnett squares, and chi-square tests.
 
 ---
 
@@ -10162,9 +10162,9 @@ Living systems maintain order through energy flow and information transfer. Cell
 
 ## Cross-References
 
-- [Cell Structure and Function](/biology/2-cell-structure-and-function/2_cell-structure-and-function/)
-- [Heredity](/biology/4-heredity/4_heredity/)
-- [Natural Selection](/biology/5-natural-selection/5_natural-selection/)
+- [Cell Structure and Function](/biology/2-cell-structure-and-function/cell-structure-and-function/)
+- [Heredity](/biology/4-heredity/heredity/)
+- [Natural Selection](/biology/5-natural-selection/natural-selection/)
 
 ## Related in this track
 
@@ -10178,7 +10178,7 @@ Living systems maintain order through energy flow and information transfer. Cell
 ---
 
 ## Atomic Structure And Periodicity
-URL: https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity/1_atomic-structure-and-periodicity/
+URL: https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity/atomic-structure-and-periodicity/
 
 -------- | -------------------------------------------------------------------- | | Dalton | Atomic theory: all matter"
 date: 2026-04-14
@@ -10195,7 +10195,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Periodicity", "url": "https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity"}, {"name": "1_atomic Structure And Periodicity", "url": "https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity/1_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Periodicity", "url": "https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity"}, {"name": "1_atomic Structure And Periodicity", "url": "https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -11105,21 +11105,21 @@ The molecular world governs our everyday experience. Chemical bonds determine ma
 
 - [Atomic Structure](https://alevel.wyattau.com/chemistry/atomic-structure/)
 - [Bonding](https://alevel.wyattau.com/chemistry/bonding-and-structure/)
-- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)
+- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)
-- **[AP Physics, Electrostatics](/physics/6-electrostatics/6_electrostatics/):** Coulomb's law governs electron-nuclear interactions that determine atomic structure and electron configurations.
+- **[AP Physics, Electrostatics](/physics/6-electrostatics/electrostatics/):** Coulomb's law governs electron-nuclear interactions that determine atomic structure and electron configurations.
 
 ---
 
 ## Bonding And Intermolecular Forces
-URL: https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces/2_bonding-and-intermolecular-forces/
+URL: https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces/bonding-and-intermolecular-forces/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "2 Bonding And Intermolecular Forces", "url": "https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces"}, {"name": "2_bonding And Intermolecular Forces", "url": "https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces/2_bonding-and-intermolecular-forces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "2 Bonding And Intermolecular Forces", "url": "https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces"}, {"name": "2_bonding And Intermolecular Forces", "url": "https://ap.wyattau.com/chemistry/2-bonding-and-intermolecular-forces/bonding-and-intermolecular-forces"}]
 }
 </script>
 
@@ -12026,7 +12026,7 @@ Chemistry studies how atoms combine and react to form everything around us. The 
 
 - [Atomic Structure](https://alevel.wyattau.com/chemistry/atomic-structure/)
 - [Bonding](https://alevel.wyattau.com/chemistry/bonding-and-structure/)
-- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)
+- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)
 
 ---
@@ -12069,7 +12069,7 @@ the results to prioritise which topic pages to revise.
 
 export const handleComplete = (results) => { console.log('Diagnostic test completed:', results); };
 
-<DiagnosticTest client:only="solid-js" subject="AP Chemistry" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic            | Questions | Revision Guide                                                                                            | | ---------------- | --------- | --------------------------------------------------------------------------------------------------------- | | Atomic Structure | 3         | [Atomic Structure and Periodicity](https://chemistry.wyattau.com/3-inorganic-chemistry/atomic-structure-and-periodicity/) | | Periodicity      | 2         | [Atomic Structure and Periodicity](https://chemistry.wyattau.com/3-inorganic-chemistry/atomic-structure-and-periodicity/) | | Bonding          | 4         | [Bonding and IMF](/chemistry/2-bonding-and-intermolecular-forces/2_bonding-and-intermolecular-forces/)                 | | Stoichiometry    | 3         | [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)                                       | | Thermodynamics   | 3         | [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)                                     | | Kinetics         | 3         | [Kinetics and Equilibrium](/chemistry/5-kinetics-and-equilibrium/5_kinetics-and-equilibrium/)                 | | Equilibrium      | 3         | [Kinetics and Equilibrium](/chemistry/5-kinetics-and-equilibrium/5_kinetics-and-equilibrium/)                 |
+<DiagnosticTest client:only="solid-js" subject="AP Chemistry" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic            | Questions | Revision Guide                                                                                            | | ---------------- | --------- | --------------------------------------------------------------------------------------------------------- | | Atomic Structure | 3         | [Atomic Structure and Periodicity](https://chemistry.wyattau.com/3-inorganic-chemistry/atomic-structure-and-periodicity/) | | Periodicity      | 2         | [Atomic Structure and Periodicity](https://chemistry.wyattau.com/3-inorganic-chemistry/atomic-structure-and-periodicity/) | | Bonding          | 4         | [Bonding and IMF](/chemistry/2-bonding-and-intermolecular-forces/bonding-and-intermolecular-forces/)                 | | Stoichiometry    | 3         | [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)                                       | | Thermodynamics   | 3         | [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)                                     | | Kinetics         | 3         | [Kinetics and Equilibrium](/chemistry/5-kinetics-and-equilibrium/kinetics-and-equilibrium/)                 | | Equilibrium      | 3         | [Kinetics and Equilibrium](/chemistry/5-kinetics-and-equilibrium/kinetics-and-equilibrium/)                 |
 
 ## Overview
 
@@ -12117,9 +12117,9 @@ This content is regularly updated to reflect the latest specification changes an
 
 ## Cross-References
 
-- **[Atomic Structure](/chemistry/1-atomic-structure-and-periodicity/1_atomic-structure-and-periodicity/):** Quantum numbers, electron configurations, and periodic trends.
-- **[Bonding](/chemistry/2-bonding-and-intermolecular-forces/2_bonding-and-intermolecular-forces/):** Lewis structures, VSEPR theory, and intermolecular forces.
-- **[Stoichiometry](/chemistry/3-stoichiometry/3_stoichiometry/):** Moles, limiting reagents, and solution chemistry.
+- **[Atomic Structure](/chemistry/1-atomic-structure-and-periodicity/atomic-structure-and-periodicity/):** Quantum numbers, electron configurations, and periodic trends.
+- **[Bonding](/chemistry/2-bonding-and-intermolecular-forces/bonding-and-intermolecular-forces/):** Lewis structures, VSEPR theory, and intermolecular forces.
+- **[Stoichiometry](/chemistry/3-stoichiometry/stoichiometry/):** Moles, limiting reagents, and solution chemistry.
 
 ---
 
@@ -12134,7 +12134,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [1_atomic Structure And Periodicity](/chemistry/1-atomic-structure-and-periodicity/1_atomic-structure-and-periodicity/)
+- [1_atomic Structure And Periodicity](/chemistry/1-atomic-structure-and-periodicity/atomic-structure-and-periodicity/)
 
 ## Learning Objectives
 
@@ -12189,7 +12189,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [2_bonding And Intermolecular Forces](/chemistry/2-bonding-and-intermolecular-forces/2_bonding-and-intermolecular-forces/)
+- [2_bonding And Intermolecular Forces](/chemistry/2-bonding-and-intermolecular-forces/bonding-and-intermolecular-forces/)
 
 ## Learning Objectives
 
@@ -12244,7 +12244,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [3_stoichiometry](/chemistry/3-stoichiometry/3_stoichiometry/)
+- [3_stoichiometry](/chemistry/3-stoichiometry/stoichiometry/)
 
 ## Learning Objectives
 
@@ -12299,7 +12299,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [4_thermodynamics](/chemistry/4-thermodynamics/4_thermodynamics/)
+- [4_thermodynamics](/chemistry/4-thermodynamics/thermodynamics/)
 
 ## Learning Objectives
 
@@ -12354,7 +12354,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Topics
 
-- [5_kinetics And Equilibrium](/chemistry/5-kinetics-and-equilibrium/5_kinetics-and-equilibrium/)
+- [5_kinetics And Equilibrium](/chemistry/5-kinetics-and-equilibrium/kinetics-and-equilibrium/)
 
 ## Learning Objectives
 
@@ -12423,11 +12423,11 @@ associated science practices.
 
 ## Topics
 
-- **[1. Atomic Structure and Periodicity](/chemistry/1-atomic-structure-and-periodicity/1_atomic-structure-and-periodicity/)**
-- **[2. Bonding and Intermolecular Forces](/chemistry/2-bonding-and-intermolecular-forces/2_bonding-and-intermolecular-forces/)**
-- **[3. Stoichiometry](/chemistry/3-stoichiometry/3_stoichiometry/)**
-- **[4. Thermodynamics](/chemistry/4-thermodynamics/4_thermodynamics/)**
-- **[5. Kinetics and Equilibrium](/chemistry/5-kinetics-and-equilibrium/5_kinetics-and-equilibrium/)**
+- **[1. Atomic Structure and Periodicity](/chemistry/1-atomic-structure-and-periodicity/atomic-structure-and-periodicity/)**
+- **[2. Bonding and Intermolecular Forces](/chemistry/2-bonding-and-intermolecular-forces/bonding-and-intermolecular-forces/)**
+- **[3. Stoichiometry](/chemistry/3-stoichiometry/stoichiometry/)**
+- **[4. Thermodynamics](/chemistry/4-thermodynamics/thermodynamics/)**
+- **[5. Kinetics and Equilibrium](/chemistry/5-kinetics-and-equilibrium/kinetics-and-equilibrium/)**
 
 ## Topics Covered
 
@@ -12525,21 +12525,21 @@ The molecular world governs our everyday experience. Chemical bonds determine ma
 
 - [Atomic Structure](https://alevel.wyattau.com/chemistry/atomic-structure/)
 - [Bonding](https://alevel.wyattau.com/chemistry/bonding-and-structure/)
-- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)
+- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)
-- **[AP Physics, Work, Energy, and Power](https://alevel.wyattau.com/physics/mechanics/04-work-energy-power/):** Thermodynamics and energy conservation are shared principles, the first law of thermodynamics is a restatement of energy conservation from physics.
+- **[AP Physics, Work, Energy, and Power](https://alevel.wyattau.com/physics/mechanics/work-energy-power/):** Thermodynamics and energy conservation are shared principles, the first law of thermodynamics is a restatement of energy conservation from physics.
 
 ---
 
 ## Kinetics And Equilibrium
-URL: https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium/5_kinetics-and-equilibrium/
+URL: https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium/kinetics-and-equilibrium/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "5 Kinetics And Equilibrium", "url": "https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium"}, {"name": "5_kinetics And Equilibrium", "url": "https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium/5_kinetics-and-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "5 Kinetics And Equilibrium", "url": "https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium"}, {"name": "5_kinetics And Equilibrium", "url": "https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium/kinetics-and-equilibrium"}]
 }
 </script>
 
@@ -13528,7 +13528,7 @@ Chemistry studies how atoms combine and react to form everything around us. The 
 
 - [Atomic Structure](https://alevel.wyattau.com/chemistry/atomic-structure/)
 - [Bonding](https://alevel.wyattau.com/chemistry/bonding-and-structure/)
-- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)
+- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)
 
 ---
@@ -13598,21 +13598,21 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Cross-References
 
-- **[Atomic Structure](/chemistry/1-atomic-structure-and-periodicity/1_atomic-structure-and-periodicity/):** Electron configurations and periodic trends.
-- **[Bonding](/chemistry/2-bonding-and-intermolecular-forces/2_bonding-and-intermolecular-forces/):** Lewis structures and intermolecular forces.
-- **[Thermodynamics](/chemistry/4-thermodynamics/4_thermodynamics/):** Enthalpy, Hess's law, and thermochemical calculations.
+- **[Atomic Structure](/chemistry/1-atomic-structure-and-periodicity/atomic-structure-and-periodicity/):** Electron configurations and periodic trends.
+- **[Bonding](/chemistry/2-bonding-and-intermolecular-forces/bonding-and-intermolecular-forces/):** Lewis structures and intermolecular forces.
+- **[Thermodynamics](/chemistry/4-thermodynamics/thermodynamics/):** Enthalpy, Hess's law, and thermochemical calculations.
 
 ---
 
 ## Stoichiometry
-URL: https://ap.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/
+URL: https://ap.wyattau.com/chemistry/3-stoichiometry/stoichiometry/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://ap.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://ap.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://ap.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://ap.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -14575,14 +14575,14 @@ Chemical reactions are the engine of change in the universe. Atoms rearrange to 
 ---
 
 ## Thermodynamics
-URL: https://ap.wyattau.com/chemistry/4-thermodynamics/4_thermodynamics/
+URL: https://ap.wyattau.com/chemistry/4-thermodynamics/thermodynamics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "4 Thermodynamics", "url": "https://ap.wyattau.com/chemistry/4-thermodynamics"}, {"name": "4_thermodynamics", "url": "https://ap.wyattau.com/chemistry/4-thermodynamics/4_thermodynamics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "4 Thermodynamics", "url": "https://ap.wyattau.com/chemistry/4-thermodynamics"}, {"name": "4_thermodynamics", "url": "https://ap.wyattau.com/chemistry/4-thermodynamics/thermodynamics"}]
 }
 </script>
 
@@ -15513,21 +15513,21 @@ Physics explores the fundamental rules governing matter, energy, space, and time
 - [Waves](https://hsc.wyattau.com/physics/waves/)
 - [Electricity](https://gaokao.wyattau.com/physics/electricity/)
 - [Fields](https://alevel.wyattau.com/physics/diagnostics/diag-electric-fields/)
-- **[AP Physics, Work, Energy, and Power](https://alevel.wyattau.com/physics/mechanics/04-work-energy-power/):** The work-energy theorem from physics underpins enthalpy and internal energy calculations in thermodynamics.
+- **[AP Physics, Work, Energy, and Power](https://alevel.wyattau.com/physics/mechanics/work-energy-power/):** The work-energy theorem from physics underpins enthalpy and internal energy calculations in thermodynamics.
 
 ## Computer-Science
 
 ---
 
 ## Algorithms And Programming
-URL: https://ap.wyattau.com/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/
+URL: https://ap.wyattau.com/computer-science/3-algorithms-and-programming/algorithms-and-programming/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "3 Algorithms And Programming", "url": "https://ap.wyattau.com/computer-science/3-algorithms-and-programming"}, {"name": "3_algorithms And Programming", "url": "https://ap.wyattau.com/computer-science/3-algorithms-and-programming/3_algorithms-and-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "3 Algorithms And Programming", "url": "https://ap.wyattau.com/computer-science/3-algorithms-and-programming"}, {"name": "3_algorithms And Programming", "url": "https://ap.wyattau.com/computer-science/3-algorithms-and-programming/algorithms-and-programming"}]
 }
 </script>
 
@@ -16413,21 +16413,21 @@ linked above.
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/) -- Algorithm design applies the decomposition and pattern recognition principles of computational thinking.
-- [Computing Systems](/computer-science/2-computing-systems/2_computing-systems/) -- Hardware architecture and memory models influence how algorithms are implemented and optimised.
-- [Data Analysis](/computer-science/4-data-analysis/4_data-analysis/) -- Algorithms for sorting and searching are applied to data sets analysed using statistical methods.
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/) -- Algorithm design applies the decomposition and pattern recognition principles of computational thinking.
+- [Computing Systems](/computer-science/2-computing-systems/computing-systems/) -- Hardware architecture and memory models influence how algorithms are implemented and optimised.
+- [Data Analysis](/computer-science/4-data-analysis/data-analysis/) -- Algorithms for sorting and searching are applied to data sets analysed using statistical methods.
 
 ---
 
 ## Computational Thinking
-URL: https://ap.wyattau.com/computer-science/1-computational-thinking/1_computational-thinking/
+URL: https://ap.wyattau.com/computer-science/1-computational-thinking/computational-thinking/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "1 Computational Thinking", "url": "https://ap.wyattau.com/computer-science/1-computational-thinking"}, {"name": "1_computational Thinking", "url": "https://ap.wyattau.com/computer-science/1-computational-thinking/1_computational-thinking"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "1 Computational Thinking", "url": "https://ap.wyattau.com/computer-science/1-computational-thinking"}, {"name": "1_computational Thinking", "url": "https://ap.wyattau.com/computer-science/1-computational-thinking/computational-thinking"}]
 }
 </script>
 
@@ -17488,12 +17488,12 @@ Computer science is about solving problems efficiently. Algorithms are like reci
 ## Cross-References
 
 - [Data Analysis](https://sat.wyattau.com/mathematics/data-analysis/)
-- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)
 
 ---
 
 ## Computing Systems
-URL: https://ap.wyattau.com/computer-science/2-computing-systems/2_computing-systems/
+URL: https://ap.wyattau.com/computer-science/2-computing-systems/computing-systems/
 
 ------------- | ---------------------------------------------- | | CPU | Executes instructions, performs calculations | | RAM"
 date: 2026-04-14
@@ -17510,7 +17510,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "2 Computing Systems", "url": "https://ap.wyattau.com/computer-science/2-computing-systems"}, {"name": "2_computing Systems", "url": "https://ap.wyattau.com/computer-science/2-computing-systems/2_computing-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "2 Computing Systems", "url": "https://ap.wyattau.com/computer-science/2-computing-systems"}, {"name": "2_computing Systems", "url": "https://ap.wyattau.com/computer-science/2-computing-systems/computing-systems"}]
 }
 </script>
 
@@ -18528,21 +18528,21 @@ linked above.
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/) -- Abstraction and decomposition principles guide how computing systems are designed and organised.
-- [Algorithms and Programming](/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/) -- Hardware constraints influence algorithm design, connecting system architecture to software efficiency.
-- [Data Analysis](/computer-science/4-data-analysis/4_data-analysis/) -- Data representation formats depend on the underlying hardware and number systems of computing systems.
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/) -- Abstraction and decomposition principles guide how computing systems are designed and organised.
+- [Algorithms and Programming](/computer-science/3-algorithms-and-programming/algorithms-and-programming/) -- Hardware constraints influence algorithm design, connecting system architecture to software efficiency.
+- [Data Analysis](/computer-science/4-data-analysis/data-analysis/) -- Data representation formats depend on the underlying hardware and number systems of computing systems.
 
 ---
 
 ## Data Analysis
-URL: https://ap.wyattau.com/computer-science/4-data-analysis/4_data-analysis/
+URL: https://ap.wyattau.com/computer-science/4-data-analysis/data-analysis/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "4 Data Analysis", "url": "https://ap.wyattau.com/computer-science/4-data-analysis"}, {"name": "4_data Analysis", "url": "https://ap.wyattau.com/computer-science/4-data-analysis/4_data-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "4 Data Analysis", "url": "https://ap.wyattau.com/computer-science/4-data-analysis"}, {"name": "4_data Analysis", "url": "https://ap.wyattau.com/computer-science/4-data-analysis/data-analysis"}]
 }
 </script>
 
@@ -19507,8 +19507,8 @@ The digital world runs on algorithms and data. From search engines to social med
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)
-- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)
+- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)
 
 ---
 
@@ -19550,7 +19550,7 @@ the results to prioritise which topic pages to revise.
 
 export const handleComplete = (results) => { console.log('Diagnostic test completed:', results); };
 
-<DiagnosticTest client:only="solid-js" subject="AP Computer Science Principles" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic                      | Questions | Revision Guide                                                                                       | | -------------------------- | --------- | ---------------------------------------------------------------------------------------------------- | | Computational Thinking     | 4         | [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)         | | Computing Systems          | 4         | [Computing Systems](/computer-science/2-computing-systems/2_computing-systems/)                   | | Algorithms and Programming | 4         | [Algorithms and Programming](/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/) | | Data Analysis              | 4         | [Data Analysis](https://sat.wyattau.com/mathematics/data-analysis/)                           | | Networks and the Internet  | 4         | [Networks and the Internet](/computer-science/5-networks-and-the-internet/5_networks-and-the-internet/)   |
+<DiagnosticTest client:only="solid-js" subject="AP Computer Science Principles" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic                      | Questions | Revision Guide                                                                                       | | -------------------------- | --------- | ---------------------------------------------------------------------------------------------------- | | Computational Thinking     | 4         | [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)         | | Computing Systems          | 4         | [Computing Systems](/computer-science/2-computing-systems/computing-systems/)                   | | Algorithms and Programming | 4         | [Algorithms and Programming](/computer-science/3-algorithms-and-programming/algorithms-and-programming/) | | Data Analysis              | 4         | [Data Analysis](https://sat.wyattau.com/mathematics/data-analysis/)                           | | Networks and the Internet  | 4         | [Networks and the Internet](/computer-science/5-networks-and-the-internet/networks-and-the-internet/)   |
 
 ## Overview
 
@@ -19598,9 +19598,9 @@ This content is regularly updated to reflect the latest specification changes an
 
 ## Cross-References
 
-- **[Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/):** Abstraction, decomposition, and pattern recognition.
-- **[Algorithms](/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/):** Sorting, searching, and algorithm efficiency.
-- **[Data Analysis](/computer-science/4-data-analysis/4_data-analysis/):** Data processing, visualisation, and interpretation.
+- **[Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/):** Abstraction, decomposition, and pattern recognition.
+- **[Algorithms](/computer-science/3-algorithms-and-programming/algorithms-and-programming/):** Sorting, searching, and algorithm efficiency.
+- **[Data Analysis](/computer-science/4-data-analysis/data-analysis/):** Data processing, visualisation, and interpretation.
 
 ---
 
@@ -19615,7 +19615,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [1_computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)
+- [1_computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)
 
 ## Learning Objectives
 
@@ -19667,7 +19667,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [2_computing Systems](/computer-science/2-computing-systems/2_computing-systems/)
+- [2_computing Systems](/computer-science/2-computing-systems/computing-systems/)
 
 ## Learning Objectives
 
@@ -19719,7 +19719,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [3_algorithms And Programming](/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/)
+- [3_algorithms And Programming](/computer-science/3-algorithms-and-programming/algorithms-and-programming/)
 
 ## Learning Objectives
 
@@ -19771,7 +19771,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [4_data Analysis](/computer-science/4-data-analysis/4_data-analysis/)
+- [4_data Analysis](/computer-science/4-data-analysis/data-analysis/)
 
 ## Learning Objectives
 
@@ -19823,7 +19823,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [5_networks And The Internet](/computer-science/5-networks-and-the-internet/5_networks-and-the-internet/)
+- [5_networks And The Internet](/computer-science/5-networks-and-the-internet/networks-and-the-internet/)
 
 ## Learning Objectives
 
@@ -19889,11 +19889,11 @@ course framework and big ideas.
 
 ## Topics
 
-- **[1. Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)**
-- **[2. Computing Systems](/computer-science/2-computing-systems/2_computing-systems/)**
-- **[3. Algorithms and Programming](/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/)**
-- **[4. Data Analysis](/computer-science/4-data-analysis/4_data-analysis/)**
-- **[5. Networks and the Internet](/computer-science/5-networks-and-the-internet/5_networks-and-the-internet/)**
+- **[1. Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)**
+- **[2. Computing Systems](/computer-science/2-computing-systems/computing-systems/)**
+- **[3. Algorithms and Programming](/computer-science/3-algorithms-and-programming/algorithms-and-programming/)**
+- **[4. Data Analysis](/computer-science/4-data-analysis/data-analysis/)**
+- **[5. Networks and the Internet](/computer-science/5-networks-and-the-internet/networks-and-the-internet/)**
 
 ## Topics Covered
 
@@ -19989,21 +19989,21 @@ The digital world runs on algorithms and data. From search engines to social med
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)
 - [Data Analysis](https://sat.wyattau.com/mathematics/data-analysis/)
-- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)
 
 ---
 
 ## Networks And The Internet
-URL: https://ap.wyattau.com/computer-science/5-networks-and-the-internet/5_networks-and-the-internet/
+URL: https://ap.wyattau.com/computer-science/5-networks-and-the-internet/networks-and-the-internet/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "5 Networks And The Internet", "url": "https://ap.wyattau.com/computer-science/5-networks-and-the-internet"}, {"name": "5_networks And The Internet", "url": "https://ap.wyattau.com/computer-science/5-networks-and-the-internet/5_networks-and-the-internet"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "5 Networks And The Internet", "url": "https://ap.wyattau.com/computer-science/5-networks-and-the-internet"}, {"name": "5_networks And The Internet", "url": "https://ap.wyattau.com/computer-science/5-networks-and-the-internet/networks-and-the-internet"}]
 }
 </script>
 
@@ -21018,9 +21018,9 @@ Computer science combines mathematical logic with engineering实践. Algorithms 
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/)
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/)
 - [Data Analysis](https://sat.wyattau.com/mathematics/data-analysis/)
-- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Algorithms](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)
 
 ---
 
@@ -21085,23 +21085,23 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Cross-References
 
-- **[Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/):** Abstraction, decomposition, and algorithm design.
-- **[Algorithms](/computer-science/3-algorithms-and-programming/3_algorithms-and-programming/):** Sorting, searching, and procedural abstraction.
-- **[Networks](/computer-science/5-networks-and-the-internet/5_networks-and-the-internet/):** DNS, TCP/IP, and internet protocols.
+- **[Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/):** Abstraction, decomposition, and algorithm design.
+- **[Algorithms](/computer-science/3-algorithms-and-programming/algorithms-and-programming/):** Sorting, searching, and procedural abstraction.
+- **[Networks](/computer-science/5-networks-and-the-internet/networks-and-the-internet/):** DNS, TCP/IP, and internet protocols.
 
 ## English
 
 ---
 
 ## Argument
-URL: https://ap.wyattau.com/english/2-argument/2_argument/
+URL: https://ap.wyattau.com/english/2-argument/argument/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "2 Argument", "url": "https://ap.wyattau.com/english/2-argument"}, {"name": "2_argument", "url": "https://ap.wyattau.com/english/2-argument/2_argument"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "2 Argument", "url": "https://ap.wyattau.com/english/2-argument"}, {"name": "2_argument", "url": "https://ap.wyattau.com/english/2-argument/argument"}]
 }
 </script>
 
@@ -21318,20 +21318,20 @@ Literature is a window into human experience across time and culture. Analysing 
 
 ## Cross-References
 
-- [Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/)
-- [Literary Analysis](https://alevel.wyattau.com/english/1-literary-analysis/1_literary-analysis/)
+- [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/)
+- [Literary Analysis](https://alevel.wyattau.com/english/1-literary-analysis/literary-analysis/)
 
 ---
 
 ## Close Reading
-URL: https://ap.wyattau.com/english/4-close-reading/4_close-reading/
+URL: https://ap.wyattau.com/english/4-close-reading/close-reading/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "4 Close Reading", "url": "https://ap.wyattau.com/english/4-close-reading"}, {"name": "4_close Reading", "url": "https://ap.wyattau.com/english/4-close-reading/4_close-reading"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "4 Close Reading", "url": "https://ap.wyattau.com/english/4-close-reading"}, {"name": "4_close Reading", "url": "https://ap.wyattau.com/english/4-close-reading/close-reading"}]
 }
 </script>
 
@@ -21560,8 +21560,8 @@ Close reading is about **what the text actually says and how it says it**, not w
 
 ## Cross-References
 
-- [Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/): Builds directly on close reading skills to analyze how authors use language to achieve specific purposes and effects.
-- [Argument Essay](/english/2-argument/2_argument/): Applies close reading techniques to evaluate the strength and effectiveness of arguments in written texts.
+- [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/): Builds directly on close reading skills to analyze how authors use language to achieve specific purposes and effects.
+- [Argument Essay](/english/2-argument/argument/): Applies close reading techniques to evaluate the strength and effectiveness of arguments in written texts.
 - [Synthesis Essay](https://chemistry.wyattau.com/2-organic-chemistry/synthesis/): Uses close reading to evaluate and integrate multiple sources into a coherent argument.
 - [AP English Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your close reading abilities and provides practice with exam-style questions requiring careful textual analysis.
 
@@ -21611,7 +21611,7 @@ the results to prioritise which topic pages to revise.
 
 export const handleComplete = (results) => { console.log('Diagnostic test completed:', results); };
 
-<DiagnosticTest client:only="solid-js" subject="AP English Language" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic               | Questions | Revision Guide                                                                | | ------------------- | --------- | ----------------------------------------------------------------------------- | | Rhetorical Analysis | 5         | [Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/) | | Argument            | 4         | [Argument](/english/2-argument/2_argument/)                       | | Synthesis           | 4         | [Synthesis](https://chemistry.wyattau.com/2-organic-chemistry/synthesis/)                     | | Close Reading       | 5         | [Close Reading](/english/4-close-reading/4_close-reading/)             |
+<DiagnosticTest client:only="solid-js" subject="AP English Language" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic               | Questions | Revision Guide                                                                | | ------------------- | --------- | ----------------------------------------------------------------------------- | | Rhetorical Analysis | 5         | [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/) | | Argument            | 4         | [Argument](/english/2-argument/argument/)                       | | Synthesis           | 4         | [Synthesis](https://chemistry.wyattau.com/2-organic-chemistry/synthesis/)                     | | Close Reading       | 5         | [Close Reading](/english/4-close-reading/close-reading/)             |
 
 ## Overview
 
@@ -21659,9 +21659,9 @@ This content is regularly updated to reflect the latest specification changes an
 
 ## Cross-References
 
-- **[Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/):** Analysing how authors use language to persuade.
-- **[Argument](/english/2-argument/2_argument/):** Building and evaluating evidence-based arguments.
-- **[Synthesis](/english/3-synthesis/3_synthesis/):** Combining multiple sources into a coherent essay.
+- **[Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/):** Analysing how authors use language to persuade.
+- **[Argument](/english/2-argument/argument/):** Building and evaluating evidence-based arguments.
+- **[Synthesis](/english/3-synthesis/synthesis/):** Combining multiple sources into a coherent essay.
 
 ---
 
@@ -21676,7 +21676,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [1_rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/)
+- [1_rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/)
 
 ## Learning Objectives
 
@@ -21731,7 +21731,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [2_argument](/english/2-argument/2_argument/)
+- [2_argument](/english/2-argument/argument/)
 
 ## Learning Objectives
 
@@ -21786,7 +21786,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [3_synthesis](/english/3-synthesis/3_synthesis/)
+- [3_synthesis](/english/3-synthesis/synthesis/)
 
 ## Learning Objectives
 
@@ -21841,7 +21841,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [4_close Reading](/english/4-close-reading/4_close-reading/)
+- [4_close Reading](/english/4-close-reading/close-reading/)
 
 ## Learning Objectives
 
@@ -22035,10 +22035,10 @@ The AP English Language exam consists of two sections:
 
 ## Cross-References
 
-- [Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/): Develops the analytical skills needed to examine how authors use language to achieve their purposes.
-- [Argument Essay](/english/2-argument/2_argument/): Builds on close reading and analysis skills to construct persuasive arguments with evidence.
+- [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/): Develops the analytical skills needed to examine how authors use language to achieve their purposes.
+- [Argument Essay](/english/2-argument/argument/): Builds on close reading and analysis skills to construct persuasive arguments with evidence.
 - [Synthesis Essay](https://chemistry.wyattau.com/2-organic-chemistry/synthesis/): Integrates multiple sources into a coherent argument, requiring strong reading and writing skills.
-- [Close Reading](/english/4-close-reading/4_close-reading/): Strengthens your ability to analyze texts carefully, which is foundational for all AP English essay types.
+- [Close Reading](/english/4-close-reading/close-reading/): Strengthens your ability to analyze texts carefully, which is foundational for all AP English essay types.
 
 ---
 
@@ -22070,14 +22070,14 @@ import PracticeProblem from "@components/PracticeProblem";
 ---
 
 ## Rhetorical Analysis
-URL: https://ap.wyattau.com/english/1-rhetorical-analysis/1_rhetorical-analysis/
+URL: https://ap.wyattau.com/english/1-rhetorical-analysis/rhetorical-analysis/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "1 Rhetorical Analysis", "url": "https://ap.wyattau.com/english/1-rhetorical-analysis"}, {"name": "1_rhetorical Analysis", "url": "https://ap.wyattau.com/english/1-rhetorical-analysis/1_rhetorical-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "1 Rhetorical Analysis", "url": "https://ap.wyattau.com/english/1-rhetorical-analysis"}, {"name": "1_rhetorical Analysis", "url": "https://ap.wyattau.com/english/1-rhetorical-analysis/rhetorical-analysis"}]
 }
 </script>
 
@@ -22283,20 +22283,20 @@ Reading and writing are fundamental to intellectual development. Literature expo
 
 ## Cross-References
 
-- [Argument](/english/2-argument/2_argument/)
-- [Literary Analysis](https://alevel.wyattau.com/english/1-literary-analysis/1_literary-analysis/)
+- [Argument](/english/2-argument/argument/)
+- [Literary Analysis](https://alevel.wyattau.com/english/1-literary-analysis/literary-analysis/)
 
 ---
 
 ## Synthesis
-URL: https://ap.wyattau.com/english/3-synthesis/3_synthesis/
+URL: https://ap.wyattau.com/english/3-synthesis/synthesis/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "3 Synthesis", "url": "https://ap.wyattau.com/english/3-synthesis"}, {"name": "3_synthesis", "url": "https://ap.wyattau.com/english/3-synthesis/3_synthesis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "English", "url": "https://ap.wyattau.com/english"}, {"name": "3 Synthesis", "url": "https://ap.wyattau.com/english/3-synthesis"}, {"name": "3_synthesis", "url": "https://ap.wyattau.com/english/3-synthesis/synthesis"}]
 }
 </script>
 
@@ -22512,9 +22512,9 @@ Synthesis is about **weaving multiple sources into a coherent argument**, not ju
 
 ## Cross-References
 
-- [Rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/): Develops skills in analyzing how authors use language strategies, which enhances your ability to evaluate source credibility and argumentation in synthesis essays.
-- [Argument Essay](/english/2-argument/2_argument/): Builds on the thesis development and evidence integration techniques central to synthesis writing.
-- [Close Reading](/english/4-close-reading/4_close-reading/): Strengthens your ability to analyze texts carefully, a skill essential for understanding and evaluating the sources provided in synthesis prompts.
+- [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/): Develops skills in analyzing how authors use language strategies, which enhances your ability to evaluate source credibility and argumentation in synthesis essays.
+- [Argument Essay](/english/2-argument/argument/): Builds on the thesis development and evidence integration techniques central to synthesis writing.
+- [Close Reading](/english/4-close-reading/close-reading/): Strengthens your ability to analyze texts carefully, a skill essential for understanding and evaluating the sources provided in synthesis prompts.
 - [AP English Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your understanding of synthesis concepts and identifies areas for improvement in source integration and argumentation.
 
 ## History
@@ -22559,7 +22559,7 @@ the results to prioritise which topic pages to revise.
 
 export const handleComplete = (results) => { console.log('Diagnostic test completed:', results); };
 
-<DiagnosticTest client:only="solid-js" subject="AP US History" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic                      | Questions | Revision Guide                                                | | -------------------------- | --------- | ------------------------------------------------------------- | | Colonial America           | 4         | Periods 1-2 | | Revolution and Early Rep.  | 4         | [Periods 3-4](/history/2-periods-3-4/2_periods-3-4/) | | Civil War and Reconstruct. | 3         | [Period 5](/history/3-period-5/3_period-5/)       | | Gilded Age and Progress.   | 3         | [Periods 6-7](/history/4-period-6/4_period-6/)    | | Modern America             | 6         | [Periods 7-9](/history/5-period-7/5_period-7/)    |
+<DiagnosticTest client:only="solid-js" subject="AP US History" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic                      | Questions | Revision Guide                                                | | -------------------------- | --------- | ------------------------------------------------------------- | | Colonial America           | 4         | Periods 1-2 | | Revolution and Early Rep.  | 4         | [Periods 3-4](/history/2-periods-3-4/periods-3-4/) | | Civil War and Reconstruct. | 3         | [Period 5](/history/3-period-5/period-5/)       | | Gilded Age and Progress.   | 3         | [Periods 6-7](/history/4-period-6/period-6/)    | | Modern America             | 6         | [Periods 7-9](/history/5-period-7/period-7/)    |
 
 ## Overview
 
@@ -22607,9 +22607,9 @@ This content is regularly updated to reflect the latest specification changes an
 
 ## Cross-References
 
-- **[Periods 1-2](/history/1-periods-1-2/1_period-1-2/):** Colonial era, Revolution, and the early Republic.
-- **[Periods 3-4](/history/2-periods-3-4/2_periods-3-4/):** Expansion, Civil War, and Reconstruction.
-- **[Period 5](/history/3-period-5/3_period-5/):** Industrialisation and the Gilded Age.
+- **[Periods 1-2](/history/1-periods-1-2/period-1-2/):** Colonial era, Revolution, and the early Republic.
+- **[Periods 3-4](/history/2-periods-3-4/periods-3-4/):** Expansion, Civil War, and Reconstruction.
+- **[Period 5](/history/3-period-5/period-5/):** Industrialisation and the Gilded Age.
 
 ---
 
@@ -22794,21 +22794,21 @@ The AP US History exam consists of two sections:
 ## Cross-References
 
 - Periods 1-2 (1491-1754): Covers colonial American history, establishing the foundations of American society and governance.
-- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/2_periods-3-4/): Explores the American Revolution and early republic, including the creation of the Constitution.
-- [Period 5 (1844-1877)](/history/3-period-5/3_period-5/): Examines the Civil War and Reconstruction era, a turning point in American history.
-- [Period 6 (1865-1898)](/history/4-period-6/4_period-6/): Covers industrialisation, immigration, and the rise of the United States as a world power.
+- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Explores the American Revolution and early republic, including the creation of the Constitution.
+- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Examines the Civil War and Reconstruction era, a turning point in American history.
+- [Period 6 (1865-1898)](/history/4-period-6/period-6/): Covers industrialisation, immigration, and the rise of the United States as a world power.
 
 ---
 
 ## Period 1 2
-URL: https://ap.wyattau.com/history/1-periods-1-2/1_period-1-2/
+URL: https://ap.wyattau.com/history/1-periods-1-2/period-1-2/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "1 Periods 1 2", "url": "https://ap.wyattau.com/history/1-periods-1-2"}, {"name": "1_period 1 2", "url": "https://ap.wyattau.com/history/1-periods-1-2/1_period-1-2"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "1 Periods 1 2", "url": "https://ap.wyattau.com/history/1-periods-1-2"}, {"name": "1_period 1 2", "url": "https://ap.wyattau.com/history/1-periods-1-2/period-1-2"}]
 }
 </script>
 
@@ -22982,22 +22982,22 @@ Periods 1-2 (1491-1754) establish the **foundations of American diversity**. Bef
 
 ## Cross-References
 
-- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/2_periods-3-4/): Continues the narrative of colonial development into the American Revolution and early republic, building on themes of governance and colonial resistance.
-- [Period 5 (1844-1877)](/history/3-period-5/3_period-5/): Explores the consequences of slavery and westward expansion that began in the colonial period.
+- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Continues the narrative of colonial development into the American Revolution and early republic, building on themes of governance and colonial resistance.
+- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Explores the consequences of slavery and westward expansion that began in the colonial period.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your knowledge of colonial American history and identifies gaps in understanding.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides exam-style questions to reinforce your understanding of colonial America's development.
 
 ---
 
 ## Period 5
-URL: https://ap.wyattau.com/history/3-period-5/3_period-5/
+URL: https://ap.wyattau.com/history/3-period-5/period-5/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "3 Period 5", "url": "https://ap.wyattau.com/history/3-period-5"}, {"name": "3_period 5", "url": "https://ap.wyattau.com/history/3-period-5/3_period-5"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "3 Period 5", "url": "https://ap.wyattau.com/history/3-period-5"}, {"name": "3_period 5", "url": "https://ap.wyattau.com/history/3-period-5/period-5"}]
 }
 </script>
 
@@ -23190,22 +23190,22 @@ Period 5 (1844-1877) is the **most transformative period in American history**, 
 
 ## Cross-References
 
-- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/2_periods-3-4/): Shows how westward expansion and the slavery debate intensified after the American Revolution and early republic.
-- [Period 6 (1865-1898)](/history/4-period-6/4_period-6/): Explores the consequences of the Civil War and Reconstruction, including the rise of Jim Crow laws and economic transformation.
+- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Shows how westward expansion and the slavery debate intensified after the American Revolution and early republic.
+- [Period 6 (1865-1898)](/history/4-period-6/period-6/): Explores the consequences of the Civil War and Reconstruction, including the rise of Jim Crow laws and economic transformation.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your knowledge of the Civil War and Reconstruction era, highlighting areas needing review.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides practice questions on slavery, the Civil War, and Reconstruction.
 
 ---
 
 ## Period 6
-URL: https://ap.wyattau.com/history/4-period-6/4_period-6/
+URL: https://ap.wyattau.com/history/4-period-6/period-6/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "4 Period 6", "url": "https://ap.wyattau.com/history/4-period-6"}, {"name": "4_period 6", "url": "https://ap.wyattau.com/history/4-period-6/4_period-6"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "4 Period 6", "url": "https://ap.wyattau.com/history/4-period-6"}, {"name": "4_period 6", "url": "https://ap.wyattau.com/history/4-period-6/period-6"}]
 }
 </script>
 
@@ -23423,22 +23423,22 @@ Period 6 (1865-1898) covers the **Gilded Age**, a period of massive economic gro
 
 ## Cross-References
 
-- [Period 5 (1844-1877)](/history/3-period-5/3_period-5/): Shows the post-Civil War context that set the stage for industrialisation and westward expansion in the Gilded Age.
-- [Period 7 (1890-1945)](/history/5-period-7/5_period-7/): Explores the Progressive Era and world wars that emerged as responses to the problems of industrialisation.
+- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Shows the post-Civil War context that set the stage for industrialisation and westward expansion in the Gilded Age.
+- [Period 7 (1890-1945)](/history/5-period-7/period-7/): Explores the Progressive Era and world wars that emerged as responses to the problems of industrialisation.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your understanding of industrialisation and its consequences, identifying gaps in knowledge.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Offers practice questions on Gilded Age politics, immigration, and economic growth.
 
 ---
 
 ## Period 7
-URL: https://ap.wyattau.com/history/5-period-7/5_period-7/
+URL: https://ap.wyattau.com/history/5-period-7/period-7/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "5 Period 7", "url": "https://ap.wyattau.com/history/5-period-7"}, {"name": "5_period 7", "url": "https://ap.wyattau.com/history/5-period-7/5_period-7"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "5 Period 7", "url": "https://ap.wyattau.com/history/5-period-7"}, {"name": "5_period 7", "url": "https://ap.wyattau.com/history/5-period-7/period-7"}]
 }
 </script>
 
@@ -23698,7 +23698,7 @@ Period 7 (1890-1945) encompasses **Progressivism, two world wars, the Great Depr
 
 ## Cross-References
 
-- [Period 6 (1865-1898)](/history/4-period-6/4_period-6/): Shows the industrialisation and social problems that the Progressive Era sought to address.
+- [Period 6 (1865-1898)](/history/4-period-6/period-6/): Shows the industrialisation and social problems that the Progressive Era sought to address.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your knowledge of the 20th century, including the world wars, Cold War, and civil rights movement.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides practice questions on modern American history and contemporary issues.
 - [AP US History Index](https://ib.wyattau.com/history/history/): Offers an overview of all periods covered in the AP US History curriculum.
@@ -23706,14 +23706,14 @@ Period 7 (1890-1945) encompasses **Progressivism, two world wars, the Great Depr
 ---
 
 ## Periods 3 4
-URL: https://ap.wyattau.com/history/2-periods-3-4/2_periods-3-4/
+URL: https://ap.wyattau.com/history/2-periods-3-4/periods-3-4/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "2 Periods 3 4", "url": "https://ap.wyattau.com/history/2-periods-3-4"}, {"name": "2_periods 3 4", "url": "https://ap.wyattau.com/history/2-periods-3-4/2_periods-3-4"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "2 Periods 3 4", "url": "https://ap.wyattau.com/history/2-periods-3-4"}, {"name": "2_periods 3 4", "url": "https://ap.wyattau.com/history/2-periods-3-4/periods-3-4"}]
 }
 </script>
 
@@ -23904,7 +23904,7 @@ Periods 3-4 (1754-1848) cover the **creation of the American republic**, from th
 ## Cross-References
 
 - Periods 1-2 (1491-1754): Provides the colonial background that led to the revolutionary movement and the creation of the United States.
-- [Period 5 (1844-1877)](/history/3-period-5/3_period-5/): Examines how the tensions between states' rights and federal authority, which began in this period, ultimately led to the Civil War.
+- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Examines how the tensions between states' rights and federal authority, which began in this period, ultimately led to the Civil War.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your understanding of the American Revolution and early republic, identifying areas for improvement.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Offers practice questions on revolutionary era topics and early American governance.
 
@@ -23955,16 +23955,16 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Cross-References
 
-- **[Periods 1-2](/history/1-periods-1-2/1_period-1-2/):** Colonial era, Revolution, and the early Republic.
-- **[Period 5](/history/3-period-5/3_period-5/):** Industrialisation, the Gilded Age, and the Progressive Era.
-- **[Period 7](/history/5-period-7/5_period-7/):** Cold War, civil rights, and modern America.
+- **[Periods 1-2](/history/1-periods-1-2/period-1-2/):** Colonial era, Revolution, and the early Republic.
+- **[Period 5](/history/3-period-5/period-5/):** Industrialisation, the Gilded Age, and the Progressive Era.
+- **[Period 7](/history/5-period-7/period-7/):** Cold War, civil rights, and modern America.
 
 ## Maths
 
 ---
 
 ## Derivatives
-URL: https://ap.wyattau.com/maths/2-derivatives/2_derivatives/
+URL: https://ap.wyattau.com/maths/2-derivatives/derivatives/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -24921,11 +24921,11 @@ linked above.
 
 ## Cross-References
 
-- [Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/) -- The derivative is defined as a limit, making limits the foundational concept for all differentiation.
-- [Integrals](/maths/3-integrals/3_integrals/) -- Integration is the reverse process of differentiation, connecting the two fundamental operations of calculus.
-- [Differential Equations](/maths/4-differential-equations/4_differential-equations/) -- Derivatives appear in differential equations, linking rate-of-change analysis to modelling real-world phenomena.
-- **[AP Physics, Kinematics](/physics/1-kinematics/1_kinematics/):** Velocity is the derivative of position, and acceleration is the derivative of velocity, derivatives model all rates of change in mechanics.
-- **[AP Physics, Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/):** Force equals mass times acceleration, where acceleration is a second derivative of position, connecting differentiation directly to dynamics.
+- [Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/) -- The derivative is defined as a limit, making limits the foundational concept for all differentiation.
+- [Integrals](/maths/3-integrals/integrals/) -- Integration is the reverse process of differentiation, connecting the two fundamental operations of calculus.
+- [Differential Equations](/maths/4-differential-equations/differential-equations/) -- Derivatives appear in differential equations, linking rate-of-change analysis to modelling real-world phenomena.
+- **[AP Physics, Kinematics](/physics/1-kinematics/kinematics/):** Velocity is the derivative of position, and acceleration is the derivative of velocity, derivatives model all rates of change in mechanics.
+- **[AP Physics, Newton's Laws](/physics/2-newtons-laws/newtons-laws/):** Force equals mass times acceleration, where acceleration is a second derivative of position, connecting differentiation directly to dynamics.
 
 ---
 
@@ -25302,8 +25302,8 @@ Derivative diagnostics test whether you can handle **compositions, implicit func
 
 ## Cross-References
 
-- **[Derivatives](/maths/2-derivatives/2_derivatives/):** The full topic page covering chain rule, implicit differentiation, and all differentiation techniques.
-- **[Integrals](/maths/3-integrals/3_integrals/):** The FTC connects derivatives and integrals, the derivative of an integral returns the original function.
+- **[Derivatives](/maths/2-derivatives/derivatives/):** The full topic page covering chain rule, implicit differentiation, and all differentiation techniques.
+- **[Integrals](/maths/3-integrals/integrals/):** The FTC connects derivatives and integrals, the derivative of an integral returns the original function.
 
 ## Related in this track
 
@@ -25752,8 +25752,8 @@ Differential equation diagnostics test whether you can **identify the type of DE
 
 ## Cross-References
 
-- **[Differential Equations](/maths/4-differential-equations/4_differential-equations/):** The full topic page covering separation of variables, exponential models, and Euler's method.
-- **[Integrals](/maths/3-integrals/3_integrals/):** Integration is the essential tool for solving differential equations.
+- **[Differential Equations](/maths/4-differential-equations/differential-equations/):** The full topic page covering separation of variables, exponential models, and Euler's method.
+- **[Integrals](/maths/3-integrals/integrals/):** Integration is the essential tool for solving differential equations.
 
 ## Related in this track
 
@@ -26198,8 +26198,8 @@ Integral diagnostics test whether you can **set up integrals correctly** and dis
 
 ## Cross-References
 
-- **[Integrals](/maths/3-integrals/3_integrals/):** The full topic page covering FTC, Riemann sums, and all integration techniques.
-- **[Differential Equations](/maths/4-differential-equations/4_differential-equations/):** Separable differential equations are solved by integrating both sides.
+- **[Integrals](/maths/3-integrals/integrals/):** The full topic page covering FTC, Riemann sums, and all integration techniques.
+- **[Differential Equations](/maths/4-differential-equations/differential-equations/):** Separable differential equations are solved by integrating both sides.
 
 ## Related in this track
 
@@ -26618,8 +26618,8 @@ Limit diagnostics test whether you understand the **rigorous foundations** of ca
 
 ## Cross-References
 
-- **[Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/):** The full topic page covering epsilon-delta proofs, L'Hopital's rule, and continuity classification in detail.
-- **[Derivatives](/maths/2-derivatives/2_derivatives/):** Derivatives are defined as limits of difference quotients, mastering limits is the prerequisite for all differentiation.
+- **[Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/):** The full topic page covering epsilon-delta proofs, L'Hopital's rule, and continuity classification in detail.
+- **[Derivatives](/maths/2-derivatives/derivatives/):** Derivatives are defined as limits of difference quotients, mastering limits is the prerequisite for all differentiation.
 
 ## Related in this track
 
@@ -27008,8 +27008,8 @@ Series diagnostics test whether you can **select the right convergence test** an
 
 ## Cross-References
 
-- **[Sequences and Series](/maths/5-sequences-and-series/5_sequences-and-series/):** The full topic page covering convergence tests, Taylor series, and power series.
-- **[Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/):** Convergence of sequences and series is defined using limits.
+- **[Sequences and Series](/maths/5-sequences-and-series/sequences-and-series/):** The full topic page covering convergence tests, Taylor series, and power series.
+- **[Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/):** Convergence of sequences and series is defined using limits.
 
 ## Related in this track
 
@@ -27254,11 +27254,11 @@ Diagnostics are **stress tests** for your understanding. Unlike practice exams t
 
 ## Cross-References
 
-- **[Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/):** The foundation, start here if diagnostics reveal gaps in limit understanding.
-- **[Derivatives](/maths/2-derivatives/2_derivatives/):** Chain rule, implicit differentiation, and related rates diagnostics.
-- **[Integrals](/maths/3-integrals/3_integrals/):** FTC, Riemann sums, and integration technique diagnostics.
-- **[Differential Equations](/maths/4-differential-equations/4_differential-equations/):** Separation of variables, logistic growth, and Euler's method diagnostics.
-- **[Sequences and Series](/maths/5-sequences-and-series/5_sequences-and-series/):** Convergence tests and Taylor series diagnostics (BC only).
+- **[Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/):** The foundation, start here if diagnostics reveal gaps in limit understanding.
+- **[Derivatives](/maths/2-derivatives/derivatives/):** Chain rule, implicit differentiation, and related rates diagnostics.
+- **[Integrals](/maths/3-integrals/integrals/):** FTC, Riemann sums, and integration technique diagnostics.
+- **[Differential Equations](/maths/4-differential-equations/differential-equations/):** Separation of variables, logistic growth, and Euler's method diagnostics.
+- **[Sequences and Series](/maths/5-sequences-and-series/sequences-and-series/):** Convergence tests and Taylor series diagnostics (BC only).
 
 ## Related in this track
 
@@ -27270,14 +27270,14 @@ Diagnostics are **stress tests** for your understanding. Unlike practice exams t
 ---
 
 ## Differential Equations
-URL: https://ap.wyattau.com/maths/4-differential-equations/4_differential-equations/
+URL: https://ap.wyattau.com/maths/4-differential-equations/differential-equations/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "4 Differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations"}, {"name": "4_differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations/4_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "4 Differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations"}, {"name": "4_differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations/differential-equations"}]
 }
 </script>
 
@@ -28155,7 +28155,7 @@ Euler's method approximation: $y(2) \approx 1.5$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "4 Differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations"}, {"name": "4_differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations/4_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "4 Differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations"}, {"name": "4_differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations/differential-equations"}]
 }
 </script>
 
@@ -28194,11 +28194,11 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Derivatives](/maths/2-derivatives/2_derivatives/) -- Solving differential equations requires mastery of differentiation techniques including chain rule and implicit differentiation.
-- [Integrals](/maths/3-integrals/3_integrals/) -- Separable differential equations are solved by integrating both sides, making integration essential to the topic.
-- [Sequences and Series](/maths/5-sequences-and-series/5_sequences-and-series/) -- Power series solutions to differential equations connect the two topics through Taylor and Maclaurin series.
-- **[AP Physics, Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/):** Newton's second law F = ma is a second-order differential equation, solving for position from force requires differential equations.
-- **[AP Physics, Circuits](/physics/7-circuits/7_circuits/):** RC and LR circuits are governed by first-order differential equations describing charge and current over time.
+- [Derivatives](/maths/2-derivatives/derivatives/) -- Solving differential equations requires mastery of differentiation techniques including chain rule and implicit differentiation.
+- [Integrals](/maths/3-integrals/integrals/) -- Separable differential equations are solved by integrating both sides, making integration essential to the topic.
+- [Sequences and Series](/maths/5-sequences-and-series/sequences-and-series/) -- Power series solutions to differential equations connect the two topics through Taylor and Maclaurin series.
+- **[AP Physics, Newton's Laws](/physics/2-newtons-laws/newtons-laws/):** Newton's second law F = ma is a second-order differential equation, solving for position from force requires differential equations.
+- **[AP Physics, Circuits](/physics/7-circuits/circuits/):** RC and LR circuits are governed by first-order differential equations describing charge and current over time.
 
 ---
 
@@ -28570,11 +28570,11 @@ exam. The content follows the College Board's course framework and mathematical 
 
 ## Topics
 
-- **[1. Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/)**
-- **[2. Derivatives](/maths/2-derivatives/2_derivatives/)**
-- **[3. Integrals](/maths/3-integrals/3_integrals/)**
-- **[4. Differential Equations](/maths/4-differential-equations/4_differential-equations/)**
-- **[5. Sequences and Series](/maths/5-sequences-and-series/5_sequences-and-series/)**
+- **[1. Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/)**
+- **[2. Derivatives](/maths/2-derivatives/derivatives/)**
+- **[3. Integrals](/maths/3-integrals/integrals/)**
+- **[4. Differential Equations](/maths/4-differential-equations/differential-equations/)**
+- **[5. Sequences and Series](/maths/5-sequences-and-series/sequences-and-series/)**
 
 ## Topics Covered
 
@@ -28682,7 +28682,7 @@ Each page in this section includes:
 ---
 
 ## Integrals
-URL: https://ap.wyattau.com/maths/3-integrals/3_integrals/
+URL: https://ap.wyattau.com/maths/3-integrals/integrals/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -29522,23 +29522,23 @@ theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Derivatives](/maths/2-derivatives/2_derivatives/) -- Integration is the reverse of differentiation, and the fundamental theorem of calculus connects the two.
-- [Differential Equations](/maths/4-differential-equations/4_differential-equations/) -- Solving separable differential equations requires integrating both sides of the equation.
-- [Sequences and Series](/maths/5-sequences-and-series/5_sequences-and-series/) -- Improper integrals and convergence of series share the same mathematical framework.
-- **[AP Physics, Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Work is defined as the integral of force over displacement, making integration essential for energy analysis.
-- **[AP Physics, Circuits](/physics/7-circuits/7_circuits/):** Charge flow in circuits is the integral of current over time, connecting integral calculus to electrical analysis.
+- [Derivatives](/maths/2-derivatives/derivatives/) -- Integration is the reverse of differentiation, and the fundamental theorem of calculus connects the two.
+- [Differential Equations](/maths/4-differential-equations/differential-equations/) -- Solving separable differential equations requires integrating both sides of the equation.
+- [Sequences and Series](/maths/5-sequences-and-series/sequences-and-series/) -- Improper integrals and convergence of series share the same mathematical framework.
+- **[AP Physics, Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Work is defined as the integral of force over displacement, making integration essential for energy analysis.
+- **[AP Physics, Circuits](/physics/7-circuits/circuits/):** Charge flow in circuits is the integral of current over time, connecting integral calculus to electrical analysis.
 
 ---
 
 ## Limits And Continuity
-URL: https://ap.wyattau.com/maths/1-limits-and-continuity/1_limits-and-continuity/
+URL: https://ap.wyattau.com/maths/1-limits-and-continuity/limits-and-continuity/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "1 Limits And Continuity", "url": "https://ap.wyattau.com/maths/1-limits-and-continuity"}, {"name": "1_limits And Continuity", "url": "https://ap.wyattau.com/maths/1-limits-and-continuity/1_limits-and-continuity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "1 Limits And Continuity", "url": "https://ap.wyattau.com/maths/1-limits-and-continuity"}, {"name": "1_limits And Continuity", "url": "https://ap.wyattau.com/maths/1-limits-and-continuity/limits-and-continuity"}]
 }
 </script>
 
@@ -30415,7 +30415,7 @@ By the Squeeze Theorem: $\displaystyle\lim_{x \to 0} x^2 \sin\!\left(\frac{1}{x}
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "1 Limits And Continuity", "url": "https://ap.wyattau.com/maths/1-limits-and-continuity"}, {"name": "1_limits And Continuity", "url": "https://ap.wyattau.com/maths/1-limits-and-continuity/1_limits-and-continuity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "1 Limits And Continuity", "url": "https://ap.wyattau.com/maths/1-limits-and-continuity"}, {"name": "1_limits And Continuity", "url": "https://ap.wyattau.com/maths/1-limits-and-continuity/limits-and-continuity"}]
 }
 </script>
 
@@ -30457,23 +30457,23 @@ linked above.
 
 ## Cross-References
 
-- [Derivatives](/maths/2-derivatives/2_derivatives/) -- The derivative is defined as a limit of a difference quotient, making limits the foundation of differential calculus.
-- [Integrals](/maths/3-integrals/3_integrals/) -- The definite integral is defined as a limit of Riemann sums, connecting limits to the accumulation of quantities.
-- [Sequences and Series](/maths/5-sequences-and-series/5_sequences-and-series/) -- Convergence of sequences and series relies on the same limit concepts that underpin continuity.
-- **[AP Physics, Kinematics](/physics/1-kinematics/1_kinematics/):** Instantaneous velocity and acceleration are defined as limits of average velocity and acceleration over shrinking time intervals.
-- **[AP Physics, Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** The work integral is defined as a limit of Riemann sums, directly applying limit concepts to physical quantities.
+- [Derivatives](/maths/2-derivatives/derivatives/) -- The derivative is defined as a limit of a difference quotient, making limits the foundation of differential calculus.
+- [Integrals](/maths/3-integrals/integrals/) -- The definite integral is defined as a limit of Riemann sums, connecting limits to the accumulation of quantities.
+- [Sequences and Series](/maths/5-sequences-and-series/sequences-and-series/) -- Convergence of sequences and series relies on the same limit concepts that underpin continuity.
+- **[AP Physics, Kinematics](/physics/1-kinematics/kinematics/):** Instantaneous velocity and acceleration are defined as limits of average velocity and acceleration over shrinking time intervals.
+- **[AP Physics, Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** The work integral is defined as a limit of Riemann sums, directly applying limit concepts to physical quantities.
 
 ---
 
 ## Sequences And Series
-URL: https://ap.wyattau.com/maths/5-sequences-and-series/5_sequences-and-series/
+URL: https://ap.wyattau.com/maths/5-sequences-and-series/sequences-and-series/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "5 Sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series"}, {"name": "5_sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series/5_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "5 Sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series"}, {"name": "5_sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series/sequences-and-series"}]
 }
 </script>
 
@@ -31295,7 +31295,7 @@ $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n(n+1)} = \lim_{N \to \infty} \left(1
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "5 Sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series"}, {"name": "5_sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series/5_sequences-and-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "5 Sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series"}, {"name": "5_sequences And Series", "url": "https://ap.wyattau.com/maths/5-sequences-and-series/sequences-and-series"}]
 }
 </script>
 
@@ -31334,25 +31334,25 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/) -- Convergence of sequences and series is defined using the same limit concepts as continuity.
-- [Derivatives](/maths/2-derivatives/2_derivatives/) -- Taylor and Maclaurin series express functions as infinite sums of derivative-based terms.
-- [Integrals](/maths/3-integrals/3_integrals/) -- Term-by-term integration of power series connects series convergence to integral calculus.
-- **[AP Physics, Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Series expansions approximate work and energy calculations when closed-form integrals are unavailable.
-- **[AP Physics, Kinematics](/physics/1-kinematics/1_kinematics/):** Taylor series approximate position and velocity functions, enabling linearisation of complex motions near a point.
+- [Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/) -- Convergence of sequences and series is defined using the same limit concepts as continuity.
+- [Derivatives](/maths/2-derivatives/derivatives/) -- Taylor and Maclaurin series express functions as infinite sums of derivative-based terms.
+- [Integrals](/maths/3-integrals/integrals/) -- Term-by-term integration of power series connects series convergence to integral calculus.
+- **[AP Physics, Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Series expansions approximate work and energy calculations when closed-form integrals are unavailable.
+- **[AP Physics, Kinematics](/physics/1-kinematics/kinematics/):** Taylor series approximate position and velocity functions, enabling linearisation of complex motions near a point.
 
 ## Physics
 
 ---
 
 ## Circuits
-URL: https://ap.wyattau.com/physics/7-circuits/7_circuits/
+URL: https://ap.wyattau.com/physics/7-circuits/circuits/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "7 Circuits", "url": "https://ap.wyattau.com/physics/7-circuits"}, {"name": "7_circuits", "url": "https://ap.wyattau.com/physics/7-circuits/7_circuits"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "7 Circuits", "url": "https://ap.wyattau.com/physics/7-circuits"}, {"name": "7_circuits", "url": "https://ap.wyattau.com/physics/7-circuits/circuits"}]
 }
 </script>
 
@@ -31826,10 +31826,10 @@ linked above.
 
 ## Cross-References
 
-- **[Electrostatics](/physics/6-electrostatics/6_electrostatics/):** Understanding electric fields and potential is essential for circuit analysis.
-- **[Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Electrical power and energy dissipation in resistors follow the same power formulas.
-- **[Magnetism](/physics/8-magnetism/8_magnetism/):** Changing currents create magnetic fields, the bridge between circuits and magnetism.
-- **[AP Calculus, Differential Equations](/maths/4-differential-equations/4_differential-equations/):** RC and LR circuits are governed by first-order differential equations; charging and discharging capacitors follow exponential solutions derived from calculus.
+- **[Electrostatics](/physics/6-electrostatics/electrostatics/):** Understanding electric fields and potential is essential for circuit analysis.
+- **[Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Electrical power and energy dissipation in resistors follow the same power formulas.
+- **[Magnetism](/physics/8-magnetism/magnetism/):** Changing currents create magnetic fields, the bridge between circuits and magnetism.
+- **[AP Calculus, Differential Equations](/maths/4-differential-equations/differential-equations/):** RC and LR circuits are governed by first-order differential equations; charging and discharging capacitors follow exponential solutions derived from calculus.
 
 ---
 
@@ -31871,7 +31871,7 @@ the results to prioritise which topic pages to revise.
 
 export const handleComplete = (results) => { console.log("Diagnostic test completed: ", results); };
 
-<DiagnosticTest client:only="solid-js" subject="AP Physics" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic                   | Questions | Revision Guide                                                                  | | ----------------------- | --------- | ------------------------------------------------------------------------------- | | Kinematics              | 3         | [Kinematics](https://alevel.wyattau.com/maths/mechanics/01-kinematics/)                     | | Newton''s Laws           | 3         | [Newton\"s Laws](https://alevel.wyattau.com/maths/diagnostics/diag-forces-and-newtons-laws/)                | | Work, Energy, and Power | 3         | [Work, Energy, Power](https://alevel.wyattau.com/physics/mechanics/04-work-energy-power/)     | | Momentum and Impulse    | 3         | [Momentum and Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/) | | Rotational Motion       | 3         | [Rotational Motion](https://cbse.wyattau.com/physics/mechanics/03-rotational-motion/)       | | Electrostatics          | 2         | [Electrostatics](/physics/6-electrostatics/6_electrostatics/)             | | Circuits                | 2         | [Circuits](https://alevel.wyattau.com/physics/diagnostics/diag-dc-circuits/)                         | | Magnetism               | 2         | [Magnetism](https://alevel.wyattau.com/physics/diagnostics/diag-electromagnetism-unification/)                       |
+<DiagnosticTest client:only="solid-js" subject="AP Physics" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic                   | Questions | Revision Guide                                                                  | | ----------------------- | --------- | ------------------------------------------------------------------------------- | | Kinematics              | 3         | [Kinematics](https://alevel.wyattau.com/maths/mechanics/kinematics/)                     | | Newton''s Laws           | 3         | [Newton\"s Laws](https://alevel.wyattau.com/maths/diagnostics/diag-forces-and-newtons-laws/)                | | Work, Energy, and Power | 3         | [Work, Energy, Power](https://alevel.wyattau.com/physics/mechanics/work-energy-power/)     | | Momentum and Impulse    | 3         | [Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/) | | Rotational Motion       | 3         | [Rotational Motion](https://cbse.wyattau.com/physics/mechanics/rotational-motion/)       | | Electrostatics          | 2         | [Electrostatics](/physics/6-electrostatics/electrostatics/)             | | Circuits                | 2         | [Circuits](https://alevel.wyattau.com/physics/diagnostics/diag-dc-circuits/)                         | | Magnetism               | 2         | [Magnetism](https://alevel.wyattau.com/physics/diagnostics/diag-electromagnetism-unification/)                       |
 
 ## Overview
 
@@ -32042,21 +32042,21 @@ $$
 
 ## Cross-References
 
-- **[Kinematics](/physics/1-kinematics/1_kinematics/):** Position, velocity, acceleration, and projectile motion.
-- **[Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/):** Forces, free-body diagrams, and Newton's three laws.
-- **[Work, Energy, Power](/physics/3-work-energy-power/3_work-energy-power/):** Work-energy theorem, conservation of energy, and power.
+- **[Kinematics](/physics/1-kinematics/kinematics/):** Position, velocity, acceleration, and projectile motion.
+- **[Newton's Laws](/physics/2-newtons-laws/newtons-laws/):** Forces, free-body diagrams, and Newton's three laws.
+- **[Work, Energy, Power](/physics/3-work-energy-power/work-energy-power/):** Work-energy theorem, conservation of energy, and power.
 
 ---
 
 ## Electrostatics
-URL: https://ap.wyattau.com/physics/6-electrostatics/6_electrostatics/
+URL: https://ap.wyattau.com/physics/6-electrostatics/electrostatics/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "6 Electrostatics", "url": "https://ap.wyattau.com/physics/6-electrostatics"}, {"name": "6_electrostatics", "url": "https://ap.wyattau.com/physics/6-electrostatics/6_electrostatics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "6 Electrostatics", "url": "https://ap.wyattau.com/physics/6-electrostatics"}, {"name": "6_electrostatics", "url": "https://ap.wyattau.com/physics/6-electrostatics/electrostatics"}]
 }
 </script>
 
@@ -32634,10 +32634,10 @@ linked above.
 
 ## Cross-References
 
-- **[Circuits](/physics/7-circuits/7_circuits/):** Electrostatics provides the foundation for understanding how charges flow through circuits.
-- **[Magnetism](/physics/8-magnetism/8_magnetism/):** Electric and magnetic fields are unified in Maxwell's equations, electrostatics is the static limit.
-- **[Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Electric potential energy and work done by electric fields follow the same energy principles.
-- **[AP Calculus, Integrals](/maths/3-integrals/3_integrals/):** Electric potential and field from charge distributions are calculated using integrals, applying calculus to electrostatic problems.
+- **[Circuits](/physics/7-circuits/circuits/):** Electrostatics provides the foundation for understanding how charges flow through circuits.
+- **[Magnetism](/physics/8-magnetism/magnetism/):** Electric and magnetic fields are unified in Maxwell's equations, electrostatics is the static limit.
+- **[Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Electric potential energy and work done by electric fields follow the same energy principles.
+- **[AP Calculus, Integrals](/maths/3-integrals/integrals/):** Electric potential and field from charge distributions are calculated using integrals, applying calculus to electrostatic problems.
 
 ---
 
@@ -32652,7 +32652,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [1_kinematics](/physics/1-kinematics/1_kinematics/)
+- [1_kinematics](/physics/1-kinematics/kinematics/)
 
 ## Learning Objectives
 
@@ -32707,7 +32707,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [2_newtons Laws](/physics/2-newtons-laws/2_newtons-laws/)
+- [2_newtons Laws](/physics/2-newtons-laws/newtons-laws/)
 
 ## Learning Objectives
 
@@ -32762,7 +32762,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [3_work Energy Power](/physics/3-work-energy-power/3_work-energy-power/)
+- [3_work Energy Power](/physics/3-work-energy-power/work-energy-power/)
 
 ## Learning Objectives
 
@@ -32817,7 +32817,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [4_momentum And Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/)
+- [4_momentum And Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/)
 
 ## Learning Objectives
 
@@ -32872,7 +32872,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [5_rotational Motion](/physics/5-rotational-motion/5_rotational-motion/)
+- [5_rotational Motion](/physics/5-rotational-motion/rotational-motion/)
 
 ## Learning Objectives
 
@@ -32927,7 +32927,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [6_electrostatics](/physics/6-electrostatics/6_electrostatics/)
+- [6_electrostatics](/physics/6-electrostatics/electrostatics/)
 
 ## Learning Objectives
 
@@ -32982,7 +32982,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [7_circuits](/physics/7-circuits/7_circuits/)
+- [7_circuits](/physics/7-circuits/circuits/)
 
 ## Learning Objectives
 
@@ -33037,7 +33037,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Topics
 
-- [8_magnetism](/physics/8-magnetism/8_magnetism/)
+- [8_magnetism](/physics/8-magnetism/magnetism/)
 
 ## Learning Objectives
 
@@ -33104,14 +33104,14 @@ to prepare you for both the multiple-choice and free-response sections.
 
 ## Topics
 
-- **[1. Kinematics](/physics/1-kinematics/1_kinematics/)**
-- **[2. Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/)**
-- **[3. Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/)**
-- **[4. Momentum and Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/)**
-- **[5. Rotational Motion](/physics/5-rotational-motion/5_rotational-motion/)**
-- **[6. Electrostatics](/physics/6-electrostatics/6_electrostatics/)**
-- **[7. Circuits](/physics/7-circuits/7_circuits/)**
-- **[8. Magnetism](/physics/8-magnetism/8_magnetism/)**
+- **[1. Kinematics](/physics/1-kinematics/kinematics/)**
+- **[2. Newton's Laws](/physics/2-newtons-laws/newtons-laws/)**
+- **[3. Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/)**
+- **[4. Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/)**
+- **[5. Rotational Motion](/physics/5-rotational-motion/rotational-motion/)**
+- **[6. Electrostatics](/physics/6-electrostatics/electrostatics/)**
+- **[7. Circuits](/physics/7-circuits/circuits/)**
+- **[8. Magnetism](/physics/8-magnetism/magnetism/)**
 
 ## Topics Covered
 
@@ -33217,7 +33217,7 @@ Each page in this section includes:
 ---
 
 ## Kinematics
-URL: https://ap.wyattau.com/physics/1-kinematics/1_kinematics/
+URL: https://ap.wyattau.com/physics/1-kinematics/kinematics/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -34251,10 +34251,10 @@ $100 / 4 = 25 \mathrm{ s}$.
 
 ## Cross-References
 
-- [Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/) -- Forces cause acceleration, connecting kinematic descriptions of motion to the dynamics that explain why objects move.
-- [Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/) -- Kinematic equations derive from energy conservation, linking motion analysis to energy methods.
-- [Momentum and Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/) -- Impulse equals change in momentum, connecting force-time analysis to the kinematic outcomes.
-- **[AP Calculus, Derivatives](/maths/2-derivatives/2_derivatives/):** Velocity and acceleration are derivatives of position, making differentiation the mathematical tool for instantaneous rates of change in motion.
+- [Newton's Laws](/physics/2-newtons-laws/newtons-laws/) -- Forces cause acceleration, connecting kinematic descriptions of motion to the dynamics that explain why objects move.
+- [Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/) -- Kinematic equations derive from energy conservation, linking motion analysis to energy methods.
+- [Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/) -- Impulse equals change in momentum, connecting force-time analysis to the kinematic outcomes.
+- **[AP Calculus, Derivatives](/maths/2-derivatives/derivatives/):** Velocity and acceleration are derivatives of position, making differentiation the mathematical tool for instantaneous rates of change in motion.
 
 ## References
 
@@ -34267,14 +34267,14 @@ $100 / 4 = 25 \mathrm{ s}$.
 ---
 
 ## Magnetism
-URL: https://ap.wyattau.com/physics/8-magnetism/8_magnetism/
+URL: https://ap.wyattau.com/physics/8-magnetism/magnetism/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "8 Magnetism", "url": "https://ap.wyattau.com/physics/8-magnetism"}, {"name": "8_magnetism", "url": "https://ap.wyattau.com/physics/8-magnetism/8_magnetism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "8 Magnetism", "url": "https://ap.wyattau.com/physics/8-magnetism"}, {"name": "8_magnetism", "url": "https://ap.wyattau.com/physics/8-magnetism/magnetism"}]
 }
 </script>
 
@@ -35013,15 +35013,15 @@ linked above.
 
 ## Cross-References
 
-- **[Electrostatics](/physics/6-electrostatics/6_electrostatics/):** Electric charges produce electric fields; moving charges produce magnetic fields.
-- **[Circuits](/physics/7-circuits/7_circuits/):** Inductors store energy in magnetic fields; changing magnetic flux induces EMF in circuits.
-- **[Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Magnetic forces do no work on individual charges but can transfer energy between circuit elements.
-- **[AP Calculus, Integrals](/maths/3-integrals/3_integrals/):** Magnetic flux is computed as a surface integral of the magnetic field, and Faraday's law involves differentiating the flux integral, connecting magnetism to both integration and differentiation.
+- **[Electrostatics](/physics/6-electrostatics/electrostatics/):** Electric charges produce electric fields; moving charges produce magnetic fields.
+- **[Circuits](/physics/7-circuits/circuits/):** Inductors store energy in magnetic fields; changing magnetic flux induces EMF in circuits.
+- **[Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Magnetic forces do no work on individual charges but can transfer energy between circuit elements.
+- **[AP Calculus, Integrals](/maths/3-integrals/integrals/):** Magnetic flux is computed as a surface integral of the magnetic field, and Faraday's law involves differentiating the flux integral, connecting magnetism to both integration and differentiation.
 
 ---
 
 ## Momentum And Impulse
-URL: https://ap.wyattau.com/physics/4-momentum-and-impulse/4_momentum-and-impulse/
+URL: https://ap.wyattau.com/physics/4-momentum-and-impulse/momentum-and-impulse/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -35984,15 +35984,15 @@ $$
 
 ## Cross-References
 
-- **[Kinematics](/physics/1-kinematics/1_kinematics/):** Momentum conservation applies during collisions, kinematics describes the motion before and after.
-- **[Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Energy is conserved in elastic collisions; momentum is always conserved.
-- **[Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/):** Impulse is the integral of force over time, Newton's second law in momentum form.
-- **[AP Calculus, Integrals](/maths/3-integrals/3_integrals/):** Impulse is the integral of force over time, connecting the impulse-momentum theorem to integral calculus.
+- **[Kinematics](/physics/1-kinematics/kinematics/):** Momentum conservation applies during collisions, kinematics describes the motion before and after.
+- **[Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Energy is conserved in elastic collisions; momentum is always conserved.
+- **[Newton's Laws](/physics/2-newtons-laws/newtons-laws/):** Impulse is the integral of force over time, Newton's second law in momentum form.
+- **[AP Calculus, Integrals](/maths/3-integrals/integrals/):** Impulse is the integral of force over time, connecting the impulse-momentum theorem to integral calculus.
 
 ---
 
 ## Newtons Laws
-URL: https://ap.wyattau.com/physics/2-newtons-laws/2_newtons-laws/
+URL: https://ap.wyattau.com/physics/2-newtons-laws/newtons-laws/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -36947,15 +36947,15 @@ pair.
 
 ## Cross-References
 
-- [Kinematics](/physics/1-kinematics/1_kinematics/) -- Newton's laws explain the forces that cause the motion described by kinematic equations.
-- [Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/) -- The work-energy theorem connects force and displacement to energy changes.
-- [Momentum and Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/) -- Newton's second law in the form F = dp/dt directly links force to the rate of change of momentum.
-- **[AP Calculus, Differential Equations](/maths/4-differential-equations/4_differential-equations/):** Newton's second law F = ma is a second-order differential equation; solving it requires integration to find velocity and position from acceleration.
+- [Kinematics](/physics/1-kinematics/kinematics/) -- Newton's laws explain the forces that cause the motion described by kinematic equations.
+- [Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/) -- The work-energy theorem connects force and displacement to energy changes.
+- [Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/) -- Newton's second law in the form F = dp/dt directly links force to the rate of change of momentum.
+- **[AP Calculus, Differential Equations](/maths/4-differential-equations/differential-equations/):** Newton's second law F = ma is a second-order differential equation; solving it requires integration to find velocity and position from acceleration.
 
 ---
 
 ## Rotational Motion
-URL: https://ap.wyattau.com/physics/5-rotational-motion/5_rotational-motion/
+URL: https://ap.wyattau.com/physics/5-rotational-motion/rotational-motion/
 
 ------------- | ----------------------------- | --------------- | | Displacement | Angle | | |"
 date: 2026-04-14
@@ -36972,7 +36972,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "5 Rotational Motion", "url": "https://ap.wyattau.com/physics/5-rotational-motion"}, {"name": "5_rotational Motion", "url": "https://ap.wyattau.com/physics/5-rotational-motion/5_rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "5 Rotational Motion", "url": "https://ap.wyattau.com/physics/5-rotational-motion"}, {"name": "5_rotational Motion", "url": "https://ap.wyattau.com/physics/5-rotational-motion/rotational-motion"}]
 }
 </script>
 
@@ -37956,15 +37956,15 @@ Conservation: $L_f = L_i$$I_f\omega_f = 2.4$$\omega_f = 2.4/0.33 = 7.27 \mathrm{
 
 ## Cross-References
 
-- [Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/) -- Rotational dynamics extends Newton's second law to torque and angular acceleration.
-- [Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/) -- Rotational kinetic energy and rotational work parallel the translational concepts.
-- [Momentum and Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/) -- Angular momentum conservation connects rotational motion to the conservation principles.
-- **[AP Calculus, Integrals](/maths/3-integrals/3_integrals/):** Moment of inertia and rotational work are computed via integrals over continuous mass distributions, applying integration to rotational systems.
+- [Newton's Laws](/physics/2-newtons-laws/newtons-laws/) -- Rotational dynamics extends Newton's second law to torque and angular acceleration.
+- [Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/) -- Rotational kinetic energy and rotational work parallel the translational concepts.
+- [Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/) -- Angular momentum conservation connects rotational motion to the conservation principles.
+- **[AP Calculus, Integrals](/maths/3-integrals/integrals/):** Moment of inertia and rotational work are computed via integrals over continuous mass distributions, applying integration to rotational systems.
 
 ---
 
 ## Work Energy Power
-URL: https://ap.wyattau.com/physics/3-work-energy-power/3_work-energy-power/
+URL: https://ap.wyattau.com/physics/3-work-energy-power/work-energy-power/
 
 import { Aside } from '@astrojs/starlight/components';
 
@@ -38871,10 +38871,10 @@ $U = -\frac{3}{2}x^2 - y^2$), so the work depends only on the endpoints, not the
 
 ## Cross-References
 
-- **[Kinematics](/physics/1-kinematics/1_kinematics/):** Work-energy theorem connects force and displacement to changes in speed without needing time.
-- **[Momentum and Impulse](/physics/4-momentum-and-impulse/4_momentum-and-impulse/):** Work-energy and impulse-momentum are complementary approaches, energy for scalar problems, momentum for vector problems.
-- **[Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/):** Newton's second law is the foundation; work-energy is its integral form.
-- **[AP Calculus, Integrals](/maths/3-integrals/3_integrals/):** Work is defined as the integral of force over displacement, making integration the mathematical foundation of energy analysis.
+- **[Kinematics](/physics/1-kinematics/kinematics/):** Work-energy theorem connects force and displacement to changes in speed without needing time.
+- **[Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/):** Work-energy and impulse-momentum are complementary approaches, energy for scalar problems, momentum for vector problems.
+- **[Newton's Laws](/physics/2-newtons-laws/newtons-laws/):** Newton's second law is the foundation; work-energy is its integral form.
+- **[AP Calculus, Integrals](/maths/3-integrals/integrals/):** Work is defined as the integral of force over displacement, making integration the mathematical foundation of energy analysis.
 
 ## Statistics
 
@@ -38918,7 +38918,7 @@ the results to prioritise which topic pages to revise.
 
 export const handleComplete = (results) => { console.log('Diagnostic test completed:', results); };
 
-<DiagnosticTest client:only="solid-js" subject="AP Statistics" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic                   | Questions | Revision Guide                                                             | | ----------------------- | --------- | -------------------------------------------------------------------------- | | Exploring Data          | 4         | [Exploring Data](/statistics/1-exploring-data/1_exploring-data/)     | | Sampling and Experiment | 4         | Sampling | | Probability             | 4         | [Probability](https://alevel.wyattau.com/maths/statistics/03-probability/)           | | Statistical Inference   | 4         | [Inference](/statistics/4-statistical-inference/4_statistical-inference/)   | | Regression Analysis     | 4         | [Regression](https://alevel.wyattau.com/maths/diagnostics/diag-correlation-and-regression/)             |
+<DiagnosticTest client:only="solid-js" subject="AP Statistics" questions={questions} onComplete={handleComplete} />  ---  ## Topic Coverage  | Topic                   | Questions | Revision Guide                                                             | | ----------------------- | --------- | -------------------------------------------------------------------------- | | Exploring Data          | 4         | [Exploring Data](/statistics/1-exploring-data/exploring-data/)     | | Sampling and Experiment | 4         | Sampling | | Probability             | 4         | [Probability](https://alevel.wyattau.com/maths/statistics/probability/)           | | Statistical Inference   | 4         | [Inference](/statistics/4-statistical-inference/statistical-inference/)   | | Regression Analysis     | 4         | [Regression](https://alevel.wyattau.com/maths/diagnostics/diag-correlation-and-regression/)             |
 
 ## Overview
 
@@ -38966,21 +38966,21 @@ This content is regularly updated to reflect the latest specification changes an
 
 ## Cross-References
 
-- **[Exploring Data](/statistics/1-exploring-data/1_exploring-data/):** Descriptive statistics, distributions, and graphical displays.
-- **[Probability](/statistics/3-probability/3_probability/):** Random variables, distributions, and the Central Limit Theorem.
-- **[Statistical Inference](/statistics/4-statistical-inference/4_statistical-inference/):** Confidence intervals, hypothesis tests, and significance.
+- **[Exploring Data](/statistics/1-exploring-data/exploring-data/):** Descriptive statistics, distributions, and graphical displays.
+- **[Probability](/statistics/3-probability/probability/):** Random variables, distributions, and the Central Limit Theorem.
+- **[Statistical Inference](/statistics/4-statistical-inference/statistical-inference/):** Confidence intervals, hypothesis tests, and significance.
 
 ---
 
 ## Exploring Data
-URL: https://ap.wyattau.com/statistics/1-exploring-data/1_exploring-data/
+URL: https://ap.wyattau.com/statistics/1-exploring-data/exploring-data/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "1 Exploring Data", "url": "https://ap.wyattau.com/statistics/1-exploring-data"}, {"name": "1_exploring Data", "url": "https://ap.wyattau.com/statistics/1-exploring-data/1_exploring-data"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "1 Exploring Data", "url": "https://ap.wyattau.com/statistics/1-exploring-data"}, {"name": "1_exploring Data", "url": "https://ap.wyattau.com/statistics/1-exploring-data/exploring-data"}]
 }
 </script>
 
@@ -39205,9 +39205,9 @@ Exploring data is about **seeing the story before computing the statistics**. A 
 
 ## Cross-References
 
-- **[Probability](/statistics/3-probability/3_probability/):** Probability distributions provide the theoretical foundation for understanding data patterns.
+- **[Probability](/statistics/3-probability/probability/):** Probability distributions provide the theoretical foundation for understanding data patterns.
 - **Statistical Inference:** Descriptive statistics from exploring data feed into inferential procedures.
-- **[Regression](/statistics/5-regression/5_regression/):** Scatterplots and correlation from exploring data are the starting point for regression analysis.
+- **[Regression](/statistics/5-regression/regression/):** Scatterplots and correlation from exploring data are the starting point for regression analysis.
 
 ---
 
@@ -39384,14 +39384,14 @@ import PracticeProblem from "@components/PracticeProblem";
 ---
 
 ## Probability
-URL: https://ap.wyattau.com/statistics/3-probability/3_probability/
+URL: https://ap.wyattau.com/statistics/3-probability/probability/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "3 Probability", "url": "https://ap.wyattau.com/statistics/3-probability"}, {"name": "3_probability", "url": "https://ap.wyattau.com/statistics/3-probability/3_probability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "3 Probability", "url": "https://ap.wyattau.com/statistics/3-probability"}, {"name": "3_probability", "url": "https://ap.wyattau.com/statistics/3-probability/probability"}]
 }
 </script>
 
@@ -39605,14 +39605,14 @@ Probability is the **mathematics of uncertainty**, it quantifies how likely even
 ---
 
 ## Regression
-URL: https://ap.wyattau.com/statistics/5-regression/5_regression/
+URL: https://ap.wyattau.com/statistics/5-regression/regression/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "5 Regression", "url": "https://ap.wyattau.com/statistics/5-regression"}, {"name": "5_regression", "url": "https://ap.wyattau.com/statistics/5-regression/5_regression"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "5 Regression", "url": "https://ap.wyattau.com/statistics/5-regression"}, {"name": "5_regression", "url": "https://ap.wyattau.com/statistics/5-regression/regression"}]
 }
 </script>
 
@@ -39831,19 +39831,19 @@ Regression analysis is about **quantifying the relationship between two quantita
 
 - **Exploring Data:** Scatterplots and correlation are the starting point for regression analysis.
 - **Statistical Inference:** Confidence intervals and hypothesis tests for regression parameters use the same inferential framework.
-- **[Probability](/statistics/3-probability/3_probability/):** The normal distribution underlies hypothesis tests for regression slope.
+- **[Probability](/statistics/3-probability/probability/):** The normal distribution underlies hypothesis tests for regression slope.
 
 ---
 
 ## Sampling And Experimentation
-URL: https://ap.wyattau.com/statistics/2-sampling-experimentation/2_sampling-and-experimentation/
+URL: https://ap.wyattau.com/statistics/2-sampling-experimentation/sampling-and-experimentation/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "2 Sampling Experimentation", "url": "https://ap.wyattau.com/statistics/2-sampling-experimentation"}, {"name": "2_sampling And Experimentation", "url": "https://ap.wyattau.com/statistics/2-sampling-experimentation/2_sampling-and-experimentation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "2 Sampling Experimentation", "url": "https://ap.wyattau.com/statistics/2-sampling-experimentation"}, {"name": "2_sampling And Experimentation", "url": "https://ap.wyattau.com/statistics/2-sampling-experimentation/sampling-and-experimentation"}]
 }
 </script>
 
@@ -40027,20 +40027,20 @@ Sampling and experimentation are about **collecting data that leads to valid con
 ## Cross-References
 
 - **Exploring Data:** Understanding data types and distributions is essential before designing studies.
-- **[Probability](/statistics/3-probability/3_probability/):** Random sampling and experimental design rely on probability concepts.
+- **[Probability](/statistics/3-probability/probability/):** Random sampling and experimental design rely on probability concepts.
 - **Statistical Inference:** The quality of inference depends entirely on how well the study was designed.
 
 ---
 
 ## Statistical Inference
-URL: https://ap.wyattau.com/statistics/4-statistical-inference/4_statistical-inference/
+URL: https://ap.wyattau.com/statistics/4-statistical-inference/statistical-inference/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "4 Statistical Inference", "url": "https://ap.wyattau.com/statistics/4-statistical-inference"}, {"name": "4_statistical Inference", "url": "https://ap.wyattau.com/statistics/4-statistical-inference/4_statistical-inference"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "4 Statistical Inference", "url": "https://ap.wyattau.com/statistics/4-statistical-inference"}, {"name": "4_statistical Inference", "url": "https://ap.wyattau.com/statistics/4-statistical-inference/statistical-inference"}]
 }
 </script>
 
@@ -40276,6 +40276,6 @@ Statistical inference is about **drawing conclusions about a population from a s
 
 ## Cross-References
 
-- **[Probability](/statistics/3-probability/3_probability/):** The Central Limit Theorem and normal distributions provide the mathematical foundation for all inference procedures.
+- **[Probability](/statistics/3-probability/probability/):** The Central Limit Theorem and normal distributions provide the mathematical foundation for all inference procedures.
 - **Exploring Data:** Understanding your data's shape and spread is essential before choosing the right inference procedure.
-- **[Regression](/statistics/5-regression/5_regression/):** Confidence intervals and hypothesis tests for slope use the same inference framework.
+- **[Regression](/statistics/5-regression/regression/):** Confidence intervals and hypothesis tests for slope use the same inference framework.

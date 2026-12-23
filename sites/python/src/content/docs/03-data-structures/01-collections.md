@@ -1083,6 +1083,6 @@ Python's built-in collections are the workhorses of data manipulation. Lists are
 
 ## Cross-References
 
-- [Dicts, Sets, and Counter](https://languages.wyattau.com/python/03-data-structures/02-dicts-sets-counter/)
+- [Dicts, Sets, and Counter](https://languages.wyattau.com/python/03-data-structures/dicts-sets-counter/)
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
-- [Generators and Iterators](https://languages.wyattau.com/python/02-fundamentals/04-generators-and-iterators/)
+- [Generators and Iterators](https://languages.wyattau.com/python/02-fundamentals/generators-and-iterators/)

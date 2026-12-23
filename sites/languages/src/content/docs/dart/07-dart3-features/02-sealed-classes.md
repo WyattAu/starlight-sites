@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "07 Dart3 Features", "url": "https://languages.wyattau.com/dart/07-dart3-features"}, {"name": "02 Sealed Classes", "url": "https://languages.wyattau.com/dart/07-dart3-features/02-sealed-classes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "07 Dart3 Features", "url": "https://languages.wyattau.com/dart/07-dart3-features"}, {"name": "02 Sealed Classes", "url": "https://languages.wyattau.com/dart/07-dart3-features/sealed-classes"}]
 }
 </script>
 
@@ -1122,10 +1122,10 @@ implementation, and key applications.
 ## See Also
 
 - [Dart3 Features](./)
-- [Pattern Matching](/dart/07-dart3-features/01-pattern-matching/)
-- [Class Modifiers](/dart/07-dart3-features/03-class-modifiers/)
+- [Pattern Matching](/dart/07-dart3-features/pattern-matching/)
+- [Class Modifiers](/dart/07-dart3-features/class-modifiers/)
 
 ## Related in this track
 
-- [Class Modifiers](/dart/07-dart3-features/03-class-modifiers/)
-- [Pattern Matching](/dart/07-dart3-features/01-pattern-matching/)
+- [Class Modifiers](/dart/07-dart3-features/class-modifiers/)
+- [Pattern Matching](/dart/07-dart3-features/pattern-matching/)

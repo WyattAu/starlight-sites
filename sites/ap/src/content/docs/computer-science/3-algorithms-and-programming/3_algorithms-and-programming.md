@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "3 Algorithms And Programming", "url": "https://ap.wyattau.com/computer-science/3-algorithms-and-programming"}, {"name": "3_algorithms And Programming", "url": "https://ap.wyattau.com/computer-science/3-algorithms-and-programming/3_algorithms-and-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Computer Science", "url": "https://ap.wyattau.com/computer-science"}, {"name": "3 Algorithms And Programming", "url": "https://ap.wyattau.com/computer-science/3-algorithms-and-programming"}, {"name": "3_algorithms And Programming", "url": "https://ap.wyattau.com/computer-science/3-algorithms-and-programming/algorithms-and-programming"}]
 }
 </script>
 
@@ -902,6 +902,6 @@ linked above.
 
 ## Cross-References
 
-- [Computational Thinking](/computer-science/1-computational-thinking/1_computational-thinking/) -- Algorithm design applies the decomposition and pattern recognition principles of computational thinking.
-- [Computing Systems](/computer-science/2-computing-systems/2_computing-systems/) -- Hardware architecture and memory models influence how algorithms are implemented and optimised.
-- [Data Analysis](/computer-science/4-data-analysis/4_data-analysis/) -- Algorithms for sorting and searching are applied to data sets analysed using statistical methods.
+- [Computational Thinking](/computer-science/1-computational-thinking/computational-thinking/) -- Algorithm design applies the decomposition and pattern recognition principles of computational thinking.
+- [Computing Systems](/computer-science/2-computing-systems/computing-systems/) -- Hardware architecture and memory models influence how algorithms are implemented and optimised.
+- [Data Analysis](/computer-science/4-data-analysis/data-analysis/) -- Algorithms for sorting and searching are applied to data sets analysed using statistical methods.

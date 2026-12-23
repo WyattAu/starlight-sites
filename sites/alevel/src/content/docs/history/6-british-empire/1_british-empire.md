@@ -16,7 +16,7 @@ description: "A-Level History The British Empire c1688-1763 notes covering key d
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "6 British Empire", "url": "https://alevel.wyattau.com/history/6-british-empire"}, {"name": "1_british Empire", "url": "https://alevel.wyattau.com/history/6-british-empire/1_british-empire"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "6 British Empire", "url": "https://alevel.wyattau.com/history/6-british-empire"}, {"name": "1_british Empire", "url": "https://alevel.wyattau.com/history/6-british-empire/british-empire"}]
 }
 </script>
 
@@ -365,5 +365,5 @@ documents.
 ## Cross-References
 
 - **[Source Analysis](/history/diagnostics/diag-source-analysis/):** Source analysis skills support historical study
-- **[Essay Techniques](/history/11-essay-techniques/1_essay_techniques/):** Essay writing is essential for history
-- **[Tudor England](/history/2-tudor-england/1_tudor-england/):** Tudor period provides rich historical material
+- **[Essay Techniques](/history/11-essay-techniques/essay_techniques/):** Essay writing is essential for history
+- **[Tudor England](/history/2-tudor-england/tudor-england/):** Tudor period provides rich historical material

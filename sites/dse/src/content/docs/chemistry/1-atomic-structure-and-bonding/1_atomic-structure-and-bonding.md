@@ -10,7 +10,7 @@ description: "Study notes for Chemistry - Atomic Structure and Bonding with work
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -79,7 +79,7 @@ Relative abundance. For singly charged ions, $m/z$ equals the relative isotopic 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -145,7 +145,7 @@ extra Stability.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -225,7 +225,7 @@ Bond.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -278,7 +278,7 @@ Formula: $\mathrm{MgO}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -410,7 +410,7 @@ delocalised electron (from the $p_z$ orbital) that is free to move within the la
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -490,7 +490,7 @@ $\mathrm{H}_2\mathrm{S}$ Resulting in a higher boiling point for water.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -537,7 +537,7 @@ Examples: steel (Fe + C), brass (Cu + Zn), bronze (Cu + Sn), solder (Sn + Pb)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -573,7 +573,7 @@ Examples: steel (Fe + C), brass (Cu + Zn), bronze (Cu + Sn), solder (Sn + Pb)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -636,7 +636,7 @@ of energy, hence the very high melting point.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -724,7 +724,7 @@ reactions involving liquids Or solids because they only account for gaseous stat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -783,7 +783,7 @@ Factors affecting lattice energy:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -837,7 +837,7 @@ relative stability compared to $\mathrm{Fe}^{2+}$ ($3d^6$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -886,7 +886,7 @@ Atomic radius decreases across the period because increasing nuclear charge pull
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -960,7 +960,7 @@ is much stronger than dipole-dipole interactions, so propan-1-ol has a higher bo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -1041,7 +1041,7 @@ $3d^{10}$ configuration.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 
@@ -1183,7 +1183,7 @@ extremely hard.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding"}, {"name": "1_atomic Structure And Bonding", "url": "https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding"}]
 }
 </script>
 

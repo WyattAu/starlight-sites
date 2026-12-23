@@ -12,7 +12,7 @@ description: "A-Level Geography Water and Carbon Cycles notes covering key defin
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -33,7 +33,7 @@ interact and respond to change.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -73,7 +73,7 @@ interact and respond to change.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -162,7 +162,7 @@ is at field capacity.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -230,7 +230,7 @@ lithosphere:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -261,7 +261,7 @@ lithosphere:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -298,7 +298,7 @@ lithosphere:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -325,7 +325,7 @@ Rising global temperatures affect both cycles:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -374,7 +374,7 @@ restoration to slow runoff and increase infiltration.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -389,7 +389,7 @@ Think of the water cycle as a giant conveyor belt driven by solar energy. The su
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -415,7 +415,7 @@ Think of the water cycle as a giant conveyor belt driven by solar energy. The su
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -476,7 +476,7 @@ the ocean's buffering capacity, potentially weakening its future role as a carbo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -503,7 +503,7 @@ the ocean's buffering capacity, potentially weakening its future role as a carbo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/1_water-and-carbon-cycles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "1_water And Carbon Cycles", "url": "https://alevel.wyattau.com/geography/1-physical-geography/water-and-carbon-cycles"}]
 }
 </script>
 
@@ -515,10 +515,10 @@ the ocean's buffering capacity, potentially weakening its future role as a carbo
 
 - **[Physical Geography](/geography/flashcards-physical-geography/):** Physical geography studies natural Earth processes
 - **[Human Geography](/geography/flashcards-human-geography/):** Human geography studies people-environment interactions
-- **[Fieldwork](/geography/3-fieldwork/1_fieldwork-methodology/):** Fieldwork methods apply to geographic study
+- **[Fieldwork](/geography/3-fieldwork/fieldwork-methodology/):** Fieldwork methods apply to geographic study
 
 ## Related in this track
 
-- [Coastal Systems and Landscapes](/geography/1-physical-geography/2_coastal-systems/)
-- [Glacial Systems and Landscapes](/geography/1-physical-geography/3_glacial-systems/)
-- [Hazards](/geography/1-physical-geography/4_hazards/)
+- [Coastal Systems and Landscapes](/geography/1-physical-geography/coastal-systems/)
+- [Glacial Systems and Landscapes](/geography/1-physical-geography/glacial-systems/)
+- [Hazards](/geography/1-physical-geography/hazards/)

@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -32,7 +32,7 @@ and HL, with eigenvalues and diagonalisation appearing exclusively at HL.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -181,7 +181,7 @@ Check: $S + K = \begin{pmatrix} 3 & 5 \\ 1 & 2 \end{pmatrix} = A$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -290,7 +290,7 @@ So $\det(A) = -3$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -434,7 +434,7 @@ So $x = \frac{11}{5}$ and $y = \frac{6}{5}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -651,7 +651,7 @@ This extends to $3 \times 3$ matrices where $|\det(M)|$ is the volume scale fact
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -904,7 +904,7 @@ $= \begin{pmatrix} \frac{6282}{3} & \frac{3093}{3} \\ \frac{6186}{3} & \frac{318
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -1187,7 +1187,7 @@ that can be chosen orthonormal.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -1255,7 +1255,7 @@ The eigenvectors are perpendicular (as expected for a symmetric matrix).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "3 Geometry And Trigonometry", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry"}, {"name": "3_matrices And Transformations", "url": "https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations"}]
 }
 </script>
 
@@ -1647,7 +1647,7 @@ A matrix is a machine that transforms space. It stretches, rotates, reflects, an
 | Topic      | Site    | Link                                                                                                    |
 | ---------- | ------- | ------------------------------------------------------------------------------------------------------- |
 | [Matrices] | A-Level | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/further-maths/pure-mathematics/02-matrices) |
-| [Matrices] | IB      | [View](https://ib.wyattau.com/maths/3-geometry-and-trigonometry/3_matrices-and-transformations/) |
+| [Matrices] | IB      | [View](https://ib.wyattau.com/maths/3-geometry-and-trigonometry/matrices-and-transformations/) |
 
 </div>
 
@@ -1660,5 +1660,5 @@ linked above.
 ## See Also
 
 - [Geometry And Trigonometry](./)
-- [Trigonometry](/maths/3-geometry-and-trigonometry/1_trigonometry/)
-- [Vectors](/maths/3-geometry-and-trigonometry/2_vectors/)
+- [Trigonometry](/maths/3-geometry-and-trigonometry/trigonometry/)
+- [Vectors](/maths/3-geometry-and-trigonometry/vectors/)

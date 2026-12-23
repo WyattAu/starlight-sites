@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -107,7 +107,7 @@ Pairs away from the central atom, reducing repulsion and **decreasing** bond ang
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -196,7 +196,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -273,7 +273,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -328,7 +328,7 @@ electrostatic attraction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -390,7 +390,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -480,7 +480,7 @@ This is in the infrared region.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -702,7 +702,7 @@ Point, hardness, and tensile strength compared to sodium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -748,7 +748,7 @@ Point, hardness, and tensile strength compared to sodium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -796,7 +796,7 @@ Point, hardness, and tensile strength compared to sodium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -971,7 +971,7 @@ when Born-Haber data are unavailable.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -1056,7 +1056,7 @@ from the value in methane.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
@@ -1099,20 +1099,20 @@ from the value in methane.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/2_chemical-bonding-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "4 Chemical Bonding", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding"}, {"name": "2_chemical Bonding Advanced", "url": "https://ib.wyattau.com/chemistry/4-chemical-bonding/chemical-bonding-advanced"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Atomic structure and electron configurations** → Review
-  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/1_atomic-theory/)
+  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/atomic-theory/)
 - **States of matter and physical properties** → Review
-  [..../1-stoichiometry/2_states-of-matter](/chemistry/1-stoichiometry/2_states-of-matter/)
+  [..../1-stoichiometry/2_states-of-matter](/chemistry/1-stoichiometry/states-of-matter/)
 - **Periodic trends in electronegativity** → Review
-  [..../3-periodicity/1_periodicity](/chemistry/3-periodicity/1_periodicity/)
+  [..../3-periodicity/1_periodicity](/chemistry/3-periodicity/periodicity/)
 - **Organic molecular geometry** → Review
-  [..../10-organic-chemistry/2_organic-chemistry-advanced](/chemistry/10-organic-chemistry/2_organic-chemistry-advanced/)
+  [..../10-organic-chemistry/2_organic-chemistry-advanced](/chemistry/10-organic-chemistry/organic-chemistry-advanced/)
 
 ## Summary
 

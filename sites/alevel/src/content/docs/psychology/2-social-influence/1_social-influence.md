@@ -16,7 +16,7 @@ description: "A-Level Psychology Social Influence notes covering key definitions
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "2 Social Influence", "url": "https://alevel.wyattau.com/psychology/2-social-influence"}, {"name": "1_social Influence", "url": "https://alevel.wyattau.com/psychology/2-social-influence/1_social-influence"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "2 Social Influence", "url": "https://alevel.wyattau.com/psychology/2-social-influence"}, {"name": "1_social Influence", "url": "https://alevel.wyattau.com/psychology/2-social-influence/social-influence"}]
 }
 </script>
 
@@ -421,5 +421,5 @@ Our minds are prediction machines, constantly building models of the world to gu
 ## Cross-References
 
 - [Research Methods](https://ib.wyattau.com/psychology/research-methods/)
-- [Approaches in Psychology](/psychology/6-approaches/1_approaches-in-psychology/)
-- [Biopsychology](/psychology/7-biopsychology/1_biopsychology/)
+- [Approaches in Psychology](/psychology/6-approaches/approaches-in-psychology/)
+- [Biopsychology](/psychology/7-biopsychology/biopsychology/)

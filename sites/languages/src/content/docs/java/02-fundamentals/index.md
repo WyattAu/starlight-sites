@@ -13,9 +13,9 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Types And Variables](/java/02-fundamentals/01-types-and-variables/)
-- [Control Flow](/java/02-fundamentals/02-control-flow/)
-- [Strings](/java/02-fundamentals/03-strings/)
+- [Types And Variables](/java/02-fundamentals/types-and-variables/)
+- [Control Flow](/java/02-fundamentals/control-flow/)
+- [Strings](/java/02-fundamentals/strings/)
 
 ## Learning Objectives
 

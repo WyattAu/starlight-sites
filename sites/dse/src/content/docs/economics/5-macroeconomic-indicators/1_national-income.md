@@ -13,7 +13,7 @@ categories: "- DSE - Economics"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -99,7 +99,7 @@ after paying taxes. It is the most relevant measure for analysing household beha
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -181,7 +181,7 @@ Output did not grow in real terms; the entire increase in nominal GDP was due to
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -303,7 +303,7 @@ Alternatively, value of final output (car) = USD 20,000. Same result.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -331,7 +331,7 @@ However, GDP per capita is an average and can be misleading:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -394,7 +394,7 @@ though it represents a cost rather than a genuine improvement in welfare.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -513,7 +513,7 @@ Exist.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -614,7 +614,7 @@ Venezuela (2018).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -669,7 +669,7 @@ unemployment returns to `NRU` at a higher inflation rate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -733,7 +733,7 @@ Only technological progress and productivity improvements can drive long-run per
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -804,7 +804,7 @@ it.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -892,7 +892,7 @@ without legislative delay, unlike discretionary fiscal policy.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -954,7 +954,7 @@ without legislative delay, unlike discretionary fiscal policy.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -1212,7 +1212,7 @@ Element.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -1307,7 +1307,7 @@ CPI Overstates the true cost of living increase.
 </details>
 
 If you get this wrong, revise:
-[Measurement: Consumer Price Index (CPI)](/economics/5-macroeconomic-indicators/1_national-income/)
+[Measurement: Consumer Price Index (CPI)](/economics/5-macroeconomic-indicators/national-income/)
 
 ### Problem 4: GDP vs GNP
 
@@ -1463,7 +1463,7 @@ If you get this wrong, revise: [Automatic Stabilisers](#automatic-stabilisers)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -1523,7 +1523,7 @@ CPI $= \frac{84\,500}{75\,000} \times 100 = 112.67$. CPI inflation $= 12.67\%$.
 
 </details>
 
-If you get this wrong, revise: [GDP Deflator vs CPI](/economics/5-macroeconomic-indicators/1_national-income/)
+If you get this wrong, revise: [GDP Deflator vs CPI](/economics/5-macroeconomic-indicators/national-income/)
 
 ### Problem 10: Okun's Law and the Output Gap
 
@@ -1568,7 +1568,7 @@ from unemployment data, which is more frequently available than potential GDP es
 
 </details>
 
-If you get this wrong, revise: [Okun's Law](/economics/5-macroeconomic-indicators/1_national-income/)
+If you get this wrong, revise: [Okun's Law](/economics/5-macroeconomic-indicators/national-income/)
 
 ### Problem 11: Economic Growth Accounting
 
@@ -1629,7 +1629,7 @@ is "intensive growth," which is more sustainable in the long run but inherently 
 
 </details>
 
-If you get this wrong, revise: [Economic Growth Accounting](/economics/5-macroeconomic-indicators/1_national-income/)
+If you get this wrong, revise: [Economic Growth Accounting](/economics/5-macroeconomic-indicators/national-income/)
 
 ### Problem 12: Measuring Development -- Beyond GDP
 
@@ -1702,7 +1702,7 @@ and the 17 goals may involve trade-offs (e.g., economic growth vs environmental 
 
 </details>
 
-If you get this wrong, revise: [Development Indicators](/economics/5-macroeconomic-indicators/1_national-income/)
+If you get this wrong, revise: [Development Indicators](/economics/5-macroeconomic-indicators/national-income/)
 
 ---
 
@@ -1711,7 +1711,7 @@ If you get this wrong, revise: [Development Indicators](/economics/5-macroeconom
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/1_national-income"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "5 Macroeconomic Indicators", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators"}, {"name": "1_national Income", "url": "https://dse.wyattau.com/economics/5-macroeconomic-indicators/national-income"}]
 }
 </script>
 
@@ -1758,7 +1758,7 @@ billion. The import leakage reduces the multiplier from 4 to 1.818.
 
 </details>
 
-If you get this wrong, revise: [Circular Flow](/economics/5-macroeconomic-indicators/1_national-income/)
+If you get this wrong, revise: [Circular Flow](/economics/5-macroeconomic-indicators/national-income/)
 
 ### Problem 14: Misleading GDP Statistics
 
@@ -1799,7 +1799,7 @@ data are essential for assessing living standards.
 
 </details>
 
-If you get this wrong, revise: [Real vs Nominal](/economics/5-macroeconomic-indicators/1_national-income/)
+If you get this wrong, revise: [Real vs Nominal](/economics/5-macroeconomic-indicators/national-income/)
 
 ### Problem 15: The Green GDP Debate
 
@@ -1871,7 +1871,7 @@ _composition_ of growth matters. Policymakers should use multiple indicators (GD
 environmental quality indices) and pursue growth strategies that decouple economic activity from
 environmental damage.
 
-If you get this wrong, revise: [Green GDP and Sustainability](/economics/5-macroeconomic-indicators/1_national-income/)
+If you get this wrong, revise: [Green GDP and Sustainability](/economics/5-macroeconomic-indicators/national-income/)
 
 </details>
 
@@ -1900,7 +1900,7 @@ success in this subject.
 
 ## Cross-References
 
-- [Money and Banking](/economics/8-money-and-banking/1_money-and-banking/) -- Money supply and banking systems directly affect the macroeconomic indicators measured here.
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/) -- Healthcare spending and public health are components of GDP and economic output.
-- [Plant Biology](/biology/5-plant-biology/1_plant-biology/) -- Agricultural output and food production contribute to national income measures.
-- [Nuclear Physics](/physics/5-nuclear-physics/1_nuclear-physics/) -- Energy production and nuclear power investment affect economic growth indicators.
+- [Money and Banking](/economics/8-money-and-banking/money-and-banking/) -- Money supply and banking systems directly affect the macroeconomic indicators measured here.
+- [Human Physiology](/biology/4-human-physiology/human-physiology/) -- Healthcare spending and public health are components of GDP and economic output.
+- [Plant Biology](/biology/5-plant-biology/plant-biology/) -- Agricultural output and food production contribute to national income measures.
+- [Nuclear Physics](/physics/5-nuclear-physics/nuclear-physics/) -- Energy production and nuclear power investment affect economic growth indicators.

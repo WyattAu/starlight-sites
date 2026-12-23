@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/ruby/01-basics"}, {"name": "1_variables And Types", "url": "https://languages.wyattau.com/ruby/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/ruby/01-basics"}, {"name": "1_variables And Types", "url": "https://languages.wyattau.com/ruby/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -883,15 +883,15 @@ Integer("abc")     # => ArgumentError
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/ruby/01-basics"}, {"name": "1_variables And Types", "url": "https://languages.wyattau.com/ruby/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/ruby/01-basics"}, {"name": "1_variables And Types", "url": "https://languages.wyattau.com/ruby/01-basics/variables-and-types"}]
 }
 </script>
 
 ## Cross-References
 
-- [Control Flow](/ruby/02-control-flow/1_control-flow/) uses variable values and type checks in conditional branching and loop constructs.
-- [Methods and Blocks](/ruby/03-methods-blocks/1_methods-and-blocks/) demonstrates how variables are passed to methods and blocks as parameters.
-- [Ruby Introduction](/ruby/00-intro/1_ruby-intro/) provides the overview of Ruby's dynamic typing system that governs how these types behave.
+- [Control Flow](/ruby/02-control-flow/control-flow/) uses variable values and type checks in conditional branching and loop constructs.
+- [Methods and Blocks](/ruby/03-methods-blocks/methods-and-blocks/) demonstrates how variables are passed to methods and blocks as parameters.
+- [Ruby Introduction](/ruby/00-intro/ruby-intro/) provides the overview of Ruby's dynamic typing system that governs how these types behave.
 
 ## Common Mistakes
 

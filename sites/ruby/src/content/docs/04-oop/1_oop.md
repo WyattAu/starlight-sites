@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/1_oop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/oop"}]
 }
 </script>
 
@@ -966,7 +966,7 @@ end
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/1_oop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/oop"}]
 }
 </script>
 
@@ -1039,7 +1039,7 @@ result = processor.process_payment(99.99)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/1_oop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "04 Oop", "url": "https://ruby.wyattau.com/04-oop"}, {"name": "1_oop", "url": "https://ruby.wyattau.com/04-oop/oop"}]
 }
 </script>
 
@@ -1110,9 +1110,9 @@ end
 
 ## Cross-References
 
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How mixins via modules extend object behavior without inheritance
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) - How method_missing and included hooks enable dynamic class behavior
-- [Concurrency](/05-advanced/2_concurrency/) - How Ruby's GIL affects object-oriented concurrent programming
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How mixins via modules extend object behavior without inheritance
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How method_missing and included hooks enable dynamic class behavior
+- [Concurrency](/05-advanced/concurrency/) - How Ruby's GIL affects object-oriented concurrent programming
 
 ## Common Mistakes
 

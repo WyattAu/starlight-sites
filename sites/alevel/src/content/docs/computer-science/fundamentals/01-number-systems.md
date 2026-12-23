@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "01 Number Systems", "url": "https://alevel.wyattau.com/computer-science/fundamentals/01-number-systems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "01 Number Systems", "url": "https://alevel.wyattau.com/computer-science/fundamentals/number-systems"}]
 }
 </script>
 
@@ -750,13 +750,13 @@ Both inputs are negative and the result is negative, so no overflow.
 
 ## Cross-References
 
-- **[Boolean Algebra](/computer-science/fundamentals/03-boolean-algebra/):** Binary connects to logic gates
-- **[Programming](/computer-science/programming/03-data-representation-in-programming/):** Number systems determine data representation
-- **[Operating Systems](/computer-science/fundamentals/05-operating-systems/):** OS handles binary data
+- **[Boolean Algebra](/computer-science/fundamentals/boolean-algebra/):** Binary connects to logic gates
+- **[Programming](/computer-science/programming/data-representation-in-programming/):** Number systems determine data representation
+- **[Operating Systems](/computer-science/fundamentals/operating-systems/):** OS handles binary data
 
 ## Related in this track
 
-- [Boolean Algebra](/computer-science/fundamentals/03-boolean-algebra/)
-- [Computer Architecture](/computer-science/fundamentals/04-computer-architecture/)
-- [Floating Point Representation](/computer-science/fundamentals/02-floating-point/)
-- [Legal, Ethical, and Moral Issues](/computer-science/fundamentals/06-legal-ethical-moral/)
+- [Boolean Algebra](/computer-science/fundamentals/boolean-algebra/)
+- [Computer Architecture](/computer-science/fundamentals/computer-architecture/)
+- [Floating Point Representation](/computer-science/fundamentals/floating-point/)
+- [Legal, Ethical, and Moral Issues](/computer-science/fundamentals/legal-ethical-moral/)

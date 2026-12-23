@@ -13,11 +13,11 @@ This section provides study materials and resources for 1_threading_and_synchron
 
 ## Topics
 
-- [1_threads_jthread](/concurrency/1_threading_and_synchronization/1_threads_jthread/)
-- [2_data_races](/concurrency/1_threading_and_synchronization/2_data_races/)
-- [3_mutexes_deadlocks](/concurrency/1_threading_and_synchronization/3_mutexes_deadlocks/)
-- [4_condition_variables](/concurrency/1_threading_and_synchronization/4_condition_variables/)
-- [5_thread_local_storage](/concurrency/1_threading_and_synchronization/5_thread_local_storage/)
+- [1_threads_jthread](/concurrency/1_threading_and_synchronization/threads_jthread/)
+- [2_data_races](/concurrency/1_threading_and_synchronization/data_races/)
+- [3_mutexes_deadlocks](/concurrency/1_threading_and_synchronization/mutexes_deadlocks/)
+- [4_condition_variables](/concurrency/1_threading_and_synchronization/condition_variables/)
+- [5_thread_local_storage](/concurrency/1_threading_and_synchronization/thread_local_storage/)
 
 ## Learning Objectives
 

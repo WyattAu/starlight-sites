@@ -16,7 +16,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "01 Basics", "url": "https://elixir.wyattau.com/01-basics"}, {"name": "1_basics And Pattern Matching", "url": "https://elixir.wyattau.com/01-basics/1_basics-and-pattern-matching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "01 Basics", "url": "https://elixir.wyattau.com/01-basics"}, {"name": "1_basics And Pattern Matching", "url": "https://elixir.wyattau.com/01-basics/basics-and-pattern-matching"}]
 }
 </script>
 
@@ -1050,6 +1050,6 @@ The pin operator is like pointing at a value instead of replacing it. Without th
 
 ## Cross-References
 
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How pattern matching integrates with multi-clause function definitions
-- [Introduction to Elixir](/00-intro/1_elixir-intro/) - The BEAM virtual machine that underlies Elixir's type system and process model
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How immutable data and pattern matching enable safe concurrent message passing
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How pattern matching integrates with multi-clause function definitions
+- [Introduction to Elixir](/00-intro/elixir-intro/) - The BEAM virtual machine that underlies Elixir's type system and process model
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How immutable data and pattern matching enable safe concurrent message passing

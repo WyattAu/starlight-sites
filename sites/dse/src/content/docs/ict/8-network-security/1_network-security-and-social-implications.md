@@ -13,7 +13,7 @@ categories: "- DSE - ICT"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -22,7 +22,7 @@ categories: "- DSE - ICT"
 Network security is the practice of protecting systems and data from unauthorised access, damage, or theft. Malware taxonomy classifies threats by their behaviour: viruses need host files and user action, while worms spread autonomously across networks. Phishing exploits human trust rather than technical vulnerabilities, using social engineering to trick users into revealing credentials. Defence requires layered security measures combining technical controls like firewalls and encryption with human awareness training and organisational policies.
 
 This document extends the network security and social implications topics covered in
-[../4-networking-and-internet/1_internet-and-data-communications](/ict/4-networking-and-internet/1_internet-and-data-communications/)
+[../4-networking-and-internet/1_internet-and-data-communications](/ict/4-networking-and-internet/internet-and-data-communications/)
 with deeper analysis of Threats, security measures, legal frameworks, and professional
 considerations.
 
@@ -33,7 +33,7 @@ considerations.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -147,7 +147,7 @@ legitimate users.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -156,7 +156,7 @@ legitimate users.
 ### Firewalls -- Detailed Types
 
 Basic firewall concepts are in
-[../4-networking-and-internet/1_internet-and-data-communications](/ict/4-networking-and-internet/1_internet-and-data-communications/).
+[../4-networking-and-internet/1_internet-and-data-communications](/ict/4-networking-and-internet/internet-and-data-communications/).
 
 <div class="table-wrap">
 
@@ -281,7 +281,7 @@ second factor (e.g., a time-based one-time password from a phone app) to gain ac
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -354,7 +354,7 @@ Regardless of jurisdiction, all modern data protection laws share these core pri
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -430,7 +430,7 @@ Creative Commons (CC) licenses allow creators to specify how their work may be u
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -516,7 +516,7 @@ improving productivity.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -587,7 +587,7 @@ ICT infrastructure consumes significant energy:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -645,7 +645,7 @@ A computing professional confronted with an ethical dilemma should:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -703,7 +703,7 @@ A computing professional confronted with an ethical dilemma should:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -754,7 +754,7 @@ A computing professional confronted with an ethical dilemma should:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
@@ -987,12 +987,12 @@ underlying theory, practical implementation, and key applications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/1_network-security-and-social-implications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "8 Network Security", "url": "https://dse.wyattau.com/ict/8-network-security"}, {"name": "1_network Security And Social Implications", "url": "https://dse.wyattau.com/ict/8-network-security/network-security-and-social-implications"}]
 }
 </script>
 
 ## Cross-References
 
-- [Internet and Data Communications](/ict/4-networking-and-internet/1_internet-and-data-communications/) covers the network infrastructure that security measures are designed to protect.
-- [Web Development and Multimedia](/ict/7-web-and-multimedia/1_web-development-and-multimedia/) addresses the web technologies where security vulnerabilities are most commonly exploited.
-- [System Lifecycle](/ict/6-system-lifecycle/1_system-lifecycle/) incorporates security requirements into each phase of system development.
+- [Internet and Data Communications](/ict/4-networking-and-internet/internet-and-data-communications/) covers the network infrastructure that security measures are designed to protect.
+- [Web Development and Multimedia](/ict/7-web-and-multimedia/web-development-and-multimedia/) addresses the web technologies where security vulnerabilities are most commonly exploited.
+- [System Lifecycle](/ict/6-system-lifecycle/system-lifecycle/) incorporates security requirements into each phase of system development.

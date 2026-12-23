@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "3 International Economics", "url": "https://ib.wyattau.com/economics/3-international-economics"}, {"name": "2 Exchange Rates", "url": "https://ib.wyattau.com/economics/3-international-economics/2-exchange-rates"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "3 International Economics", "url": "https://ib.wyattau.com/economics/3-international-economics"}, {"name": "2 Exchange Rates", "url": "https://ib.wyattau.com/economics/3-international-economics/exchange-rates"}]
 }
 </script>
 
@@ -418,11 +418,11 @@ trade balance (after the J-curve adjustment period).
 
 ## Cross-References
 
-- **[National Income](/economics/2-macroeconomics/1-national-income/):** Exchange rates affect income
-- **[Fiscal Policy](/economics/2-macroeconomics/2-fiscal-policy/):** Policy influences exchange rates
-- **[Barriers to Growth](/economics/4-development-economics/2-barriers-to-growth/):** Volatility hinders development
+- **[National Income](/economics/2-macroeconomics/national-income/):** Exchange rates affect income
+- **[Fiscal Policy](/economics/2-macroeconomics/fiscal-policy/):** Policy influences exchange rates
+- **[Barriers to Growth](/economics/4-development-economics/barriers-to-growth/):** Volatility hinders development
 
 ## Related in this track
 
-- [Balance of Payments](/economics/3-international-economics/3-balance-of-payments/)
-- [International Trade](/economics/3-international-economics/1-trade/)
+- [Balance of Payments](/economics/3-international-economics/balance-of-payments/)
+- [International Trade](/economics/3-international-economics/trade/)

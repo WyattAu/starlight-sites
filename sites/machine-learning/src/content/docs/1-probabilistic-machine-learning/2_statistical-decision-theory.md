@@ -12,7 +12,7 @@ description: "Statistical decision theory: loss functions, risk, Bayes and minim
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "2_statistical-decision-theory", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/2_statistical-decision-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "2_statistical-decision-theory", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/statistical-decision-theory"}]
 }
 </script>
 
@@ -25,7 +25,7 @@ different losses, they rank different procedures differently, and no theorem
 declares one correct.
 
 This page sets up the framework and proves its first theorems. The prerequisite
-is [measure-theoretic probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/):
+is [measure-theoretic probability](/1-probabilistic-machine-learning/measure-theoretic-probability/):
 expectation is a Lebesgue integral, and "risk" will be an integral against the
 joint law of data and parameter.
 
@@ -379,15 +379,15 @@ and loses near the tails; no rule dominates, which is the non-comparability of
 
 ## Cross-References
 
-- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)**; expectation, independence, and Fubini, used from §2.
-- **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; Cramér–Rao and MLE, which judge the rules this page defined.
-- **[Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)**; the posterior mean as Bayes rule, computed when it cannot be integrated.
+- **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/measure-theoretic-probability/)**; expectation, independence, and Fubini, used from §2.
+- **[Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)**; Cramér–Rao and MLE, which judge the rules this page defined.
+- **[Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)**; the posterior mean as Bayes rule, computed when it cannot be integrated.
 - **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; where Bayes and classical answers meet, and where they stop.
-- **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; the same risk, but with $\theta$ replaced by a function.
+- **[Statistical Learning Theory](/1-probabilistic-machine-learning/statistical-learning-theory/)**; the same risk, but with $\theta$ replaced by a function.
 
 ## Related in this track
 
-- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)
-- [Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)
-- [Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)
-- [Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)
+- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)
+- [Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)
+- [Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)
+- [Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)

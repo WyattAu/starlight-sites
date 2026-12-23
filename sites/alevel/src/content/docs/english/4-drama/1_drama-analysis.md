@@ -16,7 +16,7 @@ description: "A-Level English Drama Analysis notes covering key definitions, cor
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "4 Drama", "url": "https://alevel.wyattau.com/english/4-drama"}, {"name": "1_drama Analysis", "url": "https://alevel.wyattau.com/english/4-drama/1_drama-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "4 Drama", "url": "https://alevel.wyattau.com/english/4-drama"}, {"name": "1_drama Analysis", "url": "https://alevel.wyattau.com/english/4-drama/drama-analysis"}]
 }
 </script>
 
@@ -332,4 +332,4 @@ dialogue could.
 
 - [Drama](./)
 - [A-Level English](/)
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "1 Periods 1 2", "url": "https://ap.wyattau.com/history/1-periods-1-2"}, {"name": "1_period 1 2", "url": "https://ap.wyattau.com/history/1-periods-1-2/1_period-1-2"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "1 Periods 1 2", "url": "https://ap.wyattau.com/history/1-periods-1-2"}, {"name": "1_period 1 2", "url": "https://ap.wyattau.com/history/1-periods-1-2/period-1-2"}]
 }
 </script>
 
@@ -190,7 +190,7 @@ Periods 1-2 (1491-1754) establish the **foundations of American diversity**. Bef
 
 ## Cross-References
 
-- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/2_periods-3-4/): Continues the narrative of colonial development into the American Revolution and early republic, building on themes of governance and colonial resistance.
-- [Period 5 (1844-1877)](/history/3-period-5/3_period-5/): Explores the consequences of slavery and westward expansion that began in the colonial period.
+- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Continues the narrative of colonial development into the American Revolution and early republic, building on themes of governance and colonial resistance.
+- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Explores the consequences of slavery and westward expansion that began in the colonial period.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your knowledge of colonial American history and identifies gaps in understanding.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides exam-style questions to reinforce your understanding of colonial America's development.

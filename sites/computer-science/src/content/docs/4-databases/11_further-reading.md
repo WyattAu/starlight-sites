@@ -13,7 +13,7 @@ description: "- Silberschatz, Korth, Sudarshan: _Database System Concepts_ (7th 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "11_further Reading", "url": "https://computer-science.wyattau.com/4-databases/11_further-reading"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "11_further Reading", "url": "https://computer-science.wyattau.com/4-databases/further-reading"}]
 }
 </script>
 
@@ -147,8 +147,8 @@ snapshot but may still see phantoms (rows appearing/disappearing in range querie
 | Topic       | Site       | Link                                                                                                       |
 | ----------- | ---------- | ---------------------------------------------------------------------------------------------------------- |
 | [Databases] | A-Level    | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/databases/01-relational-databases) |
-| [Databases] | IB         | [View](https://ib.wyattau.com/computer-science/6-resource-management/1_databases/)                  |
-| [Databases] | DSE        | [View](https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management/)                 |
+| [Databases] | IB         | [View](https://ib.wyattau.com/computer-science/6-resource-management/databases/)                  |
+| [Databases] | DSE        | [View](https://dse.wyattau.com/ict/3-programming-and-databases/data-management/)                 |
 | [Databases] | University | [View](https://computer-science.wyattau.com/)                              |
 
 </div>
@@ -185,12 +185,12 @@ snapshot but may still see phantoms (rows appearing/disappearing in range querie
 ## See Also
 
 - [Database Systems](./)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
-- [Problem Set](/4-databases/10_problem-set/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)
+- [Problem Set](/4-databases/problem-set/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Indexing](/4-databases/5_indexing/)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Indexing](/4-databases/indexing/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)

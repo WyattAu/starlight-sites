@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "03 Type Classes", "url": "https://languages.wyattau.com/haskell/03-type-classes"}, {"name": "1_type Classes", "url": "https://languages.wyattau.com/haskell/03-type-classes/1_type-classes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "03 Type Classes", "url": "https://languages.wyattau.com/haskell/03-type-classes"}, {"name": "1_type Classes", "url": "https://languages.wyattau.com/haskell/03-type-classes/type-classes"}]
 }
 </script>
 
@@ -728,4 +728,4 @@ class Hashable a where
 
 - [Type Classes](./)
 - [Haskell](/)
-- [Sealed Classes](/dart/07-dart3-features/02-sealed-classes/)
+- [Sealed Classes](/dart/07-dart3-features/sealed-classes/)

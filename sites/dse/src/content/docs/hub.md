@@ -79,18 +79,18 @@ DSE Biology covers cell biology, ecology, genetics, human physiology, plant biol
 
 ### Topic Notes
 
-- [Cell Biology and Biochemistry](/biology/1-cell-biology/1_cell-biology-and-biochemistry/), cell structure, organelles, enzyme kinetics, and bioenergetics
-- [Ecology](/biology/2-ecology/1_ecology/), ecosystems, energy flow, and nutrient cycling
-- [Biodiversity and Conservation](/biology/2-ecology/2_biodiversity-and-conservation/), species diversity, conservation strategies, and human impact
-- [Genetics](/biology/3-genetics/1_genetics/), inheritance patterns, DNA replication, and gene expression
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/), organ systems, homeostasis, and disease
-- [Human Reproduction and Homeostasis](/biology/4-human-physiology/2_human-reproduction-and-homeostasis/)
-- [Homeostasis](/biology/4-human-physiology/3_homeostasis/), feedback mechanisms and regulatory processes
-- [Plant Biology](/biology/5-plant-biology/1_plant-biology/), photosynthesis, transpiration, and plant hormones
-- [Microorganisms and Biotechnology](/biology/5-plant-biology/2_microorganisms-and-biotechnology/), applications of microorganisms and genetic engineering
-- [Evolution](/biology/6-evolution/1_evolution/), natural selection, speciation, and evidence for evolution
-- [Nervous System](/biology/7-nervous-system-and-immunology/1_nervous-system/), neurons, synapses, and neural transmission
-- [Immunology](/biology/7-nervous-system-and-immunology/2_immunology/), immune response, antibodies, and vaccination
+- [Cell Biology and Biochemistry](/biology/1-cell-biology/cell-biology-and-biochemistry/), cell structure, organelles, enzyme kinetics, and bioenergetics
+- [Ecology](/biology/2-ecology/ecology/), ecosystems, energy flow, and nutrient cycling
+- [Biodiversity and Conservation](/biology/2-ecology/biodiversity-and-conservation/), species diversity, conservation strategies, and human impact
+- [Genetics](/biology/3-genetics/genetics/), inheritance patterns, DNA replication, and gene expression
+- [Human Physiology](/biology/4-human-physiology/human-physiology/), organ systems, homeostasis, and disease
+- [Human Reproduction and Homeostasis](/biology/4-human-physiology/human-reproduction-and-homeostasis/)
+- [Homeostasis](/biology/4-human-physiology/homeostasis/), feedback mechanisms and regulatory processes
+- [Plant Biology](/biology/5-plant-biology/plant-biology/), photosynthesis, transpiration, and plant hormones
+- [Microorganisms and Biotechnology](/biology/5-plant-biology/microorganisms-and-biotechnology/), applications of microorganisms and genetic engineering
+- [Evolution](/biology/6-evolution/evolution/), natural selection, speciation, and evidence for evolution
+- [Nervous System](/biology/7-nervous-system-and-immunology/nervous-system/), neurons, synapses, and neural transmission
+- [Immunology](/biology/7-nervous-system-and-immunology/immunology/), immune response, antibodies, and vaccination
 
 ### Practice and Review
 
@@ -106,7 +106,7 @@ DSE Chemistry spans atomic structure, bonding, energetics, kinetics, equilibrium
 
 ### Topic Notes
 
-- [Atomic Structure and Bonding](/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding/), electron configuration, ionic and covalent bonding, and intermolecular forces
+- [Atomic Structure and Bonding](/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding/), electron configuration, ionic and covalent bonding, and intermolecular forces
 
 ### Practice and Review
 
@@ -122,14 +122,14 @@ DSE Economics is divided into microeconomics (individual markets, firm behaviour
 
 ### Topic Notes
 
-- [Basic Economic Concepts](/economics/1-basic-economic-concepts/1_basic-economic-concepts/), scarcity, opportunity cost, and economic systems
-- [Demand, Supply, and Markets](/economics/2-demand-supply-markets/1_demand-supply-and-markets/), market equilibrium, price controls, and elasticity
-- [Market Structure](/economics/3-market-structure/1_market-structure/), perfect competition, monopoly, and oligopoly
-- [Market Failure and Government Intervention](/economics/4-market-failure/1_market-failure-and-government-intervention/), externalities, public goods, and merit goods
-- [National Income](/economics/5-macroeconomic-indicators/1_national-income/), GDP, inflation, and unemployment
-- [Fiscal and Monetary Policy](/economics/6-government-policy/1_fiscal-and-monetary-policy/), government spending, taxation, and interest rates
-- [International Trade and Finance](/economics/7-international-trade/1_international-trade-and-finance/), trade theory, exchange rates, and balance of payments
-- [Money and Banking](/economics/8-money-and-banking/1_money-and-banking/), financial institutions, credit creation, and monetary policy
+- [Basic Economic Concepts](/economics/1-basic-economic-concepts/basic-economic-concepts/), scarcity, opportunity cost, and economic systems
+- [Demand, Supply, and Markets](/economics/2-demand-supply-markets/demand-supply-and-markets/), market equilibrium, price controls, and elasticity
+- [Market Structure](/economics/3-market-structure/market-structure/), perfect competition, monopoly, and oligopoly
+- [Market Failure and Government Intervention](/economics/4-market-failure/market-failure-and-government-intervention/), externalities, public goods, and merit goods
+- [National Income](/economics/5-macroeconomic-indicators/national-income/), GDP, inflation, and unemployment
+- [Fiscal and Monetary Policy](/economics/6-government-policy/fiscal-and-monetary-policy/), government spending, taxation, and interest rates
+- [International Trade and Finance](/economics/7-international-trade/international-trade-and-finance/), trade theory, exchange rates, and balance of payments
+- [Money and Banking](/economics/8-money-and-banking/money-and-banking/), financial institutions, credit creation, and monetary policy
 
 ### Practice and Review
 
@@ -191,17 +191,17 @@ DSE ICT covers data representation, computer systems, programming, networking, o
 
 ### Topic Notes
 
-- [Data Representation](/ict/1-data-representation/1_data-representation/), binary, data encoding, and file formats
-- [Computer Systems](/ict/2-computer-systems/1_computer-systems/), hardware, software, and operating systems
-- [Programming Fundamentals](/ict/3-programming-and-databases/1_programming-fundamentals/), variables, control structures, and algorithms
-- [Programming and Databases](/ict/3-programming-and-databases/2_programming-and-databases/), database design and SQL
-- [Data Management](/ict/3-programming-and-databases/3_data-management/), data integrity, security, and backup
-- [Internet and Data Communications](/ict/4-networking-and-internet/1_internet-and-data-communications/), networking protocols and the internet
-- [Office Automation](/ict/5-office-automation/1_office-automation/), productivity software and workflows
-- [Office Applications](/ict/5-office-automation/2_office-applications/)
-- [System Lifecycle](/ict/6-system-lifecycle/1_system-lifecycle/), SDLC, testing, and maintenance
-- [Web Development and Multimedia](/ict/7-web-and-multimedia/1_web-development-and-multimedia/), HTML, CSS, and web technologies
-- [Network Security and Social Implications](/ict/8-network-security/1_network-security-and-social-implications/), cybersecurity and ethics
+- [Data Representation](/ict/1-data-representation/data-representation/), binary, data encoding, and file formats
+- [Computer Systems](/ict/2-computer-systems/computer-systems/), hardware, software, and operating systems
+- [Programming Fundamentals](/ict/3-programming-and-databases/programming-fundamentals/), variables, control structures, and algorithms
+- [Programming and Databases](/ict/3-programming-and-databases/programming-and-databases/), database design and SQL
+- [Data Management](/ict/3-programming-and-databases/data-management/), data integrity, security, and backup
+- [Internet and Data Communications](/ict/4-networking-and-internet/internet-and-data-communications/), networking protocols and the internet
+- [Office Automation](/ict/5-office-automation/office-automation/), productivity software and workflows
+- [Office Applications](/ict/5-office-automation/office-applications/)
+- [System Lifecycle](/ict/6-system-lifecycle/system-lifecycle/), SDLC, testing, and maintenance
+- [Web Development and Multimedia](/ict/7-web-and-multimedia/web-development-and-multimedia/), HTML, CSS, and web technologies
+- [Network Security and Social Implications](/ict/8-network-security/network-security-and-social-implications/), cybersecurity and ethics
 
 ### Practice and Review
 
@@ -217,19 +217,19 @@ DSE Mathematics is divided into compulsory and extended modules. Compulsory topi
 
 ### Topic Notes, Compulsory
 
-- [Functions](/maths/compulsory/2_functions-advanced/), domains, ranges, and transformations
-- [Polynomials](/maths/compulsory/4_polynomials/), factor theorem, remainder theorem, and equations
-- [Inequalities](/maths/compulsory/5_inequalities/), linear, quadratic, and simultaneous inequalities
-- [Geometries](/maths/compulsory/8_geometries/), circles, loci, and geometric proofs
-- [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/), straight lines, distance, and midpoint
-- [Probability](/maths/compulsory/11_probability/), conditional probability and combined events
-- [Dispersion](/maths/compulsory/12_dispersion/), mean, median, standard deviation, and box plots
-- [Permutations and Combinations](/maths/compulsory/13_permutations-and-combinations/), counting principles and arrangements
+- [Functions](/maths/compulsory/functions-advanced/), domains, ranges, and transformations
+- [Polynomials](/maths/compulsory/polynomials/), factor theorem, remainder theorem, and equations
+- [Inequalities](/maths/compulsory/inequalities/), linear, quadratic, and simultaneous inequalities
+- [Geometries](/maths/compulsory/geometries/), circles, loci, and geometric proofs
+- [Coordinate Geometry](/maths/compulsory/coordinate-geometry/), straight lines, distance, and midpoint
+- [Probability](/maths/compulsory/probability/), conditional probability and combined events
+- [Dispersion](/maths/compulsory/dispersion/), mean, median, standard deviation, and box plots
+- [Permutations and Combinations](/maths/compulsory/permutations-and-combinations/), counting principles and arrangements
 
 ### Topic Notes, Extended
 
-- [Algebra and Calculus (M1)](/maths/extended/1_m1_algebra-and-calculus/), differentiation, integration, and limits
-- [Coordinate Geometry (M2)](/maths/extended/2_m2_coordinate-geometry/), parametric equations and loci
+- [Algebra and Calculus (M1)](/maths/extended/m1_algebra-and-calculus/), differentiation, integration, and limits
+- [Coordinate Geometry (M2)](/maths/extended/m2_coordinate-geometry/), parametric equations and loci
 
 ### Practice and Review
 

@@ -158,5 +158,5 @@ Physics explores the fundamental rules governing matter, energy, space, and time
 - [Fields](../fields)
 ## See also
 
-- [Measurements and Error Analysis](/physics/practical-skills/01-measurements-and-error-analysis/)
-- [Experimental Design](/physics/practical-skills/02-experimental-design/)
+- [Measurements and Error Analysis](/physics/practical-skills/measurements-and-error-analysis/)
+- [Experimental Design](/physics/practical-skills/experimental-design/)

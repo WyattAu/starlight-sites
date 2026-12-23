@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -159,7 +159,7 @@ The geographic distribution of species provides evidence for evolution:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -248,7 +248,7 @@ The fitness of a phenotype depends on its frequency in the population.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -339,7 +339,7 @@ Gene flow. Hybrid individuals have intermediate tolerance and reduced fitness in
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -410,7 +410,7 @@ vertebrates and cephalopods); convergent traits arise from different genetic mec
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -449,7 +449,7 @@ mutually exclusive.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -564,7 +564,7 @@ heterozygotes and is eliminated very slowly when rare ($\Delta q \propto q^2$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -627,7 +627,7 @@ DNA and protein sequences provide large datasets for phylogenetic analysis:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -674,7 +674,7 @@ Antibiotic resistance provides a clear, observable example of evolution by natur
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -703,7 +703,7 @@ Antibiotic resistance provides a clear, observable example of evolution by natur
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -866,7 +866,7 @@ polarising the tree.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -954,7 +954,7 @@ and reproduce, approaching a new equilibrium that depends on the mutation rate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -983,7 +983,7 @@ and reproduce, approaching a new equilibrium that depends on the mutation rate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -1054,19 +1054,19 @@ same region, construct the most parsimonious phylogenetic tree and identify the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
-- **Genetics and inheritance** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/)
+- **Genetics and inheritance** --> Review [.../3-genetics/1_genetics](/biology/3-genetics/genetics/)
 - **Molecular biology and DNA** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
-- **Ecology and populations** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/1_ecology/)
-- **Classification and taxonomy** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/1_ecology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
+- **Ecology and populations** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/ecology/)
+- **Classification and taxonomy** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/ecology/)
 - **Genetic engineering techniques** --> Review
-  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/)
+  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/)
 
 ---
 
@@ -1075,7 +1075,7 @@ same region, construct the most parsimonious phylogenetic tree and identify the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -1322,7 +1322,7 @@ disease incidence in the Recovered population. This is an example of the **found
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -1355,7 +1355,7 @@ disease incidence in the Recovered population. This is an example of the **found
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -1666,25 +1666,25 @@ and underlying genetic basis:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **Genetics and inheritance patterns**: Review
-  [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/) for Mendelian genetics, meiosis, and
+  [.../3-genetics/1_genetics](/biology/3-genetics/genetics/) for Mendelian genetics, meiosis, and
   chromosome behaviour.
 - **DNA, mutations, and molecular biology**: Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/) for
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/) for
   mutation types and DNA structure.
 - **Advanced genetics and genetic engineering**: Review
-  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/) for DNA technology, PCR,
+  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/) for DNA technology, PCR,
   and genetic modification.
-- **Ecology and populations**: Review [.../4-ecology/1_ecology](/biology/4-ecology/1_ecology/) for
+- **Ecology and populations**: Review [.../4-ecology/1_ecology](/biology/4-ecology/ecology/) for
   population dynamics, communities, and biogeography.
 - **Immunology and pathogen evolution**: Review
-  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
   for coevolution of hosts and pathogens, antigenic variation.
 
 ---
@@ -1694,7 +1694,7 @@ and underlying genetic basis:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 
@@ -1703,10 +1703,10 @@ and underlying genetic basis:
 | Topic                           | Site    | Link                                                                                                  |
 | ------------------------------- | ------- | ----------------------------------------------------------------------------------------------------- |
 | [Biodiversity and Conservation] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/biodiversity-classification-evolution) |
-| [Biodiversity and Conservation] | IB      | [View](https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution/)               |
-| [Biodiversity and Conservation] | DSE     | [View](https://dse.wyattau.com/biology/2-ecology/2_biodiversity-and-conservation/)            |
-| [Evolution]                     | IB      | [View](https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution/)               |
-| [Evolution]                     | DSE     | [View](https://dse.wyattau.com/biology/6-evolution/1_evolution/)                              |
+| [Biodiversity and Conservation] | IB      | [View](https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution/)               |
+| [Biodiversity and Conservation] | DSE     | [View](https://dse.wyattau.com/biology/2-ecology/biodiversity-and-conservation/)            |
+| [Evolution]                     | IB      | [View](https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution/)               |
+| [Evolution]                     | DSE     | [View](https://dse.wyattau.com/biology/6-evolution/evolution/)                              |
 
 </div>
 
@@ -1864,7 +1864,7 @@ provide more accurate estimates.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/1_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "5 Evolution And Biodiversity", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity"}, {"name": "1_evolution", "url": "https://ib.wyattau.com/biology/5-evolution-and-biodiversity/evolution"}]
 }
 </script>
 

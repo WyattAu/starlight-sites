@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "02 Control Flow", "url": "https://ruby.wyattau.com/02-control-flow"}, {"name": "1_control Flow", "url": "https://ruby.wyattau.com/02-control-flow/1_control-flow"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "02 Control Flow", "url": "https://ruby.wyattau.com/02-control-flow"}, {"name": "1_control Flow", "url": "https://ruby.wyattau.com/02-control-flow/control-flow"}]
 }
 </script>
 
@@ -1168,6 +1168,6 @@ Ruby's blocks are like instructions you hand to a method. You give the method a 
 
 ## Cross-References
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/) - How Ruby's truthy/falsy values affect conditional evaluation
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How blocks and procs enable functional-style control flow patterns
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) - How method_missing and eval can create custom control structures
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - How Ruby's truthy/falsy values affect conditional evaluation
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks and procs enable functional-style control flow patterns
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How method_missing and eval can create custom control structures

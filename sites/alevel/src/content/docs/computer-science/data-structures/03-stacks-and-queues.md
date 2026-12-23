@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "03 Stacks And Queues", "url": "https://alevel.wyattau.com/computer-science/data-structures/03-stacks-and-queues"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "03 Stacks And Queues", "url": "https://alevel.wyattau.com/computer-science/data-structures/stacks-and-queues"}]
 }
 </script>
 
@@ -357,7 +357,7 @@ Result: `3 4 + 5 *` ✓
 ### 4.1 Breadth-First Search
 
 BFS uses a queue to explore nodes level by level (see
-[Graphs](/computer-science/data-structures/05-graphs/)).
+[Graphs](/computer-science/data-structures/graphs/)).
 
 ### 4.2 Print Queue / Task Scheduling
 
@@ -642,7 +642,7 @@ Operators. Each operand adds 1, each operator subtracts 1 (pops 2, pushes 1). Ne
 $n - (n - 1) = 1$. Starting from an empty stack, the final stack size is $0 + 1 = 1$. $\square$
 
 For revision on complexity analysis, see
-[Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/).
+[Complexity Analysis](/computer-science/algorithms/complexity-analysis/).
 
 </details>
 
@@ -1043,13 +1043,13 @@ handled, unfair and violating the FIFO service guarantee.
 
 ## Cross-References
 
-- **[Linked Lists](/computer-science/data-structures/02-linked-lists/):** Stacks can be implemented using linked lists
-- **[Graphs](/computer-science/data-structures/05-graphs/):** BFS and DFS use queue and stack structures
-- **[Number Systems](/computer-science/fundamentals/01-number-systems/):** Stack frames use memory addresses
+- **[Linked Lists](/computer-science/data-structures/linked-lists/):** Stacks can be implemented using linked lists
+- **[Graphs](/computer-science/data-structures/graphs/):** BFS and DFS use queue and stack structures
+- **[Number Systems](/computer-science/fundamentals/number-systems/):** Stack frames use memory addresses
 
 ## Related in this track
 
-- [Arrays and Records](/computer-science/data-structures/01-arrays-and-records/)
-- [Graphs | A-Level - Wyatt's Notes](/computer-science/data-structures/05-graphs/)
-- [Hash Tables](/computer-science/data-structures/06-hash-tables/)
-- [Linked Lists](/computer-science/data-structures/02-linked-lists/)
+- [Arrays and Records](/computer-science/data-structures/arrays-and-records/)
+- [Graphs | A-Level - Wyatt's Notes](/computer-science/data-structures/graphs/)
+- [Hash Tables](/computer-science/data-structures/hash-tables/)
+- [Linked Lists](/computer-science/data-structures/linked-lists/)

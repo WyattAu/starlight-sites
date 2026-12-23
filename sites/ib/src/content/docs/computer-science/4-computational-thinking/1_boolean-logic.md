@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1108,7 +1108,7 @@ If you get this wrong, revise: [Basic Operators](#basic-operators)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1144,7 +1144,7 @@ If you get this wrong, revise: [De Morgan's Laws](#de-morgans-laws)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1180,7 +1180,7 @@ If you get this wrong, revise: [Boolean Identities](#boolean-identities-and-laws
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1252,7 +1252,7 @@ If you get this wrong, revise: [3-Variable K-Maps](#3-variable-k-map)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1301,7 +1301,7 @@ If you get this wrong, revise:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1343,7 +1343,7 @@ If you get this wrong, revise: [4-Variable K-Maps](#4-variable-k-map)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1385,7 +1385,7 @@ If you get this wrong, revise: [NAND as Universal Gate](#nand-as-a-universal-gat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1414,7 +1414,7 @@ If you get this wrong, revise: [Boolean Algebra Fundamentals](#boolean-algebra-f
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1451,7 +1451,7 @@ If you get this wrong, revise: [De Morgan's Laws](#de-morgans-laws) and
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1497,7 +1497,7 @@ If you get this wrong, revise: [Consensus Theorem](#consensus-theorem)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1543,7 +1543,7 @@ If you get this wrong, revise: [Half Adder](#half-adder)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "4 Computational Thinking", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking"}, {"name": "1_boolean Logic", "url": "https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic"}]
 }
 </script>
 
@@ -1600,7 +1600,7 @@ implementation, and key applications.
 | Topic           | Site    | Link                                                                                                     |
 | --------------- | ------- | -------------------------------------------------------------------------------------------------------- |
 | [Boolean Logic] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/fundamentals/03-boolean-algebra) |
-| [Boolean Logic] | IB      | [View](https://ib.wyattau.com/computer-science/4-computational-thinking/1_boolean-logic/)         |
+| [Boolean Logic] | IB      | [View](https://ib.wyattau.com/computer-science/4-computational-thinking/boolean-logic/)         |
 
 </div>
 
@@ -1613,5 +1613,5 @@ linked above.
 ## See Also
 
 - [Computational Thinking](./)
-- [Algorithms and Data Structures](/computer-science/4-computational-thinking/2_algorithms-and-data-structures/)
+- [Algorithms and Data Structures](/computer-science/4-computational-thinking/algorithms-and-data-structures/)
 - [IB Computer Science](/)

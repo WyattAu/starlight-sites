@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/1_ruby-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/ruby-intro"}]
 }
 </script>
 
@@ -782,7 +782,7 @@ puts result
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/1_ruby-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/ruby-intro"}]
 }
 </script>
 
@@ -833,7 +833,7 @@ puts config.to_h
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/1_ruby-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "00 Intro", "url": "https://ruby.wyattau.com/00-intro"}, {"name": "1_ruby Intro", "url": "https://ruby.wyattau.com/00-intro/ruby-intro"}]
 }
 </script>
 
@@ -884,9 +884,9 @@ puts fetch_with_retry(99)
 
 ## Cross-References
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/) - Ruby's dynamic type system and variable scoping rules
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How blocks, procs, and closures form Ruby's functional capabilities
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - Ruby's object model where everything is an object
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - Ruby's dynamic type system and variable scoping rules
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks, procs, and closures form Ruby's functional capabilities
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - Ruby's object model where everything is an object
 
 ## Common Mistakes
 

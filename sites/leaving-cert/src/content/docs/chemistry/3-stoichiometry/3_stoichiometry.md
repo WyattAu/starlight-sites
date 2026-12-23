@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -394,7 +394,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -486,7 +486,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -554,7 +554,7 @@ Ratio: $1 : 4 : 1$. Empirical formula: $\mathrm{NH_4\mathrm{Cl}}$ (ammonium chlo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -614,7 +614,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -688,7 +688,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -723,7 +723,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -749,7 +749,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -787,7 +787,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -838,7 +838,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -898,7 +898,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Chemistry", "url": "https://leaving-cert.wyattau.com/chemistry"}, {"name": "3 Stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry"}, {"name": "3_stoichiometry", "url": "https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry"}]
 }
 </script>
 
@@ -960,7 +960,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 
 ## Cross-References
 
-- [1 Atomic Structure](/chemistry/1-atomic-structure/1_atomic-structure/)
-- [2 Bonding](/chemistry/2-bonding/2_bonding/)
-- [1 Cell](/biology/1-cell/1_cell/)
-- [2 Ecology](/biology/2-ecology/2_ecology/)
+- [1 Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/)
+- [2 Bonding](/chemistry/2-bonding/bonding/)
+- [1 Cell](/biology/1-cell/cell/)
+- [2 Ecology](/biology/2-ecology/ecology/)

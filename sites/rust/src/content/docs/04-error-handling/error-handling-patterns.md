@@ -1012,7 +1012,7 @@ Error handling patterns in Rust are about designing APIs that make failure modes
 
 ## Cross-References
 
-- [Error Handling](https://dart.wyattau.com/08-error-handling/)
+- [Error Handling](https://dart.wyattau.com/error-handling/)
 - [Traits and Generics](https://languages.wyattau.com/rust/05-traits-generics/traits-and-generics/)
 - [Cargo and Ecosystem](https://languages.wyattau.com/rust/07-cargo-ecosystem/cargo-and-ecosystem/)
 ## See also

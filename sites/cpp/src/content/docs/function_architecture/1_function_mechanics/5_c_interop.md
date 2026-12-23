@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "5_c_interop", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/5_c_interop"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Function_architecture", "url": "https://cpp.wyattau.com/function_architecture"}, {"name": "1_function_mechanics", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics"}, {"name": "5_c_interop", "url": "https://cpp.wyattau.com/function_architecture/1_function_mechanics/c_interop"}]
 }
 </script>
 
@@ -770,8 +770,8 @@ Static initialization order problem entirely.
 
 ## See Also
 
-- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/2_calling_conventions/)
-- [Type Erasure](/function_architecture/1_function_mechanics/4_type_erasure/)
+- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/calling_conventions/)
+- [Type Erasure](/function_architecture/1_function_mechanics/type_erasure/)
 
 ## Intuition
 
@@ -805,7 +805,7 @@ linked above.
 
 ## Related in this track
 
-- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/2_calling_conventions/)
-- [Lambda Expressions, Capture Layouts and Closure Types](/function_architecture/1_function_mechanics/3_lambdas/)
-- [Overload Resolution](/function_architecture/1_function_mechanics/1_overload_resolution/)
-- [Type Erasure, Function Pointers, std::function, std::move_only_function](/function_architecture/1_function_mechanics/4_type_erasure/)
+- [Calling Conventions and Stack Management](/function_architecture/1_function_mechanics/calling_conventions/)
+- [Lambda Expressions, Capture Layouts and Closure Types](/function_architecture/1_function_mechanics/lambdas/)
+- [Overload Resolution](/function_architecture/1_function_mechanics/overload_resolution/)
+- [Type Erasure, Function Pointers, std::function, std::move_only_function](/function_architecture/1_function_mechanics/type_erasure/)

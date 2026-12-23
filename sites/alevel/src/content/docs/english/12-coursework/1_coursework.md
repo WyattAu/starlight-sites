@@ -16,7 +16,7 @@ description: "A-Level English coursework guide: NEA requirements, independent re
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "12 Coursework", "url": "https://alevel.wyattau.com/english/12-coursework"}, {"name": "1_coursework", "url": "https://alevel.wyattau.com/english/12-coursework/1_coursework"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "12 Coursework", "url": "https://alevel.wyattau.com/english/12-coursework"}, {"name": "1_coursework", "url": "https://alevel.wyattau.com/english/12-coursework/coursework"}]
 }
 </script>
 

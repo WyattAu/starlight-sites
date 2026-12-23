@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "03 Basics", "url": "https://languages.wyattau.com/dart/03-basics"}, {"name": "02 Variables", "url": "https://languages.wyattau.com/dart/03-basics/02-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "03 Basics", "url": "https://languages.wyattau.com/dart/03-basics"}, {"name": "02 Variables", "url": "https://languages.wyattau.com/dart/03-basics/variables"}]
 }
 </script>
 
@@ -301,7 +301,7 @@ cannot be extended.
 #### Functions
 
 Functions in Dart are first-class objects, they can be assigned to variables, passed as arguments,
-And returned from other functions. See [Function Mechanics](/dart/03-basics/01-entrypoint/) for the entry point
+And returned from other functions. See [Function Mechanics](/dart/03-basics/entrypoint/) for the entry point
 Discussion.
 
 ```dart
@@ -538,8 +538,8 @@ Directly.
 
 ## Cross-References
 
-- **[Entry Point](/dart/03-basics/01-entrypoint/):** Where variables are first used inside `main()`.
-- **[Classes and Inheritance](/dart/04-object-oriented/01-classes-and-inheritance/):** How variables work as class fields with `final` and `const` specifiers.
-- **[Async and Futures](/dart/05-async/01-async-and-futures/):** Nullable and late variables in asynchronous contexts.
-- **[Best Practices](/dart/04-best-practices/):** Recommended variable specifier ordering and typing conventions.
+- **[Entry Point](/dart/03-basics/entrypoint/):** Where variables are first used inside `main()`.
+- **[Classes and Inheritance](/dart/04-object-oriented/classes-and-inheritance/):** How variables work as class fields with `final` and `const` specifiers.
+- **[Async and Futures](/dart/05-async/async-and-futures/):** Nullable and late variables in asynchronous contexts.
+- **[Best Practices](/dart/best-practices/):** Recommended variable specifier ordering and typing conventions.
 :::

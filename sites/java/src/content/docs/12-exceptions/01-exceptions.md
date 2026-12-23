@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "12 Exceptions", "url": "https://java.wyattau.com/12-exceptions"}, {"name": "01 Exceptions", "url": "https://java.wyattau.com/12-exceptions/01-exceptions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "12 Exceptions", "url": "https://java.wyattau.com/12-exceptions"}, {"name": "01 Exceptions", "url": "https://java.wyattau.com/12-exceptions/exceptions"}]
 }
 </script>
 

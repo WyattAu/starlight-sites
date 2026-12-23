@@ -179,5 +179,5 @@ This page includes:
 ## See Also
 
 - [Further Maths](..)
-- [Projectile Motion](/further-maths/further-mechanics/01-projectile-motion/)
-- [Circular Motion](/further-maths/further-mechanics/02-circular-motion/)
+- [Projectile Motion](/further-maths/further-mechanics/projectile-motion/)
+- [Circular Motion](/further-maths/further-mechanics/circular-motion/)

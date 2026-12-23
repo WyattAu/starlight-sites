@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "3 Geometry Trig", "url": "https://leaving-cert.wyattau.com/maths/3-geometry-trig"}, {"name": "3_geometry Trig", "url": "https://leaving-cert.wyattau.com/maths/3-geometry-trig/3_geometry-trig"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "3 Geometry Trig", "url": "https://leaving-cert.wyattau.com/maths/3-geometry-trig"}, {"name": "3_geometry Trig", "url": "https://leaving-cert.wyattau.com/maths/3-geometry-trig/geometry-trig"}]
 }
 </script>
 

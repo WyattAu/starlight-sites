@@ -10,7 +10,7 @@ description: Methods for analyzing algorithm efficiency including asymptotic not
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "1_algorithm_analysis", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/1_algorithm_analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "1_algorithm_analysis", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithm_analysis"}]
 }
 </script>
 
@@ -61,10 +61,10 @@ Using more memory can make an algorithm faster, and vice versa:
 
 ## Cross-References
 
-- **[Algorithms and Data Structures](/2-algorithms-and-data-structures/10_flashcards-algorithms-and-data-structures/):** Data structure operations and algorithm design techniques.
-- **[Discrete Mathematics](/1-discrete-mathematics/8_flashcards-discrete-mathematics/):** Recurrence relations and combinatorics underpin algorithm analysis.
+- **[Algorithms and Data Structures](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** Data structure operations and algorithm design techniques.
+- **[Discrete Mathematics](/1-discrete-mathematics/flashcards-discrete-mathematics/):** Recurrence relations and combinatorics underpin algorithm analysis.
 - **[Theory of Computation](/3-theory/flashcards-theory/):** Complexity classes classify problems by their algorithmic difficulty.
-- **[Operating Systems](/5-operating-systems/12_flashcards-operating-systems/):** OS scheduling and resource management depend on algorithm efficiency.
+- **[Operating Systems](/5-operating-systems/flashcards-operating-systems/):** OS scheduling and resource management depend on algorithm efficiency.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -81,7 +81,7 @@ and data structure for a given problem.
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)

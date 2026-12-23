@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "11 Generics Reflection", "url": "https://languages.wyattau.com/java/11-generics-reflection"}, {"name": "01 Generics", "url": "https://languages.wyattau.com/java/11-generics-reflection/01-generics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "11 Generics Reflection", "url": "https://languages.wyattau.com/java/11-generics-reflection"}, {"name": "01 Generics", "url": "https://languages.wyattau.com/java/11-generics-reflection/generics"}]
 }
 </script>
 
@@ -926,6 +926,6 @@ Generics are like a type-safe shipping container -- they ensure that what goes i
 
 ## Cross-References
 
-- **[Annotations and Reflection](/java/11-generics-reflection/02-annotations-reflection/):** Runtime type introspection and generic type resolution via reflection.
-- **[Types and Variables](/java/02-fundamentals/01-types-and-variables/):** Type system fundamentals that generics extend with parameterization.
+- **[Annotations and Reflection](/java/11-generics-reflection/annotations-reflection/):** Runtime type introspection and generic type resolution via reflection.
+- **[Types and Variables](/java/02-fundamentals/types-and-variables/):** Type system fundamentals that generics extend with parameterization.
 - **[Testing](/java/14-testing/testing/):** Generic test utilities and type-safe mock patterns.

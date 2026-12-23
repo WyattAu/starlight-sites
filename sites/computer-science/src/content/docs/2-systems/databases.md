@@ -615,7 +615,7 @@ Databases organize data for efficient retrieval and modification. The relational
 | ------------------- | ------------------------------------------------------------- |
 | Distributed Systems | [View](/2-systems/distributed-systems/) |
 | Networking          | [View](/2-systems/networking/)          |
-| Operating Systems   | [View](https://alevel.wyattau.com/computer-science/fundamentals/05-operating-systems/)   |
+| Operating Systems   | [View](https://alevel.wyattau.com/computer-science/fundamentals/operating-systems/)   |
 
 </div>
 

@@ -58,13 +58,13 @@ writing, and deep engagement with texts across periods and genres.
 
 | Section | Topic                                                             | Description                                                       |
 | ------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 1       | [Literary Analysis](/english/1-literary-analysis/1_literary-analysis/)       | Close reading, critical approaches, and literary devices          |
-| 2       | [Poetry](/english/2-poetry/1_poetry-analysis/)                    | Form, meter, imagery, sound devices, and anthology study          |
-| 3       | [Prose](/english/3-prose/1_prose-analysis/)                      | Narrative voice, character, setting, theme, and genre             |
-| 4       | [Drama](/english/4-drama/1_drama-analysis/)                      | Stagecraft, dramatic structure, dialogue, and theatrical context  |
-| 5       | [Shakespeare](/english/5-shakespeare/1_shakespeare/)                   | Language, themes, historical context, and critical interpretation |
-| 6       | [Comparative Analysis](/english/6-comparative-analysis/1_comparative-analysis/) | Comparing texts thematically, structurally, and contextually      |
-| 7       | [Unseen Texts](/english/7-unseen-texts/1_unseen-text-analysis/)         | Timed analysis strategies and annotation techniques               |
+| 1       | [Literary Analysis](/english/1-literary-analysis/literary-analysis/)       | Close reading, critical approaches, and literary devices          |
+| 2       | [Poetry](/english/2-poetry/poetry-analysis/)                    | Form, meter, imagery, sound devices, and anthology study          |
+| 3       | [Prose](/english/3-prose/prose-analysis/)                      | Narrative voice, character, setting, theme, and genre             |
+| 4       | [Drama](/english/4-drama/drama-analysis/)                      | Stagecraft, dramatic structure, dialogue, and theatrical context  |
+| 5       | [Shakespeare](/english/5-shakespeare/shakespeare/)                   | Language, themes, historical context, and critical interpretation |
+| 6       | [Comparative Analysis](/english/6-comparative-analysis/comparative-analysis/) | Comparing texts thematically, structurally, and contextually      |
+| 7       | [Unseen Texts](/english/7-unseen-texts/unseen-text-analysis/)         | Timed analysis strategies and annotation techniques               |
 
 </div>
 
@@ -171,6 +171,6 @@ Check your exam board's specification for the exact set texts. Common set texts 
 
 ## Cross-References
 
-- **[Poetry](../english/2-poetry/1_poetry-analysis):** Poetry is a major form in English literature
+- **[Poetry](../english/2-poetry/poetry-analysis):** Poetry is a major form in English literature
 - **[Literary Terms](../english/flashcards-literary-terms):** Literary analysis develops through study
 - **[Practice](../english/practice-literary-analysis):** Practice builds analytical skills

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "4 Differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations"}, {"name": "4_differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations/4_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "4 Differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations"}, {"name": "4_differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations/differential-equations"}]
 }
 </script>
 
@@ -894,7 +894,7 @@ Euler's method approximation: $y(2) \approx 1.5$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "4 Differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations"}, {"name": "4_differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations/4_differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Maths", "url": "https://ap.wyattau.com/maths"}, {"name": "4 Differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations"}, {"name": "4_differential Equations", "url": "https://ap.wyattau.com/maths/4-differential-equations/differential-equations"}]
 }
 </script>
 
@@ -933,8 +933,8 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Derivatives](/maths/2-derivatives/2_derivatives/) -- Solving differential equations requires mastery of differentiation techniques including chain rule and implicit differentiation.
-- [Integrals](/maths/3-integrals/3_integrals/) -- Separable differential equations are solved by integrating both sides, making integration essential to the topic.
-- [Sequences and Series](/maths/5-sequences-and-series/5_sequences-and-series/) -- Power series solutions to differential equations connect the two topics through Taylor and Maclaurin series.
-- **[AP Physics, Newton's Laws](/physics/2-newtons-laws/2_newtons-laws/):** Newton's second law F = ma is a second-order differential equation, solving for position from force requires differential equations.
-- **[AP Physics, Circuits](/physics/7-circuits/7_circuits/):** RC and LR circuits are governed by first-order differential equations describing charge and current over time.
+- [Derivatives](/maths/2-derivatives/derivatives/) -- Solving differential equations requires mastery of differentiation techniques including chain rule and implicit differentiation.
+- [Integrals](/maths/3-integrals/integrals/) -- Separable differential equations are solved by integrating both sides, making integration essential to the topic.
+- [Sequences and Series](/maths/5-sequences-and-series/sequences-and-series/) -- Power series solutions to differential equations connect the two topics through Taylor and Maclaurin series.
+- **[AP Physics, Newton's Laws](/physics/2-newtons-laws/newtons-laws/):** Newton's second law F = ma is a second-order differential equation, solving for position from force requires differential equations.
+- **[AP Physics, Circuits](/physics/7-circuits/circuits/):** RC and LR circuits are governed by first-order differential equations describing charge and current over time.

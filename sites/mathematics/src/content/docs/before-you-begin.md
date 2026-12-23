@@ -521,7 +521,7 @@ Attempt these before track 1. Answers below; each links back to its section.
   $\varepsilon$–$\delta$ definitions of §1 made into a subject.
 - [Smooth Manifolds](/12-differential-geometry/smooth-manifolds/); where the
   coordinate geometry of §7 becomes a theory.
-- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/1_measure-theoretic-probability/) -
+- [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/measure-theoretic-probability/) -
   where §2's countability distinction decides which theorems hold.
 
 ## Related in this track

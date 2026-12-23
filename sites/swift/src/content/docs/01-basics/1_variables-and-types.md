@@ -16,7 +16,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -746,7 +746,7 @@ case .failure(let error): print("Error: \(error)")
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -781,7 +781,7 @@ print(onlyInFirst(listA, listB))     // [1, 2] (order may vary)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/1_variables-and-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "swift", "url": "https://swift.wyattau.com"}, {"name": "01 Basics", "url": "https://swift.wyattau.com/01-basics"}, {"name": "1_variables And Types", "url": "https://swift.wyattau.com/01-basics/variables-and-types"}]
 }
 </script>
 
@@ -838,6 +838,6 @@ struct DataView: View {
 
 ## Cross-References
 
-- [Functions](/02-functions-closures/1_functions/) - How optionals integrate with function return types and error handling
-- [Error Handling](/04-advanced/1_error-handling/) - How try/try?/try! interact with optional types
-- [Classes and Structs](/03-oop/1_classes-and-structs/) - How value types and reference types affect variable semantics
+- [Functions](/02-functions-closures/functions/) - How optionals integrate with function return types and error handling
+- [Error Handling](/04-advanced/error-handling/) - How try/try?/try! interact with optional types
+- [Classes and Structs](/03-oop/classes-and-structs/) - How value types and reference types affect variable semantics

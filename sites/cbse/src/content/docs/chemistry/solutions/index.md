@@ -156,7 +156,7 @@ Solutions are mixtures where solute particles disperse evenly through a solvent.
 
 ## Cross-References
 
-- [Colligative Properties](/chemistry/solutions/01-colligative-properties/) -- detailed colligative property calculations
+- [Colligative Properties](/chemistry/solutions/colligative-properties/) -- detailed colligative property calculations
 - [Chemical Kinetics](https://chemistry.wyattau.com/1-physical-chemistry/chemical-kinetics/) -- concentration effects on reaction rates
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- kinetic theory of gases
 

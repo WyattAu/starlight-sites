@@ -120,7 +120,7 @@ The civics test covers major periods and events in American history, from the co
 - Colonial Period and Independence -- the 13 colonies, the Declaration of Independence, and the Revolutionary War
 - The Early Republic -- the Constitution, the Bill of Rights, and the first presidents
 - [The Civil War and Reconstruction](https://ib.wyattau.com/history/comparitives/spanish-civil-war-chinese-civil-war/) -- slavery, the Civil War, and the 13th, 14th, and 15th amendments
-- [Industrialisation and the Progressive Era](https://alevel.wyattau.com/history/7-industrial-revolution/1_industrial_revolution/) -- immigration, the World Wars, and economic change
+- [Industrialisation and the Progressive Era](https://alevel.wyattau.com/history/7-industrial-revolution/industrial_revolution/) -- immigration, the World Wars, and economic change
 - The Civil Rights Movement -- desegregation, the Voting Rights Act, and key leaders
 - Recent History -- the Cold War, the end of the 20th century, and the 21st century
 

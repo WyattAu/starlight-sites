@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/5_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/evolution"}]
 }
 </script>
 
@@ -190,7 +190,7 @@ against sand.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/5_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/evolution"}]
 }
 </script>
 
@@ -291,7 +291,7 @@ One tree supporting many insects).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/5_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/evolution"}]
 }
 </script>
 
@@ -337,7 +337,7 @@ See the examples integrated throughout the sections above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/5_evolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "5 Evolution", "url": "https://highers.wyattau.com/biology/5-evolution"}, {"name": "5_evolution", "url": "https://highers.wyattau.com/biology/5-evolution/evolution"}]
 }
 </script>
 
@@ -804,7 +804,7 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)

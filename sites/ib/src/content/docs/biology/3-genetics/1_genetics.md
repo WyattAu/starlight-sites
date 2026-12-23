@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -49,7 +49,7 @@ Genotypes.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -122,7 +122,7 @@ This ratio arises from independent assortment: the two genes segregate independe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -197,7 +197,7 @@ Colour ($B$). A mouse with genotype $ee$ will be albino regardless of its $B/b$ 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -242,7 +242,7 @@ Eukaryotic gene expression is regulated at multiple levels:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -292,7 +292,7 @@ passed to offspring.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -354,7 +354,7 @@ Gel electrophoresis separates DNA fragments by size.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -421,7 +421,7 @@ The introduction of a functional gene into a patient's cells to correct a geneti
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -446,7 +446,7 @@ The introduction of a functional gene into a patient's cells to correct a geneti
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -594,7 +594,7 @@ function.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -754,7 +754,7 @@ Operon genes when a more efficient carbon source (glucose) is available.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -785,7 +785,7 @@ Operon genes when a more efficient carbon source (glucose) is available.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -892,21 +892,21 @@ student could modify the experiment to increase confidence in their conclusion.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **DNA structure and replication** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
 - **Meiosis and chromosome behaviour** --> Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/)
-- **Evolution and natural selection** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/1_ecology/)
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/)
+- **Evolution and natural selection** --> Review [.../4-ecology/1_ecology](/biology/4-ecology/ecology/)
 - **Protein synthesis and gene expression** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
 - **Enzymes and metabolic pathways** --> Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/)
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/)
 
 ---
 
@@ -915,7 +915,7 @@ student could modify the experiment to increase confidence in their conclusion.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -974,7 +974,7 @@ selection and drift.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1044,7 +1044,7 @@ F2 ($RrSs \times RrSs$): $9$ phenotypic classes instead of $4$:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1087,7 +1087,7 @@ II) To separate properly, resulting in gametes with abnormal chromosome numbers.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1121,7 +1121,7 @@ European Populations):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1181,7 +1181,7 @@ interaction reflects the underlying biochemical pathway.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1362,7 +1362,7 @@ crossing over, this number increases enormously.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1392,7 +1392,7 @@ crossing over, this number increases enormously.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1568,26 +1568,26 @@ consumer rights and practical implications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **DNA structure and mutations**: Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/) for DNA
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/) for DNA
   structure, base pairing, and mutation types.
 - **Advanced genetics and genetic engineering**: Review
-  [.../2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/) for DNA technology,
+  [.../2_genetics-advanced](/biology/3-genetics/genetics-advanced/) for DNA technology,
   CRISPR, and detailed molecular mechanisms.
 - **Evolution and population genetics**: Review
-  [.../5-evolution-and-biodiversity/1_evolution](/biology/5-evolution-and-biodiversity/1_evolution/) for
+  [.../5-evolution-and-biodiversity/1_evolution](/biology/5-evolution-and-biodiversity/evolution/) for
   Hardy-Weinberg equilibrium and population-level genetics.
 - **Cell biology and chromosomes**: Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for mitosis, meiosis, and
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/) for mitosis, meiosis, and
   chromosome structure.
 - **Immunology and genetics**: Review
-  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/2_immunology/)
+  [.../8-nervous-system-and-immunology/2_immunology](/biology/8-nervous-system-and-immunology/immunology/)
   for antibody genetics and blood type inheritance.
 
 ---
@@ -1597,7 +1597,7 @@ consumer rights and practical implications.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/1_genetics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "3 Genetics", "url": "https://ib.wyattau.com/biology/3-genetics"}, {"name": "1_genetics", "url": "https://ib.wyattau.com/biology/3-genetics/genetics"}]
 }
 </script>
 
@@ -1606,8 +1606,8 @@ consumer rights and practical implications.
 | Topic      | Site    | Link                                                                             |
 | ---------- | ------- | -------------------------------------------------------------------------------- |
 | [Genetics] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/genetics-and-dna) |
-| [Genetics] | IB      | [View](https://ib.wyattau.com/biology/3-genetics/1_genetics/)             |
-| [Genetics] | DSE     | [View](https://dse.wyattau.com/biology/3-genetics/1_genetics/)           |
+| [Genetics] | IB      | [View](https://ib.wyattau.com/biology/3-genetics/genetics/)             |
+| [Genetics] | DSE     | [View](https://dse.wyattau.com/biology/3-genetics/genetics/)           |
 
 </div>
 

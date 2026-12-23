@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/8_geometries"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/geometries"}]
 }
 </script>
 
@@ -32,7 +32,7 @@ Divide the plane into four quadrants, numbered counterclockwise from the positiv
 ### Distance Formula
 
 The distance between two points $P_1(x_1, y_1)$ and $P_2(x_2, y_2)$ is derived from the
-[Pythagorean identity](https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry/#pythagorean-identity) applied to the right triangle formed By
+[Pythagorean identity](https://highers.wyattau.com/maths/2-trigonometry/trigonometry/#pythagorean-identity) applied to the right triangle formed By
 the horizontal and vertical differences:
 
 \begin{aligned}
@@ -313,7 +313,7 @@ For a triangle with base $b$ and height $h$:
  \mathrm{Area} &= \frac{1}{2}bh
 \end{aligned}
 
-Using the [Heron's formula](https://highers.wyattau.com/maths/2-trigonometry/2_trigonometry/)) for a triangle with side lengths $a$$b$$c$ and
+Using the [Heron's formula](https://highers.wyattau.com/maths/2-trigonometry/trigonometry/)) for a triangle with side lengths $a$$b$$c$ and
 Semi-perimeter $s = \frac{a+b+c}{2}$:
 
 \begin{aligned}
@@ -476,7 +476,7 @@ The perpendicular distance from point $P(x_0, y_0, z_0)$ to the plane $Ax + By +
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/8_geometries"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/geometries"}]
 }
 </script>
 
@@ -675,7 +675,7 @@ of a rectangle. Find the equation of the circle passing through all four vertice
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/8_geometries"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/geometries"}]
 }
 </script>
 
@@ -692,7 +692,7 @@ with other DSE mathematics topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/8_geometries"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/geometries"}]
 }
 </script>
 
@@ -729,7 +729,7 @@ appropriate.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/8_geometries"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/geometries"}]
 }
 </script>
 
@@ -854,7 +854,7 @@ Replace $x^2 \to x \cdot 5$$y^2 \to y \cdot 1$$x \to \dfrac{x + 5}{2}$$y \to \df
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/8_geometries"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "8_geometries", "url": "https://dse.wyattau.com/maths/compulsory/geometries"}]
 }
 </script>
 
@@ -1076,11 +1076,11 @@ Mathematical thinking is about abstraction and pattern recognition. Numbers, sha
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](https://alevel.wyattau.com/further-maths/flashcards-further-statistics/)
-- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/trigonometry/)
 
 ## Related in this track
 
-- [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/)
-- [Dispersion](/maths/compulsory/12_dispersion/)
-- [Functions (Advanced)](/maths/compulsory/2_functions-advanced/)
-- [Inequalities](/maths/compulsory/5_inequalities/)
+- [Coordinate Geometry](/maths/compulsory/coordinate-geometry/)
+- [Dispersion](/maths/compulsory/dispersion/)
+- [Functions (Advanced)](/maths/compulsory/functions-advanced/)
+- [Inequalities](/maths/compulsory/inequalities/)

@@ -13,7 +13,7 @@ description: "The of a deterministic TM on input is the number of steps takes be
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "6_complexity Theory", "url": "https://computer-science.wyattau.com/6-theory-of-computation/6_complexity-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "6 Theory Of Computation", "url": "https://computer-science.wyattau.com/6-theory-of-computation"}, {"name": "6_complexity Theory", "url": "https://computer-science.wyattau.com/6-theory-of-computation/complexity-theory"}]
 }
 </script>
 
@@ -673,16 +673,16 @@ modern verifiable computation possible.
 
 ### Where to go next
 
-- [Computability](/6-theory-of-computation/4_turing-machines/); the undecidability results that
+- [Computability](/6-theory-of-computation/turing-machines/); the undecidability results that
   motivate the complexity classes.
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/); the concrete
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/); the concrete
   algorithms whose running times populate the complexity classes.
 
 ## Cross-References
 
-- [Turing Machines](/6-theory-of-computation/4_turing-machines/) -- Complexity classes are defined in terms of Turing machine resources, connecting computational models to complexity.
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/) -- Complexity theory classifies the computational difficulty of problems that algorithms attempt to solve.
-- [Regular Languages](/6-theory-of-computation/2_regular-languages/) -- The Chomsky hierarchy places regular languages at the simplest level of the complexity hierarchy.
+- [Turing Machines](/6-theory-of-computation/turing-machines/) -- Complexity classes are defined in terms of Turing machine resources, connecting computational models to complexity.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Complexity theory classifies the computational difficulty of problems that algorithms attempt to solve.
+- [Regular Languages](/6-theory-of-computation/regular-languages/) -- The Chomsky hierarchy places regular languages at the simplest level of the complexity hierarchy.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -701,7 +701,7 @@ modern verifiable computation possible.
 
 ## Related in this track
 
-- [Context-Free Languages](/6-theory-of-computation/3_context-free-languages/)
-- [Decidability](/6-theory-of-computation/5_decidability/)
-- [Introduction](/6-theory-of-computation/1_introduction/)
-- [Problem Set](/6-theory-of-computation/7_problem-set/)
+- [Context-Free Languages](/6-theory-of-computation/context-free-languages/)
+- [Decidability](/6-theory-of-computation/decidability/)
+- [Introduction](/6-theory-of-computation/introduction/)
+- [Problem Set](/6-theory-of-computation/problem-set/)

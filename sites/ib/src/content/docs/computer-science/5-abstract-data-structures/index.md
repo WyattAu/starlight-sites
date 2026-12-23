@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [1_abstraction And Data Management](/computer-science/5-abstract-data-structures/1_abstraction-and-data-management/)
+- [1_abstraction And Data Management](/computer-science/5-abstract-data-structures/abstraction-and-data-management/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Algorithms and Data Structures](/computer-science/4-computational-thinking/2_algorithms-and-data-structures/)
+- [Algorithms and Data Structures](/computer-science/4-computational-thinking/algorithms-and-data-structures/)
 - [IB CS Flashcards: Algorithms and Data Structures](/computer-science/flashcards-algorithms-data-structures/)

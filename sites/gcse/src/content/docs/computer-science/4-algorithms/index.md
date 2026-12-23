@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [4_algorithms](/computer-science/4-algorithms/4_algorithms/)
+- [4_algorithms](/computer-science/4-algorithms/algorithms/)
 
 ## Learning Objectives
 
@@ -50,4 +50,4 @@ Use the cross-references to link related concepts across subjects where applicab
 ## See also
 
 - [Algorithms -- Diagnostic Tests](/computer-science/diagnostics/diag-algorithms/)
-- [Data Representation](/computer-science/1-fundamentals/1_fundamentals/)
+- [Data Representation](/computer-science/1-fundamentals/fundamentals/)

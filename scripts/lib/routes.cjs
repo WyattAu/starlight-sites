@@ -26,7 +26,36 @@ const path = require('node:path')
  * generateId strips a leading digit run + separator from the file segment).
  * The file NAMES keep their prefixes; only the published URL changes.
  */
-const SLUG_SHORTENED_SITES = new Set(['programming', 'physics', 'mathematics'])
+const SLUG_SHORTENED_SITES = new Set([
+  // The flagships (migrated first, the pilot + fan-out).
+  'programming',
+  'physics',
+  'mathematics',
+  // The fleet wave.
+  'accounting',
+  'alevel',
+  'ap',
+  'cbse',
+  'computer-science',
+  'cpp',
+  'dart',
+  'dse',
+  'economics',
+  'elixir',
+  'finance',
+  'gcse',
+  'haskell',
+  'highers',
+  'ib',
+  'java',
+  'languages',
+  'leaving-cert',
+  'machine-learning',
+  'ruby',
+  'rust',
+  'swift',
+  'tools',
+])
 
 /** True when a docs file segment carries the strip-able numeric prefix. */
 function hasSlugPrefix(segment) {

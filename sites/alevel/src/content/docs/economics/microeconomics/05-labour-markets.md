@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "05 Labour Markets", "url": "https://alevel.wyattau.com/economics/microeconomics/05-labour-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "05 Labour Markets", "url": "https://alevel.wyattau.com/economics/microeconomics/labour-markets"}]
 }
 </script>
 
@@ -1422,15 +1422,15 @@ may drive platforms underground or offshore, leaving workers with no protection 
 
 ## Cross-References
 
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/) -- Employment and unemployment statistics are key macroeconomic indicators derived from labour market data.
-- [Macroeconomic Policy Debates](/economics/macro/07-macroeconomic-policy-debates/) -- Keynesian and monetarist views on unemployment policy directly relate to labour market theory.
-- [Supply-Side Policy](/economics/macro/05-supply-side-policy/) -- Labour market reforms are a central supply-side policy for reducing structural unemployment.
-- [Market Failure and Government Intervention](/economics/microeconomics/03-market-failure/) -- Minimum wages and trade unions represent government intervention in labour markets to address monopsony power.
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/) -- Employment and unemployment statistics are key macroeconomic indicators derived from labour market data.
+- [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/) -- Keynesian and monetarist views on unemployment policy directly relate to labour market theory.
+- [Supply-Side Policy](/economics/macro/supply-side-policy/) -- Labour market reforms are a central supply-side policy for reducing structural unemployment.
+- [Market Failure and Government Intervention](/economics/microeconomics/market-failure/) -- Minimum wages and trade unions represent government intervention in labour markets to address monopsony power.
 :::
 
 ## Related in this track
 
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/)
-- [Distribution of Income](/economics/microeconomics/06-distribution-of-income/)
-- [Market Failure](/economics/microeconomics/03-market-failure/)
-- [The Economic Problem](/economics/microeconomics/01-the-economic-problem/)
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)
+- [Distribution of Income](/economics/microeconomics/distribution-of-income/)
+- [Market Failure](/economics/microeconomics/market-failure/)
+- [The Economic Problem](/economics/microeconomics/the-economic-problem/)

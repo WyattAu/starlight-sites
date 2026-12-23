@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "07 Best Practices", "url": "https://java.wyattau.com/07-best-practices"}, {"name": "01 Style And Patterns", "url": "https://java.wyattau.com/07-best-practices/01-style-and-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "07 Best Practices", "url": "https://java.wyattau.com/07-best-practices"}, {"name": "01 Style And Patterns", "url": "https://java.wyattau.com/07-best-practices/style-and-patterns"}]
 }
 </script>
 
@@ -1397,4 +1397,4 @@ linked above.
 
 - [Best Practices](./)
 - [Java](/)
-- [Types and Variables](/02-fundamentals/01-types-and-variables/)
+- [Types and Variables](/02-fundamentals/types-and-variables/)

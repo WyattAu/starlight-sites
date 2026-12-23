@@ -16,7 +16,7 @@ description: "A-Level English revision notes on F. Scott Fitzgerald's The Great 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "8 Great Gatsby", "url": "https://alevel.wyattau.com/english/8-great-gatsby"}, {"name": "1_great Gatsby", "url": "https://alevel.wyattau.com/english/8-great-gatsby/1_great-gatsby"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "8 Great Gatsby", "url": "https://alevel.wyattau.com/english/8-great-gatsby"}, {"name": "1_great Gatsby", "url": "https://alevel.wyattau.com/english/8-great-gatsby/great-gatsby"}]
 }
 </script>
 

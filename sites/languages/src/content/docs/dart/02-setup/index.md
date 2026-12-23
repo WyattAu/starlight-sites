@@ -13,8 +13,8 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Installation](/dart/02-setup/01-installation/)
-- [Dev Enviroment](/dart/02-setup/02-dev-enviroment/)
+- [Installation](/dart/02-setup/installation/)
+- [Dev Enviroment](/dart/02-setup/dev-enviroment/)
 
 ## Learning Objectives
 

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "04 Object Oriented", "url": "https://languages.wyattau.com/python/04-object-oriented"}, {"name": "02 Metaclasses", "url": "https://languages.wyattau.com/python/04-object-oriented/02-metaclasses"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "04 Object Oriented", "url": "https://languages.wyattau.com/python/04-object-oriented"}, {"name": "02 Metaclasses", "url": "https://languages.wyattau.com/python/04-object-oriented/metaclasses"}]
 }
 </script>
 
@@ -895,12 +895,12 @@ practical implementation, and key applications.
 
 ## Cross-References
 
-- [Classes](/python/04-object-oriented/01-classes/): Provides the foundation of class creation and instance behaviour that metaclasses extend and customise.
-- [Descriptors](/python/04-object-oriented/03-descriptors/): Explains the attribute access mechanism that metaclasses often manipulate, including **set_name** and **get**.
-- [Protocols and Dunder Methods](/python/08-advanced-topics/04-protocols-dunder-methods/): Shows how dunder methods enable Python's data model, which metaclasses can customise at the class level.
-- [Data Validation](/python/08-advanced-topics/02-data-validation/): Demonstrates how metaclasses can enforce validation rules during class creation.
+- [Classes](/python/04-object-oriented/classes/): Provides the foundation of class creation and instance behaviour that metaclasses extend and customise.
+- [Descriptors](/python/04-object-oriented/descriptors/): Explains the attribute access mechanism that metaclasses often manipulate, including **set_name** and **get**.
+- [Protocols and Dunder Methods](/python/08-advanced-topics/protocols-dunder-methods/): Shows how dunder methods enable Python's data model, which metaclasses can customise at the class level.
+- [Data Validation](/python/08-advanced-topics/data-validation/): Demonstrates how metaclasses can enforce validation rules during class creation.
 
 ## Related in this track
 
-- [Classes and Inheritance](/python/04-object-oriented/01-classes/)
-- [Descriptors and Properties](/python/04-object-oriented/03-descriptors/)
+- [Classes and Inheritance](/python/04-object-oriented/classes/)
+- [Descriptors and Properties](/python/04-object-oriented/descriptors/)

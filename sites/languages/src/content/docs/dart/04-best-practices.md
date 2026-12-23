@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "04 Best Practices", "url": "https://languages.wyattau.com/dart/04-best-practices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "04 Best Practices", "url": "https://languages.wyattau.com/dart/best-practices"}]
 }
 </script>
 
@@ -154,14 +154,14 @@ categories:
 
 ## Cross-References
 
-- **[Error Handling](https://dart.wyattau.com/08-error-handling/):** Detailed exception hierarchy and try-catch patterns referenced in best practices.
-- **[Classes and Inheritance](https://dart.wyattau.com/04-object-oriented/01-classes-and-inheritance/):** Object-oriented design patterns for immutable data classes.
-- **[Async and Futures](https://dart.wyattau.com/05-async/01-async-and-futures/):** Concurrency best practices including async/await and isolate usage.
-- **[Class Modifiers](https://dart.wyattau.com/07-dart3-features/03-class-modifiers/):** Dart 3 modifier patterns for API boundary enforcement.
+- **[Error Handling](https://dart.wyattau.com/error-handling/):** Detailed exception hierarchy and try-catch patterns referenced in best practices.
+- **[Classes and Inheritance](https://dart.wyattau.com/04-object-oriented/classes-and-inheritance/):** Object-oriented design patterns for immutable data classes.
+- **[Async and Futures](https://dart.wyattau.com/05-async/async-and-futures/):** Concurrency best practices including async/await and isolate usage.
+- **[Class Modifiers](https://dart.wyattau.com/07-dart3-features/class-modifiers/):** Dart 3 modifier patterns for API boundary enforcement.
 
 ## Related in this track
 
-- [Code Generation](/dart/13-code-generation/)
-- [Dependency Injection](/dart/12-dependency-injection/)
-- [Error Handling](/dart/08-error-handling/)
-- [FFI and Advanced Topics](/dart/09-ffi-and-advanced/)
+- [Code Generation](/dart/code-generation/)
+- [Dependency Injection](/dart/dependency-injection/)
+- [Error Handling](/dart/error-handling/)
+- [FFI and Advanced Topics](/dart/ffi-and-advanced/)

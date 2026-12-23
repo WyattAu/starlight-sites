@@ -173,5 +173,5 @@ Key changes in Rust 2024:
 ## See Also
 
 - [Rust](./)
-- [Macros](/rust/08-macros/)
+- [Macros](/rust/macros/)
 - [Rust Flashcards: Fundamentals](/rust/flashcards-rust-basics/)

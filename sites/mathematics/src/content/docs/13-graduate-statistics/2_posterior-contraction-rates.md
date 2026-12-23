@@ -180,6 +180,6 @@ priors for densities. The open questions are at the boundaries:
 - **[Posterior Asymptotics and the Bernstein–von Mises Theorem](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the parametric ancestor of this theory, and the proof whose Step 4 generalises here.
 - **[Measure Theory](https://mathematics.wyattau.com/10-measure-theory/)**; the $L^p$ spaces and covering-number machinery behind the entropy condition.
 - **[Sobolev Spaces](/11-functional-analysis/sobolev-spaces/)**; the smoothness scale in which the rate $\beta$ is measured.
-- **[Gaussian Processes](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/9_gaussian-processes/)**; the prior class whose contraction theory is the most developed.
-- **[Statistical Decision Theory](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the loss framework in which the minimax rate is defined.
+- **[Gaussian Processes](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/gaussian-processes/)**; the prior class whose contraction theory is the most developed.
+- **[Statistical Decision Theory](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/statistical-decision-theory/)**; the loss framework in which the minimax rate is defined.
 - [The Research Frontier](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/); where this theory meets its open questions.

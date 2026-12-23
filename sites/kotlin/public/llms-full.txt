@@ -683,11 +683,11 @@ Kotlin's fundamentals build on Java's foundations while adding modern language f
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/), val vs var, type inference, primitive types, and string templates
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), val vs var, type inference, primitive types, and string templates
 - [Control Flow](/basics/control-flow/), if/when as expressions, for/while loops, and ranges
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), default arguments, named arguments, single-expression functions, and infix notation
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), default arguments, named arguments, single-expression functions, and infix notation
 - [Classes and Objects](/basics/classes-and-objects/), primary/secondary constructors, init blocks, companion objects
-- [Data Classes and Sealed Classes](https://dart.wyattau.com/07-dart3-features/02-sealed-classes/), copy, destructuring, and exhaustive when expressions
+- [Data Classes and Sealed Classes](https://dart.wyattau.com/07-dart3-features/sealed-classes/), copy, destructuring, and exhaustive when expressions
 
 ### Key Concepts
 
@@ -727,8 +727,8 @@ Kotlin treats functions as first-class citizens. You can pass functions as argum
 
 ### Topic Notes
 
-- [Lambdas and Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), lambda syntax, it keyword, and function types
-- [Standard Library Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), map, filter, reduce, fold, and let/run/apply/also
+- [Lambdas and Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), lambda syntax, it keyword, and function types
+- [Standard Library Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), map, filter, reduce, fold, and let/run/apply/also
 - Sequences and Lazy Evaluation, sequence builder, intermediate vs terminal operations
 - Delegated Properties, lazy, observable, vetoable, and custom delegates
 
@@ -749,10 +749,10 @@ Coroutines are Kotlin's solution to asynchronous and concurrent programming. The
 ### Topic Notes
 
 - Coroutine Basics, launch, async, runBlocking, and structured concurrency
-- [Suspend Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), suspension points, continuation, and the suspend modifier
+- [Suspend Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), suspension points, continuation, and the suspend modifier
 - Coroutine Context and Dispatchers, Dispatchers.Main, Dispatchers.IO, and CoroutineScope
 - [Flow](/basics/control-flow/), cold streams, operators, and collecting values
-- [Error Handling](https://dart.wyattau.com/08-error-handling/), try/catch in coroutines, SupervisorJob, and CoroutineExceptionHandler
+- [Error Handling](https://dart.wyattau.com/error-handling/), try/catch in coroutines, SupervisorJob, and CoroutineExceptionHandler
 
 ### Key Concepts
 
@@ -774,7 +774,7 @@ Kotlin is the preferred language for Android development. Jetpack Compose, the m
 - Jetpack Compose, composables, state, recomposition, and material design
 - ViewModel and State, ViewModel, StateFlow, and state hoisting
 - Room Database, entities, DAOs, migrations, and TypeConverters
-- [Dependency Injection](https://dart.wyattau.com/12-dependency-injection/), Hilt, modules, and scoping
+- [Dependency Injection](https://dart.wyattau.com/dependency-injection/), Hilt, modules, and scoping
 
 ### Key Concepts
 
@@ -796,7 +796,7 @@ Kotlin and Spring Boot integrate seamlessly. Spring Boot provides first-class Ko
 - REST Controllers, request mapping, validation, and ResponseEntity
 - Spring Data JPA, repositories, queries, and Kotlin data classes
 - Spring Security, authentication, authorization, and JWT
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), Kotest, MockK, and WebTestClient
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), Kotest, MockK, and WebTestClient
 
 ### Key Concepts
 
@@ -1915,7 +1915,7 @@ Kotlin and Java run on the same JVM, so interoperability is seamless at the byte
 ## Cross-References
 
 - [Null Safety Deep Dive](/advanced/null-safety-deep-dive/) -- null safety and platform types
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- extension functions and lambda syntax
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and lambda syntax
 - [Java Interoperability](/basics/types-and-variables/) -- Java's type system from the Kotlin perspective
 
 ## Related in this track
@@ -2332,7 +2332,7 @@ Reflection lets you inspect and manipulate types at runtime when compile-time in
 ## Cross-References
 
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- extension functions and higher-order functions
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and higher-order functions
 - [Coroutines](/intermediate/coroutines/) -- suspend functions and structured concurrency
 
 ## Related in this track
@@ -3191,7 +3191,7 @@ Testing in Kotlin leverages JUnit 5 with Kotlin-specific enhancements. MockK han
 ## Cross-References
 
 - [Coroutines](/intermediate/coroutines/) -- testing suspend functions with runTest
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- extension functions used in test utilities
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions used in test utilities
 - [Null Safety Deep Dive](/advanced/null-safety-deep-dive/) -- null assertions in tests
 
 ## Related in this track
@@ -3611,7 +3611,7 @@ Kotlin classes are blueprints for objects, final by default to prevent accidenta
 ## Cross-References
 
 - [Types and Variables](/basics/types-and-variables/) -- val vs var and nullable types
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- extension functions and higher-order functions
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and higher-order functions
 - [Coroutines](/intermediate/coroutines/) -- object declarations as coroutine scopes
 
 ## Related in this track
@@ -3952,7 +3952,7 @@ Control flow in Kotlin is expression-oriented -- if, when, try/catch, and even l
 ## Cross-References
 
 - [Types and Variables](/basics/types-and-variables/) -- nullable types and smart casts
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- lambdas and higher-order functions
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- lambdas and higher-order functions
 - [Classes and Objects](/basics/classes-and-objects/) -- sealed classes and exhaustive when
 
 ## Related in this track
@@ -4628,7 +4628,7 @@ Kotlin's type system is built on three pillars: immutability by default (val ove
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- extension functions and function types
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and function types
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
 - [Null Safety Deep Dive](/advanced/null-safety-deep-dive/) -- advanced null handling patterns
 
@@ -4968,7 +4968,7 @@ Kotlin collections split into read-only and mutable interfaces, where read-only 
 ## Cross-References
 
 - [Types and Variables](/basics/types-and-variables/) -- nullable collections vs collections of nullables
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- higher-order functions like map and filter
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- higher-order functions like map and filter
 - [Coroutines](/intermediate/coroutines/) -- Flow as a lazy asynchronous collection
 
 ## Related in this track
@@ -5339,9 +5339,9 @@ Coroutines are Kotlin's answer to asynchronous programming without the complexit
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- suspend functions and higher-order functions
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- suspend functions and higher-order functions
 - [Classes and Objects](/basics/classes-and-objects/) -- sealed classes for flow state
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/) -- testing coroutines with runTest
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/) -- testing coroutines with runTest
 
 ## Related in this track
 

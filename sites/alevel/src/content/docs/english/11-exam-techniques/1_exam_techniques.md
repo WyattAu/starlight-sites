@@ -16,7 +16,7 @@ description: "A-Level English exam techniques: essay planning, PEE/PEEL structur
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "11 Exam Techniques", "url": "https://alevel.wyattau.com/english/11-exam-techniques"}, {"name": "1_exam_techniques", "url": "https://alevel.wyattau.com/english/11-exam-techniques/1_exam_techniques"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "11 Exam Techniques", "url": "https://alevel.wyattau.com/english/11-exam-techniques"}, {"name": "1_exam_techniques", "url": "https://alevel.wyattau.com/english/11-exam-techniques/exam_techniques"}]
 }
 </script>
 

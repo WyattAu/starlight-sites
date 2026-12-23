@@ -207,8 +207,8 @@ Different problem types call for different algorithmic strategies. Divide and co
 ## See Also
 
 - [Computer Science](..)
-- [Searching Algorithms](/computer-science/algorithms/01-searching-algorithms/)
-- [Sorting Algorithms](/computer-science/algorithms/02-sorting-algorithms/)
+- [Searching Algorithms](/computer-science/algorithms/searching-algorithms/)
+- [Sorting Algorithms](/computer-science/algorithms/sorting-algorithms/)
 
 ```mermaid
 graph TD

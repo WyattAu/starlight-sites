@@ -2024,7 +2024,7 @@ flowchart TD
 | ---------------------------------- | ----------- | ---------------------------------------------------------------------------- |
 | Discrete Mathematics               | WyattsNotes | [View](/discrete-mathematics/)                      |
 | Algorithms and Data Structures     | WyattsNotes | [View](/algorithms-and-data-structures/)            |
-| Advanced Algorithms                | WyattsNotes | [View](/2-algorithms-and-data-structures/9_algorithms-advanced/)                       |
+| Advanced Algorithms                | WyattsNotes | [View](/2-algorithms-and-data-structures/algorithms-advanced/)                       |
 | Theory of Computation, MIT 18.404 | MIT         | [View](https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/) |
 
 </div>

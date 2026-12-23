@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -194,7 +194,7 @@ $\psi_s = -(1)(0.2)(0.0083)(293) = -0.486$ kPa.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -281,7 +281,7 @@ are genetically different (due to crossing over and independent assortment).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -334,7 +334,7 @@ Magnification = $5000 / 10 = \times 500$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -377,7 +377,7 @@ Magnification = $5000 / 10 = \times 500$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/1_cell-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "1 Cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology"}, {"name": "1_cell Biology", "url": "https://highers.wyattau.com/biology/1-cell-biology/cell-biology"}]
 }
 </script>
 
@@ -820,7 +820,7 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)

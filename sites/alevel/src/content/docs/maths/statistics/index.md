@@ -162,4 +162,4 @@ Behind every scientific discovery and technological innovation lies mathematics.
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](../../further-maths/flashcards-further-statistics)
-- [Trigonometry](/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](/maths/pure-mathematics/trigonometry/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Programming", "url": "https://alevel.wyattau.com/computer-science/programming"}, {"name": "03 Data Representation In Programming", "url": "https://alevel.wyattau.com/computer-science/programming/03-data-representation-in-programming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Programming", "url": "https://alevel.wyattau.com/computer-science/programming"}, {"name": "03 Data Representation In Programming", "url": "https://alevel.wyattau.com/computer-science/programming/data-representation-in-programming"}]
 }
 </script>
 
@@ -556,8 +556,8 @@ $\mathrm{Compressed} = 30.9 \div 2 \approx 15.45 \mathrm{ GB}$
 </details>
 
 For revision on number representation, see
-[Number Systems](/computer-science/fundamentals/01-number-systems/) and
-[Floating Point](/computer-science/fundamentals/02-floating-point/).
+[Number Systems](/computer-science/fundamentals/number-systems/) and
+[Floating Point](/computer-science/fundamentals/floating-point/).
 
 ## Common Pitfalls
 
@@ -583,11 +583,11 @@ For revision on number representation, see
 
 ## Cross-References
 
-- **[Number Systems](/computer-science/fundamentals/01-number-systems/):** Data representation uses binary
-- **[Programming Constructs](/computer-science/programming/01-programming-constructs/):** Data types determine operations
-- **[Boolean Algebra](/computer-science/fundamentals/03-boolean-algebra/):** Boolean types implement logical values
+- **[Number Systems](/computer-science/fundamentals/number-systems/):** Data representation uses binary
+- **[Programming Constructs](/computer-science/programming/programming-constructs/):** Data types determine operations
+- **[Boolean Algebra](/computer-science/fundamentals/boolean-algebra/):** Boolean types implement logical values
 
 ## Related in this track
 
-- [Object-Oriented Programming](/computer-science/programming/02-object-oriented-programming/)
-- [Programming Constructs](/computer-science/programming/01-programming-constructs/)
+- [Object-Oriented Programming](/computer-science/programming/object-oriented-programming/)
+- [Programming Constructs](/computer-science/programming/programming-constructs/)

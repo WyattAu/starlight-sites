@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "08 Error Handling", "url": "https://dart.wyattau.com/08-error-handling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "08 Error Handling", "url": "https://dart.wyattau.com/error-handling"}]
 }
 </script>
 
@@ -1108,13 +1108,13 @@ Dart distinguishes between Exception (recoverable runtime conditions) and Error 
 
 ## Cross-References
 
-- [Async and Futures](/05-async/01-async-and-futures/) -- error handling in async code
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- sealed classes and exhaustive switch
-- [Classes and Inheritance](/04-object-oriented/01-classes-and-inheritance/) -- custom exception classes
+- [Async and Futures](/05-async/async-and-futures/) -- error handling in async code
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- sealed classes and exhaustive switch
+- [Classes and Inheritance](/04-object-oriented/classes-and-inheritance/) -- custom exception classes
 
 ## Related in this track
 
 - [About This Site](/about/)
-- [Best Practices](/04-best-practices/)
-- [Code Generation](/13-code-generation/)
+- [Best Practices](/best-practices/)
+- [Code Generation](/code-generation/)
 - [Complete Dart/Flutter Programming Study Guide](/hub/)

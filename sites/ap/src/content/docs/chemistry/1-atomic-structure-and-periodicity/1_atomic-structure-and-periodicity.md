@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Periodicity", "url": "https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity"}, {"name": "1_atomic Structure And Periodicity", "url": "https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity/1_atomic-structure-and-periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "1 Atomic Structure And Periodicity", "url": "https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity"}, {"name": "1_atomic Structure And Periodicity", "url": "https://ap.wyattau.com/chemistry/1-atomic-structure-and-periodicity/atomic-structure-and-periodicity"}]
 }
 </script>
 
@@ -927,6 +927,6 @@ The molecular world governs our everyday experience. Chemical bonds determine ma
 
 - [Atomic Structure](https://alevel.wyattau.com/chemistry/atomic-structure/)
 - [Bonding](https://alevel.wyattau.com/chemistry/bonding-and-structure/)
-- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)
+- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)
-- **[AP Physics, Electrostatics](/physics/6-electrostatics/6_electrostatics/):** Coulomb's law governs electron-nuclear interactions that determine atomic structure and electron configurations.
+- **[AP Physics, Electrostatics](/physics/6-electrostatics/electrostatics/):** Coulomb's law governs electron-nuclear interactions that determine atomic structure and electron configurations.

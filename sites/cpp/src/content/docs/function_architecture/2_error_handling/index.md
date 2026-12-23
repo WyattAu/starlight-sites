@@ -13,11 +13,11 @@ This section provides study materials and resources for 2_error_handling. Work t
 
 ## Topics
 
-- [1_exception_abi](/function_architecture/2_error_handling/1_exception_abi/)
-- [2_exception_safety](/function_architecture/2_error_handling/2_exception_safety/)
-- [3_noexcept](/function_architecture/2_error_handling/3_noexcept/)
-- [4_optional_variant](/function_architecture/2_error_handling/4_optional_variant/)
-- [5_expected](/function_architecture/2_error_handling/5_expected/)
+- [1_exception_abi](/function_architecture/2_error_handling/exception_abi/)
+- [2_exception_safety](/function_architecture/2_error_handling/exception_safety/)
+- [3_noexcept](/function_architecture/2_error_handling/noexcept/)
+- [4_optional_variant](/function_architecture/2_error_handling/optional_variant/)
+- [5_expected](/function_architecture/2_error_handling/expected/)
 - [Flashcards Error Handling](/function_architecture/2_error_handling/flashcards-error-handling/)
 - [Practice Error Handling](/function_architecture/2_error_handling/practice-error-handling/)
 

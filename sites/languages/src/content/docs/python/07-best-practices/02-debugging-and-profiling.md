@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "07 Best Practices", "url": "https://languages.wyattau.com/python/07-best-practices"}, {"name": "02 Debugging And Profiling", "url": "https://languages.wyattau.com/python/07-best-practices/02-debugging-and-profiling"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "07 Best Practices", "url": "https://languages.wyattau.com/python/07-best-practices"}, {"name": "02 Debugging And Profiling", "url": "https://languages.wyattau.com/python/07-best-practices/debugging-and-profiling"}]
 }
 </script>
 
@@ -1307,11 +1307,11 @@ practical implementation, and key applications.
 ## See Also
 
 - [Best Practices](./)
-- [Style and Idioms](/python/07-best-practices/01-style-and-idioms/)
-- [Error Handling Patterns](/python/07-best-practices/03-error-handling-patterns/)
+- [Style and Idioms](/python/07-best-practices/style-and-idioms/)
+- [Error Handling Patterns](/python/07-best-practices/error-handling-patterns/)
 
 ## Related in this track
 
-- [Error Handling Patterns](/python/07-best-practices/03-error-handling-patterns/)
-- [Packaging and Distribution](/python/07-best-practices/04-packaging-distribution/)
-- [Style and Idioms](/python/07-best-practices/01-style-and-idioms/)
+- [Error Handling Patterns](/python/07-best-practices/error-handling-patterns/)
+- [Packaging and Distribution](/python/07-best-practices/packaging-distribution/)
+- [Style and Idioms](/python/07-best-practices/style-and-idioms/)

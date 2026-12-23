@@ -74,11 +74,11 @@ Kotlin's fundamentals build on Java's foundations while adding modern language f
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/), val vs var, type inference, primitive types, and string templates
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), val vs var, type inference, primitive types, and string templates
 - [Control Flow](/basics/control-flow/), if/when as expressions, for/while loops, and ranges
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), default arguments, named arguments, single-expression functions, and infix notation
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), default arguments, named arguments, single-expression functions, and infix notation
 - [Classes and Objects](/basics/classes-and-objects/), primary/secondary constructors, init blocks, companion objects
-- [Data Classes and Sealed Classes](https://dart.wyattau.com/07-dart3-features/02-sealed-classes/), copy, destructuring, and exhaustive when expressions
+- [Data Classes and Sealed Classes](https://dart.wyattau.com/07-dart3-features/sealed-classes/), copy, destructuring, and exhaustive when expressions
 
 ### Key Concepts
 
@@ -118,8 +118,8 @@ Kotlin treats functions as first-class citizens. You can pass functions as argum
 
 ### Topic Notes
 
-- [Lambdas and Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), lambda syntax, it keyword, and function types
-- [Standard Library Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), map, filter, reduce, fold, and let/run/apply/also
+- [Lambdas and Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), lambda syntax, it keyword, and function types
+- [Standard Library Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), map, filter, reduce, fold, and let/run/apply/also
 - Sequences and Lazy Evaluation, sequence builder, intermediate vs terminal operations
 - Delegated Properties, lazy, observable, vetoable, and custom delegates
 
@@ -140,10 +140,10 @@ Coroutines are Kotlin's solution to asynchronous and concurrent programming. The
 ### Topic Notes
 
 - Coroutine Basics, launch, async, runBlocking, and structured concurrency
-- [Suspend Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), suspension points, continuation, and the suspend modifier
+- [Suspend Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), suspension points, continuation, and the suspend modifier
 - Coroutine Context and Dispatchers, Dispatchers.Main, Dispatchers.IO, and CoroutineScope
 - [Flow](/basics/control-flow/), cold streams, operators, and collecting values
-- [Error Handling](https://dart.wyattau.com/08-error-handling/), try/catch in coroutines, SupervisorJob, and CoroutineExceptionHandler
+- [Error Handling](https://dart.wyattau.com/error-handling/), try/catch in coroutines, SupervisorJob, and CoroutineExceptionHandler
 
 ### Key Concepts
 
@@ -165,7 +165,7 @@ Kotlin is the preferred language for Android development. Jetpack Compose, the m
 - Jetpack Compose, composables, state, recomposition, and material design
 - ViewModel and State, ViewModel, StateFlow, and state hoisting
 - Room Database, entities, DAOs, migrations, and TypeConverters
-- [Dependency Injection](https://dart.wyattau.com/12-dependency-injection/), Hilt, modules, and scoping
+- [Dependency Injection](https://dart.wyattau.com/dependency-injection/), Hilt, modules, and scoping
 
 ### Key Concepts
 
@@ -187,7 +187,7 @@ Kotlin and Spring Boot integrate seamlessly. Spring Boot provides first-class Ko
 - REST Controllers, request mapping, validation, and ResponseEntity
 - Spring Data JPA, repositories, queries, and Kotlin data classes
 - Spring Security, authentication, authorization, and JWT
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), Kotest, MockK, and WebTestClient
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), Kotest, MockK, and WebTestClient
 
 ### Key Concepts
 

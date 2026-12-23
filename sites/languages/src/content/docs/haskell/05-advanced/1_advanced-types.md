@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/haskell/05-advanced"}, {"name": "1_advanced Types", "url": "https://languages.wyattau.com/haskell/05-advanced/1_advanced-types"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/haskell/05-advanced"}, {"name": "1_advanced Types", "url": "https://languages.wyattau.com/haskell/05-advanced/advanced-types"}]
 }
 </script>
 
@@ -673,9 +673,9 @@ data Person = Person
 
 ## Cross-References
 
-- **[Types and Functions](/haskell/01-basics/1_types-and-functions/):** Basic type system that advanced types extend with GADTs and type families.
-- **[Monads and Functors](/haskell/04-monads/1_monads-and-functors/):** Monad transformers and effect stacking that use advanced type features.
-- **[Concurrency](/haskell/05-advanced/2_concurrency/):** STM and async patterns that benefit from phantom type safety.
+- **[Types and Functions](/haskell/01-basics/types-and-functions/):** Basic type system that advanced types extend with GADTs and type families.
+- **[Monads and Functors](/haskell/04-monads/monads-and-functors/):** Monad transformers and effect stacking that use advanced type features.
+- **[Concurrency](/haskell/05-advanced/concurrency/):** STM and async patterns that benefit from phantom type safety.
 
 ## Common Mistakes
 

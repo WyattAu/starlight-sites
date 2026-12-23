@@ -11,7 +11,7 @@ date: 2026-04-08T00:00:00.000Z
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -65,7 +65,7 @@ Mg = 24.3, Al = 27.0, S = 32.1, Cl = 35.5, K = 39.1, Ca = 40.1, Fe = 55.8, Cu = 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -131,7 +131,7 @@ Volume is one of the most common errors in DSE stoichiometry questions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -245,7 +245,7 @@ Formula = $\mathrm{CuSO}_4 \cdot 5\mathrm{H}_2\mathrm{O}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -345,7 +345,7 @@ Volumetric flask, and add distilled water up to the graduation mark.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -411,7 +411,7 @@ Mass of $\mathrm{NH}_3 = 2.00 \times 17.0 = 34.0 \mathrm{ g}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -462,7 +462,7 @@ Volume at RTP = $0.411 \times 24.0 = 9.86 \mathrm{ dm}^3$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -499,7 +499,7 @@ $\%\mathrm{ yield} = \dfrac{4.20}{5.60} \times 100\% = 75.0\%$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -582,7 +582,7 @@ Volume at RTP = $0.250 \times 24.0 = 6.00 \mathrm{ dm}^3$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -723,7 +723,7 @@ $\%\mathrm{ CaCO}_3 = \dfrac{1.752}{2.00} \times 100\% = 87.6\%$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -755,7 +755,7 @@ $c = 20.0 / 40.0 = 0.500 \mathrm{ mol/dm}^3$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -822,7 +822,7 @@ Therefore $x = 7$ Confirming the formula $\mathrm{MgSO}_4 \cdot 7\mathrm{H}_2\ma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 
@@ -866,7 +866,7 @@ Therefore $x = 7$ Confirming the formula $\mathrm{MgSO}_4 \cdot 7\mathrm{H}_2\ma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/1_mole-concept-and-stoichiometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "2 Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry"}, {"name": "1_mole Concept And Stoichiometry", "url": "https://dse.wyattau.com/chemistry/2-stoichiometry/mole-concept-and-stoichiometry"}]
 }
 </script>
 

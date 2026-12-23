@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum"}]
 }
 </script>
 
@@ -486,7 +486,7 @@ the muon "explain" its ability to reach the ground?
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum"}]
 }
 </script>
 
@@ -514,7 +514,7 @@ Tension: $T = m_1 a = (3.0)(6.13) = 18.4$ N.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum"}]
 }
 </script>
 
@@ -553,7 +553,7 @@ down the incline.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum"}]
 }
 </script>
 
@@ -589,7 +589,7 @@ $R_{\mathrm{pivot}} + 212.3 = 98 + 147 = 245$ $R_{\mathrm{pivot}} = 32.7$ N (upw
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum"}]
 }
 </script>
 
@@ -622,7 +622,7 @@ where $E_k$ increased).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum"}]
 }
 </script>
 
@@ -656,7 +656,7 @@ where $E_k$ increased).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum"}]
 }
 </script>
 
@@ -804,7 +804,7 @@ $a = \frac{5}{7}g\sin\theta$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "1 Space Time And Motion", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion"}, {"name": "5_forces And Momentum", "url": "https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum"}]
 }
 </script>
 
@@ -841,7 +841,7 @@ and past paper questions, is essential for success in examinations.
 | Topic      | Site    | Link                                                                                         |
 | ---------- | ------- | -------------------------------------------------------------------------------------------- |
 | [Momentum] | A-Level | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/physics/mechanics/05-momentum)   |
-| [Momentum] | IB      | [View](https://ib.wyattau.com/physics/1-space-time-and-motion/5_forces-and-momentum/) |
+| [Momentum] | IB      | [View](https://ib.wyattau.com/physics/1-space-time-and-motion/forces-and-momentum/) |
 
 </div>
 
@@ -850,5 +850,5 @@ and past paper questions, is essential for success in examinations.
 ## See Also
 
 - [Space Time And Motion](./)
-- [Kinematics](/physics/1-space-time-and-motion/1_kinematics/)
-- [Energy and Conservation](/physics/1-space-time-and-motion/3_energy/)
+- [Kinematics](/physics/1-space-time-and-motion/kinematics/)
+- [Energy and Conservation](/physics/1-space-time-and-motion/energy/)

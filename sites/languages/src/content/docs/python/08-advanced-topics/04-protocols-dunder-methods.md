@@ -11,7 +11,7 @@ description: "Python' s data model defines a set of protocols that objects can i
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "08 Advanced Topics", "url": "https://languages.wyattau.com/python/08-advanced-topics"}, {"name": "04 Protocols Dunder Methods", "url": "https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "08 Advanced Topics", "url": "https://languages.wyattau.com/python/08-advanced-topics"}, {"name": "04 Protocols Dunder Methods", "url": "https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods"}]
 }
 </script>
 
@@ -881,13 +881,13 @@ Dunder methods are the hooks where Python's built-in operations call your custom
 
 ## Cross-References
 
-- [Advanced Typing](/python/08-advanced-topics/01-advanced-typing/): Shows how to use protocols to define structural subtyping and type hints for custom classes.
-- [Data Validation](/python/08-advanced-topics/02-data-validation/): Demonstrates how to use dunder methods like **init** and **post_init** for data validation in dataclasses.
-- [Context Managers](/python/08-advanced-topics/03-context-managers/): Explores the **enter** and **exit** dunder methods that define the context manager protocol.
-- [Object-Oriented Programming](https://alevel.wyattau.com/computer-science/programming/02-object-oriented-programming/): Builds on these dunder methods to create more expressive and Pythonic classes.
+- [Advanced Typing](/python/08-advanced-topics/advanced-typing/): Shows how to use protocols to define structural subtyping and type hints for custom classes.
+- [Data Validation](/python/08-advanced-topics/data-validation/): Demonstrates how to use dunder methods like **init** and **post_init** for data validation in dataclasses.
+- [Context Managers](/python/08-advanced-topics/context-managers/): Explores the **enter** and **exit** dunder methods that define the context manager protocol.
+- [Object-Oriented Programming](https://alevel.wyattau.com/computer-science/programming/object-oriented-programming/): Builds on these dunder methods to create more expressive and Pythonic classes.
 
 ## Related in this track
 
-- [Advanced Type System](/python/08-advanced-topics/01-advanced-typing/)
-- [Context Managers and the with Statement](/python/08-advanced-topics/03-context-managers/)
-- [Data Validation](/python/08-advanced-topics/02-data-validation/)
+- [Advanced Type System](/python/08-advanced-topics/advanced-typing/)
+- [Context Managers and the with Statement](/python/08-advanced-topics/context-managers/)
+- [Data Validation](/python/08-advanced-topics/data-validation/)

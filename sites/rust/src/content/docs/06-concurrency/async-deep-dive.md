@@ -951,7 +951,7 @@ Async Rust is like a restaurant with a single waiter who can handle many tables.
 
 ## Cross-References
 
-- [Concurrency](https://java.wyattau.com/06-concurrency/01-concurrency/)
+- [Concurrency](https://java.wyattau.com/06-concurrency/concurrency/)
 - [Channels and Message Passing](https://languages.wyattau.com/rust/06-concurrency/channels-and-message-passing/)
 - [Ownership and Borrowing](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/)
 

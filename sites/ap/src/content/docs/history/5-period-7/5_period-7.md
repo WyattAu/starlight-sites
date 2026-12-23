@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "5 Period 7", "url": "https://ap.wyattau.com/history/5-period-7"}, {"name": "5_period 7", "url": "https://ap.wyattau.com/history/5-period-7/5_period-7"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "History", "url": "https://ap.wyattau.com/history"}, {"name": "5 Period 7", "url": "https://ap.wyattau.com/history/5-period-7"}, {"name": "5_period 7", "url": "https://ap.wyattau.com/history/5-period-7/period-7"}]
 }
 </script>
 
@@ -276,7 +276,7 @@ Period 7 (1890-1945) encompasses **Progressivism, two world wars, the Great Depr
 
 ## Cross-References
 
-- [Period 6 (1865-1898)](/history/4-period-6/4_period-6/): Shows the industrialisation and social problems that the Progressive Era sought to address.
+- [Period 6 (1865-1898)](/history/4-period-6/period-6/): Shows the industrialisation and social problems that the Progressive Era sought to address.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your knowledge of the 20th century, including the world wars, Cold War, and civil rights movement.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides practice questions on modern American history and contemporary issues.
 - [AP US History Index](https://ib.wyattau.com/history/history/): Offers an overview of all periods covered in the AP US History curriculum.

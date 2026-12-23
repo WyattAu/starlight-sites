@@ -54,7 +54,7 @@ Functions, notation, domain/range, quadratic functions, composite and inverse fu
 transformations, and polynomial algebra. Algebra carries the largest mark share in the exam
 (30 to 45 percent across the papers).
 
-→ **[Full notes](/maths/1-algebra-functions/1_algebra-functions/)**
+→ **[Full notes](/maths/1-algebra-functions/algebra-functions/)**
 
 ### Trigonometry & Geometry
 
@@ -62,7 +62,7 @@ Trigonometric functions, identities, equations, addition formulae, wave function
 applications. Geometry contributes roughly 15 to 35 percent of marks, trigonometry 10 to 25
 percent.
 
-→ **[Full notes](/maths/2-trigonometry/2_trigonometry/)**
+→ **[Full notes](/maths/2-trigonometry/trigonometry/)**
 
 ### Calculus
 
@@ -70,19 +70,19 @@ Differentiation and integration of polynomial, trigonometric, and exponential fu
 applications to rates of change and areas. Calculus contributes roughly 15 to 40 percent of marks
 and is usually the discriminator between grades.
 
-→ **[Full notes](/maths/3-calculus/3_calculus/)**
+→ **[Full notes](/maths/3-calculus/calculus/)**
 
 ### Vectors & Matrices
 
 Vector components, scalar product, angle between vectors, vector geometry, and matrix operations.
 
-→ **[Full notes](/maths/4-vectors/4_vectors/)**
+→ **[Full notes](/maths/4-vectors/vectors/)**
 
 ### Statistics & Probability
 
 Probability distributions, statistical analysis, data interpretation, and hypothesis testing.
 
-→ **[Full notes](/maths/5-statistics/5_statistics/)**
+→ **[Full notes](/maths/5-statistics/statistics/)**
 
 ## Does Higher Maths include mechanics?
 

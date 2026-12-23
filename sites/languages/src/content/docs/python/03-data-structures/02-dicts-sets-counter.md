@@ -11,7 +11,7 @@ description: "Python dicts are hash tables. CPython implements them using a comb
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "03 Data Structures", "url": "https://languages.wyattau.com/python/03-data-structures"}, {"name": "02 Dicts Sets Counter", "url": "https://languages.wyattau.com/python/03-data-structures/02-dicts-sets-counter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "03 Data Structures", "url": "https://languages.wyattau.com/python/03-data-structures"}, {"name": "02 Dicts Sets Counter", "url": "https://languages.wyattau.com/python/03-data-structures/dicts-sets-counter"}]
 }
 </script>
 
@@ -898,4 +898,4 @@ theory, practical implementation, and key applications.
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), Lists and tuples are the ordered sequences that complement the mapping and set types covered here.
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/), Hashability requirements for dict keys and set members depend on the immutability and type system concepts from fundamentals.
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), Dict and set comprehensions extend the comprehension syntax introduced in the control flow chapter.
-- [Python Internals](/python/02-fundamentals/05-python-internals/), Hash table internals, string interning, and the compact dict design are implementation details of CPython's memory model.
+- [Python Internals](/python/02-fundamentals/python-internals/), Hash table internals, string interning, and the compact dict design are implementation details of CPython's memory model.

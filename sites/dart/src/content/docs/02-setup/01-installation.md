@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "02 Setup", "url": "https://dart.wyattau.com/02-setup"}, {"name": "01 Installation", "url": "https://dart.wyattau.com/02-setup/01-installation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "02 Setup", "url": "https://dart.wyattau.com/02-setup"}, {"name": "01 Installation", "url": "https://dart.wyattau.com/02-setup/installation"}]
 }
 </script>
 
@@ -473,7 +473,7 @@ Setting up Dart involves choosing between the standalone Dart SDK (for server-si
 
 ## Cross-References
 
-- [Development Environment](/02-setup/02-dev-enviroment/) -- IDE setup and debugging
-- [Entry Point](/03-basics/01-entrypoint/) -- first Dart program
+- [Development Environment](/02-setup/dev-enviroment/) -- IDE setup and debugging
+- [Entry Point](/03-basics/entrypoint/) -- first Dart program
 - [Introduction to Dart](https://typescript.wyattau.com/intro/) -- language overview and compilation targets
 :::

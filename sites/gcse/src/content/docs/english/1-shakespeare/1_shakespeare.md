@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "English", "url": "https://gcse.wyattau.com/english"}, {"name": "1 Shakespeare", "url": "https://gcse.wyattau.com/english/1-shakespeare"}, {"name": "1_shakespeare", "url": "https://gcse.wyattau.com/english/1-shakespeare/1_shakespeare"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "English", "url": "https://gcse.wyattau.com/english"}, {"name": "1 Shakespeare", "url": "https://gcse.wyattau.com/english/1-shakespeare"}, {"name": "1_shakespeare", "url": "https://gcse.wyattau.com/english/1-shakespeare/shakespeare"}]
 }
 </script>
 
@@ -622,6 +622,6 @@ performance in this area.
 
 ## Cross-References
 
-- **[19th Century Novel](/english/2-19th-century-novel/2_19th-century-novel/):** Covers prose analysis techniques that complement Shakespeare analysis.
-- **[Modern Texts and Poetry](/english/3-modern-texts-and-poetry/3_modern-texts-and-poetry/):** Explores modern literature and poetry analysis methods.
+- **[19th Century Novel](/english/2-19th-century-novel/19th-century-novel/):** Covers prose analysis techniques that complement Shakespeare analysis.
+- **[Modern Texts and Poetry](/english/3-modern-texts-and-poetry/modern-texts-and-poetry/):** Explores modern literature and poetry analysis methods.
 - **[Practice English](/english/practice-english/):** Interactive practice problems covering literary analysis and essay writing.

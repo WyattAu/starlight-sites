@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Extended", "url": "https://dse.wyattau.com/maths/extended"}, {"name": "1_m1_algebra And Calculus", "url": "https://dse.wyattau.com/maths/extended/1_m1_algebra-and-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Extended", "url": "https://dse.wyattau.com/maths/extended"}, {"name": "1_m1_algebra And Calculus", "url": "https://dse.wyattau.com/maths/extended/m1_algebra-and-calculus"}]
 }
 </script>
 
@@ -380,4 +380,4 @@ Mathematical thinking is about abstraction and pattern recognition. Numbers, sha
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](https://alevel.wyattau.com/further-maths/flashcards-further-statistics/)
-- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](https://alevel.wyattau.com/maths/pure-mathematics/trigonometry/)

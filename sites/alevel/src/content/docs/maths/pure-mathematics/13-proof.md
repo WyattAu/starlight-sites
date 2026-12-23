@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "13 Proof", "url": "https://alevel.wyattau.com/maths/pure-mathematics/13-proof"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "13 Proof", "url": "https://alevel.wyattau.com/maths/pure-mathematics/proof"}]
 }
 </script>
 
@@ -466,7 +466,7 @@ $3^a$ is odd and $5^b$ is odd, so no immediate parity contradiction. But: $3^a$ 
 3s and also only 5s (by the Fundamental Theorem of Arithmetic, prime factorisation is unique).
 Contradiction. $\blacksquare$
 
-**If you get this wrong, revise:** [$\log_2 3$ is irrational](/maths/pure-mathematics/13-proof/), Section
+**If you get this wrong, revise:** [$\log_2 3$ is irrational](/maths/pure-mathematics/proof/), Section
 2.4.
 
 </details>
@@ -563,7 +563,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "13 Proof", "url": "https://alevel.wyattau.com/maths/pure-mathematics/13-proof"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/maths/pure-mathematics"}, {"name": "13 Proof", "url": "https://alevel.wyattau.com/maths/pure-mathematics/proof"}]
 }
 </script>
 
@@ -603,14 +603,14 @@ linked above.
 
 ## Cross-References
 
-- [Numerical Methods](/maths/pure-mathematics/14-numerical-methods/) -- Proof techniques complement numerical verification methods, with proof by exhaustion analogous to finite iteration.
-- [Binomial Expansion](/maths/pure-mathematics/07-binomial-expansion/) -- Induction proofs frequently rely on binomial coefficient identities and summation formulas.
-- [Functions](/maths/pure-mathematics/05-functions/) -- Understanding domain restrictions and logical quantifiers supports the rigorous setup of proof arguments.
-- [Differentiation](/maths/pure-mathematics/10-differentiation/) -- First principles proofs of derivative rules apply the same deductive structure covered in this topic.
+- [Numerical Methods](/maths/pure-mathematics/numerical-methods/) -- Proof techniques complement numerical verification methods, with proof by exhaustion analogous to finite iteration.
+- [Binomial Expansion](/maths/pure-mathematics/binomial-expansion/) -- Induction proofs frequently rely on binomial coefficient identities and summation formulas.
+- [Functions](/maths/pure-mathematics/functions/) -- Understanding domain restrictions and logical quantifiers supports the rigorous setup of proof arguments.
+- [Differentiation](/maths/pure-mathematics/differentiation/) -- First principles proofs of derivative rules apply the same deductive structure covered in this topic.
 
 ## Related in this track
 
-- [Algebraic Expressions](/maths/pure-mathematics/01-algebraic-expressions/)
-- [Binomial Expansion](/maths/pure-mathematics/07-binomial-expansion/)
-- [Coordinates and Geometry](/maths/pure-mathematics/04-coordinates-and-geometry/)
-- [Equations and Inequalities](/maths/pure-mathematics/03-equations-and-inequalities/)
+- [Algebraic Expressions](/maths/pure-mathematics/algebraic-expressions/)
+- [Binomial Expansion](/maths/pure-mathematics/binomial-expansion/)
+- [Coordinates and Geometry](/maths/pure-mathematics/coordinates-and-geometry/)
+- [Equations and Inequalities](/maths/pure-mathematics/equations-and-inequalities/)

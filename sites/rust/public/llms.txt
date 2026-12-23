@@ -48,7 +48,7 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Hub](https://rust.wyattau.com/hub/)
 - [Index](https://rust.wyattau.com/)
 - [Intro](https://rust.wyattau.com/intro/)
-- [Macros](https://rust.wyattau.com/08-macros/)
+- [Macros](https://rust.wyattau.com/macros/)
 - [Practice Async](https://rust.wyattau.com/practice-async/)
 - [Practice Ownership](https://rust.wyattau.com/practice-ownership/)
 - [Practice Rust Basics](https://rust.wyattau.com/practice-rust-basics/)

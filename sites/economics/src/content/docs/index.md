@@ -33,7 +33,7 @@ what applied failures reveal.
 ## Start here
 
 - New to university economics: begin with
-  [Preferences and Utility](/1-microeconomic-theory/1_preferences-and-utility/); the axioms are
+  [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/); the axioms are
   the foundation every later theorem consumes.
 - Coming from A-Level or IB economics: the [study hub](/hub/) explains how the exam-board
   treatment maps onto the university one, and the cross-references run both directions.

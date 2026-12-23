@@ -10,7 +10,7 @@ description: "Study notes for Crystal structure with worked examples, practice p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Chemistry", "url": "https://cbse.wyattau.com/chemistry"}, {"name": "Solid State", "url": "https://cbse.wyattau.com/chemistry/solid-state"}, {"name": "01 Crystal Structure", "url": "https://cbse.wyattau.com/chemistry/solid-state/01-crystal-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Chemistry", "url": "https://cbse.wyattau.com/chemistry"}, {"name": "Solid State", "url": "https://cbse.wyattau.com/chemistry/solid-state"}, {"name": "01 Crystal Structure", "url": "https://cbse.wyattau.com/chemistry/solid-state/crystal-structure"}]
 }
 </script>
 

@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "04 Collections", "url": "https://languages.wyattau.com/java/04-collections"}, {"name": "01 Collections Framework", "url": "https://languages.wyattau.com/java/04-collections/01-collections-framework"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "04 Collections", "url": "https://languages.wyattau.com/java/04-collections"}, {"name": "01 Collections Framework", "url": "https://languages.wyattau.com/java/04-collections/collections-framework"}]
 }
 </script>
 
@@ -1254,6 +1254,6 @@ System.out.println(nullSafeTree);  // [null, Alice]
 
 ## Cross-References
 
-- [Types and Variables](/java/02-fundamentals/01-types-and-variables/) -- Generics in collections use type parameters to ensure type safety.
+- [Types and Variables](/java/02-fundamentals/types-and-variables/) -- Generics in collections use type parameters to ensure type safety.
 - [Generics](https://kotlin.wyattau.com/intermediate/generics/) -- Advanced generic concepts including bounded types and wildcards are used extensively in the collections API.
-- [Concurrency](/java/06-concurrency/01-concurrency/) -- Concurrent collections provide thread-safe operations for multi-threaded access.
+- [Concurrency](/java/06-concurrency/concurrency/) -- Concurrent collections provide thread-safe operations for multi-threaded access.

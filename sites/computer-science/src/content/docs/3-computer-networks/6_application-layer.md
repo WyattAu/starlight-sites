@@ -13,7 +13,7 @@ description: "DNS translates domain names to IP addresses. Hierarchical, distrib
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "6_application Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/6_application-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "6_application Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/application-layer"}]
 }
 </script>
 
@@ -283,13 +283,13 @@ The application layer is the interface between your code and the network, like t
 
 ## Cross-References
 
-- **[Transport Layer](/3-computer-networks/5_transport-layer/):** TCP and UDP protocols.
-- **[Network Security](/3-computer-networks/7_network-security/):** HTTPS and TLS encryption.
-- **[Data Link Layer](/3-computer-networks/3_data-link-layer/):** MAC addressing and Ethernet.
+- **[Transport Layer](/3-computer-networks/transport-layer/):** TCP and UDP protocols.
+- **[Network Security](/3-computer-networks/network-security/):** HTTPS and TLS encryption.
+- **[Data Link Layer](/3-computer-networks/data-link-layer/):** MAC addressing and Ethernet.
 
 ## Related in this track
 
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Network Models](/3-computer-networks/1_network-models/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Network Models](/3-computer-networks/network-models/)

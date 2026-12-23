@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -134,7 +134,7 @@ Value, the stronger the reducing agent.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -195,7 +195,7 @@ The extremely large $K$ confirms that the reaction proceeds essentially to compl
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -315,7 +315,7 @@ This is the Downs process for industrial sodium production.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -372,7 +372,7 @@ Overall: $4\mathrm{Fe} + 3\mathrm{O}_2 + 6\mathrm{H}_2\mathrm{O} \to 4\mathrm{Fe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -478,7 +478,7 @@ Replaced.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -668,7 +668,7 @@ toward equilibrium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -709,7 +709,7 @@ toward equilibrium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -761,7 +761,7 @@ toward equilibrium.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -917,7 +917,7 @@ because the high product-to-reactant ratio pushes the reaction back toward equil
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -1017,7 +1017,7 @@ $E_{\mathrm{cell}}^\circ = 1.23\;\mathrm{V}$ And calculate the voltage efficienc
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
@@ -1057,22 +1057,22 @@ $E_{\mathrm{cell}}^\circ = 1.23\;\mathrm{V}$ And calculate the voltage efficienc
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/2_redox-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "9 Redox", "url": "https://ib.wyattau.com/chemistry/9-redox"}, {"name": "2_redox Advanced", "url": "https://ib.wyattau.com/chemistry/9-redox/redox-advanced"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Oxidation numbers and balancing redox equations** → Review
-  [..../9-redox/1_redox-reactions](/chemistry/9-redox/1_redox-reactions/)
+  [..../9-redox/1_redox-reactions](/chemistry/9-redox/redox-reactions/)
 - **Equilibrium and the equilibrium constant** → Review
-  [..../7-equilibrium/1_equilibrium](/chemistry/7-equilibrium/1_equilibrium/)
+  [..../7-equilibrium/1_equilibrium](/chemistry/7-equilibrium/equilibrium/)
 - **Thermodynamics and Gibbs free energy** → Review
-  [..../5-energetics/1_thermochemistry](/chemistry/5-energetics/1_thermochemistry/)
+  [..../5-energetics/1_thermochemistry](/chemistry/5-energetics/thermochemistry/)
 - **Atomic structure and electron configurations** → Review
-  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/1_atomic-theory/)
+  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/atomic-theory/)
 - **Acids, bases, and pH** → Review
-  [..../8-acids-and-bases/2_acids-and-bases-advanced](/chemistry/8-acids-and-bases/2_acids-and-bases-advanced/)
+  [..../8-acids-and-bases/2_acids-and-bases-advanced](/chemistry/8-acids-and-bases/acids-and-bases-advanced/)
 
 ## Summary
 
@@ -1093,5 +1093,5 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 
 ## Related in this track
 
-- [Electrochemistry](/chemistry/9-redox/3_electrochemistry/)
-- [Redox Reactions](/chemistry/9-redox/1_redox-reactions/)
+- [Electrochemistry](/chemistry/9-redox/electrochemistry/)
+- [Redox Reactions](/chemistry/9-redox/redox-reactions/)

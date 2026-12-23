@@ -13,7 +13,7 @@ description: "Contiguous memory, access by index, insertion/deletion (shift requ
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "2_fundamental Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/2_fundamental-data-structures"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "2_fundamental Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/fundamental-data-structures"}]
 }
 </script>
 
@@ -573,12 +573,12 @@ Fundamental data structures include arrays, linked lists, stacks, queues, hash t
 ## See Also
 
 - [Algorithms and Data Structures](./)
-- [Algorithms and Data Structures -- Practice Problems](/2-algorithms-and-data-structures/12_practice-algorithms-data-structures/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Algorithms and Data Structures -- Practice Problems](/2-algorithms-and-data-structures/practice-algorithms-data-structures/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)

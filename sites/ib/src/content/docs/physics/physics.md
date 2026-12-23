@@ -86,7 +86,7 @@ Depends.
 - **A.5 Galilean and Special Relativity:** Reference frames; the postulates of special relativity;
   time dilation; length contraction; the Lorentz factor.
 
-> See [Forces and Momentum](/physics/1-space-time-and-motion/5_forces-and-momentum/) for detailed notes.
+> See [Forces and Momentum](/physics/1-space-time-and-motion/forces-and-momentum/) for detailed notes.
 
 ### Worked Example: Projectile Motion (A.1)
 
@@ -252,7 +252,7 @@ gases, and the structure of matter.
 - **B.7 Discrete Energy and Radioactivity:** Atomic spectra; the Bohr model; radioactive decay;
   half-life; nuclear reactions.
 
-> See [Thermodynamics](/physics/2-particulate-nature-of-matter/1_thermodynamics/) for detailed notes.
+> See [Thermodynamics](/physics/2-particulate-nature-of-matter/thermodynamics/) for detailed notes.
 
 ### Worked Example: Specific and Latent Heat (B.1)
 
@@ -391,7 +391,7 @@ Motion.
 - **C.5 Standing Waves and Resonance:** Standing wave patterns in strings and pipes; boundary
   conditions; resonance and harmonics.
 
-> See [Simple Harmonic Motion](/physics/3-wave-behaviour/1_simple-harmonic-motion/) for detailed notes.
+> See [Simple Harmonic Motion](/physics/3-wave-behaviour/simple-harmonic-motion/) for detailed notes.
 
 ### Worked Example: Double-Slit Interference (C.3)
 
@@ -551,10 +551,10 @@ between charged particles and masses.
 - **D.5 RLC Circuits and Kirchhoff's Laws:** Kirchhoff's junction and loop rules; capacitance;
   inductance; impedance in AC circuits; resonance in series and parallel RLC circuits.
 
-> See [Gravitational Fields](/physics/4-fields/1_gravitational-fields/),
-> [Electric and Magnetic Fields](/physics/4-fields/2_electric-and-magnetic-fields/),
-> [Motion in Electromagnetic Fields](/physics/4-fields/3_motion-in-electromagnetic-fields/), and
-> [Induction](/physics/4-fields/4_induction/) for detailed notes.
+> See [Gravitational Fields](/physics/4-fields/gravitational-fields/),
+> [Electric and Magnetic Fields](/physics/4-fields/electric-and-magnetic-fields/),
+> [Motion in Electromagnetic Fields](/physics/4-fields/motion-in-electromagnetic-fields/), and
+> [Induction](/physics/4-fields/induction/) for detailed notes.
 
 ### Worked Example: Gravitational Field Strength (D.1)
 
@@ -1594,10 +1594,10 @@ and past paper questions, is essential for success in examinations.
 
 ## Cross-References
 
-- [Atomic Structure and Periodicity](/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity/) -- Quantum physics and atomic models connect to the particulate nature of matter in chemistry.
-- [Chemical Bonding](/chemistry/4-chemical-bonding/1_chemical-bonding/) -- Electron behaviour in atoms underlies both physical and chemical properties of matter.
-- [Thermochemistry](/chemistry/5-energetics/1_thermochemistry/) -- Energy conservation principles apply across both physics mechanics and chemical energetics.
-- [Genetics](/biology/3-genetics/1_genetics/) -- Molecular biology and DNA structure involve the same quantum mechanical principles governing atomic behaviour.
+- [Atomic Structure and Periodicity](/chemistry/2-atomic-structure/atomic-structure-and-periodicity/) -- Quantum physics and atomic models connect to the particulate nature of matter in chemistry.
+- [Chemical Bonding](/chemistry/4-chemical-bonding/chemical-bonding/) -- Electron behaviour in atoms underlies both physical and chemical properties of matter.
+- [Thermochemistry](/chemistry/5-energetics/thermochemistry/) -- Energy conservation principles apply across both physics mechanics and chemical energetics.
+- [Genetics](/biology/3-genetics/genetics/) -- Molecular biology and DNA structure involve the same quantum mechanical principles governing atomic behaviour.
 
 ## Related in this track
 

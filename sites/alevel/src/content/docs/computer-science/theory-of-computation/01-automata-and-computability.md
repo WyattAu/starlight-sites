@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Theory Of Computation", "url": "https://alevel.wyattau.com/computer-science/theory-of-computation"}, {"name": "01 Automata And Computability", "url": "https://alevel.wyattau.com/computer-science/theory-of-computation/01-automata-and-computability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Theory Of Computation", "url": "https://alevel.wyattau.com/computer-science/theory-of-computation"}, {"name": "01 Automata And Computability", "url": "https://alevel.wyattau.com/computer-science/theory-of-computation/automata-and-computability"}]
 }
 </script>
 
@@ -627,7 +627,7 @@ Revolutionise computer science and mathematics, as it would imply the existence 
 Model of computation.
 
 For revision on algorithms and complexity, see
-[Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/).
+[Complexity Analysis](/computer-science/algorithms/complexity-analysis/).
 
 </details>
 

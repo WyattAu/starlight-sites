@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "04 Fiscal Policy", "url": "https://alevel.wyattau.com/economics/macro/04-fiscal-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "04 Fiscal Policy", "url": "https://alevel.wyattau.com/economics/macro/fiscal-policy"}]
 }
 </script>
 
@@ -604,7 +604,7 @@ Statement.
 
 <details>
 <summary>Hint</summary>
-Arguments for: (1) No time lags, operate immediately as the cycle turns. (2) No political bias, not subject to electoral manipulation. (3) Automatically reverse, avoiding pro-cyclical policy. Arguments against: (1) Limited scope, can only operate through existing tax/benefit structures. (2) Cannot target specific problems (e.g., regional unemployment, structural issues). (3) May not be sufficient for severe recessions (the 2008 crisis required discretionary stimulus). (4) The strength of automatic stabilisers varies across countries (stronger in Nordic countries with generous welfare states). Best answer: automatic stabilisers are the first line of defence; discretionary policy is needed for exceptional circumstances. *Revision: see [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/).*
+Arguments for: (1) No time lags, operate immediately as the cycle turns. (2) No political bias, not subject to electoral manipulation. (3) Automatically reverse, avoiding pro-cyclical policy. Arguments against: (1) Limited scope, can only operate through existing tax/benefit structures. (2) Cannot target specific problems (e.g., regional unemployment, structural issues). (3) May not be sufficient for severe recessions (the 2008 crisis required discretionary stimulus). (4) The strength of automatic stabilisers varies across countries (stronger in Nordic countries with generous welfare states). Best answer: automatic stabilisers are the first line of defence; discretionary policy is needed for exceptional circumstances. *Revision: see [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/).*
 </details>
 
 **Problem 6.** The national debt is £2.7 trillion and GDP is £3.0 trillion. Interest payments on the
@@ -630,7 +630,7 @@ Not fully hold in practice?
 
 <details>
 <summary>Hint</summary>
-Ricardian equivalence (Barro, 1974): households anticipate future tax liabilities from current government borrowing, so they save the full amount of a deficit-financed tax cut → no change in consumption → multiplier is zero. Why it fails in practice: (1) **Liquidity constraints**, poor households cannot borrow against future income, so a tax cut raises current consumption. (2) **Myopia**, households do not fully anticipate future taxes. (3) **Finite lives**, if taxpayers do not care about future generations, they will not save for taxes they won't pay. (4) **Distortionary taxes**, future taxes create deadweight loss, so the equivalence is not exact. (5) **Uncertainty**, households may not know when or how future taxes will be raised. Empirical evidence: consumption responds to tax cuts, suggesting partial but not full Ricardian equivalence. *Revision: see [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/).*
+Ricardian equivalence (Barro, 1974): households anticipate future tax liabilities from current government borrowing, so they save the full amount of a deficit-financed tax cut → no change in consumption → multiplier is zero. Why it fails in practice: (1) **Liquidity constraints**, poor households cannot borrow against future income, so a tax cut raises current consumption. (2) **Myopia**, households do not fully anticipate future taxes. (3) **Finite lives**, if taxpayers do not care about future generations, they will not save for taxes they won't pay. (4) **Distortionary taxes**, future taxes create deadweight loss, so the equivalence is not exact. (5) **Uncertainty**, households may not know when or how future taxes will be raised. Empirical evidence: consumption responds to tax cuts, suggesting partial but not full Ricardian equivalence. *Revision: see [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/).*
 </details>
 
 **Problem 9.** The government is considering two options to stimulate the economy: (A) increase
@@ -648,7 +648,7 @@ Out." Evaluate this statement.
 
 <details>
 <summary>Hint</summary>
-Partially false. Crowding out was limited during 2008–09 because: (1) The economy was in deep recession with large output gap → idle resources available. (2) Interest rates were cut to near zero (the zero lower bound) → central bank accommodated fiscal expansion by keeping $r$ low. (3) Private investment was already depressed ( pessimism) → crowding out was minimal. However: (1) The UK's high MPM (~0.3) reduced the multiplier. (2) Some financial crowding out occurred as government borrowing increased. (3) Confidence effects may have amplified or dampened the policy. The effectiveness of fiscal policy was moderate, sufficient to prevent a deeper recession but not enough to deliver a rapid recovery. *Revision: see [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/) for data on UK GDP and unemployment post-2008.*
+Partially false. Crowding out was limited during 2008–09 because: (1) The economy was in deep recession with large output gap → idle resources available. (2) Interest rates were cut to near zero (the zero lower bound) → central bank accommodated fiscal expansion by keeping $r$ low. (3) Private investment was already depressed ( pessimism) → crowding out was minimal. However: (1) The UK's high MPM (~0.3) reduced the multiplier. (2) Some financial crowding out occurred as government borrowing increased. (3) Confidence effects may have amplified or dampened the policy. The effectiveness of fiscal policy was moderate, sufficient to prevent a deeper recession but not enough to deliver a rapid recovery. *Revision: see [Macroeconomic Performance](/economics/macro/macroeconomic-performance/) for data on UK GDP and unemployment post-2008.*
 </details>
 
 :::danger
@@ -1148,7 +1148,7 @@ The deepest question in fiscal policy is about debt. Borrowing today means someo
 
 ## Related in this track
 
-- [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/)
-- [Development Economics](/economics/macro/08-development-economics/)
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/)
-- [Macroeconomic Policy Debates](/economics/macro/07-macroeconomic-policy-debates/)
+- [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)
+- [Development Economics](/economics/macro/development-economics/)
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/)
+- [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/)

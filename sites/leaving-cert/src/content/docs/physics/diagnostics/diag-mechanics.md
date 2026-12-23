@@ -399,7 +399,7 @@ being more favourable for massive objects.
 
 ## Cross-References
 
-- **[Mechanics](/physics/1-mechanics/1_mechanics/):** Full notes on kinematics, forces, energy, and circular motion covered by these diagnostics.
-- **[Light and Waves](/physics/2-waves/2_waves/):** Covers wave properties and optics, complementing the mechanics content.
+- **[Mechanics](/physics/1-mechanics/mechanics/):** Full notes on kinematics, forces, energy, and circular motion covered by these diagnostics.
+- **[Light and Waves](/physics/2-waves/waves/):** Covers wave properties and optics, complementing the mechanics content.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering mechanics and other physics topics.
 - **[Flashcards: Physics](/flashcards-physics/):** Interactive flashcards for quick revision of key physics concepts.

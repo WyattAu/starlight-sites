@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "1 Exploring Data", "url": "https://ap.wyattau.com/statistics/1-exploring-data"}, {"name": "1_exploring Data", "url": "https://ap.wyattau.com/statistics/1-exploring-data/1_exploring-data"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "1 Exploring Data", "url": "https://ap.wyattau.com/statistics/1-exploring-data"}, {"name": "1_exploring Data", "url": "https://ap.wyattau.com/statistics/1-exploring-data/exploring-data"}]
 }
 </script>
 
@@ -241,6 +241,6 @@ Exploring data is about **seeing the story before computing the statistics**. A 
 
 ## Cross-References
 
-- **[Probability](/statistics/3-probability/3_probability/):** Probability distributions provide the theoretical foundation for understanding data patterns.
+- **[Probability](/statistics/3-probability/probability/):** Probability distributions provide the theoretical foundation for understanding data patterns.
 - **Statistical Inference:** Descriptive statistics from exploring data feed into inferential procedures.
-- **[Regression](/statistics/5-regression/5_regression/):** Scatterplots and correlation from exploring data are the starting point for regression analysis.
+- **[Regression](/statistics/5-regression/regression/):** Scatterplots and correlation from exploring data are the starting point for regression analysis.

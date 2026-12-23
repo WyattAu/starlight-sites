@@ -67,13 +67,13 @@ Elixir's fundamentals build on functional programming principles. Everything is 
 
 ### Topic Notes
 
-- [Introduction to Elixir](/00-intro/1_elixir-intro/), what Elixir is and how it runs on the BEAM
+- [Introduction to Elixir](/00-intro/elixir-intro/), what Elixir is and how it runs on the BEAM
 - [Basics](https://dart.wyattau.com/flashcards-dart-basics/), variables, atoms, tuples, lists, and maps
-- [Pattern Matching](https://dart.wyattau.com/07-dart3-features/01-pattern-matching/), the match operator, pin operator, and destructuring
-- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/), the basics track with pattern matching throughout
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), named functions, anonymous functions, guards, and clauses
+- [Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), the match operator, pin operator, and destructuring
+- [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/), the basics track with pattern matching throughout
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), named functions, anonymous functions, guards, and clauses
 - Modules and Attributes, module definitions, module attributes, and documentation
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/), the functions and modules track, code organisation end to end
+- [Functions and Modules](/02-functions-modules/functions-and-modules/), the functions and modules track, code organisation end to end
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), case, cond, with, and do blocks
 
 ### Key Concepts
@@ -92,10 +92,10 @@ Elixir is a functional language, functions are first-class citizens, data is imm
 
 ### Topic Notes
 
-- [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), Enum.map, Enum.filter, Enum.reduce, and pipe operator
+- [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), Enum.map, Enum.filter, Enum.reduce, and pipe operator
 - Pipelines, the |> operator for chaining functions
 - Recursion, tail call optimization and recursive patterns
-- [Protocols](https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods/), polymorphism through protocol dispatch
+- [Protocols](https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods/), polymorphism through protocol dispatch
 
 ### Key Concepts
 
@@ -113,7 +113,7 @@ Elixir's process model is its most distinctive feature. Processes are lightweigh
 
 ### Topic Notes
 
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/), the concurrency track from processes through supervision
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/), the concurrency track from processes through supervision
 - Process Basics, spawn, send, receive, and process IDs
 - GenServer, the generic server behaviour for stateful processes
 - Agent and Task, simple state management and concurrent tasks
@@ -137,7 +137,7 @@ OTP (Open Telecom Platform) is a set of libraries and behaviours for building fa
 ### Topic Notes
 
 - OTP Overview, what OTP provides and why it matters
-- [Application](https://computer-science.wyattau.com/3-computer-networks/6_application-layer/), application lifecycle, configuration, and the supervision tree
+- [Application](https://computer-science.wyattau.com/3-computer-networks/application-layer/), application lifecycle, configuration, and the supervision tree
 - GenStateMachine, state machines with OTP
 - ETS and Mnesia, in-memory storage and distributed database
 
@@ -161,7 +161,7 @@ Phoenix is Elixir's web framework. It follows the MVC pattern, provides real-tim
 - Ecto and Changesets, database access, schemas, and data validation
 - [Channels](https://go.wyattau.com/concurrency/channels/), WebSocket connections, real-time updates, and presence
 - LiveView, server-rendered real-time UI without JavaScript
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), controller tests, channel tests, and LiveView tests
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), controller tests, channel tests, and LiveView tests
 
 ### Key Concepts
 
@@ -182,7 +182,7 @@ Elixir has excellent testing support built into the language. ExUnit is the stan
 - ExUnit Basics, test modules, assertions, and test helpers
 - Fixtures and Setup, ExUnit.Case, setup blocks, and shared fixtures
 - Mocking and Stubs, Mox and behaviour-based mocking
-- [Property-Based Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), StreamData and generative testing
+- [Property-Based Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), StreamData and generative testing
 
 ### Key Concepts
 
@@ -219,7 +219,7 @@ Elixir's learning curve is moderate. The functional paradigm is approachable, an
 ### Stage 4: Advanced (Weeks 13–16)
 
 - Study distributed Elixir and clustering
-- Study [Metaprogramming](/04-advanced/1_metaprogramming/), macros, the AST, and quote
+- Study [Metaprogramming](/04-advanced/metaprogramming/), macros, the AST, and quote
 - Learn testing with Mox and property-based testing
 - Build a production-ready application with supervision trees
 

@@ -31,11 +31,11 @@ exam. The content follows the College Board's course framework and mathematical 
 
 ## Topics
 
-- **[1. Limits and Continuity](/maths/1-limits-and-continuity/1_limits-and-continuity/)**
-- **[2. Derivatives](/maths/2-derivatives/2_derivatives/)**
-- **[3. Integrals](/maths/3-integrals/3_integrals/)**
-- **[4. Differential Equations](/maths/4-differential-equations/4_differential-equations/)**
-- **[5. Sequences and Series](/maths/5-sequences-and-series/5_sequences-and-series/)**
+- **[1. Limits and Continuity](/maths/1-limits-and-continuity/limits-and-continuity/)**
+- **[2. Derivatives](/maths/2-derivatives/derivatives/)**
+- **[3. Integrals](/maths/3-integrals/integrals/)**
+- **[4. Differential Equations](/maths/4-differential-equations/differential-equations/)**
+- **[5. Sequences and Series](/maths/5-sequences-and-series/sequences-and-series/)**
 
 ## Topics Covered
 

@@ -214,7 +214,7 @@ Functions are the building blocks of C++ programs. Understanding function design
 
 - Function Architecture Overview, function design principles and patterns
 - Parameter passing, by value, by reference, by const reference, and by rvalue reference
-- [Overload Resolution](/function_architecture/1_function_mechanics/1_overload_resolution/), how the compiler selects among overloaded functions
+- [Overload Resolution](/function_architecture/1_function_mechanics/overload_resolution/), how the compiler selects among overloaded functions
 - Lambda expressions, anonymous functions, captures, and generic lambdas
 
 ### Key Concepts
@@ -234,7 +234,7 @@ C++ uses a compilation model based on translation units, headers, and object fil
 - Compilation Model Overview, translation units, linkage, and the build process
 - Header files and inclusion, include guards, forward declarations, and the preprocessor
 - Linkage, internal and external linkage, anonymous namespaces, and ODR
-- [Preprocessing and AST Generation, and Object Code](/compilation_model/1_translation/1_preprocessing_ast_object/), the stages that turn source text into an AST and object files
+- [Preprocessing and AST Generation, and Object Code](/compilation_model/1_translation/preprocessing_ast_object/), the stages that turn source text into an AST and object files
 
 ---
 
@@ -246,7 +246,7 @@ A productive C++ development environment requires knowledge of compilers, build 
 
 - Environment and Toolchain Overview, compilers, build systems, and development tools
 - Compiler selection, GCC, Clang, MSVC, and their differences
-- [Installing Compiler](/enviroment_and_toolchain/1_compiler_and_standards/1_installing_compiler/), installing GCC, Clang, and MSVC
+- [Installing Compiler](/enviroment_and_toolchain/1_compiler_and_standards/installing_compiler/), installing GCC, Clang, and MSVC
 - Build systems, CMake, Make, and modern build configuration
 
 ---

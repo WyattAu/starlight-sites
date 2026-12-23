@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "01 Macroeconomic Performance", "url": "https://alevel.wyattau.com/economics/macro/01-macroeconomic-performance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "01 Macroeconomic Performance", "url": "https://alevel.wyattau.com/economics/macro/macroeconomic-performance"}]
 }
 </script>
 
@@ -1453,10 +1453,10 @@ better on liveability indicators.
 
 ## Cross-References
 
-- [Supply-Side Policy](/economics/macro/05-supply-side-policy/) -- Supply-side policies aim to shift LRAS, directly affecting the potential output measured by GDP.
-- [Macroeconomic Policy Debates](/economics/macro/07-macroeconomic-policy-debates/) -- Different schools of thought interpret economic indicators through contrasting theoretical frameworks.
-- [Labour Markets](/economics/microeconomics/05-labour-markets/) -- Unemployment measurement and labour market data feed into macroeconomic performance indicators.
-- [Market Failure and Government Intervention](/economics/microeconomics/03-market-failure/) -- Externalities and public goods explain why GDP alone may not reflect true economic welfare.
+- [Supply-Side Policy](/economics/macro/supply-side-policy/) -- Supply-side policies aim to shift LRAS, directly affecting the potential output measured by GDP.
+- [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/) -- Different schools of thought interpret economic indicators through contrasting theoretical frameworks.
+- [Labour Markets](/economics/microeconomics/labour-markets/) -- Unemployment measurement and labour market data feed into macroeconomic performance indicators.
+- [Market Failure and Government Intervention](/economics/microeconomics/market-failure/) -- Externalities and public goods explain why GDP alone may not reflect true economic welfare.
 :::
 
 ---
@@ -1466,7 +1466,7 @@ better on liveability indicators.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "01 Macroeconomic Performance", "url": "https://alevel.wyattau.com/economics/macro/01-macroeconomic-performance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "01 Macroeconomic Performance", "url": "https://alevel.wyattau.com/economics/macro/macroeconomic-performance"}]
 }
 </script>
 
@@ -1478,7 +1478,7 @@ The key distinction is between nominal and real GDP. Nominal GDP can rise just b
 
 ## Related in this track
 
-- [Aggregate Demand and Aggregate Supply](/economics/macro/02-aggregate-demand-and-supply/)
-- [Development Economics](/economics/macro/08-development-economics/)
-- [Fiscal Policy](/economics/macro/04-fiscal-policy/)
-- [Macroeconomic Policy Debates](/economics/macro/07-macroeconomic-policy-debates/)
+- [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)
+- [Development Economics](/economics/macro/development-economics/)
+- [Fiscal Policy](/economics/macro/fiscal-policy/)
+- [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/)

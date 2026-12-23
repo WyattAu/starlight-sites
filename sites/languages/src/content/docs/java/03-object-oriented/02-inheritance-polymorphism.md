@@ -10,7 +10,7 @@ description: "Study notes for Inheritance and Polymorphism with worked examples,
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "03 Object Oriented", "url": "https://languages.wyattau.com/java/03-object-oriented"}, {"name": "02 Inheritance Polymorphism", "url": "https://languages.wyattau.com/java/03-object-oriented/02-inheritance-polymorphism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "03 Object Oriented", "url": "https://languages.wyattau.com/java/03-object-oriented"}, {"name": "02 Inheritance Polymorphism", "url": "https://languages.wyattau.com/java/03-object-oriented/inheritance-polymorphism"}]
 }
 </script>
 
@@ -929,5 +929,5 @@ linked above.
 ## See Also
 
 - [Object Oriented](./)
-- [Classes and Inheritance](/java/03-object-oriented/01-classes/)
+- [Classes and Inheritance](/java/03-object-oriented/classes/)
 - [Java](/)

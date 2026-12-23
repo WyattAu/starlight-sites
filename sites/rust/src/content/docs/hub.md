@@ -69,9 +69,9 @@ Ownership is Rust's most distinctive feature. Every value has exactly one owner.
 ### Topic Notes
 
 - [Ownership Basics](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), move semantics, Copy trait, and Clone trait
-- [References and Borrowing](https://tools.wyattau.com/git/02-fundamentals/03-references/), shared references, mutable references, and the borrow checker
+- [References and Borrowing](https://tools.wyattau.com/git/02-fundamentals/references/), shared references, mutable references, and the borrow checker
 - [Ownership Transfer](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), function parameters, return values, and move vs copy
-- [Slice References](https://tools.wyattau.com/git/02-fundamentals/03-references/), string slices, array slices, and the &str type
+- [Slice References](https://tools.wyattau.com/git/02-fundamentals/references/), string slices, array slices, and the &str type
 
 ### Key Concepts
 
@@ -111,9 +111,9 @@ Rust has a rich type system with structs, enums, tuples, arrays, vectors, and ha
 ### Topic Notes
 
 - [Types and Variables](/01-fundamentals/types-and-variables/), scalar and compound types, variables, mutability, and shadowing
-- [Structs](https://alevel.wyattau.com/computer-science/programming/01-programming-constructs/), field initialization, methods, associated functions, and tuple structs
+- [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), field initialization, methods, associated functions, and tuple structs
 - [Structs and Enums](/03-structs-enums/structs-and-enums/), defining custom types with structs and enum variants
-- [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/01-pattern-matching/), enum variants, match expressions, and destructuring
+- [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), enum variants, match expressions, and destructuring
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), Vec, HashMap, HashSet, and BTreeMap
 - String Types, String vs &str, UTF-8, and string manipulation
 
@@ -160,7 +160,7 @@ Rust handles errors with `Result<T, E>` and `Option<T>`no exceptions. `Result` r
 - Result and Option, creating, pattern matching, and unwrapping
 - The ? Operator, error propagation, the From trait, and ergonomic error handling
 - Custom Error Types, defining error types, the thiserror and anyhow crates
-- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/03-error-handling-patterns/), when to use unwrap, expect, and how to design error types
+- [Error Handling Patterns](https://languages.wyattau.com/python/07-best-practices/error-handling-patterns/), when to use unwrap, expect, and how to design error types
 
 ### Key Concepts
 
@@ -182,7 +182,7 @@ Rust's async/await provides asynchronous programming with zero-cost abstractions
 - Async Runtime, Tokio, async-std, and the executor model
 - Streams and Async Traits, Stream trait, async streams, and async in traits
 - [Channels and Message Passing](/06-concurrency/channels-and-message-passing/), mpsc channels and the actor model for task communication
-- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/01-concurrency/), tokio::spawn, join!, select!, and channels
+- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/concurrency/), tokio::spawn, join!, select!, and channels
 
 ### Key Concepts
 
@@ -294,5 +294,5 @@ For most applications, no. Safe Rust provides everything you need. Unsafe Rust i
 
 - [About This Site](/about/)
 - [Introduction to Rust](/intro/)
-- [Macros | Rust - Wyatt's Notes](/08-macros/)
+- [Macros | Rust - Wyatt's Notes](/macros/)
 - [Rust Glossary, Key Terms and Definitions](/glossary/)

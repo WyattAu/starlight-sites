@@ -16,7 +16,7 @@ description: "A-Level English revision notes on twentieth-century literature: mo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "10 Twentieth Century", "url": "https://alevel.wyattau.com/english/10-twentieth-century"}, {"name": "1_twentieth_century", "url": "https://alevel.wyattau.com/english/10-twentieth-century/1_twentieth_century"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "10 Twentieth Century", "url": "https://alevel.wyattau.com/english/10-twentieth-century"}, {"name": "1_twentieth_century", "url": "https://alevel.wyattau.com/english/10-twentieth-century/twentieth_century"}]
 }
 </script>
 
@@ -133,6 +133,6 @@ Postcolonial literature examines the cultural, psychological, and political lega
 
 ## Cross-References
 
-- **[Poetry Analysis](/english/2-poetry/1_poetry-analysis/):** Modern poetry reflects twentieth-century themes
+- **[Poetry Analysis](/english/2-poetry/poetry-analysis/):** Modern poetry reflects twentieth-century themes
 - **[Literary Terms](/english/flashcards-literary-terms/):** Literary analysis skills apply to modern texts
 - **[Practice](/english/practice-literary-analysis/):** Analytical practice develops interpretation skills

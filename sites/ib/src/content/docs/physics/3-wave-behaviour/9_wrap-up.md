@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/wrap-up"}]
 }
 </script>
 
@@ -283,7 +283,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/wrap-up"}]
 }
 </script>
 
@@ -347,7 +347,7 @@ through a prism.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/wrap-up"}]
 }
 </script>
 
@@ -410,7 +410,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/wrap-up"}]
 }
 </script>
 
@@ -469,7 +469,7 @@ The two reflected rays can interfere. Key points:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/wrap-up"}]
 }
 </script>
 
@@ -547,7 +547,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/wrap-up"}]
 }
 </script>
 
@@ -613,7 +613,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/wrap-up"}]
 }
 </script>
 
@@ -665,12 +665,12 @@ Waves carry energy without carrying matter, like a stadium wave where people sta
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/9_wrap-up"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "3 Wave Behaviour", "url": "https://ib.wyattau.com/physics/3-wave-behaviour"}, {"name": "9_wrap Up", "url": "https://ib.wyattau.com/physics/3-wave-behaviour/wrap-up"}]
 }
 </script>
 
 ## Cross-References
 
-- [Simple Harmonic Motion](/physics/3-wave-behaviour/1_simple-harmonic-motion/) provides the oscillatory foundation for understanding wave behaviour and phenomena.
-- [Wave Properties](/physics/3-wave-behaviour/2_wave-properties/) covers the fundamental characteristics of waves including wavelength, frequency, and amplitude.
-- [Gravitational Fields](/physics/4-fields/1_gravitational-fields/) explains the field theory that underpins orbital mechanics problems in this wrap-up.
+- [Simple Harmonic Motion](/physics/3-wave-behaviour/simple-harmonic-motion/) provides the oscillatory foundation for understanding wave behaviour and phenomena.
+- [Wave Properties](/physics/3-wave-behaviour/wave-properties/) covers the fundamental characteristics of waves including wavelength, frequency, and amplitude.
+- [Gravitational Fields](/physics/4-fields/gravitational-fields/) explains the field theory that underpins orbital mechanics problems in this wrap-up.

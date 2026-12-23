@@ -53,7 +53,7 @@ skipping breaks the chain. Python and R examples run throughout; C++ appears
 where the implementation is the lesson (Monte Carlo variance, the Gibbs sampler's
 inner loop, the kernel trick's memory layout).
 
-1. **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)** -
+1. **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/measure-theoretic-probability/)** -
    probability spaces, random variables as measurable functions, expectation as
    a Lebesgue integral, the four modes of convergence and their implications,
    Borel–Cantelli, the laws of large numbers and the central limit theorem.

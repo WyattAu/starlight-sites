@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "4_dependent_names", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/1_generic_programming/4_dependent_names"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Templates_and_metaprogramming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming"}, {"name": "1_generic_programming", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/1_generic_programming"}, {"name": "4_dependent_names", "url": "https://cpp.wyattau.com/templates_and_metaprogramming/1_generic_programming/dependent_names"}]
 }
 </script>
 
@@ -841,10 +841,10 @@ Dependent names are names that depend on a template parameter, and the compiler 
 
 ## See Also
 
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
-- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/3_specialization/)
-- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/5_explicit_instantiation/)
-- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)
+- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/specialization/)
+- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/explicit_instantiation/)
+- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
 
 ## Summary
 
@@ -863,7 +863,7 @@ theory, practical implementation, and key applications.
 
 ## Related in this track
 
-- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/2_argument_deduction/)
-- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/5_explicit_instantiation/)
-- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/3_specialization/)
-- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/1_instantiation/)
+- [Argument Deduction (Class and Function)](/templates_and_metaprogramming/1_generic_programming/argument_deduction/)
+- [Explicit Instantiation and Extern Templates](/templates_and_metaprogramming/1_generic_programming/explicit_instantiation/)
+- [Explicit and Partial Specialization](/templates_and_metaprogramming/1_generic_programming/specialization/)
+- [Template Instantiation, Monomorphization, and Code Bloat](/templates_and_metaprogramming/1_generic_programming/instantiation/)

@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "1 Microeconomics", "url": "https://ib.wyattau.com/economics/1-microeconomics"}, {"name": "3 Market Failure", "url": "https://ib.wyattau.com/economics/1-microeconomics/3-market-failure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "1 Microeconomics", "url": "https://ib.wyattau.com/economics/1-microeconomics"}, {"name": "3 Market Failure", "url": "https://ib.wyattau.com/economics/1-microeconomics/market-failure"}]
 }
 </script>
 
@@ -766,12 +766,12 @@ from using the light (non-excludable). Government provision is necessary because
 
 ## Cross-References
 
-- **[National Income](/economics/2-macroeconomics/1-national-income/):** Market failure affects national income
-- **[Fiscal Policy](/economics/2-macroeconomics/2-fiscal-policy/):** Government corrects failures
-- **[Exchange Rates](/economics/3-international-economics/2-exchange-rates/):** Trade failures affect exchange rates
+- **[National Income](/economics/2-macroeconomics/national-income/):** Market failure affects national income
+- **[Fiscal Policy](/economics/2-macroeconomics/fiscal-policy/):** Government corrects failures
+- **[Exchange Rates](/economics/3-international-economics/exchange-rates/):** Trade failures affect exchange rates
 
 ## Related in this track
 
-- [Elasticity](/economics/1-microeconomics/2_elasticity/)
-- [Supply and Demand](/economics/1-microeconomics/1_supply-and-demand/)
-- [Theory of the Firm](/economics/1-microeconomics/4-theory-of-the-firm/)
+- [Elasticity](/economics/1-microeconomics/elasticity/)
+- [Supply and Demand](/economics/1-microeconomics/supply-and-demand/)
+- [Theory of the Firm](/economics/1-microeconomics/theory-of-the-firm/)

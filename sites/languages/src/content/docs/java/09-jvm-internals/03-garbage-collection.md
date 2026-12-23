@@ -11,7 +11,7 @@ description: "An object is garbage when it is no longer reachable from any live 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "09 Jvm Internals", "url": "https://languages.wyattau.com/java/09-jvm-internals"}, {"name": "03 Garbage Collection", "url": "https://languages.wyattau.com/java/09-jvm-internals/03-garbage-collection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "09 Jvm Internals", "url": "https://languages.wyattau.com/java/09-jvm-internals"}, {"name": "03 Garbage Collection", "url": "https://languages.wyattau.com/java/09-jvm-internals/garbage-collection"}]
 }
 </script>
 
@@ -836,9 +836,9 @@ java -XX:+UseZGC \
 
 ## Cross-References
 
-- **[Types and Variables](/java/02-fundamentals/01-types-and-variables/):** Object lifecycle and reference types that GC manages.
-- **[Concurrency Deep Dive](/java/06-concurrency/02-concurrency-deep-dive/):** Thread-safe memory access and GC pause impact on concurrent applications.
-- **[I/O and NIO](/java/10-io-nio/01-io-nio/):** Memory-mapped files and direct buffers that bypass the GC-managed heap.
+- **[Types and Variables](/java/02-fundamentals/types-and-variables/):** Object lifecycle and reference types that GC manages.
+- **[Concurrency Deep Dive](/java/06-concurrency/concurrency-deep-dive/):** Thread-safe memory access and GC pause impact on concurrent applications.
+- **[I/O and NIO](/java/10-io-nio/io-nio/):** Memory-mapped files and direct buffers that bypass the GC-managed heap.
 
 ## Intuition
 
@@ -850,5 +850,5 @@ The practical takeaway is to match your GC choice to your latency requirements. 
 
 ## Related in this track
 
-- [Class Loading and Memory Model](/java/09-jvm-internals/01-class-loading-memory/)
-- [JIT Compilation and Deoptimization](/java/09-jvm-internals/02-jit-compilation/)
+- [Class Loading and Memory Model](/java/09-jvm-internals/class-loading-memory/)
+- [JIT Compilation and Deoptimization](/java/09-jvm-internals/jit-compilation/)

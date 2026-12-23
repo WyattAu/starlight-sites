@@ -844,7 +844,7 @@ Numbers corresponds to matrix multiplication. See
 
 Modulus-argument form is equivalent to polar coordinates. The polar area formula applies to curves
 Described by $|z - z_0| = r(\theta)$. See
-[Polar Coordinates](/further-maths/pure-mathematics/05-polar-coordinates/).
+[Polar Coordinates](/further-maths/pure-mathematics/polar-coordinates/).
 
 ### 10.3 Euler's formula and Maclaurin series
 
@@ -855,7 +855,7 @@ Euler's formula $e^{i\theta} = \cos\theta + i\sin\theta$ is proved using Maclaur
 
 The $n$-th roots of unity form a cyclic group under multiplication. The factorisation
 $z^n - 1 = \prod_{k=0}^{n-1}(z - \omega^k)$ connects to polynomial theory. See
-[Further Algebra](/further-maths/pure-mathematics/03-further-algebra/).
+[Further Algebra](/further-maths/pure-mathematics/further-algebra/).
 
 ---
 

@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "1 System Fundamentals", "url": "https://ib.wyattau.com/computer-science/1-system-fundamentals"}, {"name": "1_system Design", "url": "https://ib.wyattau.com/computer-science/1-system-fundamentals/1_system-design"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "1 System Fundamentals", "url": "https://ib.wyattau.com/computer-science/1-system-fundamentals"}, {"name": "1_system Design", "url": "https://ib.wyattau.com/computer-science/1-system-fundamentals/system-design"}]
 }
 </script>
 
@@ -903,5 +903,5 @@ and lengths. Parameterized queries ensure user input is treated as data, never a
 ## See Also
 
 - [System Fundamentals](./)
-- [System In Organizations](/computer-science/1-system-fundamentals/2_system-organization/)
+- [System In Organizations](/computer-science/1-system-fundamentals/system-organization/)
 - [IB Computer Science](/)

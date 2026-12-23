@@ -16,13 +16,13 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms"}, {"name": "03 Graph Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms/03-graph-algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms"}, {"name": "03 Graph Algorithms", "url": "https://alevel.wyattau.com/computer-science/algorithms/graph-algorithms"}]
 }
 </script>
 
 ## 1. Dijkstra's Algorithm (Revisited)
 
-See [Graphs](/computer-science/data-structures/05-graphs/) for the full treatment. Here we
+See [Graphs](/computer-science/data-structures/graphs/) for the full treatment. Here we
 provide additional detail on the priority queue implementation and A\* extension.
 
 ### Priority Queue Optimisation
@@ -112,7 +112,7 @@ Path, contradiction. $\square$
 
 ### Kruskal's Algorithm (Detailed)
 
-See [Graphs](/computer-science/data-structures/05-graphs/) for the basic algorithm. Here we
+See [Graphs](/computer-science/data-structures/graphs/) for the basic algorithm. Here we
 Formalise the Union-Find data structure.
 
 #### Union-Find with Path Compression and Union by Rank
@@ -510,7 +510,7 @@ $O(k \cdot V)$ (or $O(V)$ with rolling array optimisation).
 
 For $k = V-1$ This is equivalent to the Bellman-Ford algorithm.
 
-For revision on graphs, see [Graphs](/computer-science/data-structures/05-graphs/).
+For revision on graphs, see [Graphs](/computer-science/data-structures/graphs/).
 
 </details>
 
@@ -997,12 +997,12 @@ which may differ from the MST. These are different optimisation problems with di
 
 ## Cross-References
 
-- **[Data Structures: Graphs](/computer-science/data-structures/05-graphs/):** Graph algorithms operate on graph data structures
-- **[Big O Notation](/computer-science/fundamentals/01-number-systems/):** Algorithm analysis requires understanding complexity
-- **[Hash Tables](/computer-science/data-structures/06-hash-tables/):** Hash tables enable efficient graph lookups
+- **[Data Structures: Graphs](/computer-science/data-structures/graphs/):** Graph algorithms operate on graph data structures
+- **[Big O Notation](/computer-science/fundamentals/number-systems/):** Algorithm analysis requires understanding complexity
+- **[Hash Tables](/computer-science/data-structures/hash-tables/):** Hash tables enable efficient graph lookups
 
 ## Related in this track
 
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
-- [Searching Algorithms](/computer-science/algorithms/01-searching-algorithms/)
-- [Sorting Algorithms](/computer-science/algorithms/02-sorting-algorithms/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)
+- [Searching Algorithms](/computer-science/algorithms/searching-algorithms/)
+- [Sorting Algorithms](/computer-science/algorithms/sorting-algorithms/)

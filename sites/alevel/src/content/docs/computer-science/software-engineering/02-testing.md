@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Software Engineering", "url": "https://alevel.wyattau.com/computer-science/software-engineering"}, {"name": "02 Testing", "url": "https://alevel.wyattau.com/computer-science/software-engineering/02-testing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Software Engineering", "url": "https://alevel.wyattau.com/computer-science/software-engineering"}, {"name": "02 Testing", "url": "https://alevel.wyattau.com/computer-science/software-engineering/testing"}]
 }
 </script>
 
@@ -530,7 +530,7 @@ Previously working functionality has not been broken (regressed).
 - Use version control to track which tests fail after each change
 
 For revision on software development, see
-[SDLC](/computer-science/software-engineering/01-software-development-lifecycle/).
+[SDLC](/computer-science/software-engineering/software-development-lifecycle/).
 
 </details>
 

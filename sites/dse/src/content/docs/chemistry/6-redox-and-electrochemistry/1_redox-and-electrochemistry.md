@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -55,7 +55,7 @@ Identify the species oxidised, reduced, oxidising agent, and reducing agent in:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -107,7 +107,7 @@ The oxidation number of chromium in $\mathrm{Cr_2O_7^{2-}}$ is $+6$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -150,7 +150,7 @@ Add both half-equations:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -191,7 +191,7 @@ Magnesium is oxidised ($\mathrm{Mg} \to \mathrm{Mg^{2+}} + 2e^-$) and copper(II)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -229,7 +229,7 @@ Carbon monoxide (from the partial combustion of coke) is the reducing agent.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -274,7 +274,7 @@ beneath.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -314,7 +314,7 @@ A positive $E^\circ_{\mathrm{cell}}$ indicates that the reaction is spontaneous.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -419,7 +419,7 @@ m = n \times M = 0.02332 \times 63.5 = 1.48 \mathrm{ g}
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -451,7 +451,7 @@ At the cathode: $\mathrm{Ag^+} + e^- \to \mathrm{Ag}$ (silver deposits on the ob
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -485,7 +485,7 @@ At the cathode: $\mathrm{Ag^+} + e^- \to \mathrm{Ag}$ (silver deposits on the ob
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -515,7 +515,7 @@ At the cathode: $\mathrm{Ag^+} + e^- \to \mathrm{Ag}$ (silver deposits on the ob
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -592,7 +592,7 @@ copper.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -667,7 +667,7 @@ from losing electrons. As long as magnesium Remains, the iron is protected from 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "6 Redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry"}, {"name": "1_redox And Electrochemistry", "url": "https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry"}]
 }
 </script>
 
@@ -878,16 +878,16 @@ $\blacksquare$
 | Topic              | Site    | Link                                                                                                         |
 | ------------------ | ------- | ------------------------------------------------------------------------------------------------------------ |
 | [Electrochemistry] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/chemistry/electrochemistry)                           |
-| [Electrochemistry] | IB      | [View](https://ib.wyattau.com/chemistry/9-redox/3_electrochemistry/)                                  |
-| [Electrochemistry] | DSE     | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry/) |
-| [Redox Reactions]  | IB      | [View](https://ib.wyattau.com/chemistry/9-redox/1_redox-reactions/)                                   |
+| [Electrochemistry] | IB      | [View](https://ib.wyattau.com/chemistry/9-redox/electrochemistry/)                                  |
+| [Electrochemistry] | DSE     | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry/) |
+| [Redox Reactions]  | IB      | [View](https://ib.wyattau.com/chemistry/9-redox/redox-reactions/)                                   |
 
 </div>
 
-| [Redox Reactions]  | DSE     | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/1_redox-and-electrochemistry/) |
+| [Redox Reactions]  | DSE     | [View](https://dse.wyattau.com/chemistry/6-redox-and-electrochemistry/redox-and-electrochemistry/) |
 
 ## See Also
 
 - [Redox And Electrochemistry](./)
 - [DSE Chemistry](/)
-- [Chemistry - Acids, Bases, and Electrochemistry](/chemistry/5-acids-bases/1_acids-bases-and-electrochemistry/)
+- [Chemistry - Acids, Bases, and Electrochemistry](/chemistry/5-acids-bases/acids-bases-and-electrochemistry/)

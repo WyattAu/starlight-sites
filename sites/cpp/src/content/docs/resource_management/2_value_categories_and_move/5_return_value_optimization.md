@@ -15,7 +15,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Resource_management", "url": "https://cpp.wyattau.com/resource_management"}, {"name": "2_value_categories_and_move", "url": "https://cpp.wyattau.com/resource_management/2_value_categories_and_move"}, {"name": "5_return_value_optimization", "url": "https://cpp.wyattau.com/resource_management/2_value_categories_and_move/5_return_value_optimization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Resource_management", "url": "https://cpp.wyattau.com/resource_management"}, {"name": "2_value_categories_and_move", "url": "https://cpp.wyattau.com/resource_management/2_value_categories_and_move"}, {"name": "5_return_value_optimization", "url": "https://cpp.wyattau.com/resource_management/2_value_categories_and_move/return_value_optimization"}]
 }
 </script>
 
@@ -959,8 +959,8 @@ import { Citation } from "@components/Citations.astro"
 
 ## See Also
 
-- [Temporary Materialization](/resource_management/2_value_categories_and_move/3_temporary_materialization/)
-- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
+- [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/)
+- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/move_constructors_rvo/)
 
 ```mermaid
 flowchart TD
@@ -1021,7 +1021,7 @@ functions to maximize the compiler's ability to apply NRVO.
 
 ## Related in this track
 
-- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/4_move_constructors_rvo/)
-- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/2_reference_collapsing/)
-- [Temporary Materialization](/resource_management/2_value_categories_and_move/3_temporary_materialization/)
-- [Value Taxonomy](/resource_management/2_value_categories_and_move/1_value_taxonomy/)
+- [Move Constructors, Assignment, Swap Idiom](/resource_management/2_value_categories_and_move/move_constructors_rvo/)
+- [Reference Collapsing and Forwarding References](/resource_management/2_value_categories_and_move/reference_collapsing/)
+- [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/)
+- [Value Taxonomy](/resource_management/2_value_categories_and_move/value_taxonomy/)

@@ -16,7 +16,7 @@ description: "A-Level Psychology Issues and Debates notes covering key definitio
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "8 Issues And Debates", "url": "https://alevel.wyattau.com/psychology/8-issues-and-debates"}, {"name": "1_issues And Debates", "url": "https://alevel.wyattau.com/psychology/8-issues-and-debates/1_issues-and-debates"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Psychology", "url": "https://alevel.wyattau.com/psychology"}, {"name": "8 Issues And Debates", "url": "https://alevel.wyattau.com/psychology/8-issues-and-debates"}, {"name": "1_issues And Debates", "url": "https://alevel.wyattau.com/psychology/8-issues-and-debates/issues-and-debates"}]
 }
 </script>
 
@@ -579,5 +579,5 @@ The mind works like an information processing system. Perception filters raw sen
 ## Cross-References
 
 - [Research Methods](https://ib.wyattau.com/psychology/research-methods/)
-- [Approaches in Psychology](/psychology/6-approaches/1_approaches-in-psychology/)
-- [Biopsychology](/psychology/7-biopsychology/1_biopsychology/)
+- [Approaches in Psychology](/psychology/6-approaches/approaches-in-psychology/)
+- [Biopsychology](/psychology/7-biopsychology/biopsychology/)

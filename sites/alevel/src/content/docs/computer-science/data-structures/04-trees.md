@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "04 Trees", "url": "https://alevel.wyattau.com/computer-science/data-structures/04-trees"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Data Structures", "url": "https://alevel.wyattau.com/computer-science/data-structures"}, {"name": "04 Trees", "url": "https://alevel.wyattau.com/computer-science/data-structures/trees"}]
 }
 </script>
 
@@ -613,7 +613,7 @@ Value 5.
 Parent of node 5 (index 4): parent index = $\lfloor(4-1)/2\rfloor = 1$ → value 3.
 
 For revision on sorting, see
-[Sorting Algorithms](/computer-science/algorithms/02-sorting-algorithms/).
+[Sorting Algorithms](/computer-science/algorithms/sorting-algorithms/).
 
 <hr />
 
@@ -1062,7 +1062,7 @@ Height of the tree = **3**.
 
 ## Related in this track
 
-- [Arrays and Records](/computer-science/data-structures/01-arrays-and-records/)
-- [Graphs | A-Level - Wyatt's Notes](/computer-science/data-structures/05-graphs/)
-- [Hash Tables](/computer-science/data-structures/06-hash-tables/)
-- [Linked Lists](/computer-science/data-structures/02-linked-lists/)
+- [Arrays and Records](/computer-science/data-structures/arrays-and-records/)
+- [Graphs | A-Level - Wyatt's Notes](/computer-science/data-structures/graphs/)
+- [Hash Tables](/computer-science/data-structures/hash-tables/)
+- [Linked Lists](/computer-science/data-structures/linked-lists/)

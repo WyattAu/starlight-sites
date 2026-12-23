@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "08 Advanced Topics", "url": "https://languages.wyattau.com/python/08-advanced-topics"}, {"name": "02 Data Validation", "url": "https://languages.wyattau.com/python/08-advanced-topics/02-data-validation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "08 Advanced Topics", "url": "https://languages.wyattau.com/python/08-advanced-topics"}, {"name": "02 Data Validation", "url": "https://languages.wyattau.com/python/08-advanced-topics/data-validation"}]
 }
 </script>
 
@@ -1162,18 +1162,18 @@ Data validation is the bouncer at the door of your application, checking every p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "08 Advanced Topics", "url": "https://languages.wyattau.com/python/08-advanced-topics"}, {"name": "02 Data Validation", "url": "https://languages.wyattau.com/python/08-advanced-topics/02-data-validation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "08 Advanced Topics", "url": "https://languages.wyattau.com/python/08-advanced-topics"}, {"name": "02 Data Validation", "url": "https://languages.wyattau.com/python/08-advanced-topics/data-validation"}]
 }
 </script>
 
 ## Cross-References
 
-- [Essential Modules](/python/05-standard-library/01-essential-modules/) provides the standard library tools like  and  used in data validation pipelines.
-- [File I/O](/python/05-standard-library/02-file-io/) covers reading and writing validated data to persistent storage formats.
-- [CLI Tools](/python/05-standard-library/03-cli-tools/) shows how to build command-line interfaces that accept and validate user input.
+- [Essential Modules](/python/05-standard-library/essential-modules/) provides the standard library tools like  and  used in data validation pipelines.
+- [File I/O](/python/05-standard-library/file-io/) covers reading and writing validated data to persistent storage formats.
+- [CLI Tools](/python/05-standard-library/cli-tools/) shows how to build command-line interfaces that accept and validate user input.
 
 ## Related in this track
 
-- [Advanced Type System](/python/08-advanced-topics/01-advanced-typing/)
-- [Context Managers and the with Statement](/python/08-advanced-topics/03-context-managers/)
-- [Protocols and Dunder Methods](/python/08-advanced-topics/04-protocols-dunder-methods/)
+- [Advanced Type System](/python/08-advanced-topics/advanced-typing/)
+- [Context Managers and the with Statement](/python/08-advanced-topics/context-managers/)
+- [Protocols and Dunder Methods](/python/08-advanced-topics/protocols-dunder-methods/)

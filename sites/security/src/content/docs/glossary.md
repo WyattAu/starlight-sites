@@ -211,7 +211,7 @@ tags: [glossary]
 
 - [Cybersecurity Fundamentals](https://alevel.wyattau.com/computer-science/diagnostics/diag-fundamentals/)
 - [Cryptography Guide](https://computer-science.wyattau.com/3-theory/cryptography/)
-- [Network Security Overview](https://alevel.wyattau.com/computer-science/networks/02-network-security/)
+- [Network Security Overview](https://alevel.wyattau.com/computer-science/networks/network-security/)
 - [Incident Response Planning](/06-incident-response/incident-response/)
 
 ## Related in this track

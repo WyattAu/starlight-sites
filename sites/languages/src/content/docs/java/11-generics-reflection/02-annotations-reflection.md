@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "11 Generics Reflection", "url": "https://languages.wyattau.com/java/11-generics-reflection"}, {"name": "02 Annotations Reflection", "url": "https://languages.wyattau.com/java/11-generics-reflection/02-annotations-reflection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "11 Generics Reflection", "url": "https://languages.wyattau.com/java/11-generics-reflection"}, {"name": "02 Annotations Reflection", "url": "https://languages.wyattau.com/java/11-generics-reflection/annotations-reflection"}]
 }
 </script>
 
@@ -949,6 +949,6 @@ Annotations are like sticky notes on your code -- they do not change what the co
 
 ## Cross-References
 
-- **[Generics](/java/11-generics-reflection/01-generics/):** Type erasure and generic type tokens used in reflective type inspection.
-- **[Concurrency Deep Dive](/java/06-concurrency/02-concurrency-deep-dive/):** MethodHandle and VarHandle for low-level concurrent field access.
+- **[Generics](/java/11-generics-reflection/generics/):** Type erasure and generic type tokens used in reflective type inspection.
+- **[Concurrency Deep Dive](/java/06-concurrency/concurrency-deep-dive/):** MethodHandle and VarHandle for low-level concurrent field access.
 - **[Testing](/java/14-testing/testing/):** Reflection-based test doubles and annotation-driven test configuration.

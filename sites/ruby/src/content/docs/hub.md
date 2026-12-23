@@ -67,12 +67,12 @@ Ruby's fundamentals are designed for simplicity and expressiveness. Everything i
 
 ### Topic Notes
 
-- [Introduction to Ruby](/00-intro/1_ruby-intro/), the language, its design philosophy, and getting started
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/), local, instance, class, and global variables; symbols
-- [Variables and Types](/01-basics/1_variables-and-types/), variable kinds, scoping rules, and core data types
+- [Introduction to Ruby](/00-intro/ruby-intro/), the language, its design philosophy, and getting started
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), local, instance, class, and global variables; symbols
+- [Variables and Types](/01-basics/variables-and-types/), variable kinds, scoping rules, and core data types
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/unless, while/until, loops, and iterators
-- [Control Flow](/02-control-flow/1_control-flow/), conditionals, case/when, loops, and iterators
-- [Strings](https://java.wyattau.com/02-fundamentals/03-strings/), string interpolation, heredocs, and the String class
+- [Control Flow](/02-control-flow/control-flow/), conditionals, case/when, loops, and iterators
+- [Strings](https://java.wyattau.com/02-fundamentals/strings/), string interpolation, heredocs, and the String class
 - Numbers and Math, integers, floats, BigDecimal, and math operations
 - Arrays and Hashes, creation, access, iteration, and common methods
 
@@ -93,7 +93,7 @@ Ruby is a pure object-oriented language. Every value is an object, and every ope
 ### Topic Notes
 
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), instance variables, methods, constructors, and accessors
-- [Object-Oriented Programming](/04-oop/1_oop/), classes, objects, attribute access, and inheritance
+- [Object-Oriented Programming](/04-oop/oop/), classes, objects, attribute access, and inheritance
 - [Inheritance](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/inheritance_slicing/), superclass, method lookup, and the super keyword
 - Modules and Mixins, including modules, namespacing, and duck typing
 - Access Control, public, private, and protected methods
@@ -115,8 +115,8 @@ Blocks, Procs, and Lambdas are Ruby's tools for passing code as arguments. They 
 
 ### Topic Notes
 
-- [Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/), do/end syntax, yield, and block variables
-- [Methods and Blocks](/03-methods-blocks/1_methods-and-blocks/), method definitions, arguments, default values, and yield
+- [Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/), do/end syntax, yield, and block variables
+- [Methods and Blocks](/03-methods-blocks/methods-and-blocks/), method definitions, arguments, default values, and yield
 - Procs and Lambdas, Proc.new, lambda, and the differences
 - Closures, variable capture, scope, and binding
 - Higher-Order Methods, map, select, reduce, and custom iterators
@@ -140,7 +140,7 @@ Ruby has a strong testing culture. RSpec is the most popular testing framework, 
 - RSpec Basics, describe, it, expect, and matchers
 - Test doubles, mocks, stubs, and verifying interactions
 - FactoryBot, factories, sequences, and associations
-- [Integration Testing](https://alevel.wyattau.com/maths/pure-mathematics/11-integration/), request specs, system specs, and Capybara
+- [Integration Testing](https://alevel.wyattau.com/maths/pure-mathematics/integration/), request specs, system specs, and Capybara
 
 ### Key Concepts
 
@@ -162,7 +162,7 @@ Ruby on Rails is a full-stack web framework that emphasizes convention over conf
 - Active Record, models, associations, validations, and migrations
 - Action Mailer and Active Job, email sending and background jobs
 - API Mode, building JSON APIs with Rails
-- [Deployment](https://elixir.wyattau.com/04-advanced/2_testing-and-deployment/), Puma, Capistrano, and production configuration
+- [Deployment](https://elixir.wyattau.com/04-advanced/testing-and-deployment/), Puma, Capistrano, and production configuration
 
 ### Key Concepts
 
@@ -181,10 +181,10 @@ Ruby's metaprogramming capabilities allow you to write code that writes code. Me
 ### Topic Notes
 
 - Dynamic Methods, define_method, method_missing, and respond_to_missing?
-- [Open Classes](https://java.wyattau.com/03-object-oriented/01-classes/), monkey patching and the risks
+- [Open Classes](https://java.wyattau.com/03-object-oriented/classes/), monkey patching and the risks
 - DSLs, building domain-specific languages with Ruby
 - [Reflection](https://go.wyattau.com/advanced/reflection/), class, methods, instance_variables, and send
-- [Metaprogramming](/05-advanced/1_metaprogramming/), dynamic method definition, method_missing, and runtime introspection
+- [Metaprogramming](/05-advanced/metaprogramming/), dynamic method definition, method_missing, and runtime introspection
 
 ### Key Concepts
 

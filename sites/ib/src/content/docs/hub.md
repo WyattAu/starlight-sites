@@ -82,17 +82,17 @@ IB Biology covers cell biology, molecular biology, genetics, ecology, evolution,
 
 ### Topic Notes
 
-- [Cell Biology](/biology/1-cell-biology/1_cell-biology/), cell structure, membrane transport, and cell division
-- [Metabolism](/biology/1-cell-biology/2_metabolism/), enzyme kinetics, cellular respiration, and photosynthesis
-- [Molecular Biology](/biology/2-molecular-biology/1_molecular-biology/), DNA replication, transcription, and translation
-- [Genetics](/biology/3-genetics/1_genetics/), Mendelian inheritance, chi-squared tests, and genetic engineering
-- [Genetics Advanced](/biology/3-genetics/2_genetics-advanced/), linkage, epistasis, and polygenic inheritance
-- [Ecology](/biology/4-ecology/1_ecology/), ecosystems, energy transfer, and succession
-- [Evolution and Biodiversity](/biology/5-evolution-and-biodiversity/1_evolution/), speciation, classification, and evidence for evolution
-- [Human Physiology](/biology/6-human-physiology/1_human-physiology/), digestion, gas exchange, and circulation
-- [Plant Biology](/biology/7-plant-biology/1_plant-biology/), photosynthesis, transpiration, and plant responses
-- [Nervous System](/biology/8-nervous-system-and-immunology/1_nervous-system/), neurons, synapses, and the brain
-- [Immunology](/biology/8-nervous-system-and-immunology/2_immunology/), immune response and disease
+- [Cell Biology](/biology/1-cell-biology/cell-biology/), cell structure, membrane transport, and cell division
+- [Metabolism](/biology/1-cell-biology/metabolism/), enzyme kinetics, cellular respiration, and photosynthesis
+- [Molecular Biology](/biology/2-molecular-biology/molecular-biology/), DNA replication, transcription, and translation
+- [Genetics](/biology/3-genetics/genetics/), Mendelian inheritance, chi-squared tests, and genetic engineering
+- [Genetics Advanced](/biology/3-genetics/genetics-advanced/), linkage, epistasis, and polygenic inheritance
+- [Ecology](/biology/4-ecology/ecology/), ecosystems, energy transfer, and succession
+- [Evolution and Biodiversity](/biology/5-evolution-and-biodiversity/evolution/), speciation, classification, and evidence for evolution
+- [Human Physiology](/biology/6-human-physiology/human-physiology/), digestion, gas exchange, and circulation
+- [Plant Biology](/biology/7-plant-biology/plant-biology/), photosynthesis, transpiration, and plant responses
+- [Nervous System](/biology/8-nervous-system-and-immunology/nervous-system/), neurons, synapses, and the brain
+- [Immunology](/biology/8-nervous-system-and-immunology/immunology/), immune response and disease
 
 ### Practice and Review
 
@@ -109,24 +109,24 @@ IB Chemistry spans stoichiometry, atomic structure, periodicity, chemical bondin
 
 ### Topic Notes
 
-- [Stoichiometric Relationships](/chemistry/1-stoichiometry/1_stoichiometric-relationships/), mole concept, Avogadro's number, and empirical formulae
-- [States of Matter](/chemistry/1-stoichiometry/2_states-of-matter/), ideal gas law and kinetic molecular theory
-- [Atomic Theory](/chemistry/2-atomic-structure/1_atomic-theory/), subatomic particles, isotopes, and electron configuration
-- [Atomic Structure and Periodicity](/chemistry/2-atomic-structure/2_atomic-structure-and-periodicity/), periodic trends and ionisation energy
-- [Periodicity](/chemistry/3-periodicity/1_periodicity/), group trends and properties of elements
-- [Chemical Bonding](/chemistry/4-chemical-bonding/1_chemical-bonding/), ionic, covalent, and metallic bonding
-- [Chemical Bonding Advanced](/chemistry/4-chemical-bonding/2_chemical-bonding-advanced/), VSEPR, hybridisation, and intermolecular forces
-- [Thermochemistry](/chemistry/5-energetics/1_thermochemistry/), enthalpy changes and Hess's law
-- [Chemical Kinetics](/chemistry/6-kinetics/1_chemical-kinetics/), rate laws, activation energy, and catalysts
-- [Equilibrium](/chemistry/7-equilibrium/1_equilibrium/), Le Chatelier's principle and equilibrium constants
-- [Acids and Bases](/chemistry/8-acids-and-bases/1_acids-and-bases/), pH, titrations, and buffer solutions
-- [Acids and Bases Advanced](/chemistry/8-acids-and-bases/2_acids-and-bases-advanced/), Lewis acids and Henderson-Hasselbalch
-- [Redox Reactions](/chemistry/9-redox/1_redox-reactions/), oxidation states and balancing equations
-- [Redox Advanced](/chemistry/9-redox/2_redox-advanced/), electrochemical cells and electrolysis
-- [Electrochemistry](/chemistry/9-redox/3_electrochemistry/)
-- [Organic Chemistry](/chemistry/10-organic-chemistry/1_organic-chemistry/), nomenclature, isomerism, and functional groups
-- [Organic Chemistry Advanced](/chemistry/10-organic-chemistry/2_organic-chemistry-advanced/), reaction mechanisms and synthesis
-- [Measurement and Data Processing](/chemistry/11-measurement-and-data-processing/1_measurement-and-data-processing/), uncertainty, sig figs, and graphical analysis
+- [Stoichiometric Relationships](/chemistry/1-stoichiometry/stoichiometric-relationships/), mole concept, Avogadro's number, and empirical formulae
+- [States of Matter](/chemistry/1-stoichiometry/states-of-matter/), ideal gas law and kinetic molecular theory
+- [Atomic Theory](/chemistry/2-atomic-structure/atomic-theory/), subatomic particles, isotopes, and electron configuration
+- [Atomic Structure and Periodicity](/chemistry/2-atomic-structure/atomic-structure-and-periodicity/), periodic trends and ionisation energy
+- [Periodicity](/chemistry/3-periodicity/periodicity/), group trends and properties of elements
+- [Chemical Bonding](/chemistry/4-chemical-bonding/chemical-bonding/), ionic, covalent, and metallic bonding
+- [Chemical Bonding Advanced](/chemistry/4-chemical-bonding/chemical-bonding-advanced/), VSEPR, hybridisation, and intermolecular forces
+- [Thermochemistry](/chemistry/5-energetics/thermochemistry/), enthalpy changes and Hess's law
+- [Chemical Kinetics](/chemistry/6-kinetics/chemical-kinetics/), rate laws, activation energy, and catalysts
+- [Equilibrium](/chemistry/7-equilibrium/equilibrium/), Le Chatelier's principle and equilibrium constants
+- [Acids and Bases](/chemistry/8-acids-and-bases/acids-and-bases/), pH, titrations, and buffer solutions
+- [Acids and Bases Advanced](/chemistry/8-acids-and-bases/acids-and-bases-advanced/), Lewis acids and Henderson-Hasselbalch
+- [Redox Reactions](/chemistry/9-redox/redox-reactions/), oxidation states and balancing equations
+- [Redox Advanced](/chemistry/9-redox/redox-advanced/), electrochemical cells and electrolysis
+- [Electrochemistry](/chemistry/9-redox/electrochemistry/)
+- [Organic Chemistry](/chemistry/10-organic-chemistry/organic-chemistry/), nomenclature, isomerism, and functional groups
+- [Organic Chemistry Advanced](/chemistry/10-organic-chemistry/organic-chemistry-advanced/), reaction mechanisms and synthesis
+- [Measurement and Data Processing](/chemistry/11-measurement-and-data-processing/measurement-and-data-processing/), uncertainty, sig figs, and graphical analysis
 
 ### Practice and Review
 
@@ -153,12 +153,12 @@ IB Physics covers space, time and motion; the particulate nature of matter; wave
 ### Topic Notes
 
 - Space, Time and Motion, kinematics, dynamics, energy, and momentum
-- [Forces and Momentum](/physics/1-space-time-and-motion/5_forces-and-momentum/)
-- [Rotational Motion](/physics/1-space-time-and-motion/4_rotational-motion/), torque, angular momentum, and rotational energy
+- [Forces and Momentum](/physics/1-space-time-and-motion/forces-and-momentum/)
+- [Rotational Motion](/physics/1-space-time-and-motion/rotational-motion/), torque, angular momentum, and rotational energy
 - Particulate Nature of Matter, thermal physics and ideal gases
 - Wave Behaviour, wave properties, interference, and diffraction
 - Fields, gravitational, electric, and magnetic fields
-- [Motion in Electromagnetic Fields](/physics/4-fields/3_motion-in-electromagnetic-fields/)
+- [Motion in Electromagnetic Fields](/physics/4-fields/motion-in-electromagnetic-fields/)
 - Nuclear and Quantum Physics, photoelectric effect, atomic models, and nuclear reactions
 
 ### Practice and Review
@@ -215,15 +215,15 @@ IB Computer Science covers system fundamentals, computer organisation, networks,
 
 ### Topic Notes
 
-- [System Fundamentals](/computer-science/1-system-fundamentals/1_system-design/), system design and organisation
-- [Computer Organisation](/computer-science/2-computer-organization/1_computer-organization/), hardware architecture and data representation
-- [Networks](/computer-science/3-networks/1_networks/), network types, protocols, and security
-- [Boolean Logic](/computer-science/4-computational-thinking/1_boolean-logic/), logic gates and Boolean algebra
-- [Algorithms and Data Structures](/computer-science/4-computational-thinking/2_algorithms-and-data-structures/), sorting, searching, and complexity
-- [Abstraction and Data Management](/computer-science/5-abstract-data-structures/1_abstraction-and-data-management/), ADTs and data modelling
-- [Databases](/computer-science/6-resource-management/1_databases/), relational databases and SQL
-- [Programming Fundamentals](/computer-science/7-control/1_programming-fundamentals/), variables, loops, and functions
-- [Object-Oriented Programming](/computer-science/8-object-oriented-programming/1_object-oriented-programming/), classes, inheritance, and polymorphism
+- [System Fundamentals](/computer-science/1-system-fundamentals/system-design/), system design and organisation
+- [Computer Organisation](/computer-science/2-computer-organization/computer-organization/), hardware architecture and data representation
+- [Networks](/computer-science/3-networks/networks/), network types, protocols, and security
+- [Boolean Logic](/computer-science/4-computational-thinking/boolean-logic/), logic gates and Boolean algebra
+- [Algorithms and Data Structures](/computer-science/4-computational-thinking/algorithms-and-data-structures/), sorting, searching, and complexity
+- [Abstraction and Data Management](/computer-science/5-abstract-data-structures/abstraction-and-data-management/), ADTs and data modelling
+- [Databases](/computer-science/6-resource-management/databases/), relational databases and SQL
+- [Programming Fundamentals](/computer-science/7-control/programming-fundamentals/), variables, loops, and functions
+- [Object-Oriented Programming](/computer-science/8-object-oriented-programming/object-oriented-programming/), classes, inheritance, and polymorphism
 
 ### Practice and Review
 
@@ -241,12 +241,12 @@ IB Economics covers microeconomics, macroeconomics, international economics, dev
 
 ### Topic Notes
 
-- [Microeconomics](/economics/1-microeconomics/1_supply-and-demand/), supply and demand, elasticity, market failure, and theory of the firm
-- [Macroeconomics](/economics/2-macroeconomics/1-national-income/), national income, fiscal policy, monetary policy, and supply-side policy
-- [International Economics](/economics/3-international-economics/1-trade/), trade theory, exchange rates, and balance of payments
-- [Development Economics](/economics/4-development-economics/1-measuring-development/), measuring development, barriers to growth, and trade and aid
-- [Quantitative Economics](/economics/5-quantitative-economics/1-descriptive-statistics/), statistics and index numbers
-- [Game Theory and Behavioural Economics](/economics/6-game-theory/1_game-theory-and-behavioural/)
+- [Microeconomics](/economics/1-microeconomics/supply-and-demand/), supply and demand, elasticity, market failure, and theory of the firm
+- [Macroeconomics](/economics/2-macroeconomics/national-income/), national income, fiscal policy, monetary policy, and supply-side policy
+- [International Economics](/economics/3-international-economics/trade/), trade theory, exchange rates, and balance of payments
+- [Development Economics](/economics/4-development-economics/measuring-development/), measuring development, barriers to growth, and trade and aid
+- [Quantitative Economics](/economics/5-quantitative-economics/descriptive-statistics/), statistics and index numbers
+- [Game Theory and Behavioural Economics](/economics/6-game-theory/game-theory-and-behavioural/)
 
 ### Practice and Review
 

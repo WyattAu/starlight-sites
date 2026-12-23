@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Ffi And Advanced", "url": "https://languages.wyattau.com/dart/09-ffi-and-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Dart", "url": "https://languages.wyattau.com/dart"}, {"name": "09 Ffi And Advanced", "url": "https://languages.wyattau.com/dart/ffi-and-advanced"}]
 }
 </script>
 
@@ -1809,14 +1809,14 @@ $\blacksquare$
 
 ## Cross-References
 
-- [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/01-classes/) -- Null safety and type system features build on the class fundamentals covered in OOP.
-- [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/01-async-and-futures/) -- Isolates and async patterns are both approaches to concurrent programming in Dart.
+- [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/classes/) -- Null safety and type system features build on the class fundamentals covered in OOP.
+- [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/async-and-futures/) -- Isolates and async patterns are both approaches to concurrent programming in Dart.
 - [Rust Ownership](/rust/02-ownership-borrowing/ownership/) -- Rust's ownership model provides memory safety without garbage collection, contrasting with Dart's approach.
 - [Java GraalVM](https://java.wyattau.com/graalvm-and-modern-jvm/) -- Both GraalVM native images and Dart FFI address native code interoperability.
 
 ## Related in this track
 
-- [Best Practices](/dart/04-best-practices/)
-- [Code Generation](/dart/13-code-generation/)
-- [Dependency Injection](/dart/12-dependency-injection/)
-- [Error Handling](/dart/08-error-handling/)
+- [Best Practices](/dart/best-practices/)
+- [Code Generation](/dart/code-generation/)
+- [Dependency Injection](/dart/dependency-injection/)
+- [Error Handling](/dart/error-handling/)

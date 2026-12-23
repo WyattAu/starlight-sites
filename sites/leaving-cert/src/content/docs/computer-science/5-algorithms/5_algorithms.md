@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "5 Algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms"}, {"name": "5_algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms/5_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "5 Algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms"}, {"name": "5_algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms/algorithms"}]
 }
 </script>
 
@@ -878,12 +878,12 @@ programming, and requires both theoretical knowledge and hands-on practice.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "5 Algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms"}, {"name": "5_algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms/5_algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "5 Algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms"}, {"name": "5_algorithms", "url": "https://leaving-cert.wyattau.com/computer-science/5-algorithms/algorithms"}]
 }
 </script>
 
 ## Cross-References
 
-- [Hardware](/computer-science/1-hardware/1_hardware/) explains the processor architecture that determines how efficiently algorithms execute.
-- [Programming](/computer-science/2-programming/2_programming/) covers the coding techniques used to implement algorithms in practical software systems.
-- [Databases](/computer-science/3-databases/3_databases/) applies algorithmic concepts to database indexing, sorting, and query optimisation.
+- [Hardware](/computer-science/1-hardware/hardware/) explains the processor architecture that determines how efficiently algorithms execute.
+- [Programming](/computer-science/2-programming/programming/) covers the coding techniques used to implement algorithms in practical software systems.
+- [Databases](/computer-science/3-databases/databases/) applies algorithmic concepts to database indexing, sorting, and query optimisation.

@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -73,7 +73,7 @@ Increasing temperature:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -152,7 +152,7 @@ Leaks.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -217,7 +217,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -306,7 +306,7 @@ Density than liquid water.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -375,7 +375,7 @@ $1\mathrm{ atm}$, $\mathrm{CO}_2$ sublimates directly from solid to gas, hence t
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -409,7 +409,7 @@ $1\mathrm{ atm}$, $\mathrm{CO}_2$ sublimates directly from solid to gas, hence t
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -520,7 +520,7 @@ The van der Waals pressure ($4.83\mathrm{ atm}$) is lower than the ideal gas pre
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -705,7 +705,7 @@ The trend is entirely consistent with increasing LDF strength down the group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -745,7 +745,7 @@ The trend is entirely consistent with increasing LDF strength down the group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -793,7 +793,7 @@ The trend is entirely consistent with increasing LDF strength down the group.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -951,7 +951,7 @@ demonstrating the dominance of the enthalpy of vaporisation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -1033,7 +1033,7 @@ what minimum temperature can the substance be liquefied by pressure alone?
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
@@ -1073,22 +1073,22 @@ what minimum temperature can the substance be liquefied by pressure alone?
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "1 Stoichiometry", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry"}, {"name": "2_states Of Matter", "url": "https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Atomic structure and electron configuration** → Review
-  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/1_atomic-theory/)
+  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/atomic-theory/)
 - **Bonding and intermolecular forces in depth** → Review
-  [..../4-chemical-bonding/2_chemical-bonding-advanced](/chemistry/4-chemical-bonding/2_chemical-bonding-advanced/)
+  [..../4-chemical-bonding/2_chemical-bonding-advanced](/chemistry/4-chemical-bonding/chemical-bonding-advanced/)
 - **Thermodynamics (energy changes in state transitions)** → Review
-  [..../5-energetics/1_thermochemistry](/chemistry/5-energetics/1_thermochemistry/)
+  [..../5-energetics/1_thermochemistry](/chemistry/5-energetics/thermochemistry/)
 - **Stoichiometry and the mole concept** → Review
-  [..../1-stoichiometry/1_stoichiometric-relationships](/chemistry/1-stoichiometry/1_stoichiometric-relationships/)
+  [..../1-stoichiometry/1_stoichiometric-relationships](/chemistry/1-stoichiometry/stoichiometric-relationships/)
 - **Periodic trends affecting physical properties** → Review
-  [..../3-periodicity/1_periodicity](/chemistry/3-periodicity/1_periodicity/)
+  [..../3-periodicity/1_periodicity](/chemistry/3-periodicity/periodicity/)
 
 ## Summary
 

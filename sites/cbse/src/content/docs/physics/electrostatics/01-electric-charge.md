@@ -10,7 +10,7 @@ description: "Study notes for Electric charge with worked examples, practice pro
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Electrostatics", "url": "https://cbse.wyattau.com/physics/electrostatics"}, {"name": "01 Electric Charge", "url": "https://cbse.wyattau.com/physics/electrostatics/01-electric-charge"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Electrostatics", "url": "https://cbse.wyattau.com/physics/electrostatics"}, {"name": "01 Electric Charge", "url": "https://cbse.wyattau.com/physics/electrostatics/electric-charge"}]
 }
 </script>
 
@@ -109,7 +109,7 @@ The third charge should be placed at $x = 1.2$ m from the origin.
 
 ## Cross-References
 
-- **[Electric Field (02-electric-field)](/physics/electrostatics/02-electric-field/):** Charges create electric fields, which exert forces on other charges, connecting charge to the field concept.
+- **[Electric Field (02-electric-field)](/physics/electrostatics/electric-field/):** Charges create electric fields, which exert forces on other charges, connecting charge to the field concept.
 - **Current Electricity:** Electric current is the flow of charge, understanding charge is the first step to understanding circuits.
 - **Electrostatics:** The broader topic that uses Coulomb's law to calculate fields, potentials, and forces from charge distributions.
 - **Atoms and Nuclei (Physics):** Atomic structure depends on the electrostatic attraction between the positively charged nucleus and negatively charged electrons.

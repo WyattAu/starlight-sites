@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "6 Discrete Mathematics", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics"}, {"name": "1_logic", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics/1_logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "6 Discrete Mathematics", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics"}, {"name": "1_logic", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics/logic"}]
 }
 </script>
 
@@ -928,15 +928,15 @@ The fourth and seventh columns are identical, confirming equivalence.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "6 Discrete Mathematics", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics"}, {"name": "1_logic", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics/1_logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "6 Discrete Mathematics", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics"}, {"name": "1_logic", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics/logic"}]
 }
 </script>
 
 ## Cross-References
 
-- [Boolean Logic](/computer-science/4-computational-thinking/1_boolean-logic/) applies logical reasoning to digital circuits and computer science contexts.
-- [Proof and Logics](/maths/1-number-and-algebra/3_proof-and-logic/) provides the mathematical proof techniques that use logical arguments as their foundation.
-- [Algorithms and Data Structures](/computer-science/4-computational-thinking/2_algorithms-and-data-structures/) uses logical reasoning to design and analyse algorithmic solutions.
+- [Boolean Logic](/computer-science/4-computational-thinking/boolean-logic/) applies logical reasoning to digital circuits and computer science contexts.
+- [Proof and Logics](/maths/1-number-and-algebra/proof-and-logic/) provides the mathematical proof techniques that use logical arguments as their foundation.
+- [Algorithms and Data Structures](/computer-science/4-computational-thinking/algorithms-and-data-structures/) uses logical reasoning to design and analyse algorithmic solutions.
 
 ---
 
@@ -945,7 +945,7 @@ The fourth and seventh columns are identical, confirming equivalence.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "6 Discrete Mathematics", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics"}, {"name": "1_logic", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics/1_logic"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "6 Discrete Mathematics", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics"}, {"name": "1_logic", "url": "https://ib.wyattau.com/maths/6-discrete-mathematics/logic"}]
 }
 </script>
 

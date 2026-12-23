@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "04 Statistical Distributions", "url": "https://alevel.wyattau.com/maths/statistics/04-statistical-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "04 Statistical Distributions", "url": "https://alevel.wyattau.com/maths/statistics/statistical-distributions"}]
 }
 </script>
 
@@ -598,7 +598,7 @@ By the binomial theorem: $\sum_{j=0}^{n-1}\binom{n-1}{j}p^j(1-p)^{n-1-j} = [p+(1
 Therefore $E(X) = np$.
 
 **If you get this wrong, revise:**
-[Direct derivation of $E(X) = np$ from the PMF](/maths/statistics/04-statistical-distributions/),
+[Direct derivation of $E(X) = np$ from the PMF](/maths/statistics/statistical-distributions/),
 Section 2.5.
 
 </details>
@@ -680,7 +680,7 @@ Then $E(X^2) = E(X(X-1)) + E(X) = n(n-1)p^2 + np$.
 $\mathrm{Var}(X) = E(X^2) - [E(X)]^2 = n(n-1)p^2 + np - n^2p^2 = np - np^2 = np(1-p)$.
 
 **If you get this wrong, revise:**
-[Direct derivation of $\mathrm{Var}(X) = np(1-p)$ from the PMF](/maths/statistics/04-statistical-distributions/)
+[Direct derivation of $\mathrm{Var}(X) = np(1-p)$ from the PMF](/maths/statistics/statistical-distributions/)
 - Section 2.6.
 
 </details>
@@ -738,7 +738,7 @@ Section 6.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "04 Statistical Distributions", "url": "https://alevel.wyattau.com/maths/statistics/04-statistical-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "04 Statistical Distributions", "url": "https://alevel.wyattau.com/maths/statistics/statistical-distributions"}]
 }
 </script>
 
@@ -778,11 +778,11 @@ Mathematical thinking is about abstraction and pattern recognition. Numbers, sha
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/)
 - [Calculus](https://hsc.wyattau.com/mathematics/calculus/)
 - [Statistics](/further-maths/flashcards-further-statistics/)
-- [Trigonometry](/maths/pure-mathematics/08-trigonometry/)
+- [Trigonometry](/maths/pure-mathematics/trigonometry/)
 
 ## Related in this track
 
-- [Correlation and Regression](/maths/statistics/02-correlation-and-regression/)
+- [Correlation and Regression](/maths/statistics/correlation-and-regression/)
 - [Correlation and Regression (Extended)](/maths/statistics/correlation-and-regression-depth/)
-- [Data Representation](/maths/statistics/01-data-representation/)
-- [Hypothesis Testing](/maths/statistics/05-hypothesis-testing/)
+- [Data Representation](/maths/statistics/data-representation/)
+- [Hypothesis Testing](/maths/statistics/hypothesis-testing/)

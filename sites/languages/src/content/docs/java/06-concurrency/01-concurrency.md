@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "06 Concurrency", "url": "https://languages.wyattau.com/java/06-concurrency"}, {"name": "01 Concurrency", "url": "https://languages.wyattau.com/java/06-concurrency/01-concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "06 Concurrency", "url": "https://languages.wyattau.com/java/06-concurrency"}, {"name": "01 Concurrency", "url": "https://languages.wyattau.com/java/06-concurrency/concurrency"}]
 }
 </script>
 
@@ -1257,6 +1257,6 @@ linked above.
 
 ## Cross-References
 
-- [Classes and Objects](/java/03-object-oriented/01-classes/) -- Synchronized methods and blocks use object monitors to control concurrent access.
-- [Collections Framework](/java/04-collections/01-collections-framework/) -- Thread-safe collections like ConcurrentHashMap provide concurrent access without external synchronization.
-- [Streams API](/java/05-streams/01-streams-api/) -- Parallel streams use the ForkJoinPool to process collections concurrently.
+- [Classes and Objects](/java/03-object-oriented/classes/) -- Synchronized methods and blocks use object monitors to control concurrent access.
+- [Collections Framework](/java/04-collections/collections-framework/) -- Thread-safe collections like ConcurrentHashMap provide concurrent access without external synchronization.
+- [Streams API](/java/05-streams/streams-api/) -- Parallel streams use the ForkJoinPool to process collections concurrently.

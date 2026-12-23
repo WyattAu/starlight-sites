@@ -8,14 +8,14 @@
 ---
 
 ## Elixir Intro
-URL: https://elixir.wyattau.com/00-intro/1_elixir-intro/
+URL: https://elixir.wyattau.com/00-intro/elixir-intro/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "00 Intro", "url": "https://elixir.wyattau.com/00-intro"}, {"name": "1_elixir Intro", "url": "https://elixir.wyattau.com/00-intro/1_elixir-intro"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "00 Intro", "url": "https://elixir.wyattau.com/00-intro"}, {"name": "1_elixir Intro", "url": "https://elixir.wyattau.com/00-intro/elixir-intro"}]
 }
 </script>
 
@@ -852,16 +852,16 @@ is central to the language.
 
 ## Cross-References
 
-- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/) - Core data types and the pattern matching system that is central to Elixir
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How BEAM processes and supervision trees deliver fault tolerance
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How modules and protocols organize Elixir applications
+- [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/) - Core data types and the pattern matching system that is central to Elixir
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How BEAM processes and supervision trees deliver fault tolerance
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How modules and protocols organize Elixir applications
 
 ## Basics
 
 ---
 
 ## Basics And Pattern Matching
-URL: https://elixir.wyattau.com/01-basics/1_basics-and-pattern-matching/
+URL: https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/
 
 import Citations from '@components/Citations.astro'
 
@@ -870,7 +870,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "01 Basics", "url": "https://elixir.wyattau.com/01-basics"}, {"name": "1_basics And Pattern Matching", "url": "https://elixir.wyattau.com/01-basics/1_basics-and-pattern-matching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "01 Basics", "url": "https://elixir.wyattau.com/01-basics"}, {"name": "1_basics And Pattern Matching", "url": "https://elixir.wyattau.com/01-basics/basics-and-pattern-matching"}]
 }
 </script>
 
@@ -1904,23 +1904,23 @@ The pin operator is like pointing at a value instead of replacing it. Without th
 
 ## Cross-References
 
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How pattern matching integrates with multi-clause function definitions
-- [Introduction to Elixir](/00-intro/1_elixir-intro/) - The BEAM virtual machine that underlies Elixir's type system and process model
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How immutable data and pattern matching enable safe concurrent message passing
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How pattern matching integrates with multi-clause function definitions
+- [Introduction to Elixir](/00-intro/elixir-intro/) - The BEAM virtual machine that underlies Elixir's type system and process model
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How immutable data and pattern matching enable safe concurrent message passing
 
 ## Functions-Modules
 
 ---
 
 ## Functions And Modules
-URL: https://elixir.wyattau.com/02-functions-modules/1_functions-and-modules/
+URL: https://elixir.wyattau.com/02-functions-modules/functions-and-modules/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "02 Functions Modules", "url": "https://elixir.wyattau.com/02-functions-modules"}, {"name": "1_functions And Modules", "url": "https://elixir.wyattau.com/02-functions-modules/1_functions-and-modules"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "02 Functions Modules", "url": "https://elixir.wyattau.com/02-functions-modules"}, {"name": "1_functions And Modules", "url": "https://elixir.wyattau.com/02-functions-modules/functions-and-modules"}]
 }
 </script>
 
@@ -2802,23 +2802,23 @@ Protocols are like electrical outlets. The protocol defines the shape of the out
 
 ## Cross-References
 
-- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/) - How pattern matching enables multi-clause function dispatch
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How GenServer and supervisors use modules to structure concurrent processes
-- [Metaprogramming](/04-advanced/1_metaprogramming/) - How macros extend module functionality at compile time
+- [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/) - How pattern matching enables multi-clause function dispatch
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How GenServer and supervisors use modules to structure concurrent processes
+- [Metaprogramming](/04-advanced/metaprogramming/) - How macros extend module functionality at compile time
 
 ## Concurrency
 
 ---
 
 ## Concurrency Otp
-URL: https://elixir.wyattau.com/03-concurrency/1_concurrency-otp/
+URL: https://elixir.wyattau.com/03-concurrency/concurrency-otp/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "03 Concurrency", "url": "https://elixir.wyattau.com/03-concurrency"}, {"name": "1_concurrency Otp", "url": "https://elixir.wyattau.com/03-concurrency/1_concurrency-otp"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "03 Concurrency", "url": "https://elixir.wyattau.com/03-concurrency"}, {"name": "1_concurrency Otp", "url": "https://elixir.wyattau.com/03-concurrency/concurrency-otp"}]
 }
 </script>
 
@@ -3692,23 +3692,23 @@ GenServer is like a waiter in a restaurant. Customers (callers) place orders (ca
 
 ## Cross-References
 
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How behaviours and protocols define the interfaces that GenServer and supervisors implement
-- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/) - How pattern matching handles incoming messages in receive blocks
-- [Testing and Deployment](/04-advanced/2_testing-and-deployment/) - How to test GenServer processes and supervise test environments
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How behaviours and protocols define the interfaces that GenServer and supervisors implement
+- [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/) - How pattern matching handles incoming messages in receive blocks
+- [Testing and Deployment](/04-advanced/testing-and-deployment/) - How to test GenServer processes and supervise test environments
 
 ## Advanced
 
 ---
 
 ## Metaprogramming
-URL: https://elixir.wyattau.com/04-advanced/1_metaprogramming/
+URL: https://elixir.wyattau.com/04-advanced/metaprogramming/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "04 Advanced", "url": "https://elixir.wyattau.com/04-advanced"}, {"name": "1_metaprogramming", "url": "https://elixir.wyattau.com/04-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "04 Advanced", "url": "https://elixir.wyattau.com/04-advanced"}, {"name": "1_metaprogramming", "url": "https://elixir.wyattau.com/04-advanced/metaprogramming"}]
 }
 </script>
 
@@ -4451,21 +4451,21 @@ Hygiene is like having name tags at a party. When a macro creates a variable cal
 
 ## Cross-References
 
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How the `use` macro and module attributes connect to metaprogramming
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How metaprogramming reduces boilerplate in GenServer and supervisor definitions
-- [Testing and Deployment](/04-advanced/2_testing-and-deployment/) - How macros and DSLs are tested with ExUnit and property-based testing
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How the `use` macro and module attributes connect to metaprogramming
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How metaprogramming reduces boilerplate in GenServer and supervisor definitions
+- [Testing and Deployment](/04-advanced/testing-and-deployment/) - How macros and DSLs are tested with ExUnit and property-based testing
 
 ---
 
 ## Testing And Deployment
-URL: https://elixir.wyattau.com/04-advanced/2_testing-and-deployment/
+URL: https://elixir.wyattau.com/04-advanced/testing-and-deployment/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "04 Advanced", "url": "https://elixir.wyattau.com/04-advanced"}, {"name": "2_testing And Deployment", "url": "https://elixir.wyattau.com/04-advanced/2_testing-and-deployment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "04 Advanced", "url": "https://elixir.wyattau.com/04-advanced"}, {"name": "2_testing And Deployment", "url": "https://elixir.wyattau.com/04-advanced/testing-and-deployment"}]
 }
 </script>
 
@@ -5393,9 +5393,9 @@ Elixir provides a comprehensive testing and deployment story:
 
 ## Cross-References
 
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How supervision trees and process isolation affect test setup and teardown
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/) - How behaviours enable mock-based testing with Mox
-- [Metaprogramming](/04-advanced/1_metaprogramming/) - How doctests extract and run code examples from module documentation
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How supervision trees and process isolation affect test setup and teardown
+- [Functions and Modules](/02-functions-modules/functions-and-modules/) - How behaviours enable mock-based testing with Mox
+- [Metaprogramming](/04-advanced/metaprogramming/) - How doctests extract and run code examples from module documentation
 
 ## Intuition
 
@@ -5833,13 +5833,13 @@ Elixir's fundamentals build on functional programming principles. Everything is 
 
 ### Topic Notes
 
-- [Introduction to Elixir](/00-intro/1_elixir-intro/), what Elixir is and how it runs on the BEAM
+- [Introduction to Elixir](/00-intro/elixir-intro/), what Elixir is and how it runs on the BEAM
 - [Basics](https://dart.wyattau.com/flashcards-dart-basics/), variables, atoms, tuples, lists, and maps
-- [Pattern Matching](https://dart.wyattau.com/07-dart3-features/01-pattern-matching/), the match operator, pin operator, and destructuring
-- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/), the basics track with pattern matching throughout
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), named functions, anonymous functions, guards, and clauses
+- [Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), the match operator, pin operator, and destructuring
+- [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/), the basics track with pattern matching throughout
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), named functions, anonymous functions, guards, and clauses
 - Modules and Attributes, module definitions, module attributes, and documentation
-- [Functions and Modules](/02-functions-modules/1_functions-and-modules/), the functions and modules track, code organisation end to end
+- [Functions and Modules](/02-functions-modules/functions-and-modules/), the functions and modules track, code organisation end to end
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), case, cond, with, and do blocks
 
 ### Key Concepts
@@ -5858,10 +5858,10 @@ Elixir is a functional language, functions are first-class citizens, data is imm
 
 ### Topic Notes
 
-- [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), Enum.map, Enum.filter, Enum.reduce, and pipe operator
+- [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), Enum.map, Enum.filter, Enum.reduce, and pipe operator
 - Pipelines, the |> operator for chaining functions
 - Recursion, tail call optimization and recursive patterns
-- [Protocols](https://languages.wyattau.com/python/08-advanced-topics/04-protocols-dunder-methods/), polymorphism through protocol dispatch
+- [Protocols](https://languages.wyattau.com/python/08-advanced-topics/protocols-dunder-methods/), polymorphism through protocol dispatch
 
 ### Key Concepts
 
@@ -5879,7 +5879,7 @@ Elixir's process model is its most distinctive feature. Processes are lightweigh
 
 ### Topic Notes
 
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/), the concurrency track from processes through supervision
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/), the concurrency track from processes through supervision
 - Process Basics, spawn, send, receive, and process IDs
 - GenServer, the generic server behaviour for stateful processes
 - Agent and Task, simple state management and concurrent tasks
@@ -5903,7 +5903,7 @@ OTP (Open Telecom Platform) is a set of libraries and behaviours for building fa
 ### Topic Notes
 
 - OTP Overview, what OTP provides and why it matters
-- [Application](https://computer-science.wyattau.com/3-computer-networks/6_application-layer/), application lifecycle, configuration, and the supervision tree
+- [Application](https://computer-science.wyattau.com/3-computer-networks/application-layer/), application lifecycle, configuration, and the supervision tree
 - GenStateMachine, state machines with OTP
 - ETS and Mnesia, in-memory storage and distributed database
 
@@ -5927,7 +5927,7 @@ Phoenix is Elixir's web framework. It follows the MVC pattern, provides real-tim
 - Ecto and Changesets, database access, schemas, and data validation
 - [Channels](https://go.wyattau.com/concurrency/channels/), WebSocket connections, real-time updates, and presence
 - LiveView, server-rendered real-time UI without JavaScript
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), controller tests, channel tests, and LiveView tests
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), controller tests, channel tests, and LiveView tests
 
 ### Key Concepts
 
@@ -5948,7 +5948,7 @@ Elixir has excellent testing support built into the language. ExUnit is the stan
 - ExUnit Basics, test modules, assertions, and test helpers
 - Fixtures and Setup, ExUnit.Case, setup blocks, and shared fixtures
 - Mocking and Stubs, Mox and behaviour-based mocking
-- [Property-Based Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), StreamData and generative testing
+- [Property-Based Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), StreamData and generative testing
 
 ### Key Concepts
 
@@ -5985,7 +5985,7 @@ Elixir's learning curve is moderate. The functional paradigm is approachable, an
 ### Stage 4: Advanced (Weeks 13–16)
 
 - Study distributed Elixir and clustering
-- Study [Metaprogramming](/04-advanced/1_metaprogramming/), macros, the AST, and quote
+- Study [Metaprogramming](/04-advanced/metaprogramming/), macros, the AST, and quote
 - Learn testing with Mox and property-based testing
 - Build a production-ready application with supervision trees
 
@@ -6073,27 +6073,27 @@ Elixir processes are isolated by default -- they do not share memory. Students c
 ## Topics
 
 <CardGrid>
-  <a href="/00-intro/1_elixir-intro/" class="landing-card">
+  <a href="/00-intro/elixir-intro/" class="landing-card">
     <Card title="Intro" icon="document">
       Elixir intro notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/01-basics/1_basics-and-pattern-matching/" class="landing-card">
+  <a href="/01-basics/basics-and-pattern-matching/" class="landing-card">
     <Card title="Basics" icon="document">
       Elixir basics notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/02-functions-modules/1_functions-and-modules/" class="landing-card">
+  <a href="/02-functions-modules/functions-and-modules/" class="landing-card">
     <Card title="Functions modules" icon="document">
       Elixir functions modules notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/03-concurrency/1_concurrency-otp/" class="landing-card">
+  <a href="/03-concurrency/concurrency-otp/" class="landing-card">
     <Card title="Concurrency" icon="document">
       Elixir concurrency notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
   </a>
-  <a href="/04-advanced/1_metaprogramming/" class="landing-card">
+  <a href="/04-advanced/metaprogramming/" class="landing-card">
     <Card title="Advanced" icon="document">
       Elixir advanced notes covering key definitions, core concepts, worked examples, and practice problems.
     </Card>
@@ -6112,9 +6112,9 @@ Elixir processes are isolated by default -- they do not share memory. Students c
 
 ## Cross-References
 
-- [Elixir Introduction](00-intro/1_elixir-intro) - Language overview and BEAM VM fundamentals
-- [Basics and Pattern Matching](01-basics/1_basics-and-pattern-matching) - Core data types and pattern matching syntax
-- [Concurrency and OTP](03-concurrency/1_concurrency-otp) - Processes, GenServer, and supervision trees
+- [Elixir Introduction](00-intro/elixir-intro) - Language overview and BEAM VM fundamentals
+- [Basics and Pattern Matching](01-basics/basics-and-pattern-matching) - Core data types and pattern matching syntax
+- [Concurrency and OTP](03-concurrency/concurrency-otp) - Processes, GenServer, and supervision trees
 
 ---
 

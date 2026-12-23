@@ -13,7 +13,7 @@ categories: "- DSE - Chemistry"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -77,7 +77,7 @@ Reactions of a molecule. Organic compounds are classified primarily by their fun
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -564,7 +564,7 @@ favourable, but it does not decolourise bromine water because substitution (not 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -857,7 +857,7 @@ comparable hydrocarbons. Tertiary amines cannot form N-H hydrogen bonds but can 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -992,7 +992,7 @@ Management.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -1093,7 +1093,7 @@ Key interconversions between functional groups:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -1281,7 +1281,7 @@ Mass of soap $= 0.0339 \times 306 = 10.37 \mathrm{ g}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -1379,7 +1379,7 @@ alcohol or acid. Without hydrogen bonding to water, the ester is immiscible.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -1562,7 +1562,7 @@ Alternatives include:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -1600,7 +1600,7 @@ Alternatives include:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -1678,7 +1678,7 @@ addition reactions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Chemistry", "url": "https://dse.wyattau.com/chemistry"}, {"name": "7 Organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry"}, {"name": "1_organic Chemistry", "url": "https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry"}]
 }
 </script>
 
@@ -2102,7 +2102,7 @@ Theoretical moles of ester $= 0.0676 \mathrm{ mol}$ (1:1 ratio)
 
 ## Cross-References
 
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/) -- Digestion and metabolism of organic molecules connects chemistry to biological systems.
-- [Plant Biology](/biology/5-plant-biology/1_plant-biology/) -- Photosynthesis and plant metabolism involve organic reactions like carbon fixation.
-- [Genetics](/biology/3-genetics/1_genetics/) -- DNA structure and protein synthesis are fundamentally organic chemistry processes.
-- [Nuclear Physics](/physics/5-nuclear-physics/1_nuclear-physics/) -- Radioactive isotopes used in organic analysis and carbon dating connect these fields.
+- [Human Physiology](/biology/4-human-physiology/human-physiology/) -- Digestion and metabolism of organic molecules connects chemistry to biological systems.
+- [Plant Biology](/biology/5-plant-biology/plant-biology/) -- Photosynthesis and plant metabolism involve organic reactions like carbon fixation.
+- [Genetics](/biology/3-genetics/genetics/) -- DNA structure and protein synthesis are fundamentally organic chemistry processes.
+- [Nuclear Physics](/physics/5-nuclear-physics/nuclear-physics/) -- Radioactive isotopes used in organic analysis and carbon dating connect these fields.

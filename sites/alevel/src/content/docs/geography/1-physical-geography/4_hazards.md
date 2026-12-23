@@ -12,7 +12,7 @@ description: "A-Level Geography Hazards notes covering key definitions, core con
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -34,7 +34,7 @@ understanding why some events are catastrophic while others are manageable.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -68,7 +68,7 @@ understanding why some events are catastrophic while others are manageable.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -163,7 +163,7 @@ composition:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -214,7 +214,7 @@ wall (strongest winds and heaviest rainfall). Spiral rain bands extend outward.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -241,7 +241,7 @@ design basis of the Fukushima nuclear plant, which had been prepared for a maxim
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -285,7 +285,7 @@ depending on their vulnerability and capacity.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -327,7 +327,7 @@ depending on their vulnerability and capacity.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -417,7 +417,7 @@ most likely catastrophic disasters facing the US.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -432,7 +432,7 @@ Think of plate tectonics as a giant jigsaw puzzle floating on hot tar. The piece
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -460,7 +460,7 @@ Think of plate tectonics as a giant jigsaw puzzle floating on hot tar. The piece
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -540,7 +540,7 @@ south Atlantic (too cool, strong wind shear) or the southeastern Pacific (cool H
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -568,7 +568,7 @@ south Atlantic (too cool, strong wind shear) or the southeastern Pacific (cool H
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/4_hazards"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Geography", "url": "https://alevel.wyattau.com/geography"}, {"name": "1 Physical Geography", "url": "https://alevel.wyattau.com/geography/1-physical-geography"}, {"name": "4_hazards", "url": "https://alevel.wyattau.com/geography/1-physical-geography/hazards"}]
 }
 </script>
 
@@ -580,10 +580,10 @@ south Atlantic (too cool, strong wind shear) or the southeastern Pacific (cool H
 
 - **[Physical Geography](/geography/flashcards-physical-geography/):** Physical geography studies natural Earth processes
 - **[Human Geography](/geography/flashcards-human-geography/):** Human geography studies people-environment interactions
-- **[Fieldwork](/geography/3-fieldwork/1_fieldwork-methodology/):** Fieldwork methods apply to geographic study
+- **[Fieldwork](/geography/3-fieldwork/fieldwork-methodology/):** Fieldwork methods apply to geographic study
 
 ## Related in this track
 
-- [Coastal Systems and Landscapes](/geography/1-physical-geography/2_coastal-systems/)
-- [Glacial Systems and Landscapes](/geography/1-physical-geography/3_glacial-systems/)
-- [Water and Carbon Cycles](/geography/1-physical-geography/1_water-and-carbon-cycles/)
+- [Coastal Systems and Landscapes](/geography/1-physical-geography/coastal-systems/)
+- [Glacial Systems and Landscapes](/geography/1-physical-geography/glacial-systems/)
+- [Water and Carbon Cycles](/geography/1-physical-geography/water-and-carbon-cycles/)

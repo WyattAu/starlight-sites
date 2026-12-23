@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Databases", "url": "https://alevel.wyattau.com/computer-science/databases"}, {"name": "01 Relational Databases", "url": "https://alevel.wyattau.com/computer-science/databases/01-relational-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Databases", "url": "https://alevel.wyattau.com/computer-science/databases"}, {"name": "01 Relational Databases", "url": "https://alevel.wyattau.com/computer-science/databases/relational-databases"}]
 }
 </script>
 
@@ -1262,10 +1262,10 @@ Example result:
 
 ## Cross-References
 
-- [Algorithms and Complexity](/computer-science/algorithms/04-complexity-analysis/) -- Query performance depends on algorithmic complexity, connecting database operations to computational efficiency.
-- [Data Structures](/computer-science/data-structures/04-trees/) -- B-trees and hash indexes underpin database indexing, linking data structure choice to query speed.
-- [Programming Constructs](/computer-science/programming/01-programming-constructs/) -- SQL programming constructs like variables and loops parallel general programming concepts.
-- [Number Systems](/computer-science/fundamentals/01-number-systems/) -- Data types and storage formats depend on binary representation and number system conversions.
+- [Algorithms and Complexity](/computer-science/algorithms/complexity-analysis/) -- Query performance depends on algorithmic complexity, connecting database operations to computational efficiency.
+- [Data Structures](/computer-science/data-structures/trees/) -- B-trees and hash indexes underpin database indexing, linking data structure choice to query speed.
+- [Programming Constructs](/computer-science/programming/programming-constructs/) -- SQL programming constructs like variables and loops parallel general programming concepts.
+- [Number Systems](/computer-science/fundamentals/number-systems/) -- Data types and storage formats depend on binary representation and number system conversions.
 
 ## Intuition
 

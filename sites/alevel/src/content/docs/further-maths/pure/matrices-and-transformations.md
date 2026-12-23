@@ -924,13 +924,13 @@ matrix. See [Complex Numbers](/further-maths/pure/complex-numbers/).
 
 The cross product $\mathbf{a}\times\mathbf{b}$ can be computed as a symbolic determinant with basis
 Vectors $\mathbf{i}, \mathbf{j}, \mathbf{k}$. See
-[Vectors in 3D](/maths/pure-mathematics/12-vectors/).
+[Vectors in 3D](/maths/pure-mathematics/vectors/).
 
 ### 11.3 Eigenvalues and differential equations
 
 Diagonalisation is used to solve systems of coupled linear differential equations. The eigenvalues
 Determine the form of the solution. See
-[Differential Equations](/further-maths/pure-mathematics/07-differential-equations/).
+[Differential Equations](/further-maths/pure-mathematics/differential-equations/).
 
 ---
 

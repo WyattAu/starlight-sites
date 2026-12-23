@@ -31,7 +31,7 @@ it, and the proofs are short enough to learn completely.
 
 ## Start here
 
-- Begin with [No-Arbitrage and the Law of One Price](/1-principles/1_no-arbitrage/); the proof
+- Begin with [No-Arbitrage and the Law of One Price](/1-principles/no-arbitrage/); the proof
   needs no preference assumptions, and everything downstream reuses its motion.
 - Then the [portfolio track](/2-portfolio-theory/): the Lagrangian, the tangency portfolio, and
   the CAPM as a market-clearing consequence.

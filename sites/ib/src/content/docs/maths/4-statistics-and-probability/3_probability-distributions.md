@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -160,7 +160,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -304,7 +304,7 @@ There is approximately a 4.85% chance that more than 12 bulbs are defective.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -440,7 +440,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -574,7 +574,7 @@ So $\mu \approx 169\,\mathrm{cm}$ and $\sigma \approx 10\,\mathrm{cm}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -634,7 +634,7 @@ $P(\mathrm{wait} \ge 8) = 2/10 = 1/5$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -729,7 +729,7 @@ On average, 6 rolls are needed to get the first 6.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -773,7 +773,7 @@ $E(X) = 3/0.4 = 7.5$, $\mathrm{Var}(X) = 3(0.6)/0.16 = 11.25$ $\sigma = \sqrt{11
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -824,7 +824,7 @@ $P\!\left(Z \gt \dfrac{10}{\sqrt{800/3}}\right) = P(Z \gt 0.612) \approx 0.2704$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -880,7 +880,7 @@ For margin 1 ml at 95%: $n = (1.960 \times 5/1)^2 = 96.04$ Round up to 97.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -999,7 +999,7 @@ are squared.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -1075,7 +1075,7 @@ $P(D \gt 0) = P\!\left(Z \gt \dfrac{0 - 14}{\sqrt{61}}\right) = P(Z \gt -1.793) 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -1129,7 +1129,7 @@ $P(D \gt 0) = P\!\left(Z \gt \dfrac{0 - 14}{\sqrt{61}}\right) = P(Z \gt -1.793) 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -1178,7 +1178,7 @@ whether independence is assumed. For confidence intervals, state the level and I
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -1561,7 +1561,7 @@ approximation is quite close despite $p \gt 0.1$ because $\lambda = 10$ is moder
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -1569,7 +1569,7 @@ approximation is quite close despite $p \gt 0.1$ because $\lambda = 10$ is moder
 
 - **A-Level Probability:** [Mathematics](https://alevel.wyattau.com/maths/maths/)
 - **DSE Probability:**
-  [Probability](https://dse.wyattau.com/maths/compulsory/11_probability/)
+  [Probability](https://dse.wyattau.com/maths/compulsory/probability/)
 - **University Probability and Statistics:**
   [Probability and Statistics](https://mathematics.wyattau.com/)
 
@@ -1580,7 +1580,7 @@ approximation is quite close despite $p \gt 0.1$ because $\lambda = 10$ is moder
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Maths", "url": "https://ib.wyattau.com/maths"}, {"name": "4 Statistics And Probability", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability"}, {"name": "3_probability Distributions", "url": "https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions"}]
 }
 </script>
 
@@ -1624,17 +1624,17 @@ $$
 | Topic                       | Site    | Link                                                                                                       |
 | --------------------------- | ------- | ---------------------------------------------------------------------------------------------------------- |
 | [Statistical Distributions] | A-Level | [View](https://alevel-maths-physics.wyattau.com/docs/alevel/maths/statistics/04-statistical-distributions) |
-| [Statistical Distributions] | IB      | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/3_probability-distributions/)      |
+| [Statistical Distributions] | IB      | [View](https://ib.wyattau.com/maths/4-statistics-and-probability/probability-distributions/)      |
 
 </div>
 
 ## See Also
 
 - [Statistics And Probability](./)
-- [Probability](/maths/4-statistics-and-probability/1_probability/)
-- [Statistics](/maths/4-statistics-and-probability/2_statistics/)
+- [Probability](/maths/4-statistics-and-probability/probability/)
+- [Statistics](/maths/4-statistics-and-probability/statistics/)
 
 ## Related in this track
 
-- [Probability](/maths/4-statistics-and-probability/1_probability/)
-- [Statistics](/maths/4-statistics-and-probability/2_statistics/)
+- [Probability](/maths/4-statistics-and-probability/probability/)
+- [Statistics](/maths/4-statistics-and-probability/statistics/)

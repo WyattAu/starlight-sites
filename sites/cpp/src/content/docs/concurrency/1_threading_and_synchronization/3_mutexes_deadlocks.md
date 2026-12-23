@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "1_threading_and_synchronization", "url": "https://cpp.wyattau.com/concurrency/1_threading_and_synchronization"}, {"name": "3_mutexes_deadlocks", "url": "https://cpp.wyattau.com/concurrency/1_threading_and_synchronization/3_mutexes_deadlocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "1_threading_and_synchronization", "url": "https://cpp.wyattau.com/concurrency/1_threading_and_synchronization"}, {"name": "3_mutexes_deadlocks", "url": "https://cpp.wyattau.com/concurrency/1_threading_and_synchronization/mutexes_deadlocks"}]
 }
 </script>
 
@@ -743,12 +743,12 @@ deadlock prevention, including key principles and practical applications.
 ## See Also
 
 - [1_threading_and_synchronization](./)
-- [Thread Execution (std::jthread) and Hardware Mapping](/concurrency/1_threading_and_synchronization/1_threads_jthread/)
-- [Data Races and Critical Sections](/concurrency/1_threading_and_synchronization/2_data_races/)
+- [Thread Execution (std::jthread) and Hardware Mapping](/concurrency/1_threading_and_synchronization/threads_jthread/)
+- [Data Races and Critical Sections](/concurrency/1_threading_and_synchronization/data_races/)
 
 ## Related in this track
 
-- [Condition Variables, Latches, and Barriers](/concurrency/1_threading_and_synchronization/4_condition_variables/)
-- [Data Races and Critical Sections](/concurrency/1_threading_and_synchronization/2_data_races/)
-- [Thread Execution (std::jthread) and Hardware Mapping](/concurrency/1_threading_and_synchronization/1_threads_jthread/)
-- [Thread-Local Storage (TLS)](/concurrency/1_threading_and_synchronization/5_thread_local_storage/)
+- [Condition Variables, Latches, and Barriers](/concurrency/1_threading_and_synchronization/condition_variables/)
+- [Data Races and Critical Sections](/concurrency/1_threading_and_synchronization/data_races/)
+- [Thread Execution (std::jthread) and Hardware Mapping](/concurrency/1_threading_and_synchronization/threads_jthread/)
+- [Thread-Local Storage (TLS)](/concurrency/1_threading_and_synchronization/thread_local_storage/)

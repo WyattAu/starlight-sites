@@ -16,7 +16,7 @@ description: "A-Level History Russia 1917-1953 notes covering key definitions, c
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "4 Russia 1917 1953", "url": "https://alevel.wyattau.com/history/4-russia-1917-1953"}, {"name": "1_russia Revolution", "url": "https://alevel.wyattau.com/history/4-russia-1917-1953/1_russia-revolution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "4 Russia 1917 1953", "url": "https://alevel.wyattau.com/history/4-russia-1917-1953"}, {"name": "1_russia Revolution", "url": "https://alevel.wyattau.com/history/4-russia-1917-1953/russia-revolution"}]
 }
 </script>
 
@@ -354,5 +354,5 @@ coup or a popular rising, and whether Stalin's brutal methods were necessary for
 ## Cross-References
 
 - **[Source Analysis](/history/diagnostics/diag-source-analysis/):** Source analysis skills support historical study
-- **[Essay Techniques](/history/11-essay-techniques/1_essay_techniques/):** Essay writing is essential for history
-- **[Tudor England](/history/2-tudor-england/1_tudor-england/):** Tudor period provides rich historical material
+- **[Essay Techniques](/history/11-essay-techniques/essay_techniques/):** Essay writing is essential for history
+- **[Tudor England](/history/2-tudor-england/tudor-england/):** Tudor period provides rich historical material

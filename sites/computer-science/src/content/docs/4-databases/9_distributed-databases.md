@@ -13,7 +13,7 @@ description: "A stores data across multiple nodes connected by a network. Motiva
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "9_distributed Databases", "url": "https://computer-science.wyattau.com/4-databases/9_distributed-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "9_distributed Databases", "url": "https://computer-science.wyattau.com/4-databases/distributed-databases"}]
 }
 </script>
 
@@ -191,12 +191,12 @@ A distributed database is like a library with multiple branches, each branch has
 ## See Also
 
 - [Database Systems](./)
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [University Computing Flashcards: Databases](/4-databases/13_flashcards-databases/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [University Computing Flashcards: Databases](/4-databases/flashcards-databases/)
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
-- [Introduction to Database Systems](/4-databases/1_introduction-to-database-systems/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)
+- [Introduction to Database Systems](/4-databases/introduction-to-database-systems/)

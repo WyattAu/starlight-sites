@@ -12,7 +12,7 @@ description: "Game theory with proofs: dominant and iterated dominance, best res
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "4 Game Theory", "url": "https://economics.wyattau.com/4-game-theory"}, {"name": "Nash Equilibrium", "url": "https://economics.wyattau.com/4-game-theory/1_nash-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "4 Game Theory", "url": "https://economics.wyattau.com/4-game-theory"}, {"name": "Nash Equilibrium", "url": "https://economics.wyattau.com/4-game-theory/nash-equilibrium"}]
 }
 </script>
 

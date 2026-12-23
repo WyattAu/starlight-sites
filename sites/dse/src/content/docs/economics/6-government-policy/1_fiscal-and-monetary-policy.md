@@ -13,7 +13,7 @@ categories: "- DSE - Economics"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -34,9 +34,9 @@ taxation), **monetary policy** (money supply and interest rates), and **supply-s
 (improving the productive capacity of the economy).
 
 This file assumes familiarity with the monetary policy tools covered in
-[../8-money-and-banking/1_money-and-banking](/economics/8-money-and-banking/1_money-and-banking/) and the
+[../8-money-and-banking/1_money-and-banking](/economics/8-money-and-banking/money-and-banking/) and the
 national income concepts covered in
-[../5-macroeconomic-indicators/1_national-income](/economics/5-macroeconomic-indicators/1_national-income/).
+[../5-macroeconomic-indicators/1_national-income](/economics/5-macroeconomic-indicators/national-income/).
 
 ---
 
@@ -45,7 +45,7 @@ national income concepts covered in
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -113,7 +113,7 @@ Payments for simplicity).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -234,7 +234,7 @@ Increase (200 vs 250) because part of the tax cut is saved.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -279,7 +279,7 @@ National income falls by approximately USD 111 billion, reducing inflationary pr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -319,7 +319,7 @@ They are the first line of defence against economic fluctuations.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -379,7 +379,7 @@ Drives productivity improvements).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -390,7 +390,7 @@ Drives productivity improvements).
 Monetary policy is the central bank's use of interest rates, money supply, and other tools to
 influence aggregate demand, inflation, and economic growth. For a detailed discussion of monetary
 Policy tools, see
-[../8-money-and-banking/1_money-and-banking](/economics/8-money-and-banking/1_money-and-banking/).
+[../8-money-and-banking/1_money-and-banking](/economics/8-money-and-banking/money-and-banking/).
 
 ### Expansionary Monetary Policy
 
@@ -478,7 +478,7 @@ Run. If the economy is near full employment, higher AD primarily raises prices (
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -547,7 +547,7 @@ These policies involve direct government action and spending.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -626,7 +626,7 @@ targeted fiscal measures than on discretionary macroeconomic policy.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -693,7 +693,7 @@ targeted fiscal measures than on discretionary macroeconomic policy.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -1003,7 +1003,7 @@ Consumption during the pandemic-induced recession.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -1240,7 +1240,7 @@ If you get this wrong, revise: [Fiscal Policy vs Monetary Policy](#fiscal-policy
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -1271,7 +1271,7 @@ by the economy, while the tax increase only reduces consumption by the MPC fract
 
 </details>
 
-If you get this wrong, revise: [Fiscal Multipliers](/economics/6-government-policy/1_fiscal-and-monetary-policy/)
+If you get this wrong, revise: [Fiscal Multipliers](/economics/6-government-policy/fiscal-and-monetary-policy/)
 
 ### Problem 10: Crowding Out with a Loanable Funds Model
 
@@ -1308,7 +1308,7 @@ private spending.
 
 </details>
 
-If you get this wrong, revise: [Crowding Out](/economics/6-government-policy/1_fiscal-and-monetary-policy/)
+If you get this wrong, revise: [Crowding Out](/economics/6-government-policy/fiscal-and-monetary-policy/)
 
 ### Problem 11: Fiscal Policy in Hong Kong Under the Currency Board
 
@@ -1349,7 +1349,7 @@ contraction (imported from the Fed) dampens it. The fiscal multiplier would be s
 
 </details>
 
-If you get this wrong, revise: [Fiscal Policy Effectiveness](/economics/6-government-policy/1_fiscal-and-monetary-policy/)
+If you get this wrong, revise: [Fiscal Policy Effectiveness](/economics/6-government-policy/fiscal-and-monetary-policy/)
 
 ### Problem 12: Quantitative Easing and the Money Supply
 
@@ -1397,7 +1397,7 @@ demonstrates how banks' risk appetite affects the transmission of monetary polic
 
 </details>
 
-If you get this wrong, revise: [Monetary Policy Tools](/economics/6-government-policy/1_fiscal-and-monetary-policy/)
+If you get this wrong, revise: [Monetary Policy Tools](/economics/6-government-policy/fiscal-and-monetary-policy/)
 
 ### Problem 13: AD-AS Model with Supply Shocks
 
@@ -1442,7 +1442,7 @@ shock to dissipate (e.g., oil prices falling back).
 
 </details>
 
-If you get this wrong, revise: [AD-AS Model](/economics/6-government-policy/1_fiscal-and-monetary-policy/)
+If you get this wrong, revise: [AD-AS Model](/economics/6-government-policy/fiscal-and-monetary-policy/)
 
 ---
 
@@ -1451,7 +1451,7 @@ If you get this wrong, revise: [AD-AS Model](/economics/6-government-policy/1_fi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/1_fiscal-and-monetary-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "6 Government Policy", "url": "https://dse.wyattau.com/economics/6-government-policy"}, {"name": "1_fiscal And Monetary Policy", "url": "https://dse.wyattau.com/economics/6-government-policy/fiscal-and-monetary-policy"}]
 }
 </script>
 
@@ -1591,7 +1591,7 @@ _Limitations:_
 
 </details>
 
-If you get this wrong, revise: [Supply-Side Policy](/economics/6-government-policy/1_fiscal-and-monetary-policy/)
+If you get this wrong, revise: [Supply-Side Policy](/economics/6-government-policy/fiscal-and-monetary-policy/)
 
 ## Summary
 

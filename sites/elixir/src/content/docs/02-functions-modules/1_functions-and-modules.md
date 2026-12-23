@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "02 Functions Modules", "url": "https://elixir.wyattau.com/02-functions-modules"}, {"name": "1_functions And Modules", "url": "https://elixir.wyattau.com/02-functions-modules/1_functions-and-modules"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "elixir", "url": "https://elixir.wyattau.com"}, {"name": "02 Functions Modules", "url": "https://elixir.wyattau.com/02-functions-modules"}, {"name": "1_functions And Modules", "url": "https://elixir.wyattau.com/02-functions-modules/functions-and-modules"}]
 }
 </script>
 
@@ -897,6 +897,6 @@ Protocols are like electrical outlets. The protocol defines the shape of the out
 
 ## Cross-References
 
-- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/) - How pattern matching enables multi-clause function dispatch
-- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/) - How GenServer and supervisors use modules to structure concurrent processes
-- [Metaprogramming](/04-advanced/1_metaprogramming/) - How macros extend module functionality at compile time
+- [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/) - How pattern matching enables multi-clause function dispatch
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How GenServer and supervisors use modules to structure concurrent processes
+- [Metaprogramming](/04-advanced/metaprogramming/) - How macros extend module functionality at compile time

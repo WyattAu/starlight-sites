@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "02 Git Objects", "url": "https://tools.wyattau.com/git/02-fundamentals/02-git-objects"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "02 Git Objects", "url": "https://tools.wyattau.com/git/02-fundamentals/git-objects"}]
 }
 </script>
 
@@ -276,7 +276,7 @@ fields.
 
 An object is **reachable** if there exists a path from at least one reference (branch, tag, HEAD,
 stash, reflog entry) to that object. Unreachable objects are candidates for garbage collection (see
-[Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/)).
+[Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/)).
 
 ```bash
 # Show all objects reachable from HEAD
@@ -362,7 +362,7 @@ contains the remaining 38 characters as a suffix:
 
 When the number of loose objects exceeds a threshold (configurable via `gc.auto`Default 6700), Git
 packs them into a **packfile** (`.git/objects/pack/pack-<hash>.pack`) with delta compression. See
-[Packing and Garbage Collection](/git/06-internals/02-packing-and-garbage-collection/) for details.
+[Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/) for details.
 
 ## Practical Implications
 
@@ -440,11 +440,11 @@ linked above.
 
 ## Cross-References
 
-- **[References](/git/02-fundamentals/03-references/):** Covers Git refs including branches and tags that point to commit objects.
-- **[The Three Trees](/git/02-fundamentals/01-the-three-trees/):** Explains the working directory, staging area, and repository where objects are stored.
-- **[Branching](/git/03-branching-and-merging/01-branching/):** Branch creation and management that relies on the commit object model.
+- **[References](/git/02-fundamentals/references/):** Covers Git refs including branches and tags that point to commit objects.
+- **[The Three Trees](/git/02-fundamentals/the-three-trees/):** Explains the working directory, staging area, and repository where objects are stored.
+- **[Branching](/git/03-branching-and-merging/branching/):** Branch creation and management that relies on the commit object model.
 
 ## Related in this track
 
-- [References](/git/02-fundamentals/03-references/)
-- [The Three Trees](/git/02-fundamentals/01-the-three-trees/)
+- [References](/git/02-fundamentals/references/)
+- [The Three Trees](/git/02-fundamentals/the-three-trees/)

@@ -156,4 +156,4 @@ Solid state chemistry is fundamental to materials science, metallurgy, semicondu
 - **Practice:** Practice problems for revision.
 ## See also
 
-- [Crystal structure](/chemistry/solid-state/01-crystal-structure/)
+- [Crystal structure](/chemistry/solid-state/crystal-structure/)

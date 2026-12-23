@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -53,7 +53,7 @@ Protection and enhances innate responses through antibody opsonisation and cytok
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -176,7 +176,7 @@ II interferon** (IFN-$\gamma$) is produced by T cells and NK cells and activates
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -203,7 +203,7 @@ proliferates (clonal expansion), and differentiates into effector cells and memo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -249,7 +249,7 @@ Antigen fragments on MHC molecules for T cell recognition.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -320,7 +320,7 @@ pathogen.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -371,7 +371,7 @@ excised by **activation-induced cytidine deaminase (AID)**.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -443,7 +443,7 @@ Bind to antigens at varying distances. The hinge region varies between antibody 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -484,7 +484,7 @@ Bind to antigens at varying distances. The hinge region varies between antibody 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -532,7 +532,7 @@ Exposure, the secondary response provides rapid, effective protection.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -579,7 +579,7 @@ Yellow colour).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -621,7 +621,7 @@ Yellow colour).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -685,7 +685,7 @@ risk (especially lymphomas and skin cancers), nephrotoxicity (calcineurin inhibi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -765,7 +765,7 @@ function But not eradicating the virus (latent proviruses persist in reservoirs)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -808,7 +808,7 @@ the body's own tissues.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -875,7 +875,7 @@ Tolerance.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -930,7 +930,7 @@ hours.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -962,7 +962,7 @@ hours.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1157,7 +1157,7 @@ antibody Production --- the effector response is pre-armed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1233,7 +1233,7 @@ Recruitment.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1268,7 +1268,7 @@ Recruitment.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1358,22 +1358,22 @@ Antibiotic treatment of streptococcal pharyngitis reduces the risk of developing
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Cell biology and phagocytosis** --> Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/)
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/)
 - **Molecular biology and protein structure** --> Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/)
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/)
 - **Genetics and V(D)J recombination** --> Review
-  [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/)
+  [.../3-genetics/1_genetics](/biology/3-genetics/genetics/)
 - **Human physiology -- circulatory system** --> Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/)
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/)
 - **Enzyme kinetics (ELISA)** --> Review
-  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/2_metabolism/)
+  [.../1-cell-biology/2_metabolism](/biology/1-cell-biology/metabolism/)
 
 ---
 
@@ -1382,7 +1382,7 @@ Antibiotic treatment of streptococcal pharyngitis reduces the risk of developing
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1593,7 +1593,7 @@ undetectable Levels, allowing immune recovery and preventing disease progression
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1620,7 +1620,7 @@ undetectable Levels, allowing immune recovery and preventing disease progression
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1827,25 +1827,25 @@ Antibodies; it is mediated by sensitised T cells.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
 ## Cross-References to Related Topics
 
 - **Cell membrane and receptor proteins**: Review
-  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/1_cell-biology/) for membrane protein
+  [.../1-cell-biology/1_cell-biology](/biology/1-cell-biology/cell-biology/) for membrane protein
   structure and signalling.
 - **Protein structure and antibodies**: Review
-  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/1_molecular-biology/) for
+  [.../2-molecular-biology/1_molecular-biology](/biology/2-molecular-biology/molecular-biology/) for
   immunoglobulin structure and antigen binding.
-- **Genetics and V(D)J recombination**: Review [.../3-genetics/1_genetics](/biology/3-genetics/1_genetics/)
+- **Genetics and V(D)J recombination**: Review [.../3-genetics/1_genetics](/biology/3-genetics/genetics/)
   for antibody diversity generation.
 - **Human physiology -- blood and circulation**: Review
-  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/1_human-physiology/) for blood
+  [.../6-human-physiology/1_human-physiology](/biology/6-human-physiology/human-physiology/) for blood
   cell types and circulatory pathways.
 - **Molecular biology -- DNA technology**: Review
-  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/2_genetics-advanced/) for monoclonal antibody
+  [..../3-genetics/2_genetics-advanced](/biology/3-genetics/genetics-advanced/) for monoclonal antibody
   production techniques.
 
 ---
@@ -1855,7 +1855,7 @@ Antibodies; it is mediated by sensitised T cells.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Biology", "url": "https://ib.wyattau.com/biology"}, {"name": "8 Nervous System And Immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology"}, {"name": "2_immunology", "url": "https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology"}]
 }
 </script>
 
@@ -1864,8 +1864,8 @@ Antibodies; it is mediated by sensitised T cells.
 | Topic        | Site    | Link                                                                                          |
 | ------------ | ------- | --------------------------------------------------------------------------------------------- |
 | [Immunology] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/biology/immunology)                    |
-| [Immunology] | IB      | [View](https://ib.wyattau.com/biology/8-nervous-system-and-immunology/2_immunology/)   |
-| [Immunology] | DSE     | [View](https://dse.wyattau.com/biology/7-nervous-system-and-immunology/2_immunology/) |
+| [Immunology] | IB      | [View](https://ib.wyattau.com/biology/8-nervous-system-and-immunology/immunology/)   |
+| [Immunology] | DSE     | [View](https://dse.wyattau.com/biology/7-nervous-system-and-immunology/immunology/) |
 
 </div>
 

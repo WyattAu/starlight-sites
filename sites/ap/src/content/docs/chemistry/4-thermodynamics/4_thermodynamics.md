@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "4 Thermodynamics", "url": "https://ap.wyattau.com/chemistry/4-thermodynamics"}, {"name": "4_thermodynamics", "url": "https://ap.wyattau.com/chemistry/4-thermodynamics/4_thermodynamics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "4 Thermodynamics", "url": "https://ap.wyattau.com/chemistry/4-thermodynamics"}, {"name": "4_thermodynamics", "url": "https://ap.wyattau.com/chemistry/4-thermodynamics/thermodynamics"}]
 }
 </script>
 
@@ -947,4 +947,4 @@ Physics explores the fundamental rules governing matter, energy, space, and time
 - [Waves](https://hsc.wyattau.com/physics/waves/)
 - [Electricity](https://gaokao.wyattau.com/physics/electricity/)
 - [Fields](https://alevel.wyattau.com/physics/diagnostics/diag-electric-fields/)
-- **[AP Physics, Work, Energy, and Power](https://alevel.wyattau.com/physics/mechanics/04-work-energy-power/):** The work-energy theorem from physics underpins enthalpy and internal energy calculations in thermodynamics.
+- **[AP Physics, Work, Energy, and Power](https://alevel.wyattau.com/physics/mechanics/work-energy-power/):** The work-energy theorem from physics underpins enthalpy and internal energy calculations in thermodynamics.

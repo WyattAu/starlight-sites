@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "01 The Economic Problem", "url": "https://alevel.wyattau.com/economics/microeconomics/01-the-economic-problem"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "01 The Economic Problem", "url": "https://alevel.wyattau.com/economics/microeconomics/the-economic-problem"}]
 }
 </script>
 
@@ -1036,7 +1036,7 @@ consumer goods at any given level of capital goods production.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "01 The Economic Problem", "url": "https://alevel.wyattau.com/economics/microeconomics/01-the-economic-problem"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "01 The Economic Problem", "url": "https://alevel.wyattau.com/economics/microeconomics/the-economic-problem"}]
 }
 </script>
 
@@ -1049,12 +1049,12 @@ The production possibility frontier (PPF) is the visual representation of scarci
 ## See Also
 
 - [Microeconomics](./)
-- [Theory of the Firm](/economics/microeconomics/04-theory-of-the-firm/)
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/)
+- [Theory of the Firm](/economics/microeconomics/theory-of-the-firm/)
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)
 
 ## Related in this track
 
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/)
-- [Distribution of Income](/economics/microeconomics/06-distribution-of-income/)
-- [Labour Markets](/economics/microeconomics/05-labour-markets/)
-- [Market Failure](/economics/microeconomics/03-market-failure/)
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)
+- [Distribution of Income](/economics/microeconomics/distribution-of-income/)
+- [Labour Markets](/economics/microeconomics/labour-markets/)
+- [Market Failure](/economics/microeconomics/market-failure/)

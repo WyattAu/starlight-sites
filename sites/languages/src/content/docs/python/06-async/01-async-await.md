@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "06 Async", "url": "https://languages.wyattau.com/python/06-async"}, {"name": "01 Async Await", "url": "https://languages.wyattau.com/python/06-async/01-async-await"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "06 Async", "url": "https://languages.wyattau.com/python/06-async"}, {"name": "01 Async Await", "url": "https://languages.wyattau.com/python/06-async/async-await"}]
 }
 </script>
 
@@ -1041,7 +1041,7 @@ Trace the following operations on an empty stack: `push(5)`, `push(3)`, `pop()`,
 
 ## Cross-References
 
-- [Context Managers](/python/08-advanced-topics/03-context-managers/): Shows how async context managers provide resource management for asynchronous operations.
-- [Object-Oriented Programming](https://alevel.wyattau.com/computer-science/programming/02-object-oriented-programming/): Demonstrates how to create async classes with async methods and async iterators.
-- [Error Handling](https://dart.wyattau.com/08-error-handling/): Explains how to handle exceptions in async code, including try/except with async context managers.
+- [Context Managers](/python/08-advanced-topics/context-managers/): Shows how async context managers provide resource management for asynchronous operations.
+- [Object-Oriented Programming](https://alevel.wyattau.com/computer-science/programming/object-oriented-programming/): Demonstrates how to create async classes with async methods and async iterators.
+- [Error Handling](https://dart.wyattau.com/error-handling/): Explains how to handle exceptions in async code, including try/except with async context managers.
 - [Concurrency with Threading](https://gaokao.wyattau.com/chinese/reading/): Compares asyncio with threading and multiprocessing for different concurrency needs.

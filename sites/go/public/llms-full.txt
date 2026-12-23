@@ -696,9 +696,9 @@ Go's fundamentals are intentionally simple. The language has fewer keywords than
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/1_variables-and-types/), short declaration, zero values, type inference, and constants
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), short declaration, zero values, type inference, and constants
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, for loops, switch, and defer
-- [Functions and Methods](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), multiple return values, variadic functions, and method receivers
+- [Functions and Methods](https://alevel.wyattau.com/maths/pure-mathematics/functions/), multiple return values, variadic functions, and method receivers
 - Packages and Modules, package organization, imports, go modules, and visibility rules
 
 ### Key Concepts
@@ -717,7 +717,7 @@ Go has a focused set of types: primitives, arrays, slices, maps, and structs. Th
 
 ### Topic Notes
 
-- [Structs](https://alevel.wyattau.com/computer-science/programming/01-programming-constructs/), struct literals, embedded fields, and struct tags
+- [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), struct literals, embedded fields, and struct tags
 - [Slices](/basics/arrays-slices-maps/), underlying arrays, length vs capacity, append, and copy
 - [Maps](/basics/arrays-slices-maps/), creation, key types, zero values, and the comma-ok idiom
 - [Pointers](https://programming.wyattau.com/types/2_pointers_references_views/pointers/), pointer arithmetic (absent), taking addresses, and dereferencing
@@ -762,9 +762,9 @@ Go's concurrency model is its most distinctive feature. Goroutines are lightweig
 
 - [Goroutines](/concurrency/goroutines/), launching goroutines, WaitGroup, and the sync package
 - [Channels](/concurrency/channels/), unbuffered, buffered, direction, and the select statement
-- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/01-concurrency/), fan-out/fan-in, pipelines, context cancellation, and the worker pool
+- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/concurrency/), fan-out/fan-in, pipelines, context cancellation, and the worker pool
 - Sync Primitives, Mutex, RWMutex, Once, atomic operations, and sync.Map
-- [Context](https://computer-science.wyattau.com/6-theory-of-computation/3_context-free-languages/), cancellation, deadlines, and passing values across goroutines
+- [Context](https://computer-science.wyattau.com/6-theory-of-computation/context-free-languages/), cancellation, deadlines, and passing values across goroutines
 
 ### Key Concepts
 
@@ -784,9 +784,9 @@ Go's standard library provides everything needed to build production web service
 
 - [HTTP Basics](https://networking.wyattau.com/05-http-https/http/), http.ListenAndServe, handlers, and the ResponseWriter
 - [Routing](https://networking.wyattau.com/bgp-and-routing-protocols/), chi router, route groups, and middleware
-- [JSON and Serialization](https://languages.wyattau.com/python/05-standard-library/04-serialization/), encoding/json, struct tags, and custom marshalers
+- [JSON and Serialization](https://languages.wyattau.com/python/05-standard-library/serialization/), encoding/json, struct tags, and custom marshalers
 - Database Access, database/sql, sqlx, and migrations
-- [Testing and Middleware](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/), httptest, middleware chains, and integration tests
+- [Testing and Middleware](https://alevel.wyattau.com/computer-science/software-engineering/testing/), httptest, middleware chains, and integration tests
 
 ### Key Concepts
 
@@ -2601,7 +2601,7 @@ Go project architecture is about organizing code so it stays maintainable as it 
 ## Cross-References
 
 - [Modules and Packages](/advanced/modules-and-packages/) -- dependency management and versioning
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- first-class functions and closures
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- first-class functions and closures
 - [Goroutines and Synchronization](/concurrency/goroutines/) -- lightweight concurrency primitives
 
 ## Related in this track
@@ -3428,7 +3428,7 @@ Networking in Go is built on the net package which provides low-level TCP and UD
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- first-class functions and closures used in middleware
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- first-class functions and closures used in middleware
 - [Goroutines and Synchronization](/concurrency/goroutines/) -- lightweight threads for handling connections
 - [Channels and Concurrency Patterns](/concurrency/channels/) -- fan-out, fan-in, and pipelines
 
@@ -3734,7 +3734,7 @@ Pointers in Go hold memory addresses instead of values. When you pass a pointer 
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- zero values and type conversions
 - [Arrays, Slices, and Maps](/basics/arrays-slices-maps/) -- value vs reference semantics
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- value vs pointer receivers
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- value vs pointer receivers
 
 ## Related in this track
 
@@ -4038,7 +4038,7 @@ Reflection lets you inspect and manipulate types at runtime when static typing i
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- type system and conversions
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- first-class values and closures
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- first-class values and closures
 - [Goroutines and Synchronization](/concurrency/goroutines/) -- concurrency primitives
 
 ## Related in this track
@@ -4120,7 +4120,7 @@ func TestStack(t *testing.T) {
 `t.Helper()` marks a function as a test helper. Failures report the calling line, not the helper:
 
 ```go
-func assertEqual[T comparable](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/) {
+func assertEqual[T comparable](https://alevel.wyattau.com/computer-science/software-engineering/testing/) {
     t.Helper()
     if got != want {
         t.Errorf("got %v, want %v", got, want)
@@ -4445,7 +4445,7 @@ Go's testing framework is built into the toolchain -- test files are just regula
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- first-class functions and closures
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- first-class functions and closures
 - [Modules and Packages](/advanced/modules-and-packages/) -- dependency management
 - [Goroutines and Synchronization](/concurrency/goroutines/) -- testing concurrent code
 
@@ -4823,7 +4823,7 @@ Arrays, slices, and maps are Go's collection types. Arrays are fixed-size and va
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- zero values and type system
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- closures and variable capture
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- closures and variable capture
 - [Goroutines and Synchronization](/concurrency/goroutines/) -- concurrent map access
 
 ## Related in this track
@@ -5245,7 +5245,7 @@ Go's control flow is deliberately simple. There is only one loop construct (for)
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- closures and deferred calls
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- closures and deferred calls
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- zero values and scope
 - [Goroutines and Synchronization](/concurrency/goroutines/) -- concurrent execution
 
@@ -5970,7 +5970,7 @@ Go's type system is strict about explicit conversions -- you cannot accidentally
 ## Cross-References
 
 - [Arrays, Slices, and Maps](/basics/arrays-slices-maps/) -- collection types and zero values
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- closures and type conversions
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- closures and type conversions
 - [Pointers and Memory](/advanced/pointers-and-memory/) -- escape analysis and heap allocation
 
 ## Related in this track
@@ -6371,7 +6371,7 @@ Channels are typed message pipes that connect goroutines. An unbuffered channel 
 ## Cross-References
 
 - [Goroutines and Synchronization](/concurrency/goroutines/) -- lightweight threads and mutexes
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- first-class functions used in goroutines
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- first-class functions used in goroutines
 - [Networking](https://computer-science.wyattau.com/2-systems/networking/) -- context propagation in HTTP handlers
 
 ## Related in this track
@@ -6713,8 +6713,8 @@ Goroutines are lightweight threads managed by the Go runtime, not the operating 
 ## Cross-References
 
 - [Channels and Concurrency Patterns](/concurrency/channels/) -- select, pipelines, and fan-out
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- goroutines as anonymous function launches
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/) -- testing concurrent code
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- goroutines as anonymous function launches
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/) -- testing concurrent code
 
 ## Related in this track
 

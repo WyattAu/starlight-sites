@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "7 Circuits", "url": "https://ap.wyattau.com/physics/7-circuits"}, {"name": "7_circuits", "url": "https://ap.wyattau.com/physics/7-circuits/7_circuits"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Physics", "url": "https://ap.wyattau.com/physics"}, {"name": "7 Circuits", "url": "https://ap.wyattau.com/physics/7-circuits"}, {"name": "7_circuits", "url": "https://ap.wyattau.com/physics/7-circuits/circuits"}]
 }
 </script>
 
@@ -490,7 +490,7 @@ linked above.
 
 ## Cross-References
 
-- **[Electrostatics](/physics/6-electrostatics/6_electrostatics/):** Understanding electric fields and potential is essential for circuit analysis.
-- **[Work, Energy, and Power](/physics/3-work-energy-power/3_work-energy-power/):** Electrical power and energy dissipation in resistors follow the same power formulas.
-- **[Magnetism](/physics/8-magnetism/8_magnetism/):** Changing currents create magnetic fields, the bridge between circuits and magnetism.
-- **[AP Calculus, Differential Equations](/maths/4-differential-equations/4_differential-equations/):** RC and LR circuits are governed by first-order differential equations; charging and discharging capacitors follow exponential solutions derived from calculus.
+- **[Electrostatics](/physics/6-electrostatics/electrostatics/):** Understanding electric fields and potential is essential for circuit analysis.
+- **[Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/):** Electrical power and energy dissipation in resistors follow the same power formulas.
+- **[Magnetism](/physics/8-magnetism/magnetism/):** Changing currents create magnetic fields, the bridge between circuits and magnetism.
+- **[AP Calculus, Differential Equations](/maths/4-differential-equations/differential-equations/):** RC and LR circuits are governed by first-order differential equations; charging and discharging capacitors follow exponential solutions derived from calculus.

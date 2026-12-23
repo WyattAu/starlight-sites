@@ -41,31 +41,31 @@ way exam questions use it.
 
 Kinematics, forces, momentum, energy, circular motion, and gravity.
 
-→ **[Full notes](/physics/1-mechanics/1_mechanics/)**
+→ **[Full notes](/physics/1-mechanics/mechanics/)**
 
 ### Light & Waves
 
 Wave properties, refraction, diffraction, interference, sound, and the electromagnetic spectrum.
 
-→ **[Full notes](/physics/2-waves/2_waves/)**
+→ **[Full notes](/physics/2-waves/waves/)**
 
 ### Electricity
 
 Static electricity, circuits, Ohm's law, electromagnetism, and semiconductor devices.
 
-→ **[Full notes](/physics/3-electricity/3_electricity/)**
+→ **[Full notes](/physics/3-electricity/electricity/)**
 
 ### Heat & Thermodynamics
 
 Temperature scales, specific heat, latent heat, gas laws, and thermodynamic processes.
 
-→ **[Full notes](/physics/4-heat/4_heat/)**
+→ **[Full notes](/physics/4-heat/heat/)**
 
 ### Modern Physics
 
 The atom, radioactivity, nuclear energy, the photoelectric effect, and particle physics.
 
-→ **[Full notes](/physics/5-modern-physics/5_modern-physics/)**
+→ **[Full notes](/physics/5-modern-physics/modern-physics/)**
 
 ## Study Tips
 

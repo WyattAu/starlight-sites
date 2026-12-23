@@ -60,7 +60,7 @@ period's certain euro costs $\frac{1}{1+r}$ today; its **present value**. The re
 - Rate conversions match the period: a 12% annual rate is 1% monthly *if* simple; compounded,
   $(1.12)^{1/12} - 1 \approx 0.9489\%$; know which convention you're using.
 
-The [Principles track](/1-principles/1_no-arbitrage/) derives why discounting *must* work this
+The [Principles track](/1-principles/no-arbitrage/) derives why discounting *must* work this
 way from no-arbitrage; the reflex is a consequence, not a rule to memorise.
 
 ### 4. Payoff Diagrams as Functions

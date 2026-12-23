@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "04 Object Oriented", "url": "https://languages.wyattau.com/python/04-object-oriented"}, {"name": "01 Classes", "url": "https://languages.wyattau.com/python/04-object-oriented/01-classes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "04 Object Oriented", "url": "https://languages.wyattau.com/python/04-object-oriented"}, {"name": "01 Classes", "url": "https://languages.wyattau.com/python/04-object-oriented/classes"}]
 }
 </script>
 
@@ -1063,12 +1063,12 @@ linked above.
 
 ## Cross-References
 
-- [Metaclasses](/python/04-object-oriented/02-metaclasses/): Extends class creation by customizing the class creation process itself, building on the class fundamentals covered here.
-- [Descriptors](/python/04-object-oriented/03-descriptors/): Explains the underlying mechanism that makes properties, class methods, and static methods work.
-- [Protocols and Dunder Methods](/python/08-advanced-topics/04-protocols-dunder-methods/): Provides deeper coverage of the dunder methods that enable Python's data model integration.
-- [Data Validation](/python/08-advanced-topics/02-data-validation/): Shows how to use dataclasses and validators to ensure data integrity in object-oriented designs.
+- [Metaclasses](/python/04-object-oriented/metaclasses/): Extends class creation by customizing the class creation process itself, building on the class fundamentals covered here.
+- [Descriptors](/python/04-object-oriented/descriptors/): Explains the underlying mechanism that makes properties, class methods, and static methods work.
+- [Protocols and Dunder Methods](/python/08-advanced-topics/protocols-dunder-methods/): Provides deeper coverage of the dunder methods that enable Python's data model integration.
+- [Data Validation](/python/08-advanced-topics/data-validation/): Shows how to use dataclasses and validators to ensure data integrity in object-oriented designs.
 
 ## Related in this track
 
-- [Descriptors and Properties](/python/04-object-oriented/03-descriptors/)
-- [Metaclasses and Class Creation](/python/04-object-oriented/02-metaclasses/)
+- [Descriptors and Properties](/python/04-object-oriented/descriptors/)
+- [Metaclasses and Class Creation](/python/04-object-oriented/metaclasses/)

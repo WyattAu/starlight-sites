@@ -749,8 +749,8 @@ When working with step preparation, follow a structured approach:
 | STEP Support Programme     | Cambridge            | [View](https://maths.org/step/)                                                 |
 | MAT Preparation            | WyattsNotes          | [View](/mat-preparation/)                             |
 | TMUA Preparation           | WyattsNotes          | [View](/tmua-preparation/)                            |
-| Calculus, Differentiation | WyattsNotes          | [View](https://alevel.wyattau.com/maths/pure-mathematics/10-differentiation/)                           |
-| Calculus, Integration     | WyattsNotes          | [View](https://alevel.wyattau.com/maths/pure-mathematics/11-integration/)                               |
+| Calculus, Differentiation | WyattsNotes          | [View](https://alevel.wyattau.com/maths/pure-mathematics/differentiation/)                           |
+| Calculus, Integration     | WyattsNotes          | [View](https://alevel.wyattau.com/maths/pure-mathematics/integration/)                               |
 
 </div>
 

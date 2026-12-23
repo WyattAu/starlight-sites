@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "05 Momentum", "url": "https://alevel.wyattau.com/maths/mechanics/05-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "05 Momentum", "url": "https://alevel.wyattau.com/maths/mechanics/momentum"}]
 }
 </script>
 
@@ -915,7 +915,7 @@ Section 8.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "05 Momentum", "url": "https://alevel.wyattau.com/maths/mechanics/05-momentum"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Mechanics", "url": "https://alevel.wyattau.com/maths/mechanics"}, {"name": "05 Momentum", "url": "https://alevel.wyattau.com/maths/mechanics/momentum"}]
 }
 </script>
 
@@ -959,6 +959,6 @@ linked above.
 ## Related in this track
 
 - [Dynamics (Extended)](/maths/mechanics/dynamics-depth/)
-- [Energy and Work](/maths/mechanics/04-energy-and-work/)
+- [Energy and Work](/maths/mechanics/energy-and-work/)
 - [Energy and Work (Extended)](/maths/mechanics/energy-and-work-depth/)
-- [Forces and Newton's Laws](/maths/mechanics/02-forces-and-newtons-laws/)
+- [Forces and Newton's Laws](/maths/mechanics/forces-and-newtons-laws/)

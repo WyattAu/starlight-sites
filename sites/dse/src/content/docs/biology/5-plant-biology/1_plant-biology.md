@@ -13,7 +13,7 @@ categories: "- DSE - Biology"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -179,7 +179,7 @@ Concentrations. C4 and CAM plants have evolved mechanisms to minimise photorespi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -252,7 +252,7 @@ Reverses: the plant takes in $\mathrm{O}_2$ and releases $\mathrm{CO}_2$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -507,7 +507,7 @@ This is the most widely accepted model for phloem transport.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -634,7 +634,7 @@ After fertilisation:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -714,7 +714,7 @@ rare species; year-round production.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -846,7 +846,7 @@ towards light but roots bend away from it when auxin redistributes.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -959,7 +959,7 @@ gradient, confirming auxin is responsible.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1207,7 +1207,7 @@ If light were switched off:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1271,7 +1271,7 @@ cells:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1334,7 +1334,7 @@ In some seeds (e.g., barley), gibberellins play a critical role in initiating ge
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1394,7 +1394,7 @@ reverts to $\mathrm{Pr}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1435,7 +1435,7 @@ reverts to $\mathrm{Pr}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1535,7 +1535,7 @@ uninterrupted DARK period that matters.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1546,7 +1546,7 @@ uninterrupted DARK period that matters.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1608,7 +1608,7 @@ removed (leaving the stylet embedded), phloem sap can be collected and analysed.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1725,7 +1725,7 @@ Biology with other biology topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1828,7 +1828,7 @@ Biology with other biology topics to test synthesis under exam conditions.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1886,7 +1886,7 @@ gravity:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -1913,7 +1913,7 @@ gravity:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -2019,7 +2019,7 @@ in shortest supply (the **limiting factor**).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -2057,7 +2057,7 @@ in shortest supply (the **limiting factor**).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/1_plant-biology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "5 Plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology"}, {"name": "1_plant Biology", "url": "https://dse.wyattau.com/biology/5-plant-biology/plant-biology"}]
 }
 </script>
 
@@ -2158,8 +2158,8 @@ and evaluate experimental evidence critically.
 
 ## Cross-References
 
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/) -- Photosynthesis provides the glucose and oxygen that sustain human respiration and metabolism.
-- [Genetics](/biology/3-genetics/1_genetics/) -- Plant breeding and genetic modification of crops connect genetics to plant biology.
-- [Organic Chemistry](/chemistry/7-organic-chemistry/1_organic-chemistry/) -- Carbon fixation in photosynthesis and the synthesis of organic molecules in plants.
-- [Heat and Gases](/physics/4-thermal-physics/1_heat-and-gases/) -- Transpiration involves water evaporation and gas exchange, applying thermal physics concepts.
+- [Human Physiology](/biology/4-human-physiology/human-physiology/) -- Photosynthesis provides the glucose and oxygen that sustain human respiration and metabolism.
+- [Genetics](/biology/3-genetics/genetics/) -- Plant breeding and genetic modification of crops connect genetics to plant biology.
+- [Organic Chemistry](/chemistry/7-organic-chemistry/organic-chemistry/) -- Carbon fixation in photosynthesis and the synthesis of organic molecules in plants.
+- [Heat and Gases](/physics/4-thermal-physics/heat-and-gases/) -- Transpiration involves water evaporation and gas exchange, applying thermal physics concepts.
 :::

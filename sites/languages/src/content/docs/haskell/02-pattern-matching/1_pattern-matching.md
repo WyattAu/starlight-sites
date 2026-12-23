@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "02 Pattern Matching", "url": "https://languages.wyattau.com/haskell/02-pattern-matching"}, {"name": "1_pattern Matching", "url": "https://languages.wyattau.com/haskell/02-pattern-matching/1_pattern-matching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Haskell", "url": "https://languages.wyattau.com/haskell"}, {"name": "02 Pattern Matching", "url": "https://languages.wyattau.com/haskell/02-pattern-matching"}, {"name": "1_pattern Matching", "url": "https://languages.wyattau.com/haskell/02-pattern-matching/pattern-matching"}]
 }
 </script>
 
@@ -739,9 +739,9 @@ myReverse = go []
 
 ## Cross-References
 
-- **[Types and Functions](/haskell/01-basics/1_types-and-functions/):** Foundational type system and function composition used in pattern matching.
-- **[Monads and Functors](/haskell/04-monads/1_monads-and-functors/):** Monadic pattern matching with do-notation and bind.
-- **[Advanced Types](/haskell/05-advanced/1_advanced-types/):** GADTs and phantom types that enable type-safe pattern matching.
+- **[Types and Functions](/haskell/01-basics/types-and-functions/):** Foundational type system and function composition used in pattern matching.
+- **[Monads and Functors](/haskell/04-monads/monads-and-functors/):** Monadic pattern matching with do-notation and bind.
+- **[Advanced Types](/haskell/05-advanced/advanced-types/):** GADTs and phantom types that enable type-safe pattern matching.
 
 ## Common Mistakes
 

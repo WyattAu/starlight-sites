@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "03 Boolean Algebra", "url": "https://alevel.wyattau.com/computer-science/fundamentals/03-boolean-algebra"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Fundamentals", "url": "https://alevel.wyattau.com/computer-science/fundamentals"}, {"name": "03 Boolean Algebra", "url": "https://alevel.wyattau.com/computer-science/fundamentals/boolean-algebra"}]
 }
 </script>
 
@@ -896,9 +896,9 @@ Covered. ✓
 
 ## Cross-References
 
-- **[Number Systems](/computer-science/fundamentals/01-number-systems/):** Boolean algebra operates on binary values
-- **[Operating Systems](/computer-science/fundamentals/05-operating-systems/):** OS uses Boolean logic for decisions
-- **[Graph Algorithms](/computer-science/algorithms/03-graph-algorithms/):** Logic underpins algorithm design
+- **[Number Systems](/computer-science/fundamentals/number-systems/):** Boolean algebra operates on binary values
+- **[Operating Systems](/computer-science/fundamentals/operating-systems/):** OS uses Boolean logic for decisions
+- **[Graph Algorithms](/computer-science/algorithms/graph-algorithms/):** Logic underpins algorithm design
 
 ## Intuition
 
@@ -910,7 +910,7 @@ Karnaugh maps turn simplification into a visual puzzle. By arranging truth table
 
 ## Related in this track
 
-- [Computer Architecture](/computer-science/fundamentals/04-computer-architecture/)
-- [Floating Point Representation](/computer-science/fundamentals/02-floating-point/)
-- [Legal, Ethical, and Moral Issues](/computer-science/fundamentals/06-legal-ethical-moral/)
-- [Number Systems](/computer-science/fundamentals/01-number-systems/)
+- [Computer Architecture](/computer-science/fundamentals/computer-architecture/)
+- [Floating Point Representation](/computer-science/fundamentals/floating-point/)
+- [Legal, Ethical, and Moral Issues](/computer-science/fundamentals/legal-ethical-moral/)
+- [Number Systems](/computer-science/fundamentals/number-systems/)

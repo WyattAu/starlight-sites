@@ -10,7 +10,7 @@ description: "Study notes for Matrix operations with worked examples, practice p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Mathematics", "url": "https://cbse.wyattau.com/mathematics"}, {"name": "Matrices", "url": "https://cbse.wyattau.com/mathematics/matrices"}, {"name": "01 Matrix Operations", "url": "https://cbse.wyattau.com/mathematics/matrices/01-matrix-operations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Mathematics", "url": "https://cbse.wyattau.com/mathematics"}, {"name": "Matrices", "url": "https://cbse.wyattau.com/mathematics/matrices"}, {"name": "01 Matrix Operations", "url": "https://cbse.wyattau.com/mathematics/matrices/matrix-operations"}]
 }
 </script>
 
@@ -154,8 +154,8 @@ A matrix has an inverse only if its determinant is non-zero. Students sometimes 
 
 ## Cross-References
 
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- broader matrix theory and properties
-- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/2_derivatives/) -- calculus foundations
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- broader matrix theory and properties
+- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/derivatives/) -- calculus foundations
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- vectors and coordinate transformations
 
 ## See also

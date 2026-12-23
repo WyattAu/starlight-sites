@@ -1176,8 +1176,8 @@ Python's standard library is "batteries included": it ships with modules for alm
 
 ## Cross-References
 
-- [File I/O](https://languages.wyattau.com/python/05-standard-library/02-file-io/)
-- [CLI Tools](https://languages.wyattau.com/python/05-standard-library/03-cli-tools/)
+- [File I/O](https://languages.wyattau.com/python/05-standard-library/file-io/)
+- [CLI Tools](https://languages.wyattau.com/python/05-standard-library/cli-tools/)
 - [Modules and Packages](https://go.wyattau.com/advanced/modules-and-packages/)
 
 ## Related in this track

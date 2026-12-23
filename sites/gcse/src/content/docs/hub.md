@@ -78,7 +78,7 @@ GCSE Biology covers cell biology, organisation, infection and response, bioenerg
 
 ### Topic Notes
 
-- [Cell Biology](/biology/1-cell-biology/1_cell-biology/), cell structure, organelles, and microscopy
+- [Cell Biology](/biology/1-cell-biology/cell-biology/), cell structure, organelles, and microscopy
 - Cell Division, mitosis, meiosis, and the cell cycle
 - Organisation, levels of organisation, specialised cells, and organ systems
 - Plant Organisation, transport systems in plants, xylem, and phloem
@@ -86,7 +86,7 @@ GCSE Biology covers cell biology, organisation, infection and response, bioenerg
 - Bioenergetics, photosynthesis, cellular respiration, and metabolic pathways
 - [Homeostasis](https://alevel.wyattau.com/biology/homeostasis/), nervous system, hormonal coordination, and feedback mechanisms
 - Inheritance and Variation, genetics, DNA, evolution, and genetic engineering
-- [Ecology](https://dse.wyattau.com/biology/2-ecology/1_ecology/), ecosystems, biodiversity, and environmental change
+- [Ecology](https://dse.wyattau.com/biology/2-ecology/ecology/), ecosystems, biodiversity, and environmental change
 
 ### Practice and Review
 
@@ -102,13 +102,13 @@ GCSE Chemistry covers atomic structure and bonding, quantitative chemistry, chem
 
 ### Topic Notes
 
-- [Atomic Structure and Bonding](https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/1_atomic-structure-and-bonding/), electron configuration, ionic, covalent, and metallic bonding
-- [States of Matter](https://ib.wyattau.com/chemistry/1-stoichiometry/2_states-of-matter/), solids, liquids, gases, and changes of state
+- [Atomic Structure and Bonding](https://dse.wyattau.com/chemistry/1-atomic-structure-and-bonding/atomic-structure-and-bonding/), electron configuration, ionic, covalent, and metallic bonding
+- [States of Matter](https://ib.wyattau.com/chemistry/1-stoichiometry/states-of-matter/), solids, liquids, gases, and changes of state
 - [Quantitative Chemistry](https://alevel.wyattau.com/chemistry/quantitative-chemistry/), moles, concentration, yield, and titrations
 - Chemical Changes, acids, bases, electrolysis, and reactivity series
-- [Energy Changes](/physics/1-energy/1_energy/), exothermic and endothermic reactions, bond energies
+- [Energy Changes](/physics/1-energy/energy/), exothermic and endothermic reactions, bond energies
 - Rate of Reaction, collision theory, factors affecting rate, and graphs
-- [Organic Chemistry](https://dse.wyattau.com/chemistry/7-organic-chemistry/1_organic-chemistry/), hydrocarbons, alcohols, carboxylic acids, and polymers
+- [Organic Chemistry](https://dse.wyattau.com/chemistry/7-organic-chemistry/organic-chemistry/), hydrocarbons, alcohols, carboxylic acids, and polymers
 - Chemical Analysis, pure substances, mixtures, and chromatography
 - The Atmosphere, composition, climate change, and greenhouse gases
 - [Using Resources](https://dse.wyattau.com/geography/resources/), sustainability, water treatment, and life cycle assessment
@@ -127,12 +127,12 @@ GCSE Computer Science covers computational thinking, algorithms, programming, da
 
 ### Topic Notes
 
-- [Computational Thinking](https://ap.wyattau.com/computer-science/1-computational-thinking/1_computational-thinking/), decomposition, abstraction, and pattern recognition
-- [Algorithms](https://ib.wyattau.com/computer-science/4-computational-thinking/2_algorithms-and-data-structures/), pseudocode, flowcharts, and algorithm design
-- [Data Representation](https://dse.wyattau.com/ict/1-data-representation/1_data-representation/), binary, hex, ASCII, and image representation
-- [Programming Fundamentals](https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals/), variables, control structures, and I/O
-- [Programming Concepts](https://leaving-cert.wyattau.com/computer-science/2-programming/2_programming/), functions, arrays, file handling, and string manipulation
-- [Computer Systems](https://dse.wyattau.com/ict/2-computer-systems/1_computer-systems/), hardware, software, and the CPU
+- [Computational Thinking](https://ap.wyattau.com/computer-science/1-computational-thinking/computational-thinking/), decomposition, abstraction, and pattern recognition
+- [Algorithms](https://ib.wyattau.com/computer-science/4-computational-thinking/algorithms-and-data-structures/), pseudocode, flowcharts, and algorithm design
+- [Data Representation](https://dse.wyattau.com/ict/1-data-representation/data-representation/), binary, hex, ASCII, and image representation
+- [Programming Fundamentals](https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals/), variables, control structures, and I/O
+- [Programming Concepts](https://leaving-cert.wyattau.com/computer-science/2-programming/programming/), functions, arrays, file handling, and string manipulation
+- [Computer Systems](https://dse.wyattau.com/ict/2-computer-systems/computer-systems/), hardware, software, and the CPU
 - Memory and Storage, RAM, ROM, and secondary storage
 - [Networking](https://computer-science.wyattau.com/2-systems/networking/), network types, protocols, and the internet
 - Cybersecurity, threats, protection, and data security
@@ -156,9 +156,9 @@ GCSE English Language covers reading comprehension, writing skills, analysis of 
 - [Reading: Non-Fiction](https://gaokao.wyattau.com/chinese/reading/), argument, persuasion, and rhetorical analysis
 - [Writing: Fiction](https://gaokao.wyattau.com/chinese/writing/), short story, descriptive writing, and narrative craft
 - [Writing: Non-Fiction](https://gaokao.wyattau.com/chinese/writing/), transactional writing, letters, and reports
-- [Poetry](https://alevel.wyattau.com/english/2-poetry/1_poetry-analysis/), forms, techniques, and comparison of poems
-- [Prose](https://alevel.wyattau.com/english/3-prose/1_prose-analysis/), novel study, character analysis, and themes
-- [Drama](https://alevel.wyattau.com/english/4-drama/1_drama-analysis/), play study, dramatic techniques, and performance
+- [Poetry](https://alevel.wyattau.com/english/2-poetry/poetry-analysis/), forms, techniques, and comparison of poems
+- [Prose](https://alevel.wyattau.com/english/3-prose/prose-analysis/), novel study, character analysis, and themes
+- [Drama](https://alevel.wyattau.com/english/4-drama/drama-analysis/), play study, dramatic techniques, and performance
 - [Spoken Language](https://sat.wyattau.com/writing/language/), presentation skills, discussion, and evaluation
 
 ### Practice and Review
@@ -175,11 +175,11 @@ GCSE Mathematics covers number, algebra, ratio and proportion, geometry and meas
 
 ### Topic Notes
 
-- [Number](/maths/1-number/1_number/), integers, fractions, decimals, percentages, and surds
-- [Algebra](https://leaving-cert.wyattau.com/maths/1-algebra/1_algebra/), expressions, equations, inequalities, sequences, and graphs
+- [Number](/maths/1-number/number/), integers, fractions, decimals, percentages, and surds
+- [Algebra](https://leaving-cert.wyattau.com/maths/1-algebra/algebra/), expressions, equations, inequalities, sequences, and graphs
 - Ratio and Proportion, ratios, percentages, compound measures, and direct/inverse proportion
 - [Geometry and Measure](https://sat.wyattau.com/mathematics/geometry/), angles, polygons, circles, trigonometry, vectors, and transformations
-- [Probability](https://ib.wyattau.com/maths/4-statistics-and-probability/1_probability/), single events, combined events, tree diagrams, and conditional probability
+- [Probability](https://ib.wyattau.com/maths/4-statistics-and-probability/probability/), single events, combined events, tree diagrams, and conditional probability
 - Statistics, averages, spread, frequency tables, cumulative frequency, and scatter graphs
 - Problem Solving, multi-step problems, mathematical reasoning, and real-world applications
 
@@ -197,12 +197,12 @@ GCSE Physics covers energy, electricity, particle model of matter, atomic struct
 
 ### Topic Notes
 
-- [Energy](/physics/1-energy/1_energy/), energy stores, transfers, efficiency, and power
+- [Energy](/physics/1-energy/energy/), energy stores, transfers, efficiency, and power
 - [Electricity](https://gaokao.wyattau.com/physics/electricity/), current, voltage, resistance, circuits, and the national grid
 - Particle Model of Matter, states of matter, density, and specific heat capacity
-- [Atomic Structure](https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/1_atomic-structure/), the atom, radioactive decay, and half-life
-- [Forces](https://dse.wyattau.com/physics/1-mechanics/1_forces-and-motion/), Newton's laws, resultant forces, momentum, and braking distance
-- [Waves](https://dse.wyattau.com/physics/2-waves/1_waves-and-sound/), transverse and longitudinal waves, reflection, refraction, and the electromagnetic spectrum
+- [Atomic Structure](https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-structure/), the atom, radioactive decay, and half-life
+- [Forces](https://dse.wyattau.com/physics/1-mechanics/forces-and-motion/), Newton's laws, resultant forces, momentum, and braking distance
+- [Waves](https://dse.wyattau.com/physics/2-waves/waves-and-sound/), transverse and longitudinal waves, reflection, refraction, and the electromagnetic spectrum
 - Magnetism and Electromagnetic Induction, magnetic fields, the motor effect, and induced EMF
 
 ### Practice and Review

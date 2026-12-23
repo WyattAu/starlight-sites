@@ -11,7 +11,7 @@ description: "The statement guarantees that setup and teardown code runs, even i
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "08 Advanced Topics", "url": "https://languages.wyattau.com/python/08-advanced-topics"}, {"name": "03 Context Managers", "url": "https://languages.wyattau.com/python/08-advanced-topics/03-context-managers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Python", "url": "https://languages.wyattau.com/python"}, {"name": "08 Advanced Topics", "url": "https://languages.wyattau.com/python/08-advanced-topics"}, {"name": "03 Context Managers", "url": "https://languages.wyattau.com/python/08-advanced-topics/context-managers"}]
 }
 </script>
 
@@ -879,13 +879,13 @@ linked above.
 
 ## Cross-References
 
-- [Advanced Typing](/python/08-advanced-topics/01-advanced-typing/): Extends Python's type system with protocols and generics, which can be used to type context managers more precisely.
-- [Data Validation](/python/08-advanced-topics/02-data-validation/): Shows how to validate data within context managers, ensuring resources receive properly validated input.
-- [Protocols and Dunder Methods](/python/08-advanced-topics/04-protocols-dunder-methods/): Explains the **enter** and **exit** dunder methods that define context manager protocol.
-- [Async Context Managers](https://dart.wyattau.com/05-async/01-async-and-futures/): Builds on context managers for asynchronous resource management with async with and async generators.
+- [Advanced Typing](/python/08-advanced-topics/advanced-typing/): Extends Python's type system with protocols and generics, which can be used to type context managers more precisely.
+- [Data Validation](/python/08-advanced-topics/data-validation/): Shows how to validate data within context managers, ensuring resources receive properly validated input.
+- [Protocols and Dunder Methods](/python/08-advanced-topics/protocols-dunder-methods/): Explains the **enter** and **exit** dunder methods that define context manager protocol.
+- [Async Context Managers](https://dart.wyattau.com/05-async/async-and-futures/): Builds on context managers for asynchronous resource management with async with and async generators.
 
 ## Related in this track
 
-- [Advanced Type System](/python/08-advanced-topics/01-advanced-typing/)
-- [Data Validation](/python/08-advanced-topics/02-data-validation/)
-- [Protocols and Dunder Methods](/python/08-advanced-topics/04-protocols-dunder-methods/)
+- [Advanced Type System](/python/08-advanced-topics/advanced-typing/)
+- [Data Validation](/python/08-advanced-topics/data-validation/)
+- [Protocols and Dunder Methods](/python/08-advanced-topics/protocols-dunder-methods/)

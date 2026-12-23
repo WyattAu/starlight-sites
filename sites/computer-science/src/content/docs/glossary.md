@@ -195,7 +195,7 @@ tags: [glossary]
 
 ## Related Resources
 
-- [Algorithms Course](https://alevel.wyattau.com/computer-science/algorithms/01-searching-algorithms/)
+- [Algorithms Course](https://alevel.wyattau.com/computer-science/algorithms/searching-algorithms/)
 - [Data Structures Tutorial](/1-algorithms/data-structures/)
 - [Database Design Guide](/2-systems/databases/)
 - [Network Fundamentals](https://alevel.wyattau.com/computer-science/diagnostics/diag-networks/)

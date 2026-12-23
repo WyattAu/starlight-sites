@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -61,7 +61,7 @@ Element) and changes only slightly down a group (new shells increase shielding p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -138,7 +138,7 @@ $\mathrm{O}_2^-$).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -228,7 +228,7 @@ lower polarising power, distorting the carbonate/nitrate ion less and making it 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -284,7 +284,7 @@ Add dilute $\mathrm{HNO}_3$ first (to remove carbonate/hydroxide), then $\mathrm
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -373,7 +373,7 @@ valence electrons available for bonding.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -458,7 +458,7 @@ form intermediate complexes.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -536,7 +536,7 @@ particularly large lattice energy.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -661,7 +661,7 @@ no visible light is absorbed by $d$-$d$ transitions. The compound appears white.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -700,7 +700,7 @@ no visible light is absorbed by $d$-$d$ transitions. The compound appears white.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -746,7 +746,7 @@ no visible light is absorbed by $d$-$d$ transitions. The compound appears white.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -888,7 +888,7 @@ V(\mathrm{K}_2\mathrm{Cr}_2\mathrm{O}_7) = \frac{n}{c} = \frac{4.17 \times 10^{-
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -966,7 +966,7 @@ of aluminium from bauxite ore via the Bayer process.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
@@ -1008,22 +1008,22 @@ of aluminium from bauxite ore via the Bayer process.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/1_periodicity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Chemistry", "url": "https://ib.wyattau.com/chemistry"}, {"name": "3 Periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity"}, {"name": "1_periodicity", "url": "https://ib.wyattau.com/chemistry/3-periodicity/periodicity"}]
 }
 </script>
 
 ## If You Get These Wrong, Revise
 
 - **Electron configurations and ionization energy** → Review
-  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/1_atomic-theory/)
+  [..../2-atomic-structure/1_atomic-theory](/chemistry/2-atomic-structure/atomic-theory/)
 - **Intermolecular forces and boiling point trends** → Review
-  [..../1-stoichiometry/2_states-of-matter](/chemistry/1-stoichiometry/2_states-of-matter/)
+  [..../1-stoichiometry/2_states-of-matter](/chemistry/1-stoichiometry/states-of-matter/)
 - **Acid-base character of oxides** → Review
-  [..../8-acids-and-bases/2_acids-and-bases-advanced](/chemistry/8-acids-and-bases/2_acids-and-bases-advanced/)
+  [..../8-acids-and-bases/2_acids-and-bases-advanced](/chemistry/8-acids-and-bases/acids-and-bases-advanced/)
 - **Oxidation states and redox reactions** → Review
-  [..../9-redox/2_redox-advanced](/chemistry/9-redox/2_redox-advanced/)
+  [..../9-redox/2_redox-advanced](/chemistry/9-redox/redox-advanced/)
 - **Bonding and structure (ionic vs covalent)** → Review
-  [..../4-chemical-bonding/2_chemical-bonding-advanced](/chemistry/4-chemical-bonding/2_chemical-bonding-advanced/)
+  [..../4-chemical-bonding/2_chemical-bonding-advanced](/chemistry/4-chemical-bonding/chemical-bonding-advanced/)
 
 ## Summary
 

@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "01 Data Representation", "url": "https://alevel.wyattau.com/maths/statistics/01-data-representation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "01 Data Representation", "url": "https://alevel.wyattau.com/maths/statistics/data-representation"}]
 }
 </script>
 
@@ -709,7 +709,7 @@ Since $7 \gt 6$ (and there is an outlier at 42 on the upper side), the distribut
 Skewed, though only slightly so from the quartiles alone.
 
 **If you get this wrong, revise:**
-[Box Plots, Drawing and Interpreting](/maths/statistics/01-data-representation/), Section 8.
+[Box Plots, Drawing and Interpreting](/maths/statistics/data-representation/), Section 8.
 
 </details>
 
@@ -888,7 +888,7 @@ quartiles, which are less affected by that extreme value.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "01 Data Representation", "url": "https://alevel.wyattau.com/maths/statistics/01-data-representation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "01 Data Representation", "url": "https://alevel.wyattau.com/maths/statistics/data-representation"}]
 }
 </script>
 
@@ -918,13 +918,13 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Correlation and Regression](/maths/statistics/02-correlation-and-regression/), The mean and standard deviation are foundational for calculating PMCC and regression coefficients.
-- [Probability](/maths/statistics/03-probability/), Probability distributions provide the theoretical basis for understanding data variation.
-- [Hypothesis Testing](/maths/statistics/05-hypothesis-testing/), Summary statistics from this topic feed directly into significance tests and confidence intervals.
+- [Correlation and Regression](/maths/statistics/correlation-and-regression/), The mean and standard deviation are foundational for calculating PMCC and regression coefficients.
+- [Probability](/maths/statistics/probability/), Probability distributions provide the theoretical basis for understanding data variation.
+- [Hypothesis Testing](/maths/statistics/hypothesis-testing/), Summary statistics from this topic feed directly into significance tests and confidence intervals.
 
 ## Related in this track
 
-- [Correlation and Regression](/maths/statistics/02-correlation-and-regression/)
+- [Correlation and Regression](/maths/statistics/correlation-and-regression/)
 - [Correlation and Regression (Extended)](/maths/statistics/correlation-and-regression-depth/)
-- [Hypothesis Testing](/maths/statistics/05-hypothesis-testing/)
+- [Hypothesis Testing](/maths/statistics/hypothesis-testing/)
 - [Hypothesis Testing (Extended)](/maths/statistics/hypothesis-testing-depth/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "5 Kinetics And Equilibrium", "url": "https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium"}, {"name": "5_kinetics And Equilibrium", "url": "https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium/5_kinetics-and-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Chemistry", "url": "https://ap.wyattau.com/chemistry"}, {"name": "5 Kinetics And Equilibrium", "url": "https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium"}, {"name": "5_kinetics And Equilibrium", "url": "https://ap.wyattau.com/chemistry/5-kinetics-and-equilibrium/kinetics-and-equilibrium"}]
 }
 </script>
 
@@ -1005,5 +1005,5 @@ Chemistry studies how atoms combine and react to form everything around us. The 
 
 - [Atomic Structure](https://alevel.wyattau.com/chemistry/atomic-structure/)
 - [Bonding](https://alevel.wyattau.com/chemistry/bonding-and-structure/)
-- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/3_stoichiometry/)
+- [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)

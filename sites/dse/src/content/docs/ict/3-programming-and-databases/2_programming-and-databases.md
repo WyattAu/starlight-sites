@@ -9,7 +9,7 @@ description: "A variable is a named storage location in memory that holds a valu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -114,7 +114,7 @@ x += 5     # shorthand, x is now 20
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -246,7 +246,7 @@ else:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -340,7 +340,7 @@ def factorial_recursive(n):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -443,7 +443,7 @@ print(student["name"])  # Chan Tai Man
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -540,7 +540,7 @@ END
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -595,7 +595,7 @@ with open("data.txt", "r") as file:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -637,7 +637,7 @@ Management System (DBMS) is software for creating, managing, and manipulating da
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -740,7 +740,7 @@ Final tables:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -951,7 +951,7 @@ GROUP BY Course.CourseName;
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -995,7 +995,7 @@ Verification ensures that data entered matches the original source.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -1025,7 +1025,7 @@ Verification ensures that data entered matches the original source.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -1088,7 +1088,7 @@ password twice to confirm it was typed correctly).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -1143,7 +1143,7 @@ password twice to confirm it was typed correctly).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/2_programming-and-databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Ict", "url": "https://dse.wyattau.com/ict"}, {"name": "3 Programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases"}, {"name": "2_programming And Databases", "url": "https://dse.wyattau.com/ict/3-programming-and-databases/programming-and-databases"}]
 }
 </script>
 
@@ -1531,10 +1531,10 @@ Databases are the filing cabinets of the digital world, organizing data so it ca
 ## See Also
 
 - [Programming And Databases](./)
-- [Programming Fundamentals](/ict/3-programming-and-databases/1_programming-fundamentals/)
-- [Data Management](/ict/3-programming-and-databases/3_data-management/)
+- [Programming Fundamentals](/ict/3-programming-and-databases/programming-fundamentals/)
+- [Data Management](/ict/3-programming-and-databases/data-management/)
 
 ## Related in this track
 
-- [Data Management](/ict/3-programming-and-databases/3_data-management/)
-- [Programming Fundamentals](/ict/3-programming-and-databases/1_programming-fundamentals/)
+- [Data Management](/ict/3-programming-and-databases/data-management/)
+- [Programming Fundamentals](/ict/3-programming-and-databases/programming-fundamentals/)

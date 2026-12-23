@@ -13,7 +13,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [1_comparative Analysis](/english/6-comparative-analysis/1_comparative-analysis/)
+- [1_comparative Analysis](/english/6-comparative-analysis/comparative-analysis/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Literary Analysis](/english/1-literary-analysis/1_literary-analysis/)
+- [Literary Analysis](/english/1-literary-analysis/literary-analysis/)
 - [Literary Analysis](/english/1-literary-analysis/)

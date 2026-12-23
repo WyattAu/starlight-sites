@@ -173,6 +173,6 @@ Mechanics forms the foundation of all physics. Understanding Newton's laws, ener
 - **Using rotational kinetic energy without the correct moment of inertia:** The moment of inertia depends on geometry (solid disk $\frac{1}{2}mr^2$, thin ring $mr^2$, etc.). Using the wrong formula gives incorrect rotational energy values.
 ## See also
 
-- [Laws Of Motion](/physics/mechanics/01-laws-of-motion/)
-- [Work energy power](/physics/mechanics/02-work-energy-power/)
-- [Rotational motion](/physics/mechanics/03-rotational-motion/)
+- [Laws Of Motion](/physics/mechanics/laws-of-motion/)
+- [Work energy power](/physics/mechanics/work-energy-power/)
+- [Rotational motion](/physics/mechanics/rotational-motion/)

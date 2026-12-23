@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Maths", "url": "https://gcse.wyattau.com/maths"}, {"name": "3 Ratio Proportion", "url": "https://gcse.wyattau.com/maths/3-ratio-proportion"}, {"name": "3_ratio Proportion", "url": "https://gcse.wyattau.com/maths/3-ratio-proportion/3_ratio-proportion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "gcse", "url": "https://gcse.wyattau.com"}, {"name": "Maths", "url": "https://gcse.wyattau.com/maths"}, {"name": "3 Ratio Proportion", "url": "https://gcse.wyattau.com/maths/3-ratio-proportion"}, {"name": "3_ratio Proportion", "url": "https://gcse.wyattau.com/maths/3-ratio-proportion/ratio-proportion"}]
 }
 </script>
 
@@ -886,8 +886,8 @@ of change, including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Algebra](/maths/2-algebra/2_algebra/) -- Ratio and proportion problems are often solved using algebraic equations and substitution.
+- [Algebra](/maths/2-algebra/algebra/) -- Ratio and proportion problems are often solved using algebraic equations and substitution.
 - [Geometry and Measure](https://sat.wyattau.com/mathematics/geometry/) -- Scale drawings and similar triangles use ratio and proportion concepts.
-- [Forces](/physics/5-forces/5_forces/) -- Calculating forces and acceleration involves proportional relationships between mass and force.
-- [Cell Biology](https://ib.wyattau.com/biology/1-cell-biology/1_cell-biology/) -- Dilution ratios and concentration calculations in biology require proportion skills.
+- [Forces](/physics/5-forces/forces/) -- Calculating forces and acceleration involves proportional relationships between mass and force.
+- [Cell Biology](https://ib.wyattau.com/biology/1-cell-biology/cell-biology/) -- Dilution ratios and concentration calculations in biology require proportion skills.
 :::

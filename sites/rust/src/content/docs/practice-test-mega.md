@@ -979,4 +979,4 @@ fn main() {
 - [About This Site](/about/)
 - [Complete Rust Programming Study Guide](/hub/)
 - [Introduction to Rust](/intro/)
-- [Macros | Rust - Wyatt's Notes](/08-macros/)
+- [Macros | Rust - Wyatt's Notes](/macros/)

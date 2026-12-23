@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "03 Oop", "url": "https://languages.wyattau.com/swift/03-oop"}, {"name": "1_classes And Structs", "url": "https://languages.wyattau.com/swift/03-oop/1_classes-and-structs"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Swift", "url": "https://languages.wyattau.com/swift"}, {"name": "03 Oop", "url": "https://languages.wyattau.com/swift/03-oop"}, {"name": "1_classes And Structs", "url": "https://languages.wyattau.com/swift/03-oop/classes-and-structs"}]
 }
 </script>
 
@@ -796,4 +796,4 @@ Swift's choice between structs and classes is a fundamental design decision. Str
 
 - [Oop](./)
 - [Swift](/)
-- [Classes and Inheritance](/dart/04-object-oriented/01-classes-and-inheritance/)
+- [Classes and Inheritance](/dart/04-object-oriented/classes-and-inheritance/)

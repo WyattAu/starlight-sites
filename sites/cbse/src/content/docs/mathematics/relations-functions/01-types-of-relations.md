@@ -10,7 +10,7 @@ description: "Study notes for Types of relations with worked examples, practice 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Mathematics", "url": "https://cbse.wyattau.com/mathematics"}, {"name": "Relations Functions", "url": "https://cbse.wyattau.com/mathematics/relations-functions"}, {"name": "01 Types Of Relations", "url": "https://cbse.wyattau.com/mathematics/relations-functions/01-types-of-relations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Mathematics", "url": "https://cbse.wyattau.com/mathematics"}, {"name": "Relations Functions", "url": "https://cbse.wyattau.com/mathematics/relations-functions"}, {"name": "01 Types Of Relations", "url": "https://cbse.wyattau.com/mathematics/relations-functions/types-of-relations"}]
 }
 </script>
 
@@ -164,7 +164,7 @@ Relations are rules that connect elements from one set to another. A relation on
 
 ## Cross-References
 
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- matrices as representations of relations
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- matrices as representations of relations
 - [CBSE Mathematics](https://ib.wyattau.com/maths/maths/) -- sets, functions, and algebra
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- symmetry and conservation laws
 

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Physics", "url": "https://alevel.wyattau.com/physics"}, {"name": "Practical Skills", "url": "https://alevel.wyattau.com/physics/practical-skills"}, {"name": "01 Measurements And Error Analysis", "url": "https://alevel.wyattau.com/physics/practical-skills/01-measurements-and-error-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Physics", "url": "https://alevel.wyattau.com/physics"}, {"name": "Practical Skills", "url": "https://alevel.wyattau.com/physics/practical-skills"}, {"name": "01 Measurements And Error Analysis", "url": "https://alevel.wyattau.com/physics/practical-skills/measurements-and-error-analysis"}]
 }
 </script>
 

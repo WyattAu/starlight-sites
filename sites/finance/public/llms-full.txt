@@ -8,14 +8,14 @@
 ---
 
 ## Bond Pricing
-URL: https://finance.wyattau.com/1-principles/2_bond-pricing/
+URL: https://finance.wyattau.com/1-principles/bond-pricing/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "1 Principles", "url": "https://finance.wyattau.com/1-principles"}, {"name": "Bond Pricing and the Term Structure", "url": "https://finance.wyattau.com/1-principles/2_bond-pricing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "1 Principles", "url": "https://finance.wyattau.com/1-principles"}, {"name": "Bond Pricing and the Term Structure", "url": "https://finance.wyattau.com/1-principles/bond-pricing"}]
 }
 </script>
 
@@ -160,9 +160,9 @@ and the reinvestment gain is larger. $\blacksquare$
 
 ### Where to go next
 
-- [No-Arbitrage](/1-principles/1_no-arbitrage/) - the principle underlying the bond pricing
+- [No-Arbitrage](/1-principles/no-arbitrage/) - the principle underlying the bond pricing
   formula.
-- [Portfolio Theory](/2-portfolio-theory/1_mean-variance-and-capm/) - bonds in a multi-asset
+- [Portfolio Theory](/2-portfolio-theory/mean-variance-and-capm/) - bonds in a multi-asset
   portfolio context.
 
 ---
@@ -218,14 +218,14 @@ harder items ask which portfolio replicates which claim; the reflex the whole su
 ---
 
 ## No Arbitrage
-URL: https://finance.wyattau.com/1-principles/1_no-arbitrage/
+URL: https://finance.wyattau.com/1-principles/no-arbitrage/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "1 Principles", "url": "https://finance.wyattau.com/1-principles"}, {"name": "No-Arbitrage and the Law of One Price", "url": "https://finance.wyattau.com/1-principles/1_no-arbitrage"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "1 Principles", "url": "https://finance.wyattau.com/1-principles"}, {"name": "No-Arbitrage and the Law of One Price", "url": "https://finance.wyattau.com/1-principles/no-arbitrage"}]
 }
 </script>
 
@@ -363,14 +363,14 @@ mysterious. The derivation is a page; the vocabulary it explains is the rest of 
 ---
 
 ## Mean Variance And Capm
-URL: https://finance.wyattau.com/2-portfolio-theory/1_mean-variance-and-capm/
+URL: https://finance.wyattau.com/2-portfolio-theory/mean-variance-and-capm/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "2 Portfolio Theory", "url": "https://finance.wyattau.com/2-portfolio-theory"}, {"name": "Mean--Variance Optimisation", "url": "https://finance.wyattau.com/2-portfolio-theory/1_mean-variance-and-capm"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "2 Portfolio Theory", "url": "https://finance.wyattau.com/2-portfolio-theory"}, {"name": "Mean--Variance Optimisation", "url": "https://finance.wyattau.com/2-portfolio-theory/mean-variance-and-capm"}]
 }
 </script>
 
@@ -512,14 +512,14 @@ $$
 ---
 
 ## Binomial Model
-URL: https://finance.wyattau.com/3-derivatives/1_binomial-model/
+URL: https://finance.wyattau.com/3-derivatives/binomial-model/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "3 Derivatives", "url": "https://finance.wyattau.com/3-derivatives"}, {"name": "The Binomial Model", "url": "https://finance.wyattau.com/3-derivatives/1_binomial-model"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "3 Derivatives", "url": "https://finance.wyattau.com/3-derivatives"}, {"name": "The Binomial Model", "url": "https://finance.wyattau.com/3-derivatives/binomial-model"}]
 }
 </script>
 
@@ -682,7 +682,7 @@ and the Black--Scholes formula is its limit once stochastic calculus is on the t
 ---
 
 ## Duality Lemmas
-URL: https://finance.wyattau.com/4-econometrics/02-duality-lemmas/
+URL: https://finance.wyattau.com/4-econometrics/duality-lemmas/
 
 {/*Breadcrumb Schema for SEO*/}
 <script
@@ -691,7 +691,7 @@ URL: https://finance.wyattau.com/4-econometrics/02-duality-lemmas/
     __html: JSON.stringify({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}, {"name": "Shephard's Lemma, Hotelling's Lemma, and the Slutsky Equation", "url": "https://finance.wyattau.com/4-econometrics/02-duality-lemmas"}]
+      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}, {"name": "Shephard's Lemma, Hotelling's Lemma, and the Slutsky Equation", "url": "https://finance.wyattau.com/4-econometrics/duality-lemmas"}]
     }),
   }}
 />
@@ -1250,7 +1250,7 @@ analysis that says what survives when the premises are dropped.
 ---
 
 ## Ols And Gauss Markov
-URL: https://finance.wyattau.com/4-econometrics/01-ols-and-gauss-markov/
+URL: https://finance.wyattau.com/4-econometrics/ols-and-gauss-markov/
 
 {/*Breadcrumb Schema for SEO*/}
 <script
@@ -1259,7 +1259,7 @@ URL: https://finance.wyattau.com/4-econometrics/01-ols-and-gauss-markov/
     __html: JSON.stringify({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
-      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}, {"name": "Ordinary Least Squares, the Gauss--Markov Theorem, and Robust Inference", "url": "https://finance.wyattau.com/4-econometrics/01-ols-and-gauss-markov"}]
+      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}, {"name": "Ordinary Least Squares, the Gauss--Markov Theorem, and Robust Inference", "url": "https://finance.wyattau.com/4-econometrics/ols-and-gauss-markov"}]
     }),
   }}
 />
@@ -1925,7 +1925,7 @@ period's certain euro costs $\frac{1}{1+r}$ today; its **present value**. The re
 - Rate conversions match the period: a 12% annual rate is 1% monthly *if* simple; compounded,
   $(1.12)^{1/12} - 1 \approx 0.9489\%$; know which convention you're using.
 
-The [Principles track](/1-principles/1_no-arbitrage/) derives why discounting *must* work this
+The [Principles track](/1-principles/no-arbitrage/) derives why discounting *must* work this
 way from no-arbitrage; the reflex is a consequence, not a rule to memorise.
 
 ### 4. Payoff Diagrams as Functions
@@ -2252,7 +2252,7 @@ it, and the proofs are short enough to learn completely.
 
 ## Start here
 
-- Begin with [No-Arbitrage and the Law of One Price](/1-principles/1_no-arbitrage/); the proof
+- Begin with [No-Arbitrage and the Law of One Price](/1-principles/no-arbitrage/); the proof
   needs no preference assumptions, and everything downstream reuses its motion.
 - Then the [portfolio track](/2-portfolio-theory/): the Lagrangian, the tangency portfolio, and
   the CAPM as a market-clearing consequence.

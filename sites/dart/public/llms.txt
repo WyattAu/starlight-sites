@@ -6,63 +6,63 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 
 ## Setup
 
-- [Dev Enviroment](https://dart.wyattau.com/02-setup/02-dev-enviroment/)
-- [Installation](https://dart.wyattau.com/02-setup/01-installation/)
+- [Dev Enviroment](https://dart.wyattau.com/02-setup/dev-enviroment/)
+- [Installation](https://dart.wyattau.com/02-setup/installation/)
 
 ## Basics
 
-- [Entrypoint](https://dart.wyattau.com/03-basics/01-entrypoint/)
-- [Variables](https://dart.wyattau.com/03-basics/02-variables/)
+- [Entrypoint](https://dart.wyattau.com/03-basics/entrypoint/)
+- [Variables](https://dart.wyattau.com/03-basics/variables/)
 
 ## Object-Oriented
 
-- [Classes And Inheritance](https://dart.wyattau.com/04-object-oriented/01-classes-and-inheritance/)
+- [Classes And Inheritance](https://dart.wyattau.com/04-object-oriented/classes-and-inheritance/)
 
 ## Async
 
-- [Async And Futures](https://dart.wyattau.com/05-async/01-async-and-futures/)
+- [Async And Futures](https://dart.wyattau.com/05-async/async-and-futures/)
 
 ## Collections
 
-- [Collections Deep Dive](https://dart.wyattau.com/06-collections/01-collections-deep-dive/)
+- [Collections Deep Dive](https://dart.wyattau.com/06-collections/collections-deep-dive/)
 
 ## Dart3-Features
 
-- [Class Modifiers](https://dart.wyattau.com/07-dart3-features/03-class-modifiers/)
-- [Pattern Matching](https://dart.wyattau.com/07-dart3-features/01-pattern-matching/)
-- [Sealed Classes](https://dart.wyattau.com/07-dart3-features/02-sealed-classes/)
+- [Class Modifiers](https://dart.wyattau.com/07-dart3-features/class-modifiers/)
+- [Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/)
+- [Sealed Classes](https://dart.wyattau.com/07-dart3-features/sealed-classes/)
 
 ## Flutter-Fundamentals
 
-- [Navigation](https://dart.wyattau.com/09-flutter-fundamentals/01-navigation/)
-- [Widgets And Lifecycle](https://dart.wyattau.com/09-flutter-fundamentals/02-widgets-and-lifecycle/)
+- [Navigation](https://dart.wyattau.com/09-flutter-fundamentals/navigation/)
+- [Widgets And Lifecycle](https://dart.wyattau.com/09-flutter-fundamentals/widgets-and-lifecycle/)
 
 ## State-Management
 
-- [State Management](https://dart.wyattau.com/10-state-management/01-state-management/)
+- [State Management](https://dart.wyattau.com/10-state-management/state-management/)
 
 ## Networking-And-Data
 
 - [Index](https://dart.wyattau.com/11-networking-and-data/)
-- [Platform Integration](https://dart.wyattau.com/11-networking-and-data/01-platform-integration/)
+- [Platform Integration](https://dart.wyattau.com/11-networking-and-data/platform-integration/)
 
 ## Testing
 
-- [Testing Fundamentals](https://dart.wyattau.com/14-testing/01-testing-fundamentals/)
+- [Testing Fundamentals](https://dart.wyattau.com/14-testing/testing-fundamentals/)
 
 ## Overview
 
 - [About](https://dart.wyattau.com/about/)
-- [Best Practices](https://dart.wyattau.com/04-best-practices/)
-- [Code Generation](https://dart.wyattau.com/13-code-generation/)
-- [Dependency Injection](https://dart.wyattau.com/12-dependency-injection/)
-- [Error Handling](https://dart.wyattau.com/08-error-handling/)
-- [Ffi And Advanced](https://dart.wyattau.com/09-ffi-and-advanced/)
+- [Best Practices](https://dart.wyattau.com/best-practices/)
+- [Code Generation](https://dart.wyattau.com/code-generation/)
+- [Dependency Injection](https://dart.wyattau.com/dependency-injection/)
+- [Error Handling](https://dart.wyattau.com/error-handling/)
+- [Ffi And Advanced](https://dart.wyattau.com/ffi-and-advanced/)
 - [Flashcards Dart Basics](https://dart.wyattau.com/flashcards-dart-basics/)
 - [Glossary](https://dart.wyattau.com/glossary/)
 - [Hub](https://dart.wyattau.com/hub/)
 - [Index](https://dart.wyattau.com/)
-- [Intro](https://dart.wyattau.com/01-intro/)
+- [Intro](https://dart.wyattau.com/intro/)
 - [Practice Dart Basics](https://dart.wyattau.com/practice-dart-basics/)
 - [Practice Flutter](https://dart.wyattau.com/practice-flutter/)
 - [Testing](https://dart.wyattau.com/testing/)

@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "1_threading_and_synchronization", "url": "https://cpp.wyattau.com/concurrency/1_threading_and_synchronization"}, {"name": "1_threads_jthread", "url": "https://cpp.wyattau.com/concurrency/1_threading_and_synchronization/1_threads_jthread"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Concurrency", "url": "https://cpp.wyattau.com/concurrency"}, {"name": "1_threading_and_synchronization", "url": "https://cpp.wyattau.com/concurrency/1_threading_and_synchronization"}, {"name": "1_threads_jthread", "url": "https://cpp.wyattau.com/concurrency/1_threading_and_synchronization/threads_jthread"}]
 }
 </script>
 
@@ -298,9 +298,9 @@ int main() {
 
 ## See Also
 
-- [Data Races and Critical Sections](/concurrency/1_threading_and_synchronization/2_data_races/)
-- [Mutexes, Shared Locks, and Deadlock Prevention](/concurrency/1_threading_and_synchronization/3_mutexes_deadlocks/)
-- [Condition Variables, Latches, and Barriers](/concurrency/1_threading_and_synchronization/4_condition_variables/)
+- [Data Races and Critical Sections](/concurrency/1_threading_and_synchronization/data_races/)
+- [Mutexes, Shared Locks, and Deadlock Prevention](/concurrency/1_threading_and_synchronization/mutexes_deadlocks/)
+- [Condition Variables, Latches, and Barriers](/concurrency/1_threading_and_synchronization/condition_variables/)
 
 ## Thread Identifier and Native Handle
 
@@ -603,7 +603,7 @@ C++ threads are OS-level execution contexts. `std::thread` spawns a new thread, 
 
 ## Related in this track
 
-- [Condition Variables, Latches, and Barriers](/concurrency/1_threading_and_synchronization/4_condition_variables/)
-- [Data Races and Critical Sections](/concurrency/1_threading_and_synchronization/2_data_races/)
-- [Mutexes, Shared Locks, and Deadlock Prevention](/concurrency/1_threading_and_synchronization/3_mutexes_deadlocks/)
-- [Thread-Local Storage (TLS)](/concurrency/1_threading_and_synchronization/5_thread_local_storage/)
+- [Condition Variables, Latches, and Barriers](/concurrency/1_threading_and_synchronization/condition_variables/)
+- [Data Races and Critical Sections](/concurrency/1_threading_and_synchronization/data_races/)
+- [Mutexes, Shared Locks, and Deadlock Prevention](/concurrency/1_threading_and_synchronization/mutexes_deadlocks/)
+- [Thread-Local Storage (TLS)](/concurrency/1_threading_and_synchronization/thread_local_storage/)

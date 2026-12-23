@@ -12,7 +12,7 @@ description: "Variational inference: the ELBO derived from Jensen and from the K
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "6_variational-inference", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/6_variational-inference"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "machine-learning", "url": "https://machine-learning.wyattau.com"}, {"name": "1 Probabilistic Machine Learning", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning"}, {"name": "6_variational-inference", "url": "https://machine-learning.wyattau.com/1-probabilistic-machine-learning/variational-inference"}]
 }
 </script>
 
@@ -26,7 +26,7 @@ stated honestly in the definition: $q$ is an approximation, and the theory's job
 is to say how good.
 
 The prerequisite is the decomposition proved on
-[the EM page](/1-probabilistic-machine-learning/3_estimation-theory/):
+[the EM page](/1-probabilistic-machine-learning/estimation-theory/):
 $\log p_\theta(x) = \mathcal{L}(q,\theta) + \mathrm{KL}(q\,\|\,p_\theta(\cdot\mid x))$.
 Variational inference is what you get by turning that identity into an objective.
 
@@ -145,7 +145,7 @@ posterior factorises, and its error is otherwise the factorisation's error.
 ## 3. The relation to EM
 
 EM and variational inference are the same loop with different choices at the
-E-step. [Page 3's](/1-probabilistic-machine-learning/3_estimation-theory/)
+E-step. [Page 3's](/1-probabilistic-machine-learning/estimation-theory/)
 EM took $q(z) = p_\theta(z \mid x)$; the exact posterior; making the bound
 tight; mean-field takes the best $q$ in a factorised family; a bound that is
 generically not tight. When the exact posterior does not factorise, the E-step
@@ -243,15 +243,15 @@ the failure is systematic.
 
 ## Cross-References
 
-- **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; the ELBO identity's origin in the EM decomposition.
-- **[Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)**; MCMC, the complementary sampler, and the two-chain caution.
+- **[Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)**; the ELBO identity's origin in the EM decomposition.
+- **[Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)**; MCMC, the complementary sampler, and the two-chain caution.
 - **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; Gibbs' inequality and convexity, the two facts doing the work.
-- **[Exponential Families](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; $\nabla^2 A$ as covariance, the convexity behind well-posed coordinate ascent.
-- **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; generalisation, the question VI's posterior is supposed to answer.
+- **[Exponential Families](/1-probabilistic-machine-learning/statistical-decision-theory/)**; $\nabla^2 A$ as covariance, the convexity behind well-posed coordinate ascent.
+- **[Statistical Learning Theory](/1-probabilistic-machine-learning/statistical-learning-theory/)**; generalisation, the question VI's posterior is supposed to answer.
 
 ## Related in this track
 
-- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)
-- [Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)
-- [Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)
-- [Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)
+- [Bayesian Inference and Computation](/1-probabilistic-machine-learning/bayesian-inference-and-computation/)
+- [Estimation Theory](/1-probabilistic-machine-learning/estimation-theory/)
+- [Gaussian Processes](/1-probabilistic-machine-learning/gaussian-processes/)
+- [Hypothesis Testing](/1-probabilistic-machine-learning/hypothesis-testing/)

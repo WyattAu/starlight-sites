@@ -16,7 +16,7 @@ description: "A-Level English Prose Analysis notes covering key definitions, cor
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "3 Prose", "url": "https://alevel.wyattau.com/english/3-prose"}, {"name": "1_prose Analysis", "url": "https://alevel.wyattau.com/english/3-prose/1_prose-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "3 Prose", "url": "https://alevel.wyattau.com/english/3-prose"}, {"name": "1_prose Analysis", "url": "https://alevel.wyattau.com/english/3-prose/prose-analysis"}]
 }
 </script>
 
@@ -332,4 +332,4 @@ confine her.
 
 - [Prose](./)
 - [A-Level English](/)
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)

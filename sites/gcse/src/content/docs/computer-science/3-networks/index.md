@@ -13,7 +13,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Topics
 
-- [3_networks](/computer-science/3-networks/3_networks/)
+- [3_networks](/computer-science/3-networks/networks/)
 
 ## Learning Objectives
 
@@ -49,5 +49,5 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## See also
 
-- [Data Representation](/computer-science/1-fundamentals/1_fundamentals/)
+- [Data Representation](/computer-science/1-fundamentals/fundamentals/)
 - [Fundamentals](/computer-science/1-fundamentals/)

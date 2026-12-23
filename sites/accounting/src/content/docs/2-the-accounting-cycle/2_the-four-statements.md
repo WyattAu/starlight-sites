@@ -8,13 +8,13 @@ description: "The four financial statements as one machine: net income flows int
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "2 The Accounting Cycle", "url": "https://accounting.wyattau.com/2-the-accounting-cycle"}, {"name": "The Four Statements, Interlocking", "url": "https://accounting.wyattau.com/2-the-accounting-cycle/2_the-four-statements"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "2 The Accounting Cycle", "url": "https://accounting.wyattau.com/2-the-accounting-cycle"}, {"name": "The Four Statements, Interlocking", "url": "https://accounting.wyattau.com/2-the-accounting-cycle/the-four-statements"}]}
 </script>
 
 The four statements are not four reports; they are one system photographed from four angles. This
 page shows the linkage – which accounts feed which statement, where each number travels next, and
 why the whole assembly cannot disagree with itself. Every figure is Ledgerline Consulting's March
-(from [the complete cycle, worked end to end](/2-the-accounting-cycle/1_full-cycle-worked/)), so
+(from [the complete cycle, worked end to end](/2-the-accounting-cycle/full-cycle-worked/)), so
 each claim here can be checked against a traced line there.
 
 ### The sorting rule
@@ -168,8 +168,8 @@ it to the balance sheet's cash line. Two closed loops, one invariant, zero degre
 
 ## Cross-References
 
-- [A Complete Accounting Cycle, Worked End to End](/2-the-accounting-cycle/1_full-cycle-worked/) –
+- [A Complete Accounting Cycle, Worked End to End](/2-the-accounting-cycle/full-cycle-worked/) –
   the source of every number used here
-- [The Accounting Equation and Double Entry](/1-foundations/1_the-accounting-equation/) – the
+- [The Accounting Equation and Double Entry](/1-foundations/the-accounting-equation/) – the
   invariant the balance sheet inherits
 - [Foundations](/1-foundations/) – the track opener

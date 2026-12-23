@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "1_fundamentals", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals"}, {"name": "2_definitions", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals/2_definitions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Probabilisticml", "url": "https://tools.wyattau.com/probabilisticml"}, {"name": "1_fundamentals", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals"}, {"name": "2_definitions", "url": "https://tools.wyattau.com/probabilisticml/1_fundamentals/definitions"}]
 }
 </script>
 
@@ -1923,5 +1923,5 @@ vocabulary they draw on.
 
 ## Cross-References
 
-- [Supervised Learning](/probabilisticml/1_fundamentals/1_supervised_learning/) - How probability theory is applied to training predictive models
-- [Probabilistic ML Introduction](/probabilisticml/0_intro/) - Overview of probabilistic approaches to machine learning
+- [Supervised Learning](/probabilisticml/1_fundamentals/supervised_learning/) - How probability theory is applied to training predictive models
+- [Probabilistic ML Introduction](/probabilisticml/intro/) - Overview of probabilistic approaches to machine learning

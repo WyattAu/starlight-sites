@@ -12,7 +12,7 @@ description: "Hypothesis testing for the OLS estimator: the t-statistic under ho
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Inference", "url": "https://economics.wyattau.com/3-econometrics/5_inference"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "economics", "url": "https://economics.wyattau.com"}, {"name": "3 Econometrics", "url": "https://economics.wyattau.com/3-econometrics"}, {"name": "Inference", "url": "https://economics.wyattau.com/3-econometrics/inference"}]
 }
 </script>
 
@@ -125,7 +125,7 @@ first welfare theorem's "in principle" clause teaches about design vs hope).
 
 ## Related in this track
 
-- [Consistency and the Failure Modes](/3-econometrics/3_consistency-and-failure-modes/)
-- [Instrumental Variables and 2SLS](/3-econometrics/4_instrumental-variables/)
-- [The Gauss--Markov Theorem](/3-econometrics/2_gauss-markov/)
-- [The OLS Estimator](/3-econometrics/1_ols-estimator/)
+- [Consistency and the Failure Modes](/3-econometrics/consistency-and-failure-modes/)
+- [Instrumental Variables and 2SLS](/3-econometrics/instrumental-variables/)
+- [The Gauss--Markov Theorem](/3-econometrics/gauss-markov/)
+- [The OLS Estimator](/3-econometrics/ols-estimator/)

@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://leaving-cert.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://leaving-cert.wyattau.com/computer-science/3-databases/3_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Computer Science", "url": "https://leaving-cert.wyattau.com/computer-science"}, {"name": "3 Databases", "url": "https://leaving-cert.wyattau.com/computer-science/3-databases"}, {"name": "3_databases", "url": "https://leaving-cert.wyattau.com/computer-science/3-databases/databases"}]
 }
 </script>
 
@@ -792,6 +792,6 @@ See the examples integrated throughout the sections above.
 
 ## Cross-References
 
-- [Programming](/computer-science/2-programming/2_programming/) covers the languages and techniques used to interact with and manipulate database systems.
-- [Hardware](/computer-science/1-hardware/1_hardware/) explains the storage infrastructure that databases rely on for persistent data management.
-- [Networks](/computer-science/4-networks/4_networks/) covers the distributed systems architecture that enables networked database access.
+- [Programming](/computer-science/2-programming/programming/) covers the languages and techniques used to interact with and manipulate database systems.
+- [Hardware](/computer-science/1-hardware/hardware/) explains the storage infrastructure that databases rely on for persistent data management.
+- [Networks](/computer-science/4-networks/networks/) covers the distributed systems architecture that enables networked database access.

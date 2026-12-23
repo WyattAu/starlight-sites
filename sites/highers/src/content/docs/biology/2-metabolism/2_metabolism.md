@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/metabolism"}]
 }
 </script>
 
@@ -207,7 +207,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/metabolism"}]
 }
 </script>
 
@@ -326,7 +326,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/metabolism"}]
 }
 </script>
 
@@ -353,7 +353,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/2_metabolism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "highers", "url": "https://highers.wyattau.com"}, {"name": "Biology", "url": "https://highers.wyattau.com/biology"}, {"name": "2 Metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism"}, {"name": "2_metabolism", "url": "https://highers.wyattau.com/biology/2-metabolism/metabolism"}]
 }
 </script>
 
@@ -792,7 +792,7 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 
 ## Cross-References
 
-- [1 Cell Biology](/biology/1-cell-biology/1_cell-biology/)
-- [2 Metabolism](/biology/2-metabolism/2_metabolism/)
-- [1 Structure Bonding](/chemistry/1-structure-bonding/1_structure-bonding/)
-- [2 Heat Matter](/chemistry/2-heat-matter/2_heat-matter/)
+- [1 Cell Biology](/biology/1-cell-biology/cell-biology/)
+- [2 Metabolism](/biology/2-metabolism/metabolism/)
+- [1 Structure Bonding](/chemistry/1-structure-bonding/structure-bonding/)
+- [2 Heat Matter](/chemistry/2-heat-matter/heat-matter/)

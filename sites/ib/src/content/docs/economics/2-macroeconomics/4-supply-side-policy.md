@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "2 Macroeconomics", "url": "https://ib.wyattau.com/economics/2-macroeconomics"}, {"name": "4 Supply Side Policy", "url": "https://ib.wyattau.com/economics/2-macroeconomics/4-supply-side-policy"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "2 Macroeconomics", "url": "https://ib.wyattau.com/economics/2-macroeconomics"}, {"name": "4 Supply Side Policy", "url": "https://ib.wyattau.com/economics/2-macroeconomics/supply-side-policy"}]
 }
 </script>
 
@@ -1854,13 +1854,13 @@ success in this subject.
 
 ## Cross-References
 
-- [Descriptive Statistics](/economics/5-quantitative-economics/1-descriptive-statistics/) -- Measuring the effects of supply-side policies requires real GDP and index number calculations.
-- [International Trade](/economics/3-international-economics/1-trade/) -- Supply-side reforms affect a country's comparative advantage and trade competitiveness.
-- [Game Theory and Behavioural Economics](/economics/6-game-theory/1_game-theory-and-behavioural/) -- Behavioural insights inform the design of supply-side policies like nudge interventions.
-- [Theory of the Firm](/economics/1-microeconomics/4-theory-of-the-firm/) -- Labour market regulation and deregulation directly affect firm costs and market structure.
+- [Descriptive Statistics](/economics/5-quantitative-economics/descriptive-statistics/) -- Measuring the effects of supply-side policies requires real GDP and index number calculations.
+- [International Trade](/economics/3-international-economics/trade/) -- Supply-side reforms affect a country's comparative advantage and trade competitiveness.
+- [Game Theory and Behavioural Economics](/economics/6-game-theory/game-theory-and-behavioural/) -- Behavioural insights inform the design of supply-side policies like nudge interventions.
+- [Theory of the Firm](/economics/1-microeconomics/theory-of-the-firm/) -- Labour market regulation and deregulation directly affect firm costs and market structure.
 
 ## Related in this track
 
-- [Fiscal Policy](/economics/2-macroeconomics/2-fiscal-policy/)
-- [Monetary Policy](/economics/2-macroeconomics/3-monetary-policy/)
-- [National Income](/economics/2-macroeconomics/1-national-income/)
+- [Fiscal Policy](/economics/2-macroeconomics/fiscal-policy/)
+- [Monetary Policy](/economics/2-macroeconomics/monetary-policy/)
+- [National Income](/economics/2-macroeconomics/national-income/)

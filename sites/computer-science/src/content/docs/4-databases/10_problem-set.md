@@ -13,7 +13,7 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "10_problem Set", "url": "https://computer-science.wyattau.com/4-databases/10_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "4 Databases", "url": "https://computer-science.wyattau.com/4-databases"}, {"name": "10_problem Set", "url": "https://computer-science.wyattau.com/4-databases/problem-set"}]
 }
 </script>
 
@@ -178,13 +178,13 @@ Database problems teach you to think about data as a structured resource that mu
 
 ## Cross-References
 
-- **[Databases Practice](/4-databases/14_practice-databases/):** Auto-graded database problems.
-- **[Normalisation](/4-databases/4_normalisation/):** Schema design and functional dependencies.
-- **[Query Optimisation](/4-databases/7_query-optimisation/):** Query planning and execution.
+- **[Databases Practice](/4-databases/practice-databases/):** Auto-graded database problems.
+- **[Normalisation](/4-databases/normalisation/):** Schema design and functional dependencies.
+- **[Query Optimisation](/4-databases/query-optimisation/):** Query planning and execution.
 
 ## Related in this track
 
-- [Database Systems (Advanced)](/4-databases/12_databases-advanced/)
-- [Distributed Databases](/4-databases/9_distributed-databases/)
-- [Further Reading](/4-databases/11_further-reading/)
-- [Indexing](/4-databases/5_indexing/)
+- [Database Systems (Advanced)](/4-databases/databases-advanced/)
+- [Distributed Databases](/4-databases/distributed-databases/)
+- [Further Reading](/4-databases/further-reading/)
+- [Indexing](/4-databases/indexing/)

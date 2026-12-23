@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "7 Control", "url": "https://ib.wyattau.com/computer-science/7-control"}, {"name": "1_programming Fundamentals", "url": "https://ib.wyattau.com/computer-science/7-control/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "7 Control", "url": "https://ib.wyattau.com/computer-science/7-control"}, {"name": "1_programming Fundamentals", "url": "https://ib.wyattau.com/computer-science/7-control/programming-fundamentals"}]
 }
 </script>
 
@@ -1890,8 +1890,8 @@ END IF
 | Topic                    | Site    | Link                                                                                                           |
 | ------------------------ | ------- | -------------------------------------------------------------------------------------------------------------- |
 | [Programming Constructs] | A-Level | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/programming/01-programming-constructs) |
-| [Programming Constructs] | IB      | [View](https://ib.wyattau.com/computer-science/7-control/1_programming-fundamentals/)                   |
-| [Programming Constructs] | DSE     | [View](https://dse.wyattau.com/ict/3-programming-and-databases/1_programming-fundamentals/)            |
+| [Programming Constructs] | IB      | [View](https://ib.wyattau.com/computer-science/7-control/programming-fundamentals/)                   |
+| [Programming Constructs] | DSE     | [View](https://dse.wyattau.com/ict/3-programming-and-databases/programming-fundamentals/)            |
 
 </div>
 
@@ -1906,7 +1906,7 @@ END IF
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "7 Control", "url": "https://ib.wyattau.com/computer-science/7-control"}, {"name": "1_programming Fundamentals", "url": "https://ib.wyattau.com/computer-science/7-control/1_programming-fundamentals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "7 Control", "url": "https://ib.wyattau.com/computer-science/7-control"}, {"name": "1_programming Fundamentals", "url": "https://ib.wyattau.com/computer-science/7-control/programming-fundamentals"}]
 }
 </script>
 
@@ -1932,4 +1932,4 @@ The three basic control structures, sequence, selection, and iteration, are the 
 
 - [Control](./)
 - [IB Computer Science](/)
-- [JETS](/computer-science/8-object-oriented-programming/1_object-oriented-programming/)
+- [JETS](/computer-science/8-object-oriented-programming/object-oriented-programming/)

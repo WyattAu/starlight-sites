@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "11_operating Systems Advanced", "url": "https://computer-science.wyattau.com/5-operating-systems/11_operating-systems-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "5 Operating Systems", "url": "https://computer-science.wyattau.com/5-operating-systems"}, {"name": "11_operating Systems Advanced", "url": "https://computer-science.wyattau.com/5-operating-systems/operating-systems-advanced"}]
 }
 </script>
 
@@ -1506,15 +1506,15 @@ flowchart TD
 ## Cross-References
 
 - Process Management -- Advanced scheduling and concurrency control extend the basic process management concepts.
-- [Memory Management](/5-operating-systems/5_memory-management/) -- Virtual memory and paging systems are advanced topics building on basic memory management.
-- [Security](/5-operating-systems/9_security/) -- Operating system security mechanisms protect processes, memory, and files from unauthorised access.
+- [Memory Management](/5-operating-systems/memory-management/) -- Virtual memory and paging systems are advanced topics building on basic memory management.
+- [Security](/5-operating-systems/security/) -- Operating system security mechanisms protect processes, memory, and files from unauthorised access.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Deadlocks](/5-operating-systems/4_deadlocks/)
-- [File Systems](/5-operating-systems/6_file-systems/)
-- [I/O Systems](/5-operating-systems/7_i-o-systems/)
-- [Introduction to Operating Systems](/5-operating-systems/1_introduction-to-operating-systems/)
+- [Deadlocks](/5-operating-systems/deadlocks/)
+- [File Systems](/5-operating-systems/file-systems/)
+- [I/O Systems](/5-operating-systems/i-o-systems/)
+- [Introduction to Operating Systems](/5-operating-systems/introduction-to-operating-systems/)

@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "06 Collections", "url": "https://dart.wyattau.com/06-collections"}, {"name": "01 Collections Deep Dive", "url": "https://dart.wyattau.com/06-collections/01-collections-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dart", "url": "https://dart.wyattau.com"}, {"name": "06 Collections", "url": "https://dart.wyattau.com/06-collections"}, {"name": "01 Collections Deep Dive", "url": "https://dart.wyattau.com/06-collections/collections-deep-dive"}]
 }
 </script>
 
@@ -1084,6 +1084,6 @@ Dart collections are built on three core types: List for ordered indexed access,
 
 ## Cross-References
 
-- [Variables](/03-basics/02-variables/) -- List, Set, and Map literals
-- [Async and Futures](/05-async/01-async-and-futures/) -- Stream as an async collection
-- [Pattern Matching](/07-dart3-features/01-pattern-matching/) -- list and map pattern destructuring
+- [Variables](/03-basics/variables/) -- List, Set, and Map literals
+- [Async and Futures](/05-async/async-and-futures/) -- Stream as an async collection
+- [Pattern Matching](/07-dart3-features/pattern-matching/) -- list and map pattern destructuring

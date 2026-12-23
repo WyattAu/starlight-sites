@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "11 Generics Reflection", "url": "https://java.wyattau.com/11-generics-reflection"}, {"name": "02 Annotations Reflection", "url": "https://java.wyattau.com/11-generics-reflection/02-annotations-reflection"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "11 Generics Reflection", "url": "https://java.wyattau.com/11-generics-reflection"}, {"name": "02 Annotations Reflection", "url": "https://java.wyattau.com/11-generics-reflection/annotations-reflection"}]
 }
 </script>
 
@@ -976,5 +976,5 @@ Annotations are metadata that attach information to code elements without changi
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.

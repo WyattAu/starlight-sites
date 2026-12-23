@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "03 Methods Blocks", "url": "https://languages.wyattau.com/ruby/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "03 Methods Blocks", "url": "https://languages.wyattau.com/ruby/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks"}]
 }
 </script>
 
@@ -900,15 +900,15 @@ cache.fetch("expensive") { compute_expensive_result }  # returns cached value
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "03 Methods Blocks", "url": "https://languages.wyattau.com/ruby/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "03 Methods Blocks", "url": "https://languages.wyattau.com/ruby/03-methods-blocks"}, {"name": "1_methods And Blocks", "url": "https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks"}]
 }
 </script>
 
 ## Cross-References
 
-- [Variables and Types](/ruby/01-basics/1_variables-and-types/) defines the data types that methods accept as parameters and return as values.
-- [Control Flow](/ruby/02-control-flow/1_control-flow/) provides the conditional logic used within method bodies and block iterations.
-- [Object-Oriented Programming](/ruby/04-oop/1_oop/) shows how methods define object behaviour in Ruby's class-based system.
+- [Variables and Types](/ruby/01-basics/variables-and-types/) defines the data types that methods accept as parameters and return as values.
+- [Control Flow](/ruby/02-control-flow/control-flow/) provides the conditional logic used within method bodies and block iterations.
+- [Object-Oriented Programming](/ruby/04-oop/oop/) shows how methods define object behaviour in Ruby's class-based system.
 
 ## Common Mistakes
 

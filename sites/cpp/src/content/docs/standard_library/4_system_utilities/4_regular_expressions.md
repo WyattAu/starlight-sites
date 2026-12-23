@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "4_system_utilities", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities"}, {"name": "4_regular_expressions", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities/4_regular_expressions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "4_system_utilities", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities"}, {"name": "4_regular_expressions", "url": "https://cpp.wyattau.com/standard_library/4_system_utilities/regular_expressions"}]
 }
 </script>
 
@@ -575,9 +575,9 @@ Index `-1`.
 
 ## See Also
 
-- [Filesystem Library](/standard_library/4_system_utilities/1_filesystem/)
-- [Chrono Library](/standard_library/4_system_utilities/2_chrono/)
-- [Random Number Generation](/standard_library/4_system_utilities/3_random_numbers/)
+- [Filesystem Library](/standard_library/4_system_utilities/filesystem/)
+- [Chrono Library](/standard_library/4_system_utilities/chrono/)
+- [Random Number Generation](/standard_library/4_system_utilities/random_numbers/)
 
 ## Summary
 
@@ -596,6 +596,6 @@ key principles and practical applications.
 
 ## Related in this track
 
-- [Chrono Library](/standard_library/4_system_utilities/2_chrono/)
-- [Filesystem Library](/standard_library/4_system_utilities/1_filesystem/)
-- [Random Number Generation](/standard_library/4_system_utilities/3_random_numbers/)
+- [Chrono Library](/standard_library/4_system_utilities/chrono/)
+- [Filesystem Library](/standard_library/4_system_utilities/filesystem/)
+- [Random Number Generation](/standard_library/4_system_utilities/random_numbers/)

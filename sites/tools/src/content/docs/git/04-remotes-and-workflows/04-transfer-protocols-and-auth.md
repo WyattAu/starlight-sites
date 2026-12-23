@@ -11,7 +11,7 @@ description: "Git communicates with remote repositories over two primary transpo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "04 Transfer Protocols And Auth", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/04-transfer-protocols-and-auth"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "04 Remotes And Workflows", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows"}, {"name": "04 Transfer Protocols And Auth", "url": "https://tools.wyattau.com/git/04-remotes-and-workflows/transfer-protocols-and-auth"}]
 }
 </script>
 
@@ -870,7 +870,7 @@ $ echo "!id_*.pub" >> .gitignore   # Allow public keys
 ```
 
 If a private key was committed, treat it as a full security incident: rotate the key on all hosting
-Platforms, revoke the old public key, and use [filter-repo](/git/05-advanced-topics/10-filter-repo/)
+Platforms, revoke the old public key, and use [filter-repo](/git/05-advanced-topics/filter-repo/)
 To remove it from history.
 
 ### Using git-credential-store on Shared Machines
@@ -979,13 +979,13 @@ theory, practical implementation, and key applications.
 
 ## Cross-References
 
-- **[Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/):** Core remote commands like push, pull, and fetch that use these protocols.
-- **[Workflows](/git/04-remotes-and-workflows/02-workflows/):** Team collaboration workflows that rely on remote access and authentication.
-- **[Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/):** Code review process that uses remote repositories and access controls.
+- **[Remote Operations](/git/04-remotes-and-workflows/remote-operations/):** Core remote commands like push, pull, and fetch that use these protocols.
+- **[Workflows](/git/04-remotes-and-workflows/workflows/):** Team collaboration workflows that rely on remote access and authentication.
+- **[Pull Requests](/git/04-remotes-and-workflows/pull-requests/):** Code review process that uses remote repositories and access controls.
 
 ## Related in this track
 
-- [Branching Strategies](/git/04-remotes-and-workflows/02-workflows/)
-- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/05-github-actions-ci-cd-patterns/)
-- [Pull Requests](/git/04-remotes-and-workflows/03-pull-requests/)
-- [Remote Operations](/git/04-remotes-and-workflows/01-remote-operations/)
+- [Branching Strategies](/git/04-remotes-and-workflows/workflows/)
+- [GitHub Actions CI/CD Patterns](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/)
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/)
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/)

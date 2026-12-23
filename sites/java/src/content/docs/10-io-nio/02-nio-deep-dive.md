@@ -11,7 +11,7 @@ description: "(New I/O, introduced in JDK 1.4) provides a buffer-oriented, non-b
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "02 Nio Deep Dive", "url": "https://java.wyattau.com/10-io-nio/02-nio-deep-dive"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "10 Io Nio", "url": "https://java.wyattau.com/10-io-nio"}, {"name": "02 Nio Deep Dive", "url": "https://java.wyattau.com/10-io-nio/nio-deep-dive"}]
 }
 </script>
 
@@ -1017,5 +1017,5 @@ NIO is built on three abstractions: buffers hold data, channels move data, and s
 
 - **[Site Home](../../):** Main landing page for Java notes.
 - **[Java Basics](/flashcards-java-basics/):** Fundamental Java concepts including types and control flow.
-- **[Concurrency](/06-concurrency/01-concurrency/):** Multithreading and concurrent programming.
+- **[Concurrency](/06-concurrency/concurrency/):** Multithreading and concurrent programming.
 - **Practice:** Practice problems for revision.

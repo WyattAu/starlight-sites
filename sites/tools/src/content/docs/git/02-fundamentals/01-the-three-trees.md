@@ -16,14 +16,14 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "01 The Three Trees", "url": "https://tools.wyattau.com/git/02-fundamentals/01-the-three-trees"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "02 Fundamentals", "url": "https://tools.wyattau.com/git/02-fundamentals"}, {"name": "01 The Three Trees", "url": "https://tools.wyattau.com/git/02-fundamentals/the-three-trees"}]
 }
 </script>
 
 ## Overview
 
 Git manipulates three distinct data structures, conventionally called **trees** (though "tree" is
-overloaded in Git terminology, see [Git Objects](/git/02-fundamentals/02-git-objects/)). These are:
+overloaded in Git terminology, see [Git Objects](/git/02-fundamentals/git-objects/)). These are:
 
 1. **The Working Directory** (also called the **working tree**). The actual files on disk.
 2. **The Index** (also called the **staging area** or **cache**). A binary file at `.git/index`
@@ -336,10 +336,10 @@ Git's three trees are the working directory (your desk), the staging area (your 
 ## Cross-References
 
 - [Introduction to Git](/zh/algorithms/intro/)
-- [Branching](/git/03-branching-and-merging/01-branching/)
-- [References](/git/02-fundamentals/03-references/)
+- [Branching](/git/03-branching-and-merging/branching/)
+- [References](/git/02-fundamentals/references/)
 
 ## Related in this track
 
-- [Git Objects](/git/02-fundamentals/02-git-objects/)
-- [References](/git/02-fundamentals/03-references/)
+- [Git Objects](/git/02-fundamentals/git-objects/)
+- [References](/git/02-fundamentals/references/)

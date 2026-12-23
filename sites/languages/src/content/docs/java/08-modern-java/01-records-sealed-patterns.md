@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "08 Modern Java", "url": "https://languages.wyattau.com/java/08-modern-java"}, {"name": "01 Records Sealed Patterns", "url": "https://languages.wyattau.com/java/08-modern-java/01-records-sealed-patterns"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "08 Modern Java", "url": "https://languages.wyattau.com/java/08-modern-java"}, {"name": "01 Records Sealed Patterns", "url": "https://languages.wyattau.com/java/08-modern-java/records-sealed-patterns"}]
 }
 </script>
 
@@ -717,13 +717,13 @@ Always prefer arrow syntax unless you deliberately need fall-through.
 
 ## See Also
 
-- [Concurrency](/java/06-concurrency/01-concurrency/) -- pattern matching and sealed classes
+- [Concurrency](/java/06-concurrency/concurrency/) -- pattern matching and sealed classes
   integrate with concurrent data structures
-- [Collections Framework](/java/04-collections/01-collections-framework/) -- records as collection
+- [Collections Framework](/java/04-collections/collections-framework/) -- records as collection
   element types
-- [Style and Patterns](/java/07-best-practices/01-style-and-patterns/) -- when to use records vs
+- [Style and Patterns](/java/07-best-practices/style-and-patterns/) -- when to use records vs
   regular classes in production code
-- [Virtual Threads and Structured Concurrency](/java/08-modern-java/02-virtual-threads-structured-concurrency/)
+- [Virtual Threads and Structured Concurrency](/java/08-modern-java/virtual-threads-structured-concurrency/)
   -- modern concurrency features
 
 ## Summary

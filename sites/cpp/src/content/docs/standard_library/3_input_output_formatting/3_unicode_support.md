@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "3_input_output_formatting", "url": "https://cpp.wyattau.com/standard_library/3_input_output_formatting"}, {"name": "3_unicode_support", "url": "https://cpp.wyattau.com/standard_library/3_input_output_formatting/3_unicode_support"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Standard_library", "url": "https://cpp.wyattau.com/standard_library"}, {"name": "3_input_output_formatting", "url": "https://cpp.wyattau.com/standard_library/3_input_output_formatting"}, {"name": "3_unicode_support", "url": "https://cpp.wyattau.com/standard_library/3_input_output_formatting/unicode_support"}]
 }
 </script>
 
@@ -634,5 +634,5 @@ The relationship between `char`, `char8_t` and the execution encoding is subtle 
 
 ## Related in this track
 
-- [Stream Buffers and Locale Facets](/standard_library/3_input_output_formatting/1_stream_buffers/)
-- [Type-Safe Formatting (std::format, std::print)](/standard_library/3_input_output_formatting/2_type_safe_formatting/)
+- [Stream Buffers and Locale Facets](/standard_library/3_input_output_formatting/stream_buffers/)
+- [Type-Safe Formatting (std::format, std::print)](/standard_library/3_input_output_formatting/type_safe_formatting/)

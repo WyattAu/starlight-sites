@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "03 Probability", "url": "https://alevel.wyattau.com/maths/statistics/03-probability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "03 Probability", "url": "https://alevel.wyattau.com/maths/statistics/probability"}]
 }
 </script>
 
@@ -977,7 +977,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "03 Probability", "url": "https://alevel.wyattau.com/maths/statistics/03-probability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Maths", "url": "https://alevel.wyattau.com/maths"}, {"name": "Statistics", "url": "https://alevel.wyattau.com/maths/statistics"}, {"name": "03 Probability", "url": "https://alevel.wyattau.com/maths/statistics/probability"}]
 }
 </script>
 
@@ -1006,14 +1006,14 @@ building a personal test matrix.
 
 ## Cross-References
 
-- [Data Representation](/maths/statistics/01-data-representation/), Frequency tables and grouped data from this topic form the empirical basis for probability models.
-- [Correlation and Regression](/maths/statistics/02-correlation-and-regression/), Conditional probability underpins the interpretation of regression and correlation analysis.
-- [Statistical Distributions](/maths/statistics/04-statistical-distributions/), The binomial and Poisson distributions extend probability theory to counting and rare events.
-- [Hypothesis Testing](/maths/statistics/05-hypothesis-testing/), Probability theory provides the p-values and significance levels used in hypothesis testing.
+- [Data Representation](/maths/statistics/data-representation/), Frequency tables and grouped data from this topic form the empirical basis for probability models.
+- [Correlation and Regression](/maths/statistics/correlation-and-regression/), Conditional probability underpins the interpretation of regression and correlation analysis.
+- [Statistical Distributions](/maths/statistics/statistical-distributions/), The binomial and Poisson distributions extend probability theory to counting and rare events.
+- [Hypothesis Testing](/maths/statistics/hypothesis-testing/), Probability theory provides the p-values and significance levels used in hypothesis testing.
 
 ## Related in this track
 
-- [Correlation and Regression](/maths/statistics/02-correlation-and-regression/)
+- [Correlation and Regression](/maths/statistics/correlation-and-regression/)
 - [Correlation and Regression (Extended)](/maths/statistics/correlation-and-regression-depth/)
-- [Data Representation](/maths/statistics/01-data-representation/)
-- [Hypothesis Testing](/maths/statistics/05-hypothesis-testing/)
+- [Data Representation](/maths/statistics/data-representation/)
+- [Hypothesis Testing](/maths/statistics/hypothesis-testing/)

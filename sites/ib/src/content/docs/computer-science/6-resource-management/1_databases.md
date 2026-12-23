@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1490,7 +1490,7 @@ _If you get this wrong, revise: [Entity-Relationship Diagrams](#entity-relations
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1527,7 +1527,7 @@ _If you get this wrong, revise: [Functional Dependencies](#functional-dependenci
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1630,7 +1630,7 @@ _If you get this wrong, revise: [Normalization](#normalization)_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1673,7 +1673,7 @@ _If you get this wrong, revise: [DDL](#data-definition-language-ddl) and
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1705,7 +1705,7 @@ Result:
 
 </details>
 
-_If you get this wrong, revise: [SELECT Queries](/computer-science/6-resource-management/1_databases/)_
+_If you get this wrong, revise: [SELECT Queries](/computer-science/6-resource-management/databases/)_
 
 ---
 
@@ -1714,7 +1714,7 @@ _If you get this wrong, revise: [SELECT Queries](/computer-science/6-resource-ma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1760,7 +1760,7 @@ _If you get this wrong, revise: [GROUP BY and HAVING](#aggregate-functions-and-g
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1810,7 +1810,7 @@ _If you get this wrong, revise: [Subqueries](#subqueries) and [Joins](#joins)_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1848,7 +1848,7 @@ _If you get this wrong, revise: [DML](#data-manipulation-language-dml) and
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1883,7 +1883,7 @@ _If you get this wrong, revise: [Common Pitfalls - SQL](#common-pitfalls)_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1921,7 +1921,7 @@ _If you get this wrong, revise: [ACID Properties](#acid-properties)_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1957,7 +1957,7 @@ _If you get this wrong, revise: [Joins](#joins)_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -1994,7 +1994,7 @@ _If you get this wrong, revise: [Big Data](#big-data)_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -2034,7 +2034,7 @@ _If you get this wrong, revise: [Subqueries](#subqueries)_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -2071,7 +2071,7 @@ _If you get this wrong, revise: [Views](#views)_
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -2156,7 +2156,7 @@ _If you get this wrong, revise: [Cascading Operations](#cascading-operations), [
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/1_databases"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "6 Resource Management", "url": "https://ib.wyattau.com/computer-science/6-resource-management"}, {"name": "1_databases", "url": "https://ib.wyattau.com/computer-science/6-resource-management/databases"}]
 }
 </script>
 
@@ -2176,8 +2176,8 @@ _If you get this wrong, revise: [Cascading Operations](#cascading-operations), [
 | Topic       | Site       | Link                                                                                                       |
 | ----------- | ---------- | ---------------------------------------------------------------------------------------------------------- |
 | [Databases] | A-Level    | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/databases/01-relational-databases) |
-| [Databases] | IB         | [View](https://ib.wyattau.com/computer-science/6-resource-management/1_databases/)                  |
-| [Databases] | DSE        | [View](https://dse.wyattau.com/ict/3-programming-and-databases/3_data-management/)                 |
+| [Databases] | IB         | [View](https://ib.wyattau.com/computer-science/6-resource-management/databases/)                  |
+| [Databases] | DSE        | [View](https://dse.wyattau.com/ict/3-programming-and-databases/data-management/)                 |
 | [Databases] | University | [View](https://computer-science.wyattau.com/)                              |
 
 </div>

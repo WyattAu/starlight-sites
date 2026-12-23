@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/elixir/01-basics"}, {"name": "1_basics And Pattern Matching", "url": "https://languages.wyattau.com/elixir/01-basics/1_basics-and-pattern-matching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "01 Basics", "url": "https://languages.wyattau.com/elixir/01-basics"}, {"name": "1_basics And Pattern Matching", "url": "https://languages.wyattau.com/elixir/01-basics/basics-and-pattern-matching"}]
 }
 </script>
 
@@ -1038,8 +1038,8 @@ and process data. Key takeaways:
 
 ## Cross-References
 
-- **[Elixir Introduction](/elixir/00-intro/1_elixir-intro/):** Language overview and motivation before diving into data types.
-- **[Metaprogramming](/elixir/04-advanced/1_metaprogramming/):** Uses pattern matching with quote/unquote for compile-time code generation.
+- **[Elixir Introduction](/elixir/00-intro/elixir-intro/):** Language overview and motivation before diving into data types.
+- **[Metaprogramming](/elixir/04-advanced/metaprogramming/):** Uses pattern matching with quote/unquote for compile-time code generation.
 - **[Elixir Flashcards](/elixir/flashcards-elixir-basics/):** Interactive flashcards covering pattern matching and type concepts.
 - **[Elixir Practice](/elixir/practice-elixir-basics/):** Auto-graded problems testing pattern matching and guard clauses.
 

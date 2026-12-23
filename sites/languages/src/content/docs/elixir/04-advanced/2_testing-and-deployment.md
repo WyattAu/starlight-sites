@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "04 Advanced", "url": "https://languages.wyattau.com/elixir/04-advanced"}, {"name": "2_testing And Deployment", "url": "https://languages.wyattau.com/elixir/04-advanced/2_testing-and-deployment"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "04 Advanced", "url": "https://languages.wyattau.com/elixir/04-advanced"}, {"name": "2_testing And Deployment", "url": "https://languages.wyattau.com/elixir/04-advanced/testing-and-deployment"}]
 }
 </script>
 
@@ -960,5 +960,5 @@ Elixir provides a comprehensive testing and deployment story:
 ## See Also
 
 - [Advanced](./)
-- [Metaprogramming](/elixir/04-advanced/1_metaprogramming/)
+- [Metaprogramming](/elixir/04-advanced/metaprogramming/)
 - [Elixir](/)

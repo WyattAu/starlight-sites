@@ -365,9 +365,9 @@ Coroutines are Kotlin's answer to asynchronous programming without the complexit
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) -- suspend functions and higher-order functions
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- suspend functions and higher-order functions
 - [Classes and Objects](/basics/classes-and-objects/) -- sealed classes for flow state
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/02-testing/) -- testing coroutines with runTest
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/) -- testing coroutines with runTest
 
 ## Related in this track
 

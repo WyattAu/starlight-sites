@@ -13,18 +13,18 @@ This section provides study materials and resources for advanced topics. The Git
 
 ## Topics
 
-- [Reflog](/git/05-advanced-topics/01-reflog/)
-- [Stash](/git/05-advanced-topics/02-stash/)
-- [Bisect](/git/05-advanced-topics/03-bisect/)
-- [Submodules](/git/05-advanced-topics/04-submodules/)
-- [Worktrees](/git/05-advanced-topics/05-worktrees/)
-- [Cherry Pick](/git/05-advanced-topics/06-cherry-pick/)
-- [Hooks](/git/05-advanced-topics/07-hooks/)
-- [Commit Signing](/git/05-advanced-topics/08-commit-signing/)
-- [Pre Commit Framework](/git/05-advanced-topics/09-pre-commit-framework/)
-- [Filter Repo](/git/05-advanced-topics/10-filter-repo/)
-- [Sparse Checkout And Partial Clone](/git/05-advanced-topics/11-sparse-checkout-and-partial-clone/)
-- [Subtrees](/git/05-advanced-topics/12-subtrees/)
+- [Reflog](/git/05-advanced-topics/reflog/)
+- [Stash](/git/05-advanced-topics/stash/)
+- [Bisect](/git/05-advanced-topics/bisect/)
+- [Submodules](/git/05-advanced-topics/submodules/)
+- [Worktrees](/git/05-advanced-topics/worktrees/)
+- [Cherry Pick](/git/05-advanced-topics/cherry-pick/)
+- [Hooks](/git/05-advanced-topics/hooks/)
+- [Commit Signing](/git/05-advanced-topics/commit-signing/)
+- [Pre Commit Framework](/git/05-advanced-topics/pre-commit-framework/)
+- [Filter Repo](/git/05-advanced-topics/filter-repo/)
+- [Sparse Checkout And Partial Clone](/git/05-advanced-topics/sparse-checkout-and-partial-clone/)
+- [Subtrees](/git/05-advanced-topics/subtrees/)
 
 ## Learning Objectives
 

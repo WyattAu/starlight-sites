@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "2 Sampling Experimentation", "url": "https://ap.wyattau.com/statistics/2-sampling-experimentation"}, {"name": "2_sampling And Experimentation", "url": "https://ap.wyattau.com/statistics/2-sampling-experimentation/2_sampling-and-experimentation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ap", "url": "https://ap.wyattau.com"}, {"name": "Statistics", "url": "https://ap.wyattau.com/statistics"}, {"name": "2 Sampling Experimentation", "url": "https://ap.wyattau.com/statistics/2-sampling-experimentation"}, {"name": "2_sampling And Experimentation", "url": "https://ap.wyattau.com/statistics/2-sampling-experimentation/sampling-and-experimentation"}]
 }
 </script>
 
@@ -200,5 +200,5 @@ Sampling and experimentation are about **collecting data that leads to valid con
 ## Cross-References
 
 - **Exploring Data:** Understanding data types and distributions is essential before designing studies.
-- **[Probability](/statistics/3-probability/3_probability/):** Random sampling and experimental design rely on probability concepts.
+- **[Probability](/statistics/3-probability/probability/):** Random sampling and experimental design rely on probability concepts.
 - **Statistical Inference:** The quality of inference depends entirely on how well the study was designed.

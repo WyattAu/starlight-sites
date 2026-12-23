@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "5 Number Sequences", "url": "https://leaving-cert.wyattau.com/maths/5-number-sequences"}, {"name": "5_number Sequences", "url": "https://leaving-cert.wyattau.com/maths/5-number-sequences/5_number-sequences"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "5 Number Sequences", "url": "https://leaving-cert.wyattau.com/maths/5-number-sequences"}, {"name": "5_number Sequences", "url": "https://leaving-cert.wyattau.com/maths/5-number-sequences/number-sequences"}]
 }
 </script>
 

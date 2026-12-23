@@ -11,7 +11,7 @@ description: "is the most used class in the Java platform. It is Implements And 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/java/02-fundamentals"}, {"name": "03 Strings", "url": "https://languages.wyattau.com/java/02-fundamentals/03-strings"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Java", "url": "https://languages.wyattau.com/java"}, {"name": "02 Fundamentals", "url": "https://languages.wyattau.com/java/02-fundamentals"}, {"name": "03 Strings", "url": "https://languages.wyattau.com/java/02-fundamentals/strings"}]
 }
 </script>
 
@@ -1001,10 +1001,10 @@ linked above.
 ## See Also
 
 - [Fundamentals](./)
-- [Types and Variables](/java/02-fundamentals/01-types-and-variables/)
-- [Control Flow](/java/02-fundamentals/02-control-flow/)
+- [Types and Variables](/java/02-fundamentals/types-and-variables/)
+- [Control Flow](/java/02-fundamentals/control-flow/)
 
 ## Related in this track
 
-- [Control Flow](/java/02-fundamentals/02-control-flow/)
-- [Types and Variables](/java/02-fundamentals/01-types-and-variables/)
+- [Control Flow](/java/02-fundamentals/control-flow/)
+- [Types and Variables](/java/02-fundamentals/types-and-variables/)

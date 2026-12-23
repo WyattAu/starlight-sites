@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Physics", "url": "https://alevel.wyattau.com/physics"}, {"name": "Practical Skills", "url": "https://alevel.wyattau.com/physics/practical-skills"}, {"name": "02 Experimental Design", "url": "https://alevel.wyattau.com/physics/practical-skills/02-experimental-design"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Physics", "url": "https://alevel.wyattau.com/physics"}, {"name": "Practical Skills", "url": "https://alevel.wyattau.com/physics/practical-skills"}, {"name": "02 Experimental Design", "url": "https://alevel.wyattau.com/physics/practical-skills/experimental-design"}]
 }
 </script>
 
@@ -709,7 +709,7 @@ Extension is measured from a fixed reference, not the moving clamp. The experime
 the wire obeys Hooke's law throughout the range used.
 
 <b>If you get this wrong, revise:</b>
-[Worked Example: Planning an Experiment to Determine `g`](/physics/practical-skills/02-experimental-design/)
+[Worked Example: Planning an Experiment to Determine `g`](/physics/practical-skills/experimental-design/)
 
 </details>
 

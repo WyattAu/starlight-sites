@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "07 Best Practices", "url": "https://tools.wyattau.com/git/07-best-practices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "07 Best Practices", "url": "https://tools.wyattau.com/git/best-practices"}]
 }
 </script>
 
@@ -343,10 +343,10 @@ git config --global alias.save "stash push -m"
 ## See Also
 
 - [Git](./)
-- [Introduction to Git](/git/01-intro/)
+- [Introduction to Git](/git/intro/)
 - [Advanced Git Commands](/git/advanced-git-commands/)
 
 ## Related in this track
 
 - [Advanced Git Commands](/git/advanced-git-commands/)
-- [Introduction to Git](/git/01-intro/)
+- [Introduction to Git](/git/intro/)

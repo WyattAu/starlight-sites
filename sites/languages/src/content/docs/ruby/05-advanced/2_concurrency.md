@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/ruby/05-advanced"}, {"name": "2_concurrency", "url": "https://languages.wyattau.com/ruby/05-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/ruby/05-advanced"}, {"name": "2_concurrency", "url": "https://languages.wyattau.com/ruby/05-advanced/concurrency"}]
 }
 </script>
 
@@ -904,15 +904,15 @@ promise.execute
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/ruby/05-advanced"}, {"name": "2_concurrency", "url": "https://languages.wyattau.com/ruby/05-advanced/2_concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Ruby", "url": "https://languages.wyattau.com/ruby"}, {"name": "05 Advanced", "url": "https://languages.wyattau.com/ruby/05-advanced"}, {"name": "2_concurrency", "url": "https://languages.wyattau.com/ruby/05-advanced/concurrency"}]
 }
 </script>
 
 ## Cross-References
 
-- [Object-Oriented Programming](/ruby/04-oop/1_oop/) defines the objects and state that concurrent threads access and modify.
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/1_metaprogramming/) can introduce race conditions when dynamically modifying class definitions across threads.
-- [Methods and Blocks](/ruby/03-methods-blocks/1_methods-and-blocks/) shows how method calls and blocks interact with Ruby's thread scheduler.
+- [Object-Oriented Programming](/ruby/04-oop/oop/) defines the objects and state that concurrent threads access and modify.
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) can introduce race conditions when dynamically modifying class definitions across threads.
+- [Methods and Blocks](/ruby/03-methods-blocks/methods-and-blocks/) shows how method calls and blocks interact with Ruby's thread scheduler.
 
 ## Common Mistakes
 

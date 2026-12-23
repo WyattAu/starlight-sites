@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/metaprogramming"}]
 }
 </script>
 
@@ -1002,7 +1002,7 @@ puts empty_user.errors    # => ["name is required", "email is required"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/metaprogramming"}]
 }
 </script>
 
@@ -1066,7 +1066,7 @@ puts processor.process_batch_timings
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/1_metaprogramming"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ruby", "url": "https://ruby.wyattau.com"}, {"name": "05 Advanced", "url": "https://ruby.wyattau.com/05-advanced"}, {"name": "1_metaprogramming", "url": "https://ruby.wyattau.com/05-advanced/metaprogramming"}]
 }
 </script>
 
@@ -1146,9 +1146,9 @@ emp.job_title  # => "Engineer"
 
 ## Cross-References
 
-- [OOP](https://languages.wyattau.com/ruby/04-oop/1_oop/) - How metaprogramming extends Ruby's object model with dynamic behavior
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/1_methods-and-blocks/) - How define_method and method_missing dynamically create method dispatch
-- [Concurrency](/05-advanced/2_concurrency/) - How thread safety concerns affect metaprogrammed code
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How metaprogramming extends Ruby's object model with dynamic behavior
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How define_method and method_missing dynamically create method dispatch
+- [Concurrency](/05-advanced/concurrency/) - How thread safety concerns affect metaprogrammed code
 
 ## Common Mistakes
 

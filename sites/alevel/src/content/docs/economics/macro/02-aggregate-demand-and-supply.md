@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "02 Aggregate Demand And Supply", "url": "https://alevel.wyattau.com/economics/macro/02-aggregate-demand-and-supply"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "02 Aggregate Demand And Supply", "url": "https://alevel.wyattau.com/economics/macro/aggregate-demand-and-supply"}]
 }
 </script>
 
@@ -1253,10 +1253,10 @@ the financing method (tax-funded vs debt-funded).
 
 ## Cross-References
 
-- [The Financial Sector](/economics/macro/03-the-financial-sector/) -- Interest rate changes shift AD through investment, connecting the AD/AS model to monetary policy analysis.
-- [Fiscal Policy](/economics/macro/04-fiscal-policy/) -- Government spending and taxation directly shift the AD curve, making fiscal policy a key application of this framework.
-- [Demand, Supply and Equilibrium](/economics/microeconomics/02-demand-supply-and-equilibrium/) -- The microeconomic supply and demand model provides the foundation for understanding the aggregate curves.
-- [Unemployment and Inflation](/economics/macro/01-macroeconomic-performance/) -- The AD/AS model explains how output gaps relate to unemployment and how price level changes constitute inflation.
+- [The Financial Sector](/economics/macro/the-financial-sector/) -- Interest rate changes shift AD through investment, connecting the AD/AS model to monetary policy analysis.
+- [Fiscal Policy](/economics/macro/fiscal-policy/) -- Government spending and taxation directly shift the AD curve, making fiscal policy a key application of this framework.
+- [Demand, Supply and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/) -- The microeconomic supply and demand model provides the foundation for understanding the aggregate curves.
+- [Unemployment and Inflation](/economics/macro/macroeconomic-performance/) -- The AD/AS model explains how output gaps relate to unemployment and how price level changes constitute inflation.
 
 ---
 
@@ -1265,7 +1265,7 @@ the financing method (tax-funded vs debt-funded).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "02 Aggregate Demand And Supply", "url": "https://alevel.wyattau.com/economics/macro/02-aggregate-demand-and-supply"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Macro", "url": "https://alevel.wyattau.com/economics/macro"}, {"name": "02 Aggregate Demand And Supply", "url": "https://alevel.wyattau.com/economics/macro/aggregate-demand-and-supply"}]
 }
 </script>
 
@@ -1277,7 +1277,7 @@ The key insight is that the economy can be in three states: equilibrium at poten
 
 ## Related in this track
 
-- [Development Economics](/economics/macro/08-development-economics/)
-- [Fiscal Policy](/economics/macro/04-fiscal-policy/)
-- [Macroeconomic Performance](/economics/macro/01-macroeconomic-performance/)
-- [Macroeconomic Policy Debates](/economics/macro/07-macroeconomic-policy-debates/)
+- [Development Economics](/economics/macro/development-economics/)
+- [Fiscal Policy](/economics/macro/fiscal-policy/)
+- [Macroeconomic Performance](/economics/macro/macroeconomic-performance/)
+- [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/)

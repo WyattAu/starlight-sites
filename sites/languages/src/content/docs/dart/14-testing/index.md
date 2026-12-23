@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Testing Fundamentals](/dart/14-testing/01-testing-fundamentals/)
+- [Testing Fundamentals](/dart/14-testing/testing-fundamentals/)
 
 ## Learning Objectives
 

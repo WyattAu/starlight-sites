@@ -17,7 +17,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Networks", "url": "https://alevel.wyattau.com/computer-science/networks"}, {"name": "02 Network Security", "url": "https://alevel.wyattau.com/computer-science/networks/02-network-security"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Computer Science", "url": "https://alevel.wyattau.com/computer-science"}, {"name": "Networks", "url": "https://alevel.wyattau.com/computer-science/networks"}, {"name": "02 Network Security", "url": "https://alevel.wyattau.com/computer-science/networks/network-security"}]
 }
 </script>
 
@@ -486,7 +486,7 @@ This always evaluates to true, granting access without valid credentials.
 </details>
 
 For revision on network fundamentals, see
-[Network Fundamentals](/computer-science/networks/01-network-fundamentals/).
+[Network Fundamentals](/computer-science/networks/network-fundamentals/).
 
 <hr />
 
@@ -752,5 +752,5 @@ implementation, and key applications.
 
 ## Related in this track
 
-- [Network Fundamentals](/computer-science/networks/01-network-fundamentals/)
-- [Web Technologies](/computer-science/networks/05-web-technologies/)
+- [Network Fundamentals](/computer-science/networks/network-fundamentals/)
+- [Web Technologies](/computer-science/networks/web-technologies/)

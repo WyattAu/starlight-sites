@@ -13,7 +13,7 @@ categories: "- DSE - Maths"
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -54,7 +54,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -133,7 +133,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -177,7 +177,7 @@ This reflects the fact that each combination of $r$ objects can be arranged in $
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -253,7 +253,7 @@ Coefficient: $\binom{7}{3} \cdot 2^3 = 35 \times 8 = 280$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -305,7 +305,7 @@ Hands with at least one ace: $2598960 - 1712304 = 886656$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -328,7 +328,7 @@ Hands with at least one ace: $2598960 - 1712304 = 886656$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -355,7 +355,7 @@ Hands with at least one ace: $2598960 - 1712304 = 886656$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -462,7 +462,7 @@ Total: $350 + 350 = 700$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -573,7 +573,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -617,7 +617,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -772,7 +772,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -783,7 +783,7 @@ $$
 - **Binomial Theorem:** The connection between Pascal's triangle and binomial coefficients extends
   to the binomial expansion and the binomial distribution.
 - **Quadratics:** Factorials and combinatorial expressions sometimes simplify to quadratic forms.
-  See [Quadratics](/maths/compulsory/3_quadratics/).
+  See [Quadratics](/maths/compulsory/quadratics/).
 
 ---
 
@@ -792,7 +792,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -829,7 +829,7 @@ and must not be rounded.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -984,7 +984,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/13_permutations-and-combinations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Maths", "url": "https://dse.wyattau.com/maths"}, {"name": "Compulsory", "url": "https://dse.wyattau.com/maths/compulsory"}, {"name": "13_permutations And Combinations", "url": "https://dse.wyattau.com/maths/compulsory/permutations-and-combinations"}]
 }
 </script>
 
@@ -1191,7 +1191,7 @@ Mathematics provides the language for describing patterns, relationships, and ch
 
 ## Related in this track
 
-- [Coordinate Geometry](/maths/compulsory/9_coordinate-geometry/)
-- [Dispersion](/maths/compulsory/12_dispersion/)
-- [Functions (Advanced)](/maths/compulsory/2_functions-advanced/)
-- [Geometries](/maths/compulsory/8_geometries/)
+- [Coordinate Geometry](/maths/compulsory/coordinate-geometry/)
+- [Dispersion](/maths/compulsory/dispersion/)
+- [Functions (Advanced)](/maths/compulsory/functions-advanced/)
+- [Geometries](/maths/compulsory/geometries/)

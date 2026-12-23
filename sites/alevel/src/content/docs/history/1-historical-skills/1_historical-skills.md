@@ -16,7 +16,7 @@ description: "A-Level History Historical Skills notes covering key definitions, 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "1 Historical Skills", "url": "https://alevel.wyattau.com/history/1-historical-skills"}, {"name": "1_historical Skills", "url": "https://alevel.wyattau.com/history/1-historical-skills/1_historical-skills"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "History", "url": "https://alevel.wyattau.com/history"}, {"name": "1 Historical Skills", "url": "https://alevel.wyattau.com/history/1-historical-skills"}, {"name": "1_historical Skills", "url": "https://alevel.wyattau.com/history/1-historical-skills/historical-skills"}]
 }
 </script>
 

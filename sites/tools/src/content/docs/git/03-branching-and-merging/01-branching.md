@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "01 Branching", "url": "https://tools.wyattau.com/git/03-branching-and-merging/01-branching"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "tools", "url": "https://tools.wyattau.com"}, {"name": "Git", "url": "https://tools.wyattau.com/git"}, {"name": "03 Branching And Merging", "url": "https://tools.wyattau.com/git/03-branching-and-merging"}, {"name": "01 Branching", "url": "https://tools.wyattau.com/git/03-branching-and-merging/branching"}]
 }
 </script>
 
@@ -325,7 +325,7 @@ This leads to merge conflicts when you eventually merge. To rebase your feature 
 git rebase main
 ```
 
-See [Rebasing](/git/03-branching-and-merging/03-rebasing/) for the full treatment.
+See [Rebasing](/git/03-branching-and-merging/rebasing/) for the full treatment.
 
 ### 3. Accumulating Merged Branches
 
@@ -365,11 +365,11 @@ Branching in Git is like creating a parallel universe: you can experiment freely
 ## Cross-References
 
 - [Introduction to Git](/zh/algorithms/intro/)
-- [Merging](/git/03-branching-and-merging/02-merging/)
-- [Git Workflows](/git/04-remotes-and-workflows/02-workflows/)
+- [Merging](/git/03-branching-and-merging/merging/)
+- [Git Workflows](/git/04-remotes-and-workflows/workflows/)
 
 ## Related in this track
 
-- [Conflict Resolution](/git/03-branching-and-merging/04-conflict-resolution/)
-- [Merging](/git/03-branching-and-merging/02-merging/)
-- [Rebasing](/git/03-branching-and-merging/03-rebasing/)
+- [Conflict Resolution](/git/03-branching-and-merging/conflict-resolution/)
+- [Merging](/git/03-branching-and-merging/merging/)
+- [Rebasing](/git/03-branching-and-merging/rebasing/)

@@ -9,7 +9,7 @@ description: "Demand is the willingness and ability of consumers to purchase goo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -90,7 +90,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -150,7 +150,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -235,7 +235,7 @@ Price rose from 16 to 22; quantity rose from 68 to 86.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -330,7 +330,7 @@ TR.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -399,7 +399,7 @@ Supply is elastic (PES = 2 &gt; 1).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -432,7 +432,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -468,7 +468,7 @@ The larger the absolute value of XED, the stronger the relationship between the 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -580,7 +580,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -669,7 +669,7 @@ Loss.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -697,7 +697,7 @@ Loss.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -746,7 +746,7 @@ Supply.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -873,7 +873,7 @@ Maximum profit: TR - TC = 250 - 185 = USD 65.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -1007,7 +1007,7 @@ Where:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -1054,7 +1054,7 @@ there is no trade-off between inflation and unemployment.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -1099,7 +1099,7 @@ Monetary policy involves the central bank's control of the money supply and inte
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -1175,7 +1175,7 @@ monopoly restricts output to maximise profit, creating a deadweight loss. In per
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -1362,7 +1362,7 @@ If you get this wrong, revise: [Market Failure](#market-failure)
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 
@@ -1438,7 +1438,7 @@ subsidy approach transfers money to consumers (lower prices) and producers (high
 prices), while the price support transfers money to producers only (through government purchases of
 surplus).
 
-If you get this wrong, revise: [Government Price Controls](/economics/2-demand-supply-markets/1_demand-supply-and-markets/)
+If you get this wrong, revise: [Government Price Controls](/economics/2-demand-supply-markets/demand-supply-and-markets/)
 
 ### Problem 11: Tax Incidence with Different Elasticities
 
@@ -1494,7 +1494,7 @@ for taxing cigarettes, alcohol, and petrol (inelastic demand). Conversely, taxin
 demand or supply creates large DWL and is economically inefficient, though it may be justified on
 equity grounds.
 
-If you get this wrong, revise: [Tax Incidence and Elasticity](/economics/2-demand-supply-markets/1_demand-supply-and-markets/)
+If you get this wrong, revise: [Tax Incidence and Elasticity](/economics/2-demand-supply-markets/demand-supply-and-markets/)
 
 ### Problem 12: Price Ceiling with Quality Deterioration
 
@@ -1582,7 +1582,7 @@ are included, the effective price may exceed the free market rent, making tenant
 a key insight of the economic analysis of rent control: the nominal price falls, but the total cost
 (including non-monetary costs) may rise.
 
-If you get this wrong, revise: [Price Controls and Welfare](/economics/2-demand-supply-markets/1_demand-supply-and-markets/)
+If you get this wrong, revise: [Price Controls and Welfare](/economics/2-demand-supply-markets/demand-supply-and-markets/)
 
 ## Common Pitfalls
 
@@ -1610,7 +1610,7 @@ linked above.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/1_demand-supply-and-markets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Economics", "url": "https://dse.wyattau.com/economics"}, {"name": "2 Demand Supply Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets"}, {"name": "1_demand Supply And Markets", "url": "https://dse.wyattau.com/economics/2-demand-supply-markets/demand-supply-and-markets"}]
 }
 </script>
 

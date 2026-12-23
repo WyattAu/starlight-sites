@@ -1212,9 +1212,9 @@ Building command-line tools in Python is straightforward with `argparse` for arg
 
 ## Cross-References
 
-- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/01-essential-modules/)
-- [File I/O](https://languages.wyattau.com/python/05-standard-library/02-file-io/)
-- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/01-style-and-idioms/)
+- [Standard Library Essentials](https://languages.wyattau.com/python/05-standard-library/essential-modules/)
+- [File I/O](https://languages.wyattau.com/python/05-standard-library/file-io/)
+- [Style and Idioms](https://languages.wyattau.com/python/07-best-practices/style-and-idioms/)
 
 ## Related in this track
 

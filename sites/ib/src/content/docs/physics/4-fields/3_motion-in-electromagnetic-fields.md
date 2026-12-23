@@ -12,7 +12,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -28,7 +28,7 @@ except for the charge.
 
 ## Lorentz Force Law
 
-[Coulomb's Law](/physics/4-fields/2_electric-and-magnetic-fields/#coulombs-law) is only valid for electrostatics, as
+[Coulomb's Law](/physics/4-fields/electric-and-magnetic-fields/#coulombs-law) is only valid for electrostatics, as
 magnetic force is also induced by moving charge. The combined force ($\bm{F}$) on the test charge
 ($q$) can be governed by Lorentz force law:
 
@@ -143,7 +143,7 @@ Where the direction of motion on current can be determined by right hand rule (m
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -193,7 +193,7 @@ force is in the **opposite** direction.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -271,7 +271,7 @@ direction of the force.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -293,7 +293,7 @@ The result is a **helical** (spiral) path.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -350,7 +350,7 @@ $E$ and $B$. This means it selects a velocity, not a specific particle type.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -443,7 +443,7 @@ This is consistent with scandium-45.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -481,7 +481,7 @@ The direction is given by Fleming's Left-Hand Rule (motor effect):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -515,7 +515,7 @@ The direction is given by Fleming's Left-Hand Rule (motor effect):
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -563,7 +563,7 @@ A uniform magnetic field is produced inside a long solenoid or between the poles
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -611,7 +611,7 @@ Accelerated as it crosses the gap between the dees.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -662,7 +662,7 @@ simplified values.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 
@@ -698,7 +698,7 @@ simplified values.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/3_motion-in-electromagnetic-fields"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Physics", "url": "https://ib.wyattau.com/physics"}, {"name": "4 Fields", "url": "https://ib.wyattau.com/physics/4-fields"}, {"name": "3_motion In Electromagnetic Fields", "url": "https://ib.wyattau.com/physics/4-fields/motion-in-electromagnetic-fields"}]
 }
 </script>
 

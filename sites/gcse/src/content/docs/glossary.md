@@ -283,7 +283,7 @@ tags: [glossary]
 
 ## Related Resources
 
-- [GCSE Exam Overview](https://computer-science.wyattau.com/4-databases/8_nosql-overview/)
+- [GCSE Exam Overview](https://computer-science.wyattau.com/4-databases/nosql-overview/)
 - Subject Revision Guides
 - [Exam Preparation Tips](https://admissions.wyattau.com/bmo-preparation/)
 

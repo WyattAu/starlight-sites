@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "03 Concurrency", "url": "https://languages.wyattau.com/elixir/03-concurrency"}, {"name": "1_concurrency Otp", "url": "https://languages.wyattau.com/elixir/03-concurrency/1_concurrency-otp"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "languages", "url": "https://languages.wyattau.com"}, {"name": "Elixir", "url": "https://languages.wyattau.com/elixir"}, {"name": "03 Concurrency", "url": "https://languages.wyattau.com/elixir/03-concurrency"}, {"name": "1_concurrency Otp", "url": "https://languages.wyattau.com/elixir/03-concurrency/concurrency-otp"}]
 }
 </script>
 
@@ -891,4 +891,4 @@ framework:
 
 - [Concurrency](./)
 - [Elixir](/)
-- [Concurrency](/haskell/05-advanced/2_concurrency/)
+- [Concurrency](/haskell/05-advanced/concurrency/)

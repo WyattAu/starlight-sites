@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -82,7 +82,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -200,7 +200,7 @@ many functional gametes are produced in total? Explain the difference in outcome
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -320,7 +320,7 @@ Key relationships:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -461,7 +461,7 @@ foetal hormonal responses.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -510,7 +510,7 @@ Answers, write "maintained within narrow limits" rather than "kept exactly const
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -616,7 +616,7 @@ heat stroke (body temperature exceeds 40 degrees C, which is a medical emergency
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -743,7 +743,7 @@ the race.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -944,7 +944,7 @@ dehydrated, and (c) after the race when they drink a large volume of water.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1058,7 +1058,7 @@ would result.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1122,7 +1122,7 @@ would result.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1466,7 +1466,7 @@ dangerous.
    complications emphasise the importance of maintaining blood glucose within the normal range
    through proper insulin therapy.
 
-**If you get this wrong, revise:** [Diabetes Mellitus](/biology/4-human-physiology/2_human-reproduction-and-homeostasis/) and
+**If you get this wrong, revise:** [Diabetes Mellitus](/biology/4-human-physiology/human-reproduction-and-homeostasis/) and
 [Negative Feedback Loop for Blood Glucose](#negative-feedback-loop-for-blood-glucose)
 
 </details>
@@ -1579,7 +1579,7 @@ The claim is **incorrect**. Excretion and egestion are fundamentally different p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1590,7 +1590,7 @@ The claim is **incorrect**. Excretion and egestion are fundamentally different p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1674,7 +1674,7 @@ breathe and the placental circulation ceases.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1708,7 +1708,7 @@ breathe and the placental circulation ceases.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1800,7 +1800,7 @@ Reproduction and Homeostasis with other biology topics to test synthesis under e
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1865,7 +1865,7 @@ and negative feedback:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1914,7 +1914,7 @@ under 35; decreasing to less than 5% for women over 42).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -1940,7 +1940,7 @@ under 35; decreasing to less than 5% for women over 42).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -2038,7 +2038,7 @@ under 35; decreasing to less than 5% for women over 42).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/2_human-reproduction-and-homeostasis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "dse", "url": "https://dse.wyattau.com"}, {"name": "Biology", "url": "https://dse.wyattau.com/biology"}, {"name": "4 Human Physiology", "url": "https://dse.wyattau.com/biology/4-human-physiology"}, {"name": "2_human Reproduction And Homeostasis", "url": "https://dse.wyattau.com/biology/4-human-physiology/human-reproduction-and-homeostasis"}]
 }
 </script>
 
@@ -2078,13 +2078,13 @@ and evaluate experimental evidence critically.
 
 ## Cross-References
 
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/) -- Homeostasis mechanisms in this topic build on the organ system physiology covered in the first module.
-- [Genetics](/biology/3-genetics/1_genetics/) -- Reproduction involves meiosis and inheritance, linking reproductive biology to genetic principles.
-- [Plant Biology](/biology/5-plant-biology/1_plant-biology/) -- Plant reproduction and tropisms parallel animal reproductive and homeostatic mechanisms.
-- [Money and Banking](/economics/8-money-and-banking/1_money-and-banking/) -- Population growth and demographic change affect economic demand and labour markets.
+- [Human Physiology](/biology/4-human-physiology/human-physiology/) -- Homeostasis mechanisms in this topic build on the organ system physiology covered in the first module.
+- [Genetics](/biology/3-genetics/genetics/) -- Reproduction involves meiosis and inheritance, linking reproductive biology to genetic principles.
+- [Plant Biology](/biology/5-plant-biology/plant-biology/) -- Plant reproduction and tropisms parallel animal reproductive and homeostatic mechanisms.
+- [Money and Banking](/economics/8-money-and-banking/money-and-banking/) -- Population growth and demographic change affect economic demand and labour markets.
 :::
 
 ## Related in this track
 
-- [Homeostasis](/biology/4-human-physiology/3_homeostasis/)
-- [Human Physiology](/biology/4-human-physiology/1_human-physiology/)
+- [Homeostasis](/biology/4-human-physiology/homeostasis/)
+- [Human Physiology](/biology/4-human-physiology/human-physiology/)

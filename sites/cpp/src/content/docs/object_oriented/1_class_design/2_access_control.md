@@ -15,7 +15,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Object_oriented", "url": "https://cpp.wyattau.com/object_oriented"}, {"name": "1_class_design", "url": "https://cpp.wyattau.com/object_oriented/1_class_design"}, {"name": "2_access_control", "url": "https://cpp.wyattau.com/object_oriented/1_class_design/2_access_control"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cpp", "url": "https://cpp.wyattau.com"}, {"name": "Object_oriented", "url": "https://cpp.wyattau.com/object_oriented"}, {"name": "1_class_design", "url": "https://cpp.wyattau.com/object_oriented/1_class_design"}, {"name": "2_access_control", "url": "https://cpp.wyattau.com/object_oriented/1_class_design/access_control"}]
 }
 </script>
 
@@ -797,9 +797,9 @@ also inherits from `Base`Allowing access to `b.value_` would violate encapsulati
 
 ## See Also
 
-- [Object Layout and the vptr](/object_oriented/1_class_design/1_object_layout_vptr/)
-- [Operator Overloading](/object_oriented/1_class_design/4_operator_overloading/)
-- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/5_deducing_this_crtp/)
+- [Object Layout and the vptr](/object_oriented/1_class_design/object_layout_vptr/)
+- [Operator Overloading](/object_oriented/1_class_design/operator_overloading/)
+- [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/deducing_this_crtp/)
 
 ```mermaid
 flowchart TD
@@ -838,7 +838,7 @@ linked above.
 
 ## Related in this track
 
-- [Custom Formatting with std::formatter](/object_oriented/1_class_design/6_std_formatter/)
-- [Object Layout, vptr, and the this Pointer](/object_oriented/1_class_design/1_object_layout_vptr/)
-- [Operator Overloading](/object_oriented/1_class_design/4_operator_overloading/)
-- [Special Member Function Generation Rules](/object_oriented/1_class_design/3_special_member_functions/)
+- [Custom Formatting with std::formatter](/object_oriented/1_class_design/std_formatter/)
+- [Object Layout, vptr, and the this Pointer](/object_oriented/1_class_design/object_layout_vptr/)
+- [Operator Overloading](/object_oriented/1_class_design/operator_overloading/)
+- [Special Member Function Generation Rules](/object_oriented/1_class_design/special_member_functions/)

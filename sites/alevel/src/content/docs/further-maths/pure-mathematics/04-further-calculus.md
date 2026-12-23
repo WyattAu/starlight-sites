@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -773,7 +773,7 @@ $\boxed{I = \frac{e^x(\sin 2x - 2\cos 2x)}{5} + C}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -923,7 +923,7 @@ $$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -938,7 +938,7 @@ Integration by parts is the reverse of the product rule, allowing you to transfe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -963,7 +963,7 @@ Integration by parts is the reverse of the product rule, allowing you to transfe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -1074,7 +1074,7 @@ This equals $-\dfrac{\pi^2}{12}$.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -1084,7 +1084,7 @@ This equals $-\dfrac{\pi^2}{12}$.
 
 Integration techniques (substitution, parts, partial fractions) are essential tools for solving
 Differential equations. See
-[Differential Equations](/further-maths/pure-mathematics/07-differential-equations/).
+[Differential Equations](/further-maths/pure-mathematics/differential-equations/).
 
 ### 11.2 Calculus and Maclaurin series
 
@@ -1095,7 +1095,7 @@ in closed form. See
 ### 11.3 Calculus and mechanics
 
 Arc length and area calculations are used extensively in mechanics for work-energy problems. See
-[Circular Motion](/further-maths/further-mechanics/02-circular-motion/).
+[Circular Motion](/further-maths/further-mechanics/circular-motion/).
 
 ### 11.4 Calculus and hyperbolic functions
 
@@ -1110,7 +1110,7 @@ $\displaystyle\int \frac{dx}{\sqrt{x^2+a^2}} = \operatorname{arsinh}(x/a) + C$. 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -1154,7 +1154,7 @@ $\sin x = \dfrac{2t}{1+t^2}$$\cos x = \dfrac{1-t^2}{1+t^2}$$dx = \dfrac{2\,dt}{1
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -1183,7 +1183,7 @@ $\sin x = \dfrac{2t}{1+t^2}$$\cos x = \dfrac{1-t^2}{1+t^2}$$dx = \dfrac{2\,dt}{1
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -1260,7 +1260,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -1299,7 +1299,7 @@ Then $\displaystyle\int_a^{\infty} f(x)\,dx$ also converges.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -1360,7 +1360,7 @@ $\boxed{I = \dfrac{e^x(\sin x+\cos x)}{2} + C}$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/04-further-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Further Maths", "url": "https://alevel.wyattau.com/further-maths"}, {"name": "Pure Mathematics", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics"}, {"name": "04 Further Calculus", "url": "https://alevel.wyattau.com/further-maths/pure-mathematics/further-calculus"}]
 }
 </script>
 
@@ -1407,7 +1407,7 @@ Therefore $F$ is increasing and bounded above by $\pi/2$. $\blacksquare$
 
 ## Related in this track
 
-- [Complex Numbers](/further-maths/pure-mathematics/01-complex-numbers/)
-- [Further Algebra](/further-maths/pure-mathematics/03-further-algebra/)
-- [Matrices](/further-maths/pure-mathematics/02-matrices/)
-- [Vectors in 3D](/further-maths/pure-mathematics/09-vectors-in-3d/)
+- [Complex Numbers](/further-maths/pure-mathematics/complex-numbers/)
+- [Further Algebra](/further-maths/pure-mathematics/further-algebra/)
+- [Matrices](/further-maths/pure-mathematics/matrices/)
+- [Vectors in 3D](/further-maths/pure-mathematics/vectors-in-3d/)

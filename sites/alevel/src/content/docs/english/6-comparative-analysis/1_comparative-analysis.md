@@ -16,7 +16,7 @@ description: "A-Level English Comparative Analysis notes covering key definition
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "6 Comparative Analysis", "url": "https://alevel.wyattau.com/english/6-comparative-analysis"}, {"name": "1_comparative Analysis", "url": "https://alevel.wyattau.com/english/6-comparative-analysis/1_comparative-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "English", "url": "https://alevel.wyattau.com/english"}, {"name": "6 Comparative Analysis", "url": "https://alevel.wyattau.com/english/6-comparative-analysis"}, {"name": "1_comparative Analysis", "url": "https://alevel.wyattau.com/english/6-comparative-analysis/comparative-analysis"}]
 }
 </script>
 
@@ -353,4 +353,4 @@ Shelley shows what time does to power itself.
 
 - [Comparative Analysis](./)
 - [A-Level English](/)
-- [Complexity Analysis](/computer-science/algorithms/04-complexity-analysis/)
+- [Complexity Analysis](/computer-science/algorithms/complexity-analysis/)

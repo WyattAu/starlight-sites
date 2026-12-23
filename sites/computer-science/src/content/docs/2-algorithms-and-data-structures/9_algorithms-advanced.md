@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "9_algorithms Advanced", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/9_algorithms-advanced"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "9_algorithms Advanced", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/algorithms-advanced"}]
 }
 </script>
 
@@ -1738,16 +1738,16 @@ flowchart TD
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/) -- Advanced algorithms build on the complexity analysis foundations of Big-O notation and asymptotic analysis.
-- [Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/) -- Many advanced algorithms use memoisation or tabulation, connecting greedy and divide-and-conquer approaches to dynamic programming.
-- [Graph Algorithms](/2-algorithms-and-data-structures/4_graph-algorithms/) -- Advanced topics include network flow and matching algorithms that extend classical graph traversal.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Advanced algorithms build on the complexity analysis foundations of Big-O notation and asymptotic analysis.
+- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/) -- Many advanced algorithms use memoisation or tabulation, connecting greedy and divide-and-conquer approaches to dynamic programming.
+- [Graph Algorithms](/2-algorithms-and-data-structures/graph-algorithms/) -- Advanced topics include network flow and matching algorithms that extend classical graph traversal.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)

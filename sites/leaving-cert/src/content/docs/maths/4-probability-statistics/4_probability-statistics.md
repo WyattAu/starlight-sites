@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "4 Probability Statistics", "url": "https://leaving-cert.wyattau.com/maths/4-probability-statistics"}, {"name": "4_probability Statistics", "url": "https://leaving-cert.wyattau.com/maths/4-probability-statistics/4_probability-statistics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "leaving-cert", "url": "https://leaving-cert.wyattau.com"}, {"name": "Maths", "url": "https://leaving-cert.wyattau.com/maths"}, {"name": "4 Probability Statistics", "url": "https://leaving-cert.wyattau.com/maths/4-probability-statistics"}, {"name": "4_probability Statistics", "url": "https://leaving-cert.wyattau.com/maths/4-probability-statistics/probability-statistics"}]
 }
 </script>
 

@@ -6695,7 +6695,7 @@ linked above.
 
 - [OWASP Top 10](/04-web-security/owasp-top-10/) lists the most critical web application security risks that this broader overview contextualises.
 - [Cryptography](https://computer-science.wyattau.com/3-theory/cryptography/) provides the encryption and hashing mechanisms used to protect web communications and data.
-- [Network Security](https://alevel.wyattau.com/computer-science/networks/02-network-security/) covers the transport-layer protections (TLS, firewalls) that secure web traffic.
+- [Network Security](https://alevel.wyattau.com/computer-science/networks/network-security/) covers the transport-layer protections (TLS, firewalls) that secure web traffic.
 
 ## Related in this track
 
@@ -13799,7 +13799,7 @@ URL: https://security.wyattau.com/glossary/
 
 - [Cybersecurity Fundamentals](https://alevel.wyattau.com/computer-science/diagnostics/diag-fundamentals/)
 - [Cryptography Guide](https://computer-science.wyattau.com/3-theory/cryptography/)
-- [Network Security Overview](https://alevel.wyattau.com/computer-science/networks/02-network-security/)
+- [Network Security Overview](https://alevel.wyattau.com/computer-science/networks/network-security/)
 - [Incident Response Planning](/06-incident-response/incident-response/)
 
 ## Related in this track

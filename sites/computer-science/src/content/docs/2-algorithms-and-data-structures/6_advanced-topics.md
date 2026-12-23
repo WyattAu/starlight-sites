@@ -13,7 +13,7 @@ description: "The class of decision problems solvable in polynomial time by a de
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "6_advanced Topics", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/6_advanced-topics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "6_advanced Topics", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/advanced-topics"}]
 }
 </script>
 
@@ -399,16 +399,16 @@ $\blacksquare$
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/) -- Advanced algorithm design uses amortised analysis and potential methods beyond basic complexity.
-- [Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/) -- Advanced topics include approximation algorithms and randomised algorithms that complement dynamic programming.
-- [Graph Algorithms](/2-algorithms-and-data-structures/4_graph-algorithms/) -- Network flow and matching algorithms are advanced graph problems with practical applications.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Advanced algorithm design uses amortised analysis and potential methods beyond basic complexity.
+- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/) -- Advanced topics include approximation algorithms and randomised algorithms that complement dynamic programming.
+- [Graph Algorithms](/2-algorithms-and-data-structures/graph-algorithms/) -- Network flow and matching algorithms are advanced graph problems with practical applications.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
-- [Data Structures (Advanced)](/2-algorithms-and-data-structures/8_data-structures-advanced/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)
+- [Data Structures (Advanced)](/2-algorithms-and-data-structures/data-structures-advanced/)

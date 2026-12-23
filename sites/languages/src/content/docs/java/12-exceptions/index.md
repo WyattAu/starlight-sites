@@ -13,7 +13,7 @@ This section covers language learning, proficiency levels, and assessment framew
 
 ## Topics
 
-- [Exceptions](/java/12-exceptions/01-exceptions/)
+- [Exceptions](/java/12-exceptions/exceptions/)
 
 ## Learning Objectives
 

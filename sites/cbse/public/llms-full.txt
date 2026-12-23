@@ -2221,10 +2221,10 @@ Mathematics is generalized arithmetic with patterns that repeat across problems.
 
 ## Cross-References
 
-- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/2_derivatives/) -- differentiation rules and chain rule
-- [Integrals](https://ap.wyattau.com/maths/3-integrals/3_integrals/) -- integration techniques and definite integrals
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- operations, determinants, and inverse
-- [Types of Relations](/mathematics/relations-functions/01-types-of-relations/) -- equivalence and properties
+- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/derivatives/) -- differentiation rules and chain rule
+- [Integrals](https://ap.wyattau.com/maths/3-integrals/integrals/) -- integration techniques and definite integrals
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- operations, determinants, and inverse
+- [Types of Relations](/mathematics/relations-functions/types-of-relations/) -- equivalence and properties
 
 ## Related in this track
 
@@ -3107,14 +3107,14 @@ D. 12 ohm
 ---
 
 ## Colligative Properties
-URL: https://cbse.wyattau.com/chemistry/solutions/01-colligative-properties/
+URL: https://cbse.wyattau.com/chemistry/solutions/colligative-properties/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Chemistry", "url": "https://cbse.wyattau.com/chemistry"}, {"name": "Solutions", "url": "https://cbse.wyattau.com/chemistry/solutions"}, {"name": "01 Colligative Properties", "url": "https://cbse.wyattau.com/chemistry/solutions/01-colligative-properties"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Chemistry", "url": "https://cbse.wyattau.com/chemistry"}, {"name": "Solutions", "url": "https://cbse.wyattau.com/chemistry/solutions"}, {"name": "01 Colligative Properties", "url": "https://cbse.wyattau.com/chemistry/solutions/colligative-properties"}]
 }
 </script>
 
@@ -3250,14 +3250,14 @@ Colligative properties depend only on how many solute particles you add, not wha
 ---
 
 ## Crystal Structure
-URL: https://cbse.wyattau.com/chemistry/solid-state/01-crystal-structure/
+URL: https://cbse.wyattau.com/chemistry/solid-state/crystal-structure/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Chemistry", "url": "https://cbse.wyattau.com/chemistry"}, {"name": "Solid State", "url": "https://cbse.wyattau.com/chemistry/solid-state"}, {"name": "01 Crystal Structure", "url": "https://cbse.wyattau.com/chemistry/solid-state/01-crystal-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Chemistry", "url": "https://cbse.wyattau.com/chemistry"}, {"name": "Solid State", "url": "https://cbse.wyattau.com/chemistry/solid-state"}, {"name": "01 Crystal Structure", "url": "https://cbse.wyattau.com/chemistry/solid-state/crystal-structure"}]
 }
 </script>
 
@@ -5994,7 +5994,7 @@ Solid state chemistry is fundamental to materials science, metallurgy, semicondu
 - **Practice:** Practice problems for revision.
 ## See also
 
-- [Crystal structure](/chemistry/solid-state/01-crystal-structure/)
+- [Crystal structure](/chemistry/solid-state/crystal-structure/)
 
 ---
 
@@ -6152,7 +6152,7 @@ Solutions are mixtures where solute particles disperse evenly through a solvent.
 
 ## Cross-References
 
-- [Colligative Properties](/chemistry/solutions/01-colligative-properties/) -- detailed colligative property calculations
+- [Colligative Properties](/chemistry/solutions/colligative-properties/) -- detailed colligative property calculations
 - [Chemical Kinetics](https://chemistry.wyattau.com/1-physical-chemistry/chemical-kinetics/) -- concentration effects on reaction rates
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- kinetic theory of gases
 
@@ -6615,7 +6615,7 @@ The identity $\sin^{-1}x + \cos^{-1}x = \pi/2$ is extremely useful for convertin
 - Calculus -- Differentiation and integration of inverse trigonometric functions are key applications in calculus.
 ## See also
 
-- [Types of relations](/mathematics/relations-functions/01-types-of-relations/)
+- [Types of relations](/mathematics/relations-functions/types-of-relations/)
 - [Relations and Functions](/mathematics/relations-functions/)
 
 ---
@@ -7113,8 +7113,8 @@ A derivative measures how fast something changes at a single instant. Think of i
 
 ## Cross-References
 
-- [Integrals](https://ap.wyattau.com/maths/3-integrals/3_integrals/) -- the reverse of differentiation
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- linear algebra foundations
+- [Integrals](https://ap.wyattau.com/maths/3-integrals/integrals/) -- the reverse of differentiation
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- linear algebra foundations
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- applications of derivatives in mechanics
 
 ## Common Mistakes
@@ -7760,8 +7760,8 @@ Integration is the reverse of differentiation -- if a derivative gives you the r
 
 ## Cross-References
 
-- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/2_derivatives/) -- differentiation rules and chain rule
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- linear algebra and systems
+- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/derivatives/) -- differentiation rules and chain rule
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- linear algebra and systems
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- work as integral of force, and area under curves
 
 ## Common Mistakes
@@ -8128,8 +8128,8 @@ Matrices are rectangular arrays that compactly represent systems of linear equat
 
 ## Cross-References
 
-- [Matrix Operations](/mathematics/matrices/01-matrix-operations/) -- multiplication, determinant, and inverse
-- [Types of Relations](/mathematics/relations-functions/01-types-of-relations/) -- set theory foundations
+- [Matrix Operations](/mathematics/matrices/matrix-operations/) -- multiplication, determinant, and inverse
+- [Types of Relations](/mathematics/relations-functions/types-of-relations/) -- set theory foundations
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- vectors and coordinate systems
 
 ## Common Mistakes
@@ -8621,20 +8621,20 @@ Students sometimes compute $(f \circ g)(x)$ as $f(x) \cdot g(x)$ instead of $f(g
 - Calculus -- Derivatives measure rates of change of functions, connecting function theory to differential calculus.
 ## See also
 
-- [Types of relations](/mathematics/relations-functions/01-types-of-relations/)
+- [Types of relations](/mathematics/relations-functions/types-of-relations/)
 - [Inverse Trigonometric Functions](/mathematics/-inverse-trig/)
 
 ---
 
 ## Matrix Operations
-URL: https://cbse.wyattau.com/mathematics/matrices/01-matrix-operations/
+URL: https://cbse.wyattau.com/mathematics/matrices/matrix-operations/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Mathematics", "url": "https://cbse.wyattau.com/mathematics"}, {"name": "Matrices", "url": "https://cbse.wyattau.com/mathematics/matrices"}, {"name": "01 Matrix Operations", "url": "https://cbse.wyattau.com/mathematics/matrices/01-matrix-operations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Mathematics", "url": "https://cbse.wyattau.com/mathematics"}, {"name": "Matrices", "url": "https://cbse.wyattau.com/mathematics/matrices"}, {"name": "01 Matrix Operations", "url": "https://cbse.wyattau.com/mathematics/matrices/matrix-operations"}]
 }
 </script>
 
@@ -8778,8 +8778,8 @@ A matrix has an inverse only if its determinant is non-zero. Students sometimes 
 
 ## Cross-References
 
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- broader matrix theory and properties
-- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/2_derivatives/) -- calculus foundations
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- broader matrix theory and properties
+- [Derivatives](https://ap.wyattau.com/maths/2-derivatives/derivatives/) -- calculus foundations
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- vectors and coordinate transformations
 
 ## See also
@@ -8789,14 +8789,14 @@ A matrix has an inverse only if its determinant is non-zero. Students sometimes 
 ---
 
 ## Types Of Relations
-URL: https://cbse.wyattau.com/mathematics/relations-functions/01-types-of-relations/
+URL: https://cbse.wyattau.com/mathematics/relations-functions/types-of-relations/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Mathematics", "url": "https://cbse.wyattau.com/mathematics"}, {"name": "Relations Functions", "url": "https://cbse.wyattau.com/mathematics/relations-functions"}, {"name": "01 Types Of Relations", "url": "https://cbse.wyattau.com/mathematics/relations-functions/01-types-of-relations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Mathematics", "url": "https://cbse.wyattau.com/mathematics"}, {"name": "Relations Functions", "url": "https://cbse.wyattau.com/mathematics/relations-functions"}, {"name": "01 Types Of Relations", "url": "https://cbse.wyattau.com/mathematics/relations-functions/types-of-relations"}]
 }
 </script>
 
@@ -8950,7 +8950,7 @@ Relations are rules that connect elements from one set to another. A relation on
 
 ## Cross-References
 
-- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/02-matrices/) -- matrices as representations of relations
+- [Matrices](https://alevel.wyattau.com/further-maths/pure-mathematics/matrices/) -- matrices as representations of relations
 - [CBSE Mathematics](https://ib.wyattau.com/maths/maths/) -- sets, functions, and algebra
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- symmetry and conservation laws
 
@@ -8966,14 +8966,14 @@ Relations are rules that connect elements from one set to another. A relation on
 ---
 
 ## Electric Charge
-URL: https://cbse.wyattau.com/physics/electrostatics/01-electric-charge/
+URL: https://cbse.wyattau.com/physics/electrostatics/electric-charge/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Electrostatics", "url": "https://cbse.wyattau.com/physics/electrostatics"}, {"name": "01 Electric Charge", "url": "https://cbse.wyattau.com/physics/electrostatics/01-electric-charge"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Electrostatics", "url": "https://cbse.wyattau.com/physics/electrostatics"}, {"name": "01 Electric Charge", "url": "https://cbse.wyattau.com/physics/electrostatics/electric-charge"}]
 }
 </script>
 
@@ -9072,7 +9072,7 @@ The third charge should be placed at $x = 1.2$ m from the origin.
 
 ## Cross-References
 
-- **[Electric Field (02-electric-field)](/physics/electrostatics/02-electric-field/):** Charges create electric fields, which exert forces on other charges, connecting charge to the field concept.
+- **[Electric Field (02-electric-field)](/physics/electrostatics/electric-field/):** Charges create electric fields, which exert forces on other charges, connecting charge to the field concept.
 - **Current Electricity:** Electric current is the flow of charge, understanding charge is the first step to understanding circuits.
 - **Electrostatics:** The broader topic that uses Coulomb's law to calculate fields, potentials, and forces from charge distributions.
 - **Atoms and Nuclei (Physics):** Atomic structure depends on the electrostatic attraction between the positively charged nucleus and negatively charged electrons.
@@ -9123,14 +9123,14 @@ The third charge should be placed at $x = 1.2$ m from the origin.
 ---
 
 ## Electric Field
-URL: https://cbse.wyattau.com/physics/electrostatics/02-electric-field/
+URL: https://cbse.wyattau.com/physics/electrostatics/electric-field/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Electrostatics", "url": "https://cbse.wyattau.com/physics/electrostatics"}, {"name": "02 Electric Field", "url": "https://cbse.wyattau.com/physics/electrostatics/02-electric-field"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Electrostatics", "url": "https://cbse.wyattau.com/physics/electrostatics"}, {"name": "02 Electric Field", "url": "https://cbse.wyattau.com/physics/electrostatics/electric-field"}]
 }
 </script>
 
@@ -9319,7 +9319,7 @@ In electrostatic equilibrium, the electric field inside a conductor is always ze
 
 ## Cross-References
 
-- **[Electric Charge (01-electric-charge)](/physics/electrostatics/01-electric-charge/):** Electric fields are created by charges, understanding Coulomb's law is prerequisite to understanding field calculations.
+- **[Electric Charge (01-electric-charge)](/physics/electrostatics/electric-charge/):** Electric fields are created by charges, understanding Coulomb's law is prerequisite to understanding field calculations.
 - **Electrostatics:** Gauss's law and electric potential are closely linked to the electric field concept.
 - **Current Electricity:** Electric fields drive current through conductors, connecting static fields to dynamic flow.
 - **Magnetic Effects:** Moving charges produce magnetic fields, extending the electric field concept to magnetism.
@@ -10343,8 +10343,8 @@ When dielectrics or plate separations change, students often treat capacitors as
 - Modern Physics -- Atomic structure depends on electrostatic attraction between nucleus and electrons, connecting macroscopic charge behaviour to quantum models.
 ## See also
 
-- [Electric charge](/physics/electrostatics/01-electric-charge/)
-- [Electric field](/physics/electrostatics/02-electric-field/)
+- [Electric charge](/physics/electrostatics/electric-charge/)
+- [Electric field](/physics/electrostatics/electric-field/)
 
 ---
 
@@ -10700,9 +10700,9 @@ Mechanics forms the foundation of all physics. Understanding Newton's laws, ener
 - **Using rotational kinetic energy without the correct moment of inertia:** The moment of inertia depends on geometry (solid disk $\frac{1}{2}mr^2$, thin ring $mr^2$, etc.). Using the wrong formula gives incorrect rotational energy values.
 ## See also
 
-- [Laws Of Motion](/physics/mechanics/01-laws-of-motion/)
-- [Work energy power](/physics/mechanics/02-work-energy-power/)
-- [Rotational motion](/physics/mechanics/03-rotational-motion/)
+- [Laws Of Motion](/physics/mechanics/laws-of-motion/)
+- [Work energy power](/physics/mechanics/work-energy-power/)
+- [Rotational motion](/physics/mechanics/rotational-motion/)
 
 ---
 
@@ -11097,14 +11097,14 @@ $$
 ---
 
 ## Laws Of Motion
-URL: https://cbse.wyattau.com/physics/mechanics/01-laws-of-motion/
+URL: https://cbse.wyattau.com/physics/mechanics/laws-of-motion/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "01 Laws Of Motion", "url": "https://cbse.wyattau.com/physics/mechanics/01-laws-of-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "01 Laws Of Motion", "url": "https://cbse.wyattau.com/physics/mechanics/laws-of-motion"}]
 }
 </script>
 
@@ -11316,26 +11316,26 @@ On an inclined plane at angle $\theta$, the component of weight along the inclin
 
 ## Cross-References
 
-- [Work, Energy, and Power](/physics/mechanics/02-work-energy-power/) -- The work-energy theorem provides an alternative formulation of Newton's second law in terms of energy.
-- [Rotational Motion](/physics/mechanics/03-rotational-motion/) -- Newton's second law extends to rotational dynamics through torque and angular acceleration.
+- [Work, Energy, and Power](/physics/mechanics/work-energy-power/) -- The work-energy theorem provides an alternative formulation of Newton's second law in terms of energy.
+- [Rotational Motion](/physics/mechanics/rotational-motion/) -- Newton's second law extends to rotational dynamics through torque and angular acceleration.
 - Gravitation -- Gravitational force is an application of Newton's law of universal gravitation combined with the second law.
 
 ## Related in this track
 
-- [Rotational motion](/physics/mechanics/03-rotational-motion/)
-- [Work energy power](/physics/mechanics/02-work-energy-power/)
+- [Rotational motion](/physics/mechanics/rotational-motion/)
+- [Work energy power](/physics/mechanics/work-energy-power/)
 
 ---
 
 ## Rotational Motion
-URL: https://cbse.wyattau.com/physics/mechanics/03-rotational-motion/
+URL: https://cbse.wyattau.com/physics/mechanics/rotational-motion/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "03 Rotational Motion", "url": "https://cbse.wyattau.com/physics/mechanics/03-rotational-motion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "03 Rotational Motion", "url": "https://cbse.wyattau.com/physics/mechanics/rotational-motion"}]
 }
 </script>
 
@@ -11550,20 +11550,20 @@ Angular momentum is conserved only when the net external torque is zero. Student
 
 ## Related in this track
 
-- [Newton's Laws of Motion](/physics/mechanics/01-laws-of-motion/)
-- [Work energy power](/physics/mechanics/02-work-energy-power/)
+- [Newton's Laws of Motion](/physics/mechanics/laws-of-motion/)
+- [Work energy power](/physics/mechanics/work-energy-power/)
 
 ---
 
 ## Work Energy Power
-URL: https://cbse.wyattau.com/physics/mechanics/02-work-energy-power/
+URL: https://cbse.wyattau.com/physics/mechanics/work-energy-power/
 
 <!-- Breadcrumb Schema for SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "02 Work Energy Power", "url": "https://cbse.wyattau.com/physics/mechanics/02-work-energy-power"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "cbse", "url": "https://cbse.wyattau.com"}, {"name": "Physics", "url": "https://cbse.wyattau.com/physics"}, {"name": "Mechanics", "url": "https://cbse.wyattau.com/physics/mechanics"}, {"name": "02 Work Energy Power", "url": "https://cbse.wyattau.com/physics/mechanics/work-energy-power"}]
 }
 </script>
 
@@ -11776,11 +11776,11 @@ Instantaneous power is $P = \vec{F} \cdot \vec{v}$ (force times velocity at that
 
 ## Cross-References
 
-- [Laws of Motion](/physics/mechanics/01-laws-of-motion/) -- The work-energy theorem connects Newton's second law to energy methods, providing an alternative approach to dynamics problems.
-- [Rotational Motion](/physics/mechanics/03-rotational-motion/) -- Rotational kinetic energy and work done by torque extend energy concepts to rotational systems.
+- [Laws of Motion](/physics/mechanics/laws-of-motion/) -- The work-energy theorem connects Newton's second law to energy methods, providing an alternative approach to dynamics problems.
+- [Rotational Motion](/physics/mechanics/rotational-motion/) -- Rotational kinetic energy and work done by torque extend energy concepts to rotational systems.
 - Electrostatics -- Electric potential energy applies the work-energy framework to charges in electric fields.
 
 ## Related in this track
 
-- [Newton's Laws of Motion](/physics/mechanics/01-laws-of-motion/)
-- [Rotational motion](/physics/mechanics/03-rotational-motion/)
+- [Newton's Laws of Motion](/physics/mechanics/laws-of-motion/)
+- [Rotational motion](/physics/mechanics/rotational-motion/)

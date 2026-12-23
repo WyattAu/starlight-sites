@@ -13,7 +13,7 @@ This section covers literary analysis, language techniques, and critical writing
 
 ## Topics
 
-- [1_rhetorical Analysis](/english/1-rhetorical-analysis/1_rhetorical-analysis/)
+- [1_rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/)
 
 ## Learning Objectives
 

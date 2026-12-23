@@ -13,7 +13,7 @@ description: "Twisted pair (UTP, STP), coaxial cable, fibre optic. Comprehensive
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "2_physical Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/2_physical-layer"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "3 Computer Networks", "url": "https://computer-science.wyattau.com/3-computer-networks"}, {"name": "2_physical Layer", "url": "https://computer-science.wyattau.com/3-computer-networks/physical-layer"}]
 }
 </script>
 
@@ -214,12 +214,12 @@ Transitions for clock recovery, preventing long runs of identical bits.
 ## See Also
 
 - [Computer Networks](./)
-- [Network Layer](/3-computer-networks/4_network-layer/)
-- [Transport Layer](/3-computer-networks/5_transport-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)
+- [Transport Layer](/3-computer-networks/transport-layer/)
 
 ## Related in this track
 
-- [Application Layer](/3-computer-networks/6_application-layer/)
-- [Computer Networks (Advanced)](/3-computer-networks/9_computer-networks-advanced/)
-- [Data Link Layer](/3-computer-networks/3_data-link-layer/)
-- [Network Layer](/3-computer-networks/4_network-layer/)
+- [Application Layer](/3-computer-networks/application-layer/)
+- [Computer Networks (Advanced)](/3-computer-networks/computer-networks-advanced/)
+- [Data Link Layer](/3-computer-networks/data-link-layer/)
+- [Network Layer](/3-computer-networks/network-layer/)

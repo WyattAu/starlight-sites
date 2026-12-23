@@ -1062,7 +1062,7 @@ Strategy is like a game plan in sports. You would not enter a basketball game wi
 ## Cross-References
 
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Core algebraic concepts including sets, logic, and inequalities tested in gaokao
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - Fundamental function types and transformations that underpin many exam problems
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Fundamental function types and transformations that underpin many exam problems
 - [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Essential inorganic chemistry topics including equilibrium and electrochemistry
 
 ## Related in this track
@@ -1566,7 +1566,7 @@ In a galvanic cell, oxidation occurs at the anode and reduction at the cathode. 
 ## Cross-References
 
 - [Organic Chemistry](https://hsc.wyattau.com/chemistry/organic/) - Organic reaction types and functional group conversions that complement inorganic principles
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - How equilibrium constants and rate equations use function concepts
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - How equilibrium constants and rate equations use function concepts
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Algebraic manipulation skills needed for stoichiometry and concentration calculations
 
 ---
@@ -1972,7 +1972,7 @@ Functional groups are like personality traits. An alcohol group is like someone 
 ## Cross-References
 
 - [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Inorganic reaction principles that provide context for organic reaction mechanisms
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - Mathematical modeling of reaction rates and yield in organic synthesis
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Mathematical modeling of reaction rates and yield in organic synthesis
 - [English Reading](/chinese/reading/) - Reading comprehension strategies that help analyze complex chemistry problems
 
 ## Common Mistakes
@@ -2409,7 +2409,7 @@ In poetry appreciation questions, students sometimes identify the technique (e.g
 ## Cross-References
 
 - [Chinese Writing](/chinese/writing/) - Writing techniques that complement reading comprehension skills
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - Logical thinking patterns shared between literary analysis and mathematical reasoning
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Logical thinking patterns shared between literary analysis and mathematical reasoning
 - [English Reading](/chinese/reading/) - Cross-language reading strategies applicable to both Chinese and English comprehension
 
 ---
@@ -4307,7 +4307,7 @@ Functions are like machines in a factory. You put raw materials in (input), the 
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - How algebraic manipulation underpins function analysis and equation solving
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - How algebraic manipulation underpins function analysis and equation solving
 - [Geometry](https://sat.wyattau.com/mathematics/geometry/) - Coordinate geometry that connects algebraic and geometric reasoning
 - [Chinese Reading](/chinese/reading/) - Logical reasoning skills that support mathematical proof writing
 
@@ -5046,7 +5046,7 @@ Coordinate geometry is like GPS navigation. The coordinate plane is your map, an
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - How coordinate geometry uses function concepts for curve analysis
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - How coordinate geometry uses function concepts for curve analysis
 - [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Algebraic vector operations that form the basis of geometric proofs
 - [Organic Chemistry](https://hsc.wyattau.com/chemistry/organic/) - Molecular geometry and spatial reasoning that parallels geometric thinking
 
@@ -5955,7 +5955,7 @@ Motion is like a story with chapters. Velocity tells you how fast the story is m
 
 - [Electricity](/physics/electricity/) - Electromagnetic forces and circuits that extend classical mechanics into electrical domains
 - [Optics](/physics/optics/) - Wave optics and geometric optics that apply mechanical principles to light propagation
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/) - Mathematical functions used to model motion, energy, and force relationships
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Mathematical functions used to model motion, energy, and force relationships
 
 ## Related in this track
 

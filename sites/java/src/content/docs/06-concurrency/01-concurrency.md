@@ -11,7 +11,7 @@ categories: ["java"]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "06 Concurrency", "url": "https://java.wyattau.com/06-concurrency"}, {"name": "01 Concurrency", "url": "https://java.wyattau.com/06-concurrency/01-concurrency"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "java", "url": "https://java.wyattau.com"}, {"name": "06 Concurrency", "url": "https://java.wyattau.com/06-concurrency"}, {"name": "01 Concurrency", "url": "https://java.wyattau.com/06-concurrency/concurrency"}]
 }
 </script>
 
@@ -1249,7 +1249,7 @@ Concurrency is about managing multiple tasks that may execute interleaved on a s
 
 ## Cross-References
 
-- [Concurrency Deep Dive](/06-concurrency/02-concurrency-deep-dive/) -- locks, atomics, and ForkJoin
-- [Virtual Threads and Structured Concurrency](/08-modern-java/02-virtual-threads-structured-concurrency/) -- Project Loom
-- [Collections Framework](/04-collections/01-collections-framework/) -- ConcurrentHashMap and thread-safe collections
+- [Concurrency Deep Dive](/06-concurrency/concurrency-deep-dive/) -- locks, atomics, and ForkJoin
+- [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/) -- Project Loom
+- [Collections Framework](/04-collections/collections-framework/) -- ConcurrentHashMap and thread-safe collections
 :::

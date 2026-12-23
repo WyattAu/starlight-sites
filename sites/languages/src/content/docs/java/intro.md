@@ -116,11 +116,11 @@ Java is the language of "write once, run anywhere." It compiles to bytecode that
 ## Cross-References
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/)
-- [Classes](https://java.wyattau.com/03-object-oriented/01-classes/)
-- [Collections Framework](https://java.wyattau.com/04-collections/01-collections-framework/)
+- [Classes](https://java.wyattau.com/03-object-oriented/classes/)
+- [Collections Framework](https://java.wyattau.com/04-collections/collections-framework/)
 
 ## See also
 
-- [Introduction to Dart & Flutter](/dart/01-intro/)
-- [Introduction to Elixir](/elixir/00-intro/1_elixir-intro/)
+- [Introduction to Dart & Flutter](/dart/intro/)
+- [Introduction to Elixir](/elixir/00-intro/elixir-intro/)
 - [Introduction to Go](/go/intro/)

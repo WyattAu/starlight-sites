@@ -13,7 +13,7 @@ description: "Divide the array in half, recursively sort each half, then merge. 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "3_sorting Algorithms", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/3_sorting-algorithms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "computer-science", "url": "https://computer-science.wyattau.com"}, {"name": "2 Algorithms And Data Structures", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures"}, {"name": "3_sorting Algorithms", "url": "https://computer-science.wyattau.com/2-algorithms-and-data-structures/sorting-algorithms"}]
 }
 </script>
 
@@ -282,15 +282,15 @@ Sorting is arranging data in a specific order. It is one of the most studied pro
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Data Structures](/2-algorithms-and-data-structures/2_fundamental-data-structures/)
-- [Dynamic Programming](/2-algorithms-and-data-structures/5_dynamic-programming/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Data Structures](/2-algorithms-and-data-structures/fundamental-data-structures/)
+- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/)
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Related in this track
 
-- [Advanced Topics](/2-algorithms-and-data-structures/6_advanced-topics/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm-analysis/)
-- [Algorithm Analysis](/2-algorithms-and-data-structures/1_algorithm_analysis/)
-- [Algorithms (Advanced)](/2-algorithms-and-data-structures/9_algorithms-advanced/)
+- [Advanced Topics](/2-algorithms-and-data-structures/advanced-topics/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/)
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm_analysis/)
+- [Algorithms (Advanced)](/2-algorithms-and-data-structures/algorithms-advanced/)

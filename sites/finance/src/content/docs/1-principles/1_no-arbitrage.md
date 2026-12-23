@@ -12,7 +12,7 @@ description: "The no-arbitrage principle stated precisely, the law of one price 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "1 Principles", "url": "https://finance.wyattau.com/1-principles"}, {"name": "No-Arbitrage and the Law of One Price", "url": "https://finance.wyattau.com/1-principles/1_no-arbitrage"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "1 Principles", "url": "https://finance.wyattau.com/1-principles"}, {"name": "No-Arbitrage and the Law of One Price", "url": "https://finance.wyattau.com/1-principles/no-arbitrage"}]
 }
 </script>
 

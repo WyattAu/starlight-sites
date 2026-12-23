@@ -16,7 +16,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "02 Demand Supply And Equilibrium", "url": "https://alevel.wyattau.com/economics/microeconomics/02-demand-supply-and-equilibrium"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "alevel", "url": "https://alevel.wyattau.com"}, {"name": "Economics", "url": "https://alevel.wyattau.com/economics"}, {"name": "Microeconomics", "url": "https://alevel.wyattau.com/economics/microeconomics"}, {"name": "02 Demand Supply And Equilibrium", "url": "https://alevel.wyattau.com/economics/microeconomics/demand-supply-and-equilibrium"}]
 }
 </script>
 
@@ -385,7 +385,7 @@ Where $P_s(Q)$ is the inverse supply function.
 
 ## Related in this track
 
-- [Distribution of Income](/economics/microeconomics/06-distribution-of-income/)
-- [Labour Markets](/economics/microeconomics/05-labour-markets/)
-- [Market Failure](/economics/microeconomics/03-market-failure/)
-- [The Economic Problem](/economics/microeconomics/01-the-economic-problem/)
+- [Distribution of Income](/economics/microeconomics/distribution-of-income/)
+- [Labour Markets](/economics/microeconomics/labour-markets/)
+- [Market Failure](/economics/microeconomics/market-failure/)
+- [The Economic Problem](/economics/microeconomics/the-economic-problem/)

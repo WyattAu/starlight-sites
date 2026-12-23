@@ -14,7 +14,7 @@ categories:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -153,7 +153,7 @@ layers which specifies standards for physical communication and virtual communic
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -203,7 +203,7 @@ layers which specifies standards for physical communication and virtual communic
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -305,7 +305,7 @@ DHCP automatically assigns IP addresses to devices on a network.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -349,7 +349,7 @@ DHCP automatically assigns IP addresses to devices on a network.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -384,7 +384,7 @@ DHCP automatically assigns IP addresses to devices on a network.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -434,7 +434,7 @@ authorised parties with the correct key can decrypt the data.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -481,7 +481,7 @@ at the destination using sequence numbers.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -544,7 +544,7 @@ A UDP datagram is much simpler than TCP:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -592,7 +592,7 @@ subnets.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -631,7 +631,7 @@ subnets.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/1_networks"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Computer Science", "url": "https://ib.wyattau.com/computer-science"}, {"name": "3 Networks", "url": "https://ib.wyattau.com/computer-science/3-networks"}, {"name": "1_networks", "url": "https://ib.wyattau.com/computer-science/3-networks/networks"}]
 }
 </script>
 
@@ -795,8 +795,8 @@ Encryption with the speed of symmetric encryption.
 | Topic      | Site       | Link                                                                                                      |
 | ---------- | ---------- | --------------------------------------------------------------------------------------------------------- |
 | [Networks] | A-Level    | [View](https://alevel-sciences.wyattau.com/docs/alevel/computer-science/networks/01-network-fundamentals) |
-| [Networks] | IB         | [View](https://ib.wyattau.com/computer-science/3-networks/1_networks/)                             |
-| [Networks] | DSE        | [View](https://dse.wyattau.com/ict/4-networking-and-internet/1_internet-and-data-communications/) |
+| [Networks] | IB         | [View](https://ib.wyattau.com/computer-science/3-networks/networks/)                             |
+| [Networks] | DSE        | [View](https://dse.wyattau.com/ict/4-networking-and-internet/internet-and-data-communications/) |
 | [Networks] | University | [View](https://computer-science.wyattau.com/)             |
 
 </div>

@@ -12,7 +12,7 @@ categories: [ib-economics]
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "3 International Economics", "url": "https://ib.wyattau.com/economics/3-international-economics"}, {"name": "3 Balance Of Payments", "url": "https://ib.wyattau.com/economics/3-international-economics/3-balance-of-payments"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "ib", "url": "https://ib.wyattau.com"}, {"name": "Economics", "url": "https://ib.wyattau.com/economics"}, {"name": "3 International Economics", "url": "https://ib.wyattau.com/economics/3-international-economics"}, {"name": "3 Balance Of Payments", "url": "https://ib.wyattau.com/economics/3-international-economics/balance-of-payments"}]
 }
 </script>
 
@@ -597,10 +597,10 @@ Empirical estimates of $\beta$ are mixed:
 ## See Also
 
 - [International Economics](./)
-- [International Trade](/economics/3-international-economics/1-trade/)
-- [Exchange Rates](/economics/3-international-economics/2-exchange-rates/)
+- [International Trade](/economics/3-international-economics/trade/)
+- [Exchange Rates](/economics/3-international-economics/exchange-rates/)
 
 ## Related in this track
 
-- [Exchange Rates](/economics/3-international-economics/2-exchange-rates/)
-- [International Trade](/economics/3-international-economics/1-trade/)
+- [Exchange Rates](/economics/3-international-economics/exchange-rates/)
+- [International Trade](/economics/3-international-economics/trade/)
