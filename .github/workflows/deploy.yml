@@ -1005,10 +1005,38 @@ jobs:
           echo "- **KV Namespace**: WYATTSNOTES-SEARCH" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
 
+  # Post-deploy deep-URL smoke (the 404 the reader would hit is caught here).
+  # Runs after the full rollout: samples real routes per deployed site (root,
+  # hub, first doc, newest doc, one mid doc) and verifies each against
+  # production. 404 = hard fail (the page exists in source -- a deploy or
+  # routing fault). 429/5xx = inconclusive, warn only (throttling must never
+  # block the fleet -- see the freshness check's 429 rationale).
+  smoke-urls:
+    needs: [resolve-sites, deploy-rollout]
+    if: >-
+      always() &&
+      needs.resolve-sites.result == 'success' &&
+      needs.deploy-rollout.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Smoke the deep URLs of every deployed site
+        env:
+          ROLLOUT_MATRIX: ${{ needs.resolve-sites.outputs.rollout }}
+        run: node scripts/smoke-deep-urls.mjs --matrix-env ROLLOUT_MATRIX
+
   mark-good:
     # ADR-014: on a fully successful deploy, move the last-good-deploy tag.
     # rollback.yml (manual or auto-triggered) redeploys this commit.
-    needs: [deploy-canary, deploy-rollout, deploy-landing, update-search-index]
+    # smoke-urls is in the chain: a deploy that ships a 404ing route is NOT
+    # good -- the tag stays at the previous commit so rollback targets it.
+    needs: [deploy-canary, deploy-rollout, deploy-landing, update-search-index, smoke-urls]
     if: success() && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 3
@@ -1058,7 +1086,7 @@ jobs:
           fi
 
   summary:
-    needs: [deploy-canary, deploy-rollout, deploy-landing, update-search-index, mark-good, rollback-on-failure]
+    needs: [deploy-canary, deploy-rollout, deploy-landing, update-search-index, mark-good, rollback-on-failure, smoke-urls]
     runs-on: ubuntu-latest
     if: always()
     steps:
@@ -1070,6 +1098,7 @@ jobs:
           echo "|-----------|--------|" >> $GITHUB_STEP_SUMMARY
           echo "| Canary wave (2 sites) | ${{ needs.deploy-canary.result }} |" >> $GITHUB_STEP_SUMMARY
           echo "| Rollout wave (43 sites) | ${{ needs.deploy-rollout.result }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| Deep-URL smoke | ${{ needs.smoke-urls.result }} |" >> $GITHUB_STEP_SUMMARY
           echo "| Landing | ${{ needs.deploy-landing.result }} |" >> $GITHUB_STEP_SUMMARY
           echo "| Search Index | ${{ needs.update-search-index.result }} |" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY

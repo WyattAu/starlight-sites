@@ -93,6 +93,10 @@ jobs:
         continue-on-error: true
         run: node --max-old-space-size=1024 scripts/lint-link-graph.js
 
+      - name: Hub coverage (advisory -- per-track hub drift worklist; promote to --fail-strict after cleanup)
+        continue-on-error: true
+        run: node scripts/hub-coverage.mjs
+
       - name: Boilerplate fingerprint (advisory -- de-boilerplating worklist)
         continue-on-error: true
         run: node scripts/lint-boilerplate.js
