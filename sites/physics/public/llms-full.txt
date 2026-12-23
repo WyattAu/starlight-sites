@@ -3200,6 +3200,39 @@ graph TD
 12. [Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/)
 13. [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
 
+## Suggested reading order
+
+The contents above are a catalogue, not a teaching order: the enrichment
+chapters on variational calculus and drag sit at the end of the numbering
+but belong at specific points in the sequence. Read in this order:
+
+1. [Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/) -- retunes forces, energy, and momentum into the vector language every later chapter assumes.
+2. [Calculus of Variations](/1-classical-mechanics/18_calculus-of-variations/) -- the mathematics behind the least-action principle: what it means to differentiate a functional.
+3. [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/) -- how to choose coordinates so constraints vanish from the problem instead of complicating it.
+4. [Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/) -- the central method of the track: write the Lagrangian, apply Euler-Lagrange, read off the motion.
+5. [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/) -- the same mechanics in phase space; the formulation quantum mechanics and statistical mechanics inherit directly.
+6. [Noether's Theorem and Conservation Laws](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/) -- the organising insight of the whole site: every continuous symmetry yields a conserved quantity.
+7. [Central Force Problems](/1-classical-mechanics/6_central-force-problems/) -- Kepler orbits and scattering: the conservation laws put to work on real problems.
+8. [Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/) -- linearisation about equilibrium, and the normal-mode idea that returns in tracks 5 and 6.
+9. [Rigid Body Dynamics](/1-classical-mechanics/8_rigid-body-dynamics/) -- rotations done properly: the inertia tensor and Euler's equations.
+10. [Problem Set](/1-classical-mechanics/9_problem-set/) -- the checkpoint: the chapters below assume the core is yours, so attempt these first.
+11. [Rigid Body Dynamics: Advanced Topics](/1-classical-mechanics/10_rigid-body-dynamics-advanced-topics/) -- tops, Euler angles, and the subtleties of rotation at depth.
+12. [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/) -- canonical transformations and Hamilton-Jacobi theory: the classical end of the bridge to quantum mechanics.
+13. [Symplectic Structure and KAM Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/) -- the geometry underneath Hamiltonian mechanics, and why nearly-integrable systems stay stable.
+14. [Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/) -- where linearisation fails: fixed points, limit cycles, and sensitivity to initial conditions.
+15. [Drag and Air Resistance](/1-classical-mechanics/17_drag-and-air-resistance/) -- the non-conservative reality: quadratic drag, terminal velocity, and what friction does to the energy ledger.
+16. [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/) -- the Lagrangian method promoted from particles to fields: the on-ramp to electromagnetism and the Standard Model.
+
+The [flashcard deck](/1-classical-mechanics/14_flashcards-classical-mechanics/) and [practice set](/1-classical-mechanics/15_practice-classical-mechanics/) pair with the problem set for spaced-repetition retention.
+
+## What you will be able to do
+
+- Derive the Euler-Lagrange equations and apply them to constrained systems (beads on wires, pendulums on moving supports) without hand-added fictitious forces.
+- Move between the Lagrangian and Hamiltonian pictures, and read qualitative behaviour -- stability, conserved quantities -- off phase space.
+- Take a symmetry and return its conservation law with Noether's theorem, identifying which symmetry is responsible for which conserved quantity in a given system.
+- Reduce the Kepler problem to an effective one-dimensional radial equation, classify its orbits, and compute scattering in central potentials.
+- Linearise about equilibrium to extract normal modes and frequencies, and handle rigid-body rotation with the inertia tensor.
+
 ## Overview
 
 University-level classical mechanics notes covering Lagrangian, Hamiltonian, and advanced topics.
@@ -3212,6 +3245,8 @@ University-level classical mechanics notes covering Lagrangian, Hamiltonian, and
 - **Rigid Body Dynamics**: Rotations, inertia tensor, Euler equations. Rotational motion requires tensor mathematics, the inertia tensor relates angular velocity to angular momentum.
 
 ## Prerequisites
+
+Multivariable calculus, ordinary differential equations, and introductory Newtonian mechanics -- this track reconstructs mechanics, so arrive fluent in the computational version. If you would rather be taught than look up, the guided course's stages A to D ([start here](/course/)) cover the same ground with dependencies enforced.
 
 - Newtonian mechanics (forces, energy, momentum)
 - Multivariable calculus (partial derivatives, integrals)
@@ -9100,6 +9135,42 @@ graph TD
 19. [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/)
 20. [Thermodynamics of Information Processing](/2-thermal-physics/20_thermodynamics-of-information-processing/)
 
+## Suggested reading order
+
+The numbering above is a catalogue, not a teaching order -- the ensemble
+foundations sit in its second half. Read in this order:
+
+1. [The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/) -- the empirical core: temperature, energy, entropy, and the second law, before any statistics.
+2. [Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/) -- the bridge: microstates, entropy as counting, and the partition function that encodes everything.
+3. [Microcanonical Ensemble](/2-thermal-physics/14_microcanonical-ensemble/) -- the ensemble hierarchy from first principles, worked in detail for isolated systems.
+4. [The Grand Canonical Ensemble](/2-thermal-physics/3_the-grand-canonical-ensemble/) -- systems that exchange energy and particles: the most used ensemble in practice.
+5. [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/) -- where quantum statistics collapse into the classical ideal gas.
+6. [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/) -- the first quantum application: electrons in metals and in stars.
+7. [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/) -- the bosonic counterpart: macroscopic occupation of a single state.
+8. [Quantum Statistics in Detail](/2-thermal-physics/15_quantum-statistics-in-detail/) -- the two quantum distributions compared carefully, with complete derivations.
+9. [The Debye Model of Solids](/2-thermal-physics/16_the-debye-model-of-solids/) -- the machinery applied: the heat capacity of real crystals.
+10. [Thermodynamic Response Functions](/2-thermal-physics/17_thermodynamic-response-functions/) -- how the susceptibilities you actually measure encode the state functions.
+11. [Problem Set](/2-thermal-physics/9_problem-set/) -- the checkpoint before the interacting and non-equilibrium material.
+12. [The Ising Model](/2-thermal-physics/6_the-ising-model/) -- the simplest interacting system, and the doorway to everything that follows it.
+13. [Ising Model and Mean-Field Theory](/2-thermal-physics/12_ising-model-and-mean-field-theory/) -- the mean-field approximation worked out on the model you just met.
+14. [Phase Transitions](/2-thermal-physics/10_phase-transitions/) -- the phenomenology: order parameters, critical points, and universality.
+15. [Landau Theory of Phase Transitions](/2-thermal-physics/11_landau-theory-of-phase-transitions/) -- symmetry breaking as the organising principle of transitions.
+16. [Fluctuation-Dissipation Theorem](/2-thermal-physics/13_fluctuation-dissipation-theorem/) -- equilibrium noise and macroscopic response shown to be the same physics.
+17. [Quantum Statistical Mechanics: Advanced Topics](/2-thermal-physics/18_quantum-statistical-mechanics-advanced-topics/) -- the quantum many-body techniques pushed further.
+18. [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/) -- transport outside equilibrium, where the classical theory stops.
+19. [Thermodynamics of Information Processing](/2-thermal-physics/20_thermodynamics-of-information-processing/) -- Landauer's principle and Maxwell's demon: entropy meets computation.
+20. [Thermodynamics and Statistical Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/) -- the synthesis: the whole track in one view.
+
+Read [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/) alongside the problem set -- it is the list of ways the above goes wrong -- and use the [practice set](/2-thermal-physics/22_practice-thermal-physics/) for spaced-repetition retention.
+
+## What you will be able to do
+
+- Derive the Maxwell relations from the state postulates and compute response functions from them.
+- Compute a partition function for a standard system and read temperature, pressure, entropy, and heat capacity off it without new physics.
+- Evaluate the ideal Fermi and Bose gases, and state precisely when the classical limit applies.
+- Sketch a phase diagram with Landau or mean-field theory, naming the symmetry that breaks and the order parameter that tracks it.
+- Connect microscopic fluctuations to measured response with the fluctuation-dissipation theorem.
+
 ## Overview
 
 University-level thermal physics notes covering thermodynamics, statistical mechanics, and phase transitions.
@@ -9112,6 +9183,8 @@ University-level thermal physics notes covering thermodynamics, statistical mech
 - **Advanced Topics**: Fluctuation-dissipation theorem, irreversible thermodynamics. These extend thermodynamics to non-equilibrium systems.
 
 ## Prerequisites
+
+Track 1 through its Lagrangian chapters supplies the microscopic dynamics that statistical mechanics counts; multivariable calculus and basic probability cover the mathematical rest.
 
 - Classical mechanics (Newton's laws, energy, momentum)
 - Multivariable calculus (partial derivatives, integrals)
@@ -20547,6 +20620,37 @@ graph TD
 12. [Special Relativity and Electromagnetism](/3-electromagnetism/12_special-relativity-and-electromagnetism-12/)
 13. [Plasma Physics: Brief Overview](/3-electromagnetism/13_plasma-physics-brief-overview/)
 
+## Suggested reading order
+
+The numbering here can be read in order, but chapter 0 is mandatory
+first -- everything past it consumes its integral theorems. The order
+below is the one that keeps each chapter's context in place:
+
+1. [Vector Analysis](/3-electromagnetism/0_vector-analysis/) -- the whole toolkit (gradient, divergence, curl, and the integral theorems) built before any physics, from scratch.
+2. [Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/) -- the map of the territory: the four equations and what each one claims.
+3. [Electrostatics](/3-electromagnetism/2_electrostatics/) -- Gauss's law and potentials: solving for fields when charges stand still.
+4. [Magnetostatics](/3-electromagnetism/3_magnetostatics/) -- steady currents: Biot-Savart and Ampere, and the duality with electrostatics.
+5. [Electrodynamics](/3-electromagnetism/4_electrodynamics/) -- Faraday's law and the displacement current: fields becoming sources of each other.
+6. [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) -- light derived: the wave equation falls out of the four equations.
+7. [Potentials and Gauge Transformations](/3-electromagnetism/6_potentials-and-gauge-transformations/) -- the freedom inside the potentials: the seed of every modern gauge theory.
+8. [Special Relativity and Electromagnetism](/3-electromagnetism/7_special-relativity-and-electromagnetism/) -- the unification: electricity and magnetism as one field seen from different frames.
+9. [Problem Set](/3-electromagnetism/8_problem-set/) -- the checkpoint before the applications.
+10. [Waveguides and Cavities](/3-electromagnetism/9_waveguides-and-cavities/) -- boundary conditions in metal: how microwaves are confined and shaped.
+11. [Radiation from Accelerating Charges](/3-electromagnetism/10_radiation-from-accelerating-charges/) -- where radiation comes from: the Larmor formula and antenna intuition.
+12. [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/) -- the analytical machinery pushed to greater depth.
+13. [Special Relativity and Electromagnetism](/3-electromagnetism/12_special-relativity-and-electromagnetism-12/) -- a second, deeper pass at the same subject: the field tensor and the covariant formulation.
+14. [Plasma Physics: Brief Overview](/3-electromagnetism/13_plasma-physics-brief-overview/) -- many charges at once: collective behaviour.
+
+The [flashcard deck](/3-electromagnetism/14_flashcards-electromagnetism/) and [practice set](/3-electromagnetism/15_practice-electromagnetism/) pair with the problem set for spaced-repetition retention.
+
+## What you will be able to do
+
+- Compute electrostatic and magnetostatic fields by symmetry (Gauss, Ampere) and by potentials when symmetry fails.
+- Derive the electromagnetic wave equation from Maxwell's equations and say what each equation contributes to it.
+- Solve boundary-value problems in cylindrical and spherical coordinates, including waveguides and cavities.
+- Transform electric and magnetic fields between inertial frames, and explain why Maxwell's equations needed no relativistic repair.
+- Estimate the radiated power of an accelerating charge and connect the result to antenna and scattering physics.
+
 ## Overview
 
 University-level electromagnetism notes covering Maxwell's equations, electrodynamics, and relativity. Electromagnetism is one of the four fundamental forces and is responsible for all electromagnetic phenomena, from the structure of atoms to the behaviour of light and the operation of electronic devices.
@@ -20559,6 +20663,8 @@ University-level electromagnetism notes covering Maxwell's equations, electrodyn
 - **Relativity**: Four-vectors, Lorentz transformations, relativistic electrodynamics. Maxwell's equations are logically relativistic, electricity and magnetism are unified by special relativity. A moving charge produces both electric and magnetic fields.
 
 ## Prerequisites
+
+Bring multivariable calculus and ordinary differential equations; the vector calculus itself is built from scratch in the track's [opening chapter](/3-electromagnetism/0_vector-analysis/), so no prior vector calculus is assumed.
 
 - Vector calculus (divergence, curl, line integrals)
 - Differential equations (ordinary and partial)
@@ -27876,6 +27982,40 @@ graph TD
 22. [Nonlinear Optics](/4-optics-and-waves/22_nonlinear-optics/)
 23. [Computational Imaging and Adaptive Optics](/4-optics-and-waves/23_computational-imaging-and-adaptive-optics/)
 
+## Suggested reading order
+
+The wave chapters come first, the technology chapters last, and the deep
+second treatments in the middle of the numbering slot in after the
+chapters they deepen. Read in this order:
+
+1. [The Wave Equation](/4-optics-and-waves/1_the-wave-equation/) -- the one equation the whole track solves: derivation, solutions, and the superposition principle.
+2. [Electromagnetic Waves](/4-optics-and-waves/2_electromagnetic-waves/) -- light as a solution of Maxwell's equations: transverse, polarised, travelling at c.
+3. [Interference](/4-optics-and-waves/3_interference/) -- superposition made visible: Young's slits, thin films, and the interferometer.
+4. [Diffraction](/4-optics-and-waves/4_diffraction/) -- what apertures do to waves, and the resolution limit that follows.
+5. [Polarization](/4-optics-and-waves/5_polarization/) -- the vector nature of light: Malus's law, birefringence, and wave plates.
+6. [Geometric Optics](/4-optics-and-waves/6_geometric-optics/) -- the short-wavelength limit: lenses, mirrors, and when ray thinking is legal.
+7. [Fourier Optics](/4-optics-and-waves/7_fourier-optics/) -- the diffraction pattern as a Fourier transform of the aperture: the chapter that repays the whole track.
+8. [Coherence](/4-optics-and-waves/8_coherence/) -- when interference actually happens: what "in phase" means over finite bandwidth and finite time.
+9. [Lasers](/4-optics-and-waves/9_lasers/) -- gain, cavities, and threshold: the coherence ideas made into a device.
+10. [Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/) -- exact reflection and transmission amplitudes at an interface: Brewster angles fall out for free.
+11. [Dispersion](/4-optics-and-waves/11_dispersion/) -- frequency-dependent speed: why prisms work and why pulses spread.
+12. [Optical Fibres](/4-optics-and-waves/12_optical-fibres/) -- from total internal reflection to guided modes: dispersion made engineering-critical.
+13. [Problem Set](/4-optics-and-waves/13_problem-set/) -- the checkpoint before the specialised and second-treatment chapters.
+14. [Detailed Diffraction Theory](/4-optics-and-waves/16_detailed-diffraction-theory/) -- Fresnel and Fraunhofer regimes done rigorously.
+15. [Polarisation in Detail](/4-optics-and-waves/17_polarisation-in-detail/) -- chapter 5's vector treatment, taken to full depth.
+16. [Nonlinear Optics](/4-optics-and-waves/22_nonlinear-optics/) -- where the response becomes intensity-dependent: frequency doubling and beyond.
+17. [Computational Imaging and Adaptive Optics](/4-optics-and-waves/23_computational-imaging-and-adaptive-optics/) -- wavefront control and image reconstruction: the modern applications chapter.
+
+The remaining chapters are second treatments of the core: [Fourier Optics](/4-optics-and-waves/14_fourier-optics-10/), [Fourier Optics](/4-optics-and-waves/19_fourier-optics-15/), [Coherence Theory](/4-optics-and-waves/15_coherence-theory/), [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/), and [Lasers](/4-optics-and-waves/21_lasers-17/) deepen chapters 7 to 9 -- read each right after the chapter it extends. [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/) sits next to the problem set, and the [practice set](/4-optics-and-waves/24_practice-optics-waves/) is the spaced-repetition companion.
+
+## What you will be able to do
+
+- Derive the wave equation and predict interference patterns from path differences by superposition.
+- Compute diffraction patterns as Fourier transforms of apertures, and state the resolution limit that follows from them.
+- Apply the Fresnel equations to reflected and transmitted intensities, Brewster angles, and polarisation on reflection.
+- Explain what coherence is, why lasers produce it, and what cavities do to build it.
+- Follow dispersion from pulse spreading into fibre optics, and recognise where nonlinear optics begins.
+
 ## Overview
 
 University-level optics and wave physics notes covering interference, diffraction, and lasers.
@@ -27888,6 +28028,8 @@ University-level optics and wave physics notes covering interference, diffractio
 - **Polarisation**: Malus's law, birefringence, wave plates. Polarisation is the orientation of the electric field vector in electromagnetic waves.
 
 ## Prerequisites
+
+Track 3 through its [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) chapter supplies Maxwell's equations; complex numbers and Fourier transforms cover the mathematical rest.
 
 - Electromagnetism (Maxwell's equations, waves)
 - Multivariable calculus (partial derivatives, Fourier transforms)
@@ -32462,6 +32604,39 @@ graph TD
 14. [WKB Approximation](/5-quantum-mechanics/14_wkb-approximation/)
 15. [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
 
+## Suggested reading order
+
+The first nine chapters are the spine and are numbered in teaching order;
+the remaining chapters deepen the approximation toolkit and extend the
+postulates to many-particle systems. Read in this order:
+
+1. [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/) -- why classical physics fails: blackbody radiation, the photoelectric effect, and atomic spectra.
+2. [Postulates of Quantum Mechanics](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/) -- the rules of the game, stated once and precisely.
+3. [Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/) -- states as wavefunctions, and how they evolve in time.
+4. [Operators and Observables](/5-quantum-mechanics/4_operators-and-observables/) -- the algebra of measurement: commutators, eigenvalues, and the uncertainty principle.
+5. [One-Dimensional Problems](/5-quantum-mechanics/5_one-dimensional-problems/) -- the solvable canon: wells, oscillators, barriers, and tunnelling.
+6. [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/) -- the real three-dimensional problem, solved from the angular momentum algebra alone.
+7. [Spin](/5-quantum-mechanics/7_spin/) -- the angular momentum that is not motion, carried by the Pauli matrices.
+8. [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/) -- perturbation theory: what to do when the problem is not one of the solvable ones.
+9. [Problem Set](/5-quantum-mechanics/9_problem-set/) -- the checkpoint: everything past it assumes the spine is yours.
+10. [Variational Methods](/5-quantum-mechanics/11_variational-methods/) -- guaranteed upper bounds from trial states: the workhorse of quantum chemistry.
+11. [Time-Dependent Perturbation Theory](/5-quantum-mechanics/12_time-dependent-perturbation-theory/) -- transitions and Fermi's golden rule: how systems jump.
+12. [WKB Approximation](/5-quantum-mechanics/14_wkb-approximation/) -- the semiclassical limit: tunnelling rates and quantisation conditions.
+13. [Scattering Theory](/5-quantum-mechanics/13_scattering-theory/) -- cross sections and phase shifts: how experiments actually interrogate a system.
+14. [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/10_identical-particles-and-exchange-symmetry/) -- bosons and fermions: why the periodic table has its shape.
+15. [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/) -- where the track leads: many-electron systems made computable.
+16. [Quantum Mechanics II](/5-quantum-mechanics/18_quantum-mechanics-ii/) -- the continuation past the first course.
+
+The [flashcard deck](/5-quantum-mechanics/16_flashcards-quantum-mechanics/) and [practice set](/5-quantum-mechanics/17_practice-quantum-mechanics/) pair with the problem set for spaced-repetition retention.
+
+## What you will be able to do
+
+- State the postulates precisely and compute measurement-outcome probabilities from a state and an observable.
+- Solve the canonical one-dimensional systems and derive the hydrogen spectrum from angular momentum algebra and spin.
+- Apply time-independent and time-dependent perturbation theory, and say when each approximation is legal.
+- Estimate energies and tunnelling rates with variational and WKB methods where exact solutions do not exist.
+- Explain exchange symmetry and its consequences, from the periodic table to degenerate gases.
+
 ## Overview
 
 University-level quantum mechanics notes covering postulates, operators, and approximation methods.
@@ -32474,6 +32649,8 @@ University-level quantum mechanics notes covering postulates, operators, and app
 - **Approximation Methods**: Perturbation theory, variational method, WKB. Exact solutions are rare; approximation methods make quantum mechanics practical for real systems.
 
 ## Prerequisites
+
+Track 1 through [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/), plus linear algebra (vector spaces, eigenvalues) -- the operator formalism is built in the track's fourth chapter, but prior linear algebra is what makes it read as physics rather than symbol shuffling.
 
 - Classical mechanics (Lagrangian, Hamiltonian)
 - Linear algebra (vector spaces, operators, eigenvalues)
@@ -39719,6 +39896,39 @@ sources:
 15. [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
 16. [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
 
+## Suggested reading order
+
+This track is one of the few whose numbering is its teaching order --
+crystal geometry first, then quantum statistics applied to it, then the
+collective states. Read it straight through, knowing why each stop exists:
+
+1. [Crystal Structures](/6-solid-state-physics/1_crystal-structures/) -- the periodic stage on which everything else happens: lattices and unit cells.
+2. [Reciprocal Lattice](/6-solid-state-physics/2_reciprocal-lattice/) -- the Fourier twin of the lattice: where diffraction peaks and band structure live.
+3. [Diffraction](/6-solid-state-physics/3_diffraction/) -- how crystals are actually seen: Bragg's law falling out of the reciprocal lattice.
+4. [Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/) -- quantised sound: dispersion relations and the heat-capacity story.
+5. [Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/) -- Bloch's theorem and bands: the metal-insulator distinction explained.
+6. [Semiconductors](/6-solid-state-physics/6_semiconductors/) -- doped silicon: the small gap made to work.
+7. [Superconductivity](/6-solid-state-physics/7_superconductivity/) -- the zero-resistance state: BCS pairing and the Meissner effect.
+8. [Transport Properties](/6-solid-state-physics/8_transport-properties/) -- how electrons and phonons carry charge and heat, and how scattering limits them.
+9. [Defects in Crystals](/6-solid-state-physics/9_defects-in-crystals/) -- real crystals are imperfect, and the imperfections do the interesting work.
+10. [Magnetism in Solids](/6-solid-state-physics/10_magnetism-in-solids/) -- exchange and order: track 2's Ising physics living inside a material.
+11. [Problem Set](/6-solid-state-physics/11_problem-set/) -- the checkpoint: the ten chapters above are the working core of the subject.
+12. [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/) -- beyond BCS: unconventional pairing.
+13. [Topological Insulators and Semimetals](/6-solid-state-physics/13_topological-insulators-and-semimetals/) -- band theory's modern sequel: topology protecting surface states.
+14. [Many-Body Physics in Solids](/6-solid-state-physics/14_many-body-physics-in-solids/) -- where the one-electron picture breaks and what replaces it.
+15. [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/) -- the device-relevant quantum physics at greater depth.
+16. [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/) -- the argument carried through to device structures.
+
+The [practice set](/6-solid-state-physics/17_practice-solid-state-physics/) is the spaced-repetition companion to the problem set.
+
+## What you will be able to do
+
+- Describe a crystal by its lattice and reciprocal lattice, and predict its diffraction pattern from them.
+- Derive phonon dispersions for simple lattices and use them to explain heat capacity from the classical regime into the Debye one.
+- Explain the metal-insulator-semiconductor distinction from band structure, and compute carrier densities in doped semiconductors.
+- Follow electrons and phonons through transport: electrical conductivity, thermal conductivity, and their scattering limits.
+- Explain superconductivity and magnetism as collective states, and locate the modern frontier -- topology and many-body physics -- behind them.
+
 ## Overview
 
 University-level solid state physics notes covering crystal structures, band theory, and superconductivity.
@@ -39731,6 +39941,8 @@ University-level solid state physics notes covering crystal structures, band the
 - **Superconductivity**: BCS theory, critical temperature, Meissner effect. Superconductors exhibit zero resistance and expel magnetic fields below a critical temperature.
 
 ## Prerequisites
+
+Tracks 5 and 2 supply the working tools -- quantum mechanics for bands, quantum statistics for phonons and electrons -- with track 3's fields behind the electromagnetic response; linear algebra and Fourier transforms run under all of it.
 
 - Quantum mechanics (wave functions, operators, perturbation theory)
 - Statistical mechanics (ensembles, partition functions)
@@ -44253,6 +44465,36 @@ sources:
 12. [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
 13. [Precision Tests of the Standard Model](/7-particle-physics-and-cosmology/13_precision-tests-of-the-standard-model/)
 
+## Suggested reading order
+
+The numbering interleaves model-building with cosmology; the order below
+keeps each chapter's context in place -- particles first, the universe
+second, the frontier last:
+
+1. [The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/) -- the inventory: quarks, leptons, gauge bosons, and the three quantum forces.
+2. [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/) -- the rulebook: which numbers are conserved, and the symmetries behind them.
+3. [Feynman Diagrams](/7-particle-physics-and-cosmology/3_feynman-diagrams/) -- the calculator: turning pictures into cross sections and decay rates.
+4. [Group Theory in Particle Physics](/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics/) -- the classification engine: why the particle zoo has its shape.
+5. [The Higgs Mechanism](/7-particle-physics-and-cosmology/4_the-higgs-mechanism/) -- where mass comes from in the electroweak theory, and what it does not explain.
+6. [Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/) -- renormalisation: why the force strengths depend on the energy you probe them at.
+7. [Problem Set](/7-particle-physics-and-cosmology/10_problem-set/) -- the checkpoint before the frontier and cosmology chapters.
+8. [Neutrino Physics](/7-particle-physics-and-cosmology/8_neutrino-physics/) -- the first crack in the minimal model: oscillations and mass.
+9. [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/) -- what the model cannot explain, and the main escape routes.
+10. [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/) -- the strong force and current questions at greater depth.
+11. [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/) -- the other half of the track: expansion, nucleosynthesis, and the microwave background.
+12. [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/) -- inflation and the dark sector.
+13. [Precision Tests of the Standard Model](/7-particle-physics-and-cosmology/13_precision-tests-of-the-standard-model/) -- how well the model actually works, and where the next anomaly would show.
+
+The [practice set](/7-particle-physics-and-cosmology/14_practice-particle-physics-cosmology/) is the spaced-repetition companion to the problem set.
+
+## What you will be able to do
+
+- Name every field of the Standard Model with its quantum numbers and interactions, and read a Feynman diagram accordingly.
+- Compute tree-level cross sections and decay rates with the Feynman rules for simple processes.
+- Explain spontaneous symmetry breaking, and say precisely which masses the Higgs mechanism does and does not supply.
+- Follow renormalisation: why couplings run, and what asymptotic freedom predicts for the strong force.
+- Trace the early universe from the electroweak epoch to recombination, connecting particle thresholds to cosmological milestones.
+
 ## Overview
 
 University-level particle physics and cosmology notes covering the Standard Model, Feynman diagrams, and cosmology.
@@ -44265,6 +44507,8 @@ University-level particle physics and cosmology notes covering the Standard Mode
 - **Cosmology**: Big bang, inflation, dark matter, dark energy. Cosmology connects particle physics to the large-scale universe, tracing how the early universe cooled through phase transitions.
 
 ## Prerequisites
+
+Tracks 3 and 5 for gauge structure and perturbation theory, special relativity for four-vectors, and track 2's quantum statistics for the thermal history of the universe -- this is the track where the other six meet.
 
 - Quantum mechanics (operators, perturbation theory)
 - Electromagnetism (Maxwell's equations, gauge invariance)

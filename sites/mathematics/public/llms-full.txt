@@ -4512,6 +4512,32 @@ sources:
 9. [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/)
 10. [Summary of Key Results](/10-measure-theory/10_summary-of-key-results/)
 
+## Suggested reading order
+
+The track is dependency-ordered, so read the chapters in number order;
+these are the reasons each stage is there:
+
+1. [Sigma-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/) -- deciding which sets can be measured before measuring anything: complements and countable unions.
+2. [Measures](/10-measure-theory/2_measures/) -- the axioms of size, and their immediate consequences: continuity from below and above.
+3. [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/) -- the construction: outer measure, the Caratheodory condition, and extension from intervals to a vast class of sets.
+4. [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/) -- the boundary of the theory: the Vitali construction shows why not everything can be measured.
+5. [Measurable Functions](/10-measure-theory/5_measurable-functions/) -- the class of functions the integral can handle, closed under the operations analysis needs.
+6. [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/) -- the payoff chapter: the integral, and the convergence theorems that let limits pass through it.
+7. [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/) -- integration turned into geometry: norms, completeness, and the duals functional analysis lives on.
+8. [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/) -- when an iterated integral equals a double integral, and why each hypothesis is doing work.
+9. [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/) -- comparing measures: densities, and the birthplace of conditional expectation.
+10. [Summary of Key Results](/10-measure-theory/10_summary-of-key-results/) -- the whole track on one page: use it as the retrieval checklist.
+
+Pair the track with the [flashcards](/10-measure-theory/11_flashcards-measure-theory/) and the [practice set](/10-measure-theory/12_practice-measure-theory/) for spaced-repetition retention.
+
+## What you will be able to do
+
+- Construct Lebesgue measure through the Caratheodory extension, and explain why a non-measurable set must exist.
+- Evaluate integrals with the monotone convergence, Fatou, and dominated convergence theorems, stating which hypothesis each application consumes.
+- Work in $L^p$: prove completeness, identify the duals, and know what makes $L^2$ special.
+- Use Fubini and Tonelli correctly, and produce the counterexample that each one's hypotheses exclude.
+- Read probability as measure theory: random variables as measurable functions, expectation as integration, conditional expectation as Radon-Nikodym.
+
 ## Overview
 
 University-level measure theory notes covering sigma-algebras, measures, and Lebesgue integration.
@@ -4524,6 +4550,8 @@ University-level measure theory notes covering sigma-algebras, measures, and Leb
 - **Lp Spaces**: Norms, completeness, dual spaces
 
 ## Prerequisites
+
+Track 3 ([Real Analysis](/3-real-analysis/)) through uniform convergence -- the Riemann integral built there is the one being replaced here -- plus the basic topology of the real line.
 
 - Real analysis (sequences, series, continuity, differentiation)
 - Basic topology (open sets, compactness)
@@ -29570,6 +29598,38 @@ This course is the opposite – a linear sequence where page N assumes page N−
 designed so that no concept you meet depends on a concept you have not yet
 learned.
 
+## What you will be able to do
+
+- Build the number systems yourself: prove the laws of arithmetic from the Peano axioms, construct the integers, the rationals, and the reals, and say exactly where completeness enters.
+- Write the central proofs of the canon in full: Bolzano-Weierstrass, the mean value theorem, the spectral theorem, Stokes' theorem over chains, Cauchy's theorem, and the fundamental theorem of algebra -- declared as a debt in Stage E and paid in Stage K.
+- Handle structure as an everyday tool: categories, vector spaces, groups, and measure spaces, with the right theorem picked for the object in front of you.
+- Read the research shelves: by Stage N you are reading homology and characteristic classes, by Stage O martingales and the Ito calculus, with every dependency already paid.
+
+## Reading order
+
+The course is linear, so the order is fixed. What follows is one line per
+stage on why it is there, so the walk never feels arbitrary:
+
+1. **Stage A: Reasoning** -- proof technique before any mathematics: quantifiers, sets, relations, functions, and a false proof dissected.
+2. **Stage B: Counting** -- the Peano axioms; addition and multiplication are theorems here, not facts you were told.
+3. **Stage C: Expanding the line** -- the integers and rationals as constructions, then the first crisis: x^2 = 2 has no rational solution, and what that forces.
+4. **Stage D: The continuum** -- the reals built as Dedekind cuts; cardinality, ordinals, and the axiom of choice adopted knowingly.
+5. **Stage E: Completing algebra** -- polynomials and the complex numbers, with the fundamental theorem of algebra declared as a named debt.
+6. **Stage F: Structure and linear algebra** -- categories and coordinate-free linear algebra; the spectral theorem in finite dimensions.
+7. **Stage G: Euclidean analysis** -- the analysis sequence at Rudin's pace: convergence, continuity, the derivative, integration, the elementary functions, ODEs.
+8. **Stage H: The canvas** -- metric and topological spaces: compactness, connectedness, Baire, and the theorems that need them.
+9. **Stage I: Measure** -- sigma-algebras to the Lebesgue integral, ending at the laws of large numbers and the central limit theorem.
+10. **Stage J: Calculus as linearisation** -- manifolds, forms, and Stokes' theorem over chains: the Spivak geometry arc completed.
+11. **Stage K: Complex analysis** -- holomorphy, Cauchy, residues, and the Stage E debt paid: the fundamental theorem of algebra proved.
+12. **Stage L: Algebra and symmetry** -- groups, rings, Galois theory, and Lie groups.
+13. **Stage M: The functional summit** -- Banach and Hilbert spaces, distributions, Sobolev spaces, and the spectral theorem in its full form.
+14. **Stage N: Topology and geometry at research level** -- homotopy, homology, de Rham cohomology, bundles, and Riemannian geometry.
+15. **Stage O: Probability at research level** -- martingales, Brownian motion, the Ito calculus, and the diffusion bridge to PDE.
+
+## Prerequisites
+
+Literacy alone -- counting itself is constructed in Stage B, and nothing else is assumed before it. If you buy one book before starting, Spivak's *Calculus* is the recommended warm-up for the analysis stages (G onward); the course itself demands no textbook.
+
 ## How the course is built
 
 The course assumes one thing: you can read, and you can recognise a pattern.
@@ -47337,6 +47397,30 @@ with integration and differentiation.
 7. [Sequences and Series of Functions](/3-real-analysis/7_sequences-and-series-of-functions/)
 8. [Problem Set](/3-real-analysis/8_problem-set/)
 
+## Suggested reading order
+
+The chapters are already in dependency order; what follows is the reason
+each is there, so you know what each step is buying you:
+
+1. [The Real Number System](/3-real-analysis/1_the-real-number-system/) -- completeness first, because every later theorem secretly leans on it: suprema, the Archimedean property, the density of the rationals.
+2. [Sequences and Limits](/3-real-analysis/2_sequences-and-limits/) -- the epsilon-N language, and the two workhorse theorems: monotone convergence and Bolzano-Weierstrass.
+3. [Series](/3-real-analysis/3_series/) -- convergence tests, absolute versus conditional convergence, and why rearranging a series can change its sum.
+4. [Continuity](/3-real-analysis/4_continuity/) -- epsilon-delta promoted to functions: the intermediate and extreme value theorems proved from completeness.
+5. [Differentiability](/3-real-analysis/5_differentiability/) -- the mean value theorem and its family: the bridge from local to global statements.
+6. [Riemann Integration](/3-real-analysis/6_riemann-integration/) -- the integral as a limit of sums, and the fundamental theorem of calculus actually proved.
+7. [Sequences and Series of Functions](/3-real-analysis/7_sequences-and-series-of-functions/) -- uniform convergence: the exact condition under which limits commute with differentiation and integration, and what breaks without it.
+8. [Problem Set](/3-real-analysis/8_problem-set/) -- the proof rep: this track is learned by writing arguments, not by reading them.
+
+Pair the track with the [flashcards](/3-real-analysis/9_flashcards-real-analysis/) and the [practice set](/3-real-analysis/10_practice-real-analysis/) for spaced-repetition retention.
+
+## What you will be able to do
+
+- Write complete epsilon-delta and epsilon-N proofs -- limits, continuity, and convergence -- with the quantifier order right.
+- Prove the canonical theorems from the definitions with no borrowed lemmas: Bolzano-Weierstrass, the intermediate value theorem, the extreme value theorem, and the mean value theorem.
+- Determine convergence of sequences and series with the standard tests, and explain why absolute convergence is the safe currency.
+- State precisely why uniform convergence lets limits pass through integrals and derivatives, and produce the pointwise-convergence counterexamples that show why pointwise is not enough.
+- Read the later shelves fluently: the measure theory track and the graduate analysis shelf both assume this track's rigour.
+
 ## Overview
 
 University-level real analysis notes covering rigorous calculus, sequences, and integration.
@@ -47349,6 +47433,8 @@ University-level real analysis notes covering rigorous calculus, sequences, and 
 - **Continuity and Differentiability**: Limits, derivatives, mean value theorem
 
 ## Prerequisites
+
+Single-variable calculus used fluently -- limits, derivatives, and integrals as tools -- plus basic proof technique: this track is where calculus is re-derived, not where it is learned. Spivak's *Calculus* is the named companion if you want a book at your elbow.
 
 - Calculus (sequences, series, differentiation, integration)
 - Basic logic and mathematical proofs
