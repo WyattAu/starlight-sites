@@ -26,6 +26,15 @@ Append-only. Status table first; evidence pointers below; resume block at the en
 | Per-track index enrichment (physics x7, maths spine) | DONE committed | 2af1805d6: 10 files, 330 lines, 299 links resolve, frontmatter clean; 12-graduate-analysis skipped (no index file exists) |
 | Deploy verdict on 2af1805d6 | DONE GREEN | run 51247338596: gate -> canary (2) -> rollout (44) -> smoke-urls -> mark-good, all success; smoke: 229 URLs, 0 hard fail, 0 inconclusive |
 | New content URLs live-verified | DONE | econometrics x3, fractional chapter, attenuation x2 all 200 post-deploy |
+| URL-shortening pilot (programming, item 17) | LANDED a763c5672, pipeline in flight | scripts/lib/routes.cjs (the one URL rule), generateId strip (131 routes, dirs stay), 1079 links rewritten in 180 files (site-aware), _redirects 262 lines + lint-redirects gate (blocking), route-rules tests 14/14; misfiled backlog 855 -> 1 |
+| URL-shortening fleet wave (all 27 content sites) | DONE, DEPLOYED GREEN | run 51266499961: gate -> canary -> rollout (44) -> smoke -> mark-good all success; new URLs 200 verified across programming/physics/maths/accounting/alevel/ib/gcse/dse/tools/languages; old URLs 301 both slash forms; ~1352 routes, ~12600 links, 2536 redirect lines |
+| Starlight index-id divergence | FIXED 1f863b25c | shortenSlug kept `/index` in ids; Starlight's default drops it (hardcoded sidebar slugs like `17-core-course` reference the dir form) -- maths build failed, all 26 configs corrected to match the default exactly |
+| The changed-areas SIGPIPE gate bug | FIXED 4ebff6440 | `printf | head -20` under pipefail died once the diff crossed the pipe buffer (the 1600-file migration diff); awk reads the whole list |
+| The empty-id content-store throw | FIXED 1c312de3e | the index fix emptied the docs-root index id (astro's default keeps `index` -- no leading slash, no strip); the helper now pops only when a parent dir exists; content-sync threw "ID must be a non-empty string" on 6 sites before the fix |
+| lint-links shortening gap | FIXED 409336c5c | the one URL consumer the migration missed: targetExists now matches prefixed files by their published (stripped) name on shortening sites; 17 broken programming links resolved |
+| The biome 2.5.0/2.5.15 gate divergence | FIXED 26a0e4c0c + 592f6a5a5 | deploy.yml's gate hardcoded @biomejs/biome@2.5.0 (predates the 2.5.15 exact pin); aligned to 2.5.15 + the routes.cjs arrow-paren format it flagged |
+| Redirect-map gate (item 19) | DONE | scripts/lint-redirects.mjs, blocking in ci.yml |
+| Deploy-diff URL report (item 22) | DONE | smoke-urls job posts the manifest diff (added/removed) vs last-good-deploy |
 | URL-shortening migration (17) | QUEUED dedicated session | rewrites every cross-ref + redirect map; blocked until the manifest gate is proven in CI for a cycle |
 | Performance-track 3 practice-deck conversions | HELD by design | waits on the Jan 1 crawl pair (crawlkit compare) |
 | zh cadence / Stage A / RUM token | BLOCKED user decisions | user to decide; RUM needs CLOUDFLARE_ANALYTICS_TOKEN |
