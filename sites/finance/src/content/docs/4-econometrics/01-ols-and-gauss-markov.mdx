@@ -1,0 +1,494 @@
+---
+date: 2026-12-23T00:00:00+00:00
+title: "Ordinary Least Squares, the Gauss--Markov Theorem, and Robust Inference"
+tags:
+  - Finance
+  - University
+description: "The OLS estimator derived from least squares, unbiasedness and the BLUE property proved under the Gauss-Markov assumptions, each failure mode mapped to the property it destroys, and heteroskedasticity-robust standard errors built from the sandwich variance."
+---
+
+{/*Breadcrumb Schema for SEO*/}
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}, {"name": "Ordinary Least Squares, the Gauss--Markov Theorem, and Robust Inference", "url": "https://finance.wyattau.com/4-econometrics/01-ols-and-gauss-markov"}]
+    }),
+  }}
+/>
+
+Regression is the workhorse of applied finance: betas against the market,
+factor loadings, event-study abnormal returns, cross-sectional return
+predictions. Every one of those applications reports an ordinary-least-squares
+coefficient and a standard error, and every one inherits the fine print of this
+chapter: which assumptions make the coefficient unbiased, which make it
+efficient, and which keep the standard error honest. The plan is to build the
+estimator, prove what the assumptions buy, catalog the failures, and then fix
+the most common one with the sandwich variance of Eicker, Huber, and White.
+
+### 1. From Population to Sample
+
+**Definition.** The population regression is the conditional expectation
+
+$$
+\mathrm{E}[y \mid x] = x'\beta,
+$$
+
+with the error defined by the residual of that expectation: $y = x'\beta + u$
+and $\mathrm{E}[u \mid x] = 0$ by construction. The coefficient vector $\beta$
+is a property of the joint distribution of $(x, y)$; it says how the mean of
+$y$ moves when $x$ moves.
+
+Data arrive as a sample $(x_i, y_i)$, $i = 1, \ldots, n$, treated as an
+independent draw from that joint distribution. The econometric problem is to
+recover $\beta$ from the sample and to state how far the recovered vector can
+sit from the population value. Two distinct errors enter: sampling error (the
+particular draw) and specification error (the population line not describing
+the object the analyst cares about). Only the first is measurable from the
+sample; this chapter's assumptions are aimed at keeping it the only error.
+
+Note what the definition does not say. Nothing here asserts causation and
+nothing asserts linearity in the raw variables: $x_i$ may be any fixed
+transformations of underlying data, and $\beta$ then measures the linear
+projection of $y$ on those transformed regressors. The linearity assumption is
+linearity *in the parameters*, and transformed regressors keep it.
+
+### 2. The OLS Estimator
+
+Choose coefficients to minimise the sum of squared residuals:
+
+$$
+S(b) = \sum_{i=1}^n (y_i - x_i'b)^2 = (y - Xb)'(y - Xb).
+$$
+
+The first-order condition sets the gradient to zero, giving the **normal
+equations** $X'Xb = X'y$. When $X$ has full column rank, $X'X$ is invertible
+and the unique minimiser is the **OLS estimator**
+
+$$
+b = (X'X)^{-1}X'y.
+$$
+
+The fitted values are $\hat{y} = Xb$ and the residuals are $e = y - Xb$. The
+normal equations are worth remembering as a pair of moment conditions: each
+regressor is orthogonal to the residual vector, $X'e = 0$, and with an
+intercept the residuals sum to zero as well. Two algebraic facts follow: $\hat{y}$
+is the projection of $y$ on the column space of $X$, and the decomposition
+$y = \hat{y} + e$ is orthogonal, which is what makes $R^2$ the ratio of
+explained to total sum of squares.
+
+Full column rank fails when one regressor is an exact linear combination of
+others: a dummy for every category plus an intercept, or returns expressed in
+two currencies without dropping one. Then $X'X$ is singular, the minimiser is
+not unique, and no formula can rescue the estimate; the coefficients are simply
+not separately identified by the data at hand.
+
+### 3. The Gauss--Markov Assumptions
+
+Number the assumptions, because every later proof and every failure section
+cites them by number.
+
+- **A1 (linearity).** The model is linear in parameters: $y_i = x_i'\beta + u_i$.
+- **A2 (random sampling).** $(x_i, y_i)$ are drawn independently across $i$
+  from the same joint distribution.
+- **A3 (rank).** $X$ has full column rank $k$; no regressor is a perfect linear
+  combination of the others.
+- **A4 (exogeneity).** Zero conditional mean: $\mathrm{E}[u \mid X] = 0$. Each
+  error is on average zero *given every regressor value in the sample*, which
+  is stronger than each regressor being merely uncorrelated with the error.
+- **A5 (homoskedasticity).** $\mathrm{Var}(u_i \mid X) = \sigma^2$ for every
+  $i$: one error variance, shared by all observations.
+
+Normality is *not* on the list. The Gauss--Markov theorem needs none; normal
+errors enter only if one wants exact finite-sample $t$ and $F$ distributions
+rather than large-sample approximations. Real return data are heavy-tailed, so
+the large-sample reading is the one that matters in practice.
+
+### 4. Unbiasedness
+
+**Theorem 4.1.** Under A1 through A4, $\mathrm{E}[b \mid X] = \beta$, and hence
+$\mathrm{E}[b] = \beta$.
+
+**Proof.** Substitute the model into the estimator:
+
+$$
+b = (X'X)^{-1}X'y = (X'X)^{-1}X'(X\beta + u) = \beta + (X'X)^{-1}X'u.
+$$
+
+A3 gives the inverse; treat $X$ as fixed and take conditional expectations:
+
+$$
+\mathrm{E}[b \mid X] = \beta + (X'X)^{-1}X'\,\mathrm{E}[u \mid X] = \beta.
+$$
+
+Only A1, A3, and A4 were used. $\blacksquare$
+
+Two observations on what the proof does and does not need. Homoskedasticity
+played no role: unbiasedness survives arbitrary heteroskedasticity. And A4 is
+where the proof could fail: if an omitted variable lives in $u$ and is
+correlated with a regressor, the second term stops vanishing, and the bias does
+not shrink as the sample grows. That is why endogeneity, discussed in section
+6, is qualitatively worse than any of the variance problems.
+
+### 5. The Gauss--Markov Theorem
+
+Under A5 the variance of the estimator is computable. Using
+$b - \beta = (X'X)^{-1}X'u$ from the proof above and
+$\mathrm{Var}(u \mid X) = \sigma^2 I_n$:
+
+$$
+\mathrm{Var}(b \mid X) = (X'X)^{-1}X'\,\sigma^2 I_n\,X(X'X)^{-1}
+= \sigma^2 (X'X)^{-1}.
+$$
+
+**Theorem 5.1 (Gauss--Markov).** Under A1 through A5, OLS is **BLUE**: the
+Best (minimum variance) Linear Unbiased Estimator of $\beta$. That is, for any
+estimator of the form $\tilde{a} = C'y$ that is unbiased under A1 through A5,
+$\mathrm{Var}(\tilde{a}) - \mathrm{Var}(b)$ is positive semidefinite.
+
+**Proof.** Any linear estimator of $\beta$ has the form $\tilde{a} = C'y$ for
+an $n \times k$ matrix $C$. Unbiasedness for *every* $\beta$ pins $C$ down.
+Since $y = X\beta + u$,
+
+$$
+\mathrm{E}[\tilde{a} \mid X] = C'X\beta,
+$$
+
+and this equals $\beta$ for all $\beta$ exactly when $C'X = I_k$. Now define
+the difference matrix
+
+$$
+D = C' - (X'X)^{-1}X', \qquad \text{so that} \qquad DX = C'X - I_k = 0,
+$$
+
+and note $\tilde{a} - b = D'y$. Compute the two variances conditionally on $X$:
+$\mathrm{Var}(\tilde{a} \mid X) = \sigma^2 C'C$ and
+$\mathrm{Var}(b \mid X) = \sigma^2 (X'X)^{-1}$. Expand $DD'$ in blocks:
+
+$$
+DD' = \big[C' - (X'X)^{-1}X'\big]\big[C - X(X'X)^{-1}\big]
+= C'C - (X'X)^{-1} - (X'X)^{-1}X'C + (X'X)^{-1}.
+$$
+
+Each of the two middle terms equals $(X'X)^{-1}$: the first by $C'X = I_k$, the
+second by its transpose $X'C = I_k$. So
+
+$$
+\mathrm{Var}(\tilde{a}) - \mathrm{Var}(b) = \sigma^2\big[C'C - (X'X)^{-1}\big] = \sigma^2 DD',
+$$
+
+and a matrix of the form $DD'$ is positive semidefinite: for any vector $v$,
+$v'DD'v = \|D'v\|^2 \ge 0$. So every linear combination $v'\tilde{a}$ has
+variance at least that of $v'b$, and equality on the diagonal entries gives
+$\mathrm{Var}(\tilde{a}_j) \ge \mathrm{Var}(b_j)$ for each coefficient. $\blacksquare$
+
+The inequality is tight exactly when $D = 0$, that is, when $\tilde{a} = b$:
+OLS ties only with itself. With normal errors in place of A5's mere variance
+restriction, OLS is best unbiased among *all* estimators, linear or not, by the
+Cramer--Rao argument; without normality, nonlinear estimators can beat OLS in
+finite samples, which is one more reason the theorem's "linear" qualifier is
+not decoration.
+
+The theorem is often oversold as "OLS is best." It is best *within a class
+defined by A1 through A5*; drop a premise and both the claim and the variance
+formula $\sigma^2(X'X)^{-1}$ can fail together. The next section maps which
+failure kills which property.
+
+:::note[Quick check]
+
+1. (E) Write the normal equations and explain in one sentence why they double
+   as the statement that every regressor is orthogonal to the residual vector.
+2. (E) Show the single algebraic identity that converts the estimator into a
+   signal-plus-noise form, and state which assumption licenses the inverse in
+   it.
+3. (M) Unbiasedness used only three of the five assumptions. Identify them and
+   explain why the other two never entered the argument.
+4. (M) In the BLUE proof, derive the condition the comparison matrix $C$ must
+   satisfy for $\tilde{a}$ to be unbiased for all parameter values, and
+   explain why the expansion of $DD'$ needs that condition's transpose just as
+   much as the condition itself.
+5. (M) Prove that the matrix $DD'$ is positive semidefinite and explain why
+   that establishes the claim for every linear combination of coefficients,
+   not just each coefficient on its own.
+6. (H) Suppose an analyst replaces OLS with an estimator that subtracts a fixed
+   constant $c$ from every fitted value. Determine whether it can be unbiased
+   under the chapter's assumptions, and what that says about how restrictive
+   the unbiasedness requirement is in the theorem.
+7. (H) The theorem's conclusion covers linear estimators only. Construct the
+   argument for why adding normal errors removes that qualifier, naming the
+   bound that makes nonlinear competitors lose.
+8. (H) Both the optimality claim and the formula
+   $\sigma^2(X'X)^{-1}$ were derived under the full assumption set. Explain
+   which single assumption's failure leaves unbiasedness intact while
+   destroying the variance formula, and why the two have different remedies.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+
+Slot 4: write the conditional expectation of $C'y$ and ask what must hold for
+*every* coefficient vector; the resulting matrix identity is what cancels the
+cross terms later.
+
+Slot 8: separate the two conclusions of section 5 and ask which premises each
+one cited; one of them never touched the error variances at all.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The first-order conditions of the least-squares problem read
+$X'Xb = X'y$, equivalently $X'(y - Xb) = 0$. Transposing, each column of $X$
+dots to zero with $e = y - Xb$, which is precisely the orthogonality of
+regressors and residuals; with an intercept included, the residuals also sum to
+zero. **2.** Substituting $y = X\beta + u$ into $(X'X)^{-1}X'y$ and expanding
+gives $b = \beta + (X'X)^{-1}X'u$, the population vector plus a pure
+error-driven term. The inverse is licensed by A3, the full-rank condition on
+the design matrix, without which $X'X$ is singular and the expression has no
+unique meaning. **3.** Only A1, A3, and A4 appeared: linearity to write the
+model, rank to invert $X'X$, exogeneity to kill the error term in conditional
+expectation. Random sampling was not needed because the argument conditions on
+$X$ and never crosses observations, and homoskedasticity is a variance
+statement, irrelevant to a mean. **4.** Requiring
+$\mathrm{E}[C'y \mid X] = C'X\beta$ to equal $\beta$ for all $\beta$ forces
+$C'X = I_k$. When $DD'$ is expanded in blocks, one middle term carries $C'X$
+and the other carries $X'C$; each collapses to $(X'X)^{-1}$ by that identity or
+its transpose, which is what reduces the variance difference to $\sigma^2 DD'$. **5.** For any vector $v$, the quadratic form is
+$v'DD'v = (D'v)'(D'v)$, a sum of squares, hence nonnegative. Semidefiniteness
+in the matrix sense means every scalar combination $v'\tilde{a}$ is noisier
+than the same combination of $b$, which is stronger than a coefficient-by-coefficient comparison: an estimator could tie on each slope yet lose on
+linear contrasts, and the PSD statement catches that. **6.** The shifted
+estimator has expectation $\beta$ minus $c$ times a fixed vector, so unbiased
+for all $\beta$ only if $c = 0$: the requirement is restrictive enough to pin
+down this whole family. Its power in the theorem comes from pairing it with
+the entire linear class, where it fixes $C'X = I$ but still leaves variance
+free to differ across choices of $C$. **7.** Normal errors make OLS attain the
+Cramer--Rao lower bound, which no unbiased estimator of any functional form can
+beat. The linearity restriction then stops mattering: nonlinear candidates were
+only excluded because the Gauss--Markov comparison had no hold over them, and
+the information bound now rules the whole class. **8.** Heteroskedasticity,
+the failure of A5, is exactly this case: means are untouched, so $b$ stays
+unbiased and consistent, but $\sigma^2(X'X)^{-1}$ misstates the variances and
+the optimality ranking can flip toward GLS. The remedies differ because bias
+is a specification problem needing new structure, while variance misstatement
+needs only a corrected variance estimator, which section 7 supplies.
+
+The tempting shortcut here is assuming homoskedasticity is needed for
+unbiasedness: the mistake runs through half of applied work, and the error
+consists of blaming the estimator for what the standard errors alone were
+suffering.
+
+</details>
+
+:::
+
+### 6. When the Assumptions Fail
+
+Each assumption has a named failure mode and a distinct casualty. The
+diagnosis matters more than the list: applied regressions die from applying the
+wrong repair.
+
+- **Heteroskedasticity (A5 fails).** Error variance varies across observations:
+  large firms, high-volume names, or high-income households scatter more. OLS
+  remains unbiased and consistent, but the classical variance formula is wrong,
+  so $t$-statistics mislead, and OLS is no longer BLUE (generalised least
+  squares would be more efficient). Inference repair comes in section 7;
+  efficiency repair requires modelling the variance, which is usually not worth
+  it in cross-sections.
+- **Serial correlation (A2 fails, time-series settings).** Errors correlated
+  across observations. Same casualty pattern as heteroskedasticity -- unbiased
+  but misstated variances -- plus a subtler danger: lagged regressors and
+  persistent errors together can invalidate the large-sample arguments.
+- **Omitted variables (A4 fails).** A variable that belongs in the regression
+  is absent and correlated with an included regressor. The coefficient absorbs
+  the omitted influence: bias that does not vanish with sample size, because
+  the estimand itself was misdefined. Sign of the bias follows the product of
+  the omitted variable's correlations with the regressor and with the response.
+- **Measurement error in a regressor (A4 fails).** The measured $x$ equals the
+  true regressor plus noise. The noise leaks into the composite error and is
+  negatively correlated with the measured regressor, so the coefficient is
+  biased toward zero -- attenuation -- with the severity set by the noise-to-signal ratio. Instruments are the standard cure, and they replace A4 with a
+  different orthogonality condition.
+- **Simultaneity (A4 fails).** The response feeds back into the regressor
+  (quantities and prices set jointly, holdings and returns set jointly). The
+  regressor correlates with the error mechanically; OLS estimates a mixture of
+  the demand and supply sides rather than either structural equation.
+- **Near multicollinearity (A3 nearly fails).** Regressors highly but not
+  perfectly correlated. Estimation stays unbiased, but $(X'X)^{-1}$ is nearly
+  singular and variances blow up: coefficients swing between samples and
+  standard errors widen. No bias is introduced and dropping a collinear
+  regressor does not fix the information problem, it just relabels it.
+- **Non-normality (off-list).** Heavy tails leave the large-sample theory
+  intact but break exact small-sample tables. With the sample sizes typical in
+  finance panels, this is the least worrying entry.
+
+The pattern to internalise: variance problems damage the *precision claims*
+and are repairable after the fact; exogeneity problems damage the *meaning* of
+the coefficient and no variance fix touches them.
+
+### 7. Heteroskedasticity-Robust Standard Errors
+
+The classical variance formula assumed one error variance. Drop that and
+recompute: with $\Omega = \mathrm{diag}(\sigma_1^2, \ldots, \sigma_n^2)$,
+
+$$
+\mathrm{Var}(b \mid X) = (X'X)^{-1}X'\,\Omega\,X(X'X)^{-1}.
+$$
+
+This is the **sandwich**: two slices of $(X'X)^{-1}$ around a meat of error
+variances weighted by regressor cross-products. Setting every $\sigma_i^2$
+equal collapses it back to $\sigma^2(X'X)^{-1}$, so the sandwich generalises
+the classical formula rather than replacing it. The name comes from the shape
+of the expression; the economics comes from what the meat picks up -- each
+observation's own scatter contributes in proportion to how extreme its
+regressors are.
+
+The formula is unusable as written because the $\sigma_i^2$ are unknown. The
+Eicker--Huber--White idea is to estimate each one by its own squared residual:
+residuals are consistent for the errors one-for-one even under heteroskedasticity, so
+
+$$
+\widehat{\mathrm{Var}}(b) = (X'X)^{-1}\Big(\sum_{i=1}^n e_i^2\, x_i'x_i\Big)(X'X)^{-1}
+$$
+
+estimates the sandwich consistently as $n$ grows. This variant is called HC0;
+the common correction HC1 scales by $n/(n-k)$ to offset the slight downward
+bias that squaring fitted residuals introduces, since each $e_i^2$ tends to
+undershoot $\sigma_i^2$ in small samples. White's 1980 result is what the
+robust standard errors in every regression package report.
+
+Why this matters for cross-sectional finance specifically: return and volume
+data are scale-laden. A regression across firms mixes mega-caps and micro-caps,
+and error dispersion rises with firm size, market capitalisation, and trading
+volume; a cross-section of households mixes incomes the same way. Under A5 the
+single $\sigma^2$ would have to average over those scales, and the classical
+$t$-statistics would then understate precision on the low-variance side and
+overstate it on the high-variance side -- the reported significance becomes an
+artefact of which observations are big. The sandwich lets each observation
+carry its own scatter, restoring honest inference without modelling where the
+heteroskedasticity comes from.
+
+Three honest limits. First, robustness repairs variances, not coefficients:
+if A4 fails, the robust standard error is a precise statement about the wrong
+number. Second, the estimator is asymptotic; in small samples HC0 can
+understate, and the research convention is HC1 or the cluster-robust variant
+when observations share a group. Third, robustifying forfeits the Gauss--Markov
+efficiency claim -- OLS under heteroskedasticity is beaten by GLS if the
+variance function is known, and the sandwich simply declines to claim otherwise.
+
+### 8. Reading the Output
+
+Modern regression output pairs each coefficient with a robust standard error,
+and the pairing deserves a careful reading. The coefficient estimates the slope
+of the conditional-mean function as specified; the standard error, robust
+version, estimates the sampling uncertainty of that slope while making no
+homoskedasticity assumption. What the pair does not certify: that the
+conditional mean is linear in the right variables, that the regressors are
+exogenous, or that the estimated slope is a causal effect. Those are the
+assumptions of sections 3 and 4, and they live upstream of any sandwich.
+
+A practice rule follows from the failure table. Report robust standard errors
+by default in cross-sectional work; reach for cluster-robust versions when
+observations share a group (same firm over time, same industry); treat
+variance-repair tools as the finishing touch on a specification whose
+exogeneity has been argued separately. The econometrics track's next chapter
+moves from estimating to meaning: the duality lemmas that say what the
+coefficients of a cost, profit, or demand system are supposed to *be*.
+
+:::note[Quick check]
+
+1. (E) State the sandwich variance of the OLS estimator and verify that it
+   collapses to the classical formula when all error variances are equal.
+2. (E) Show why replacing each true error variance by the corresponding squared
+   residual is a consistent strategy, and name the small-sample issue that HC1
+   corrects.
+3. (M) A cross-section mixes mega-cap and micro-cap firms and the analyst
+   reports classical $t$-statistics. Predict the direction of the distortion
+   on each side of the size distribution and explain the mechanism.
+4. (M) Measurement error in a regressor biases the coefficient toward zero.
+   Lay out the correlation chain that produces the attenuation, identifying
+   where the composite error picks up its negative dependence on the measured
+   regressor.
+5. (M) Two cross-sectional regressions share an omitted industry-level driver;
+   one includes an industry dummy, one does not. Trace what the omitted term
+   does to the coefficient in each case and which assumption of section 3 is
+   at stake.
+6. (H) An analyst reports robust standard errors alongside a coefficient
+   estimated with an endogenous regressor, calling the inference valid. Assess
+   the claim: separate what the sandwich certifies from what the coefficient
+   requires, and state which assumption is still doing unpaid work.
+7. (H) Suppose the variance function $\sigma_i^2 = h(z_i)$ is known up to a
+   constant. Compare the efficiency of feasible GLS against OLS with HC1
+   standard errors, and explain why the comparison survives the failure of
+   A5.
+8. (H) Near multicollinearity and an omitted correlated variable can both
+   produce wide confidence intervals. Explain why the two situations demand
+   opposite responses -- one is a data limitation to live with, the other a
+   specification error to fix -- and give the diagnostic that tells them
+   apart.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+
+Slot 3: the single shared sigma must average the two size groups; ask which
+group's significance gets overstated when big scatter is attributed to
+everyone.
+
+Slot 6: go back to the proof of Theorem 4.1 and locate the line where an
+endogenous regressor breaks it; no variance formula enters that line.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** With $\Omega = \mathrm{diag}(\sigma_i^2)$ the variance is
+$(X'X)^{-1}X'\Omega X(X'X)^{-1}$. Setting every $\sigma_i^2$ to a common
+$\sigma^2$ turns the middle factor into $\sigma^2 X'X$, and the $X'X$ terms
+cancel to leave $\sigma^2(X'X)^{-1}$, so the classical expression is the
+special case, not a rival. **2.** Each residual $e_i$ converges to the
+corresponding error $u_i$ as the sample grows, so $e_i^2$ converges to
+$\sigma_i^2$ observation by observation, letting the meat of the sandwich be
+estimated without specifying its shape. Fitted residuals slightly undershoot in
+small samples, and HC1's $n/(n-k)$ factor corrects that downward bias. **3.**
+The shared variance sits between the two groups' true scatters: large firms get
+standard errors that are too small and thus overstated significance, while
+small firms get conservative inference that hides real effects. Mechanism: the
+classical formula pools heterogeneous scatters into one sigma, so each side
+inherits the average instead of its own. **4.** The true regressor equals the
+measured one minus noise, so the composite error contains that noise. Since the
+measured value moves with the noise it carries, the regressor correlates
+negatively with the composite error, violating exogeneity; the coefficient then
+absorbs the relation and shrinks toward zero in proportion to the noise share.
+**5.** Without the dummy, the industry driver lives in the error and, being
+correlated with included regressors, biases them -- A4 broken. With the dummy,
+the driver is absorbed by the fixed effect, the error is cleaned, and
+exogeneity is restored for the remaining slopes. **6.** The claim is wrong.
+The sandwich certifies that the *sampling variance* of the slope estimate is
+correctly sized; the coefficient itself is inconsistent because the endogenous
+regressor correlates with the error, violating A4 exactly where Theorem 4.1's
+proof needed it. Precision about a biased estimand is not validity; an
+instrument or design argument remains required. **7.** Feasible GLS weights
+each observation by its known variance shape and is the efficient estimator
+under that heteroskedasticity, so its coefficient standard errors are smaller
+than OLS's even after OLS is dressed with HC1. Robust standard errors repair
+the *reported* precision of OLS; they do not make OLS itself optimal when the
+variance function is informative. **8.** Multicollinearity means the data
+genuinely cannot separate two regressors' effects; the honest response is more
+data or acceptance, since dropping a variable only hides the question.
+Omission is a misdefined estimand: fixing it means adding the missing variable
+or instrument, and the interval then narrows because the bias disappears. The
+diagnostic is stability: collinear coefficients swing wildly across samples
+while predictions stay stable, whereas omitted-variable bias persists
+regardless of sample size and moves with the correlation structure.
+
+The naive reading treats robust standard errors as a licence to ignore
+endogeneity: the fallacy mistakes a repair of the variance report for a repair
+of the coefficient, instead of recognising that exogeneity must be established
+separately, and the error survives every sandwich ever computed.
+
+</details>
+
+:::

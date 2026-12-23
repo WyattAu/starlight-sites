@@ -1,0 +1,451 @@
+---
+date: 2026-12-23T00:00:00+00:00
+title: "Shephard's Lemma, Hotelling's Lemma, and the Slutsky Equation"
+tags:
+  - Finance
+  - University
+description: "The producer-side duality lemmas proved by the envelope argument - conditional factor demands from the cost function, supply from the profit function - and the consumer-side Slutsky decomposition of a price response into substitution and income parts."
+---
+
+{/*Breadcrumb Schema for SEO*/}
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}, {"name": "Shephard's Lemma, Hotelling's Lemma, and the Slutsky Equation", "url": "https://finance.wyattau.com/4-econometrics/02-duality-lemmas"}]
+    }),
+  }}
+/>
+
+A theory of behaviour states an optimisation problem; an applied worker
+estimates derivatives. The duality lemmas are the bridge between those two
+languages, and each one is an envelope theorem wearing different clothes:
+differentiate the optimised objective with respect to a price and the optimal
+choice itself falls out. Shephard's lemma and Hotelling's lemma do this for the
+producer, the expenditure function and the Slutsky equation do it for the
+consumer, and every demand system ever estimated leans on at least one of them.
+
+### 1. Two Representations of One Behaviour
+
+A production technology can be described from inside, as a production function
+$f(x)$ mapping inputs to output, or from outside, as a **cost function** that
+answers a different question: given input prices $w$ and a target output $y$,
+what is the cheapest bill that reaches the target?
+
+$$
+c(w, y) = \min \{ w'x \;:\; f(x) \ge y \}.
+$$
+
+The two descriptions carry the same information when $f$ is well behaved, and
+the cost function is called the **dual** representation. Duals earn their keep
+in estimation: $c$ is defined directly on the objects an applied worker observes
+(prices and quantities), it inherits convenient curvature by construction --
+it is nondecreasing in each price, homogeneous of degree one in $w$, and
+concave in $w$, each property following from it being the minimum of linear
+functions -- and its derivatives turn out to be the factor demands themselves.
+
+Consumer theory has the mirror-image pair. The primal is a utility function
+$u(x)$; the dual is the **expenditure function**
+
+$$
+e(p, u) = \min \{ p'x \;:\; u(x) \ge u \},
+$$
+
+the smallest budget that reaches utility level $u$ at prices $p$. The
+structural similarity with the cost function is exact, and every result proved
+below transfers by swapping inputs for goods and output for utility.
+
+### 2. Shephard's Lemma
+
+**Theorem 2.1 (Shephard's lemma).** If the cost minimiser $x^*(w, y)$ is
+interior and the cost function is differentiable in $w$, then
+
+$$
+\frac{\partial c}{\partial w_i}(w, y) = x_i^*(w, y), \qquad i = 1, \ldots, n.
+$$
+
+The conditional factor demand *is* the price derivative of the cost function.
+
+**Proof.** At an interior optimum the Lagrangian first-order conditions give
+$w = \lambda \nabla f(x^*)$ for some $\lambda \gt 0$. The cost function
+equals the optimal bill, $c(w, y) = w'x^*$, so differentiating with respect to
+the price vector and applying the product rule,
+
+$$
+\nabla_w c = x^* + \big(\mathrm{D}x^*\big)' w,
+$$
+
+where $\mathrm{D}x^*$ is the Jacobian of $x^*$ in $w$. Substitute the
+first-order condition into the second term:
+
+$$
+\big(\mathrm{D}x^*\big)' w = \lambda \big(\mathrm{D}x^*\big)' \nabla f(x^*)
+= \lambda \nabla_w \big[f(x^*(w, y))\big] = \lambda \nabla_w y = 0,
+$$
+
+because the optimiser reaches the target exactly: $f(x^*(w, y)) = y$ for every
+$(w, y)$, a constant along the path the derivative explores. The indirect
+effect of a price change -- how the optimal bundle shifts -- drops out of the
+derivative, and only the direct effect, the bundle itself, survives. That
+disappearance of the adjustment term is the **envelope theorem**, and this
+proof *is* the envelope argument specialised to cost minimisation. $\blacksquare$
+
+Two remarks before the twin lemma. First, the lemma is a statement about an
+identity, not an assumption bolted on: any cost function consistent with some
+technology automatically satisfies it, which is why estimated cost functions
+can be differentiated to recover demands with no further estimation. Second,
+the proof shows exactly where regularity is spent: interior optimum and
+differentiability. At a kink -- the cheapest bundle jumps as a price crosses a
+threshold -- the lemma holds only for one-sided derivatives, and an estimated
+elasticity taken from the wrong side describes no firm at all.
+
+### 3. Hotelling's Lemma
+
+The profit function asks the producer's full question at once:
+
+$$
+\pi(p, w) = \max \{ p f(x) - w'x \},
+$$
+
+revenue at output price $p$ minus cost at input prices $w$, optimised over
+inputs.
+
+**Theorem 3.1 (Hotelling's lemma).** If the profit-maximising input choice
+$x^*(p, w)$ is interior and $\pi$ is differentiable, then
+
+$$
+\frac{\partial \pi}{\partial p} = y^*(p, w), \qquad
+\frac{\partial \pi}{\partial w_i} = -x_i^*(p, w).
+$$
+
+Output supply is the derivative of profit in the output price; conditional
+factor demands are minus the derivatives in the input prices.
+
+**Proof.** The same envelope logic, with one sign change and one extra
+dimension. Optimality gives $p \nabla f(x^*) = w$. Write
+$\pi = p f(x^*) - w'x^*$ and differentiate:
+
+$$
+\frac{\partial \pi}{\partial p} = f(x^*) + \big(p \nabla f(x^*) - w\big)' \frac{\partial x^*}{\partial p}
+= f(x^*) + 0 = y^*(p, w),
+$$
+
+since the bracket vanishes by the first-order condition. The price of output
+does not enter optimality directly, so the indirect adjustment term dies and
+the derivative reads off the supply. Differentiating in $w_i$ instead,
+
+$$
+\frac{\partial \pi}{\partial w_i} = -x_i^* + \big(p \nabla f(x^*) - w\big)' \frac{\partial x^*}{\partial w_i}
+= -x_i^*,
+$$
+
+with the minus sign because inputs are costs, not benefits. $\blacksquare$
+
+The curvature of $\pi$ comes free: it is the maximum of linear functions of
+$(p, w)$, hence convex. Convexity plus Hotelling's lemma implies supply slopes
+up and factor demands slope down in their own prices, in the compensated sense
+the lemma fixes the technology. As with Shephard, the regularity conditions are
+the content: with a nonconvex technology the profit function is discontinuous
+and the maximiser fails to exist somewhere, and at kinks the derivatives exist
+only one-sidedly -- both classic reasons estimated "supplies" from such data
+refuse to behave.
+
+The two lemmas are the same theorem. Shephard differentiates a minimum against
+a price entering the objective; Hotelling differentiates a maximum against
+prices entering with both signs. The consumer twin in the next section
+completes the set, and the Slutsky equation is what the twin buys.
+
+:::note[Quick check]
+
+1. (E) State the cost minimisation problem that defines the cost function, and
+   name the three curvature or homogeneity properties it inherits purely by
+   being a minimum of linear functions.
+2. (E) In Shephard's proof, write the two terms that the product rule produces
+   when the optimal bill is differentiated, and identify which term dies and
+   why.
+3. (M) Derive the sign of the adjustment term in Hotelling's output-price
+   derivative, and explain why the input-price derivative carries a minus sign
+   while the output-price derivative does not.
+4. (M) The profit function is a maximum of linear functions of prices. Show
+   what curvature this implies and what supply and demand slopes follow from
+   combining it with the lemma.
+5. (H) A firm's cheapest bundle jumps discontinuously as one input price
+   crosses a threshold. Diagnose what happens to Shephard's lemma at that
+   point, and what an estimated elasticity taken across the jump describes.
+6. (H) The proof of Shephard's lemma used $f(x^*(w, y)) = y$. Explain the role
+   of this constant-target fact in killing the indirect term, and why a
+   version of the argument would fail if the firm overshot the target.
+7. (H) Compare the two lemmas at the structural level: identify the single
+   argument pattern both proofs share, and explain why differentiating a
+   minimum and differentiating a maximum yield demands with opposite signs in
+   the input prices.
+8. (H) An analyst estimates a cost function, differentiates it for factor
+   demands, and obtains demands violating cost-minimising behaviour. Explain
+   whether the discrepancy indicts the lemma, the functional form, or the
+   estimator, and justify by reference to the identity status of the lemma.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+
+Slot 3: look at where the price multiplies in the profit expression -- one
+place adds revenue, the other subtracts cost -- and let that decide the signs.
+
+Slot 6: the derivative follows a path of re-optimised bundles; ask what value
+of the constraint stays fixed along that whole path, and what would happen if
+it drifted.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The problem is $\min \{ w'x : f(x) \ge y \}$. Because the objective is
+linear in prices and the solution takes the lower envelope, the cost function
+is nondecreasing in every input price, homogeneous of degree one in $w$, and
+concave in $w$. **2.** Differentiating $w'x^*(w,y)$ gives the bundle itself
+plus a correction term $\big(\mathrm{D}x^*\big)'w$. The correction dies because
+optimality sets $w = \lambda \nabla f(x^*)$, turning it into the derivative of
+the constant output target. **3.** In
+$\partial\pi/\partial p = f(x^*) + (p\nabla f - w)'\partial x^*/\partial p$ the
+bracket is zero by the first-order condition, leaving positive supply. For
+$w_i$, the optimal bill enters with a minus because inputs are payments, so
+the direct term is $-x_i^*$ while the same zero-bracket logic kills the
+adjustment. **4.** A pointwise maximum of linear functions is convex. With
+Hotelling's lemma, convexity in $p$ makes supply nondecreasing in its own
+price, and convexity in each $w_i$ makes factor demands nonincreasing in their
+own prices. **5.** The derivative exists only one-sidedly at the jump, so the
+lemma holds separately on each side and fails as a two-sided statement.
+An elasticity estimated across the jump mixes two distinct optimising regimes
+and describes neither: it is a blend of behaviour, not a firm's response.
+**6.** The indirect term collapses because $\big(\mathrm{D}x^*\big)'\nabla f$
+is the derivative of $f(x^*(w,y))$ along the re-optimisation path, and that
+quantity is pinned at $y$ everywhere on it. If the firm overshot, the target
+would move with prices, the derivative of $f(x^*)$ would not vanish, and the
+computed derivative would overstate the true cost sensitivity by the shadow
+cost of the overshoot. **7.** Both are the envelope theorem: differentiate the
+optimised value and the behavioural response to the parameter drops the
+adjustment channel. The sign difference is bookkeeping -- Shephard's prices
+appear only in the costed objective, while Hotelling's input prices subtract
+revenue, and output prices add it -- so the derivatives read off demands with
+a minus where prices are payments. **8.** The lemma is an identity holding for
+every cost function that solves a well-posed minimisation, so it cannot be
+indicted. The suspects are a functional form flexible enough to violate the
+regularity the minimisation imposes, or numerical error in differentiation;
+the discrepancy signals that the fitted surface is not a genuine cost function,
+and the cure is a better form, not a different theorem.
+
+The tempting shortcut is memorising the two lemmas as separate formulas to
+recite: the mistake is missing that both are one envelope argument, and the
+error compounds at kinks, where the naive act of differentiating through a
+discontinuity describes no optimising agent at all.
+
+</details>
+
+:::
+
+### 4. The Expenditure Function and Hicksian Demand
+
+Consumer theory needs one more object before Slutsky. Given prices $p$ and a
+utility target $u$, the **expenditure function** is
+
+$$
+e(p, u) = \min \{ p'x \;:\; u(x) \ge u \},
+$$
+
+and its minimiser $h(p, u)$ is the **Hicksian** or **compensated** demand: the
+bundle chosen when the consumer reaches exactly utility $u$ as cheaply as
+possible. The structure is Shephard's problem with utility in place of output,
+so the proof of Theorem 2.1 transfers verbatim:
+
+$$
+\frac{\partial e}{\partial p_i}(p, u) = h_i(p, u).
+$$
+
+The expenditure function inherits the cost function's regularity -- nondecreasing,
+homogeneous of degree one, concave in $p$ -- and concavity has a measurable
+consequence: differentiating twice in prices,
+
+$$
+\frac{\partial^2 e}{\partial p_i \, \partial p_j} = \frac{\partial h_i}{\partial p_j}
+= \frac{\partial h_j}{\partial p_i},
+$$
+
+the Hicksian cross-price effects are **symmetric**, and the matrix of them is
+negative semidefinite. Symmetry is a testable restriction: estimated demand
+systems either satisfy it or the data have spoken against the underlying
+optimisation model.
+
+The Hicksian construction answers a counterfactual: how would purchases respond
+to a price change if the consumer were compensated to stay on the *same*
+utility level? Marshallian demand, the object an unconstrained budget produces,
+answers a different question, because a price change also moves real income.
+Keeping the two answers apart -- and relating them -- is the Slutsky equation.
+
+### 5. The Slutsky Equation
+
+The **Marshallian** demand $x(p, m)$ solves utility maximisation under the
+budget $p'x = m$. It and the Hicksian demand describe the same preferences, and
+the link runs through the indirect utility function $v(p, m)$, the best utility
+reachable at prices $p$ with income $m$:
+
+$$
+h\big(p, v(p, m)\big) = x(p, m).
+$$
+
+Differentiate both sides with respect to $p_j$ and let the chain rule split the
+response into the two channels:
+
+$$
+\frac{\partial x_i}{\partial p_j}
+= \underbrace{\frac{\partial h_i}{\partial p_j}}_{\text{substitution}}
+\;+\;
+\underbrace{\frac{\partial h_i}{\partial u} \cdot \frac{\partial v}{\partial p_j}}_{\text{income}}.
+$$
+
+The first term is the compensated response: the movement along a fixed
+indifference curve. The second converts the purchasing-power loss from the
+price rise into a quantity response. Two duality identities finish it. Roy's
+identity gives $\partial v / \partial p_j = -\alpha x_j$ where
+$\alpha = \partial v / \partial m$ is the marginal utility of income, and
+differentiating the identity above in $m$ instead gives
+$\partial x_i / \partial m = (\partial h_i / \partial u)\,\alpha$. Substituting
+both:
+
+**Theorem 5.1 (Slutsky equation).**
+
+$$
+\frac{\partial x_i}{\partial p_j}
+= \frac{\partial h_i}{\partial p_j} \;-\; x_j \, \frac{\partial x_i}{\partial m}.
+$$
+
+Every Marshallian price response is a Hicksian substitution effect plus an
+income effect scaled by the good's budget share $x_j$.
+
+The decomposition does real analytic work. The substitution matrix
+$\mathrm{D}_p h$ is symmetric and negative semidefinite, so *compensated* own-
+price responses are never positive and cross-effects are symmetric; the
+Marshallian matrix enjoys no such structure, because the income term destroys
+both properties. A **Giffen good** is exactly the case the equation predicts:
+an inferior good with a large budget share can carry an income term so positive
+that the Marshallian own-price slope turns upward even though the Hicksian
+slope below it stays negative. Similarly, two goods can be gross complements in
+Marshallian data yet net substitutes in Hicksian terms -- the income channel
+pulled the observed correlation negative.
+
+Welfare analysis must use the right object. Compensating and equivalent
+variations are areas under Hicksian curves, obtained by integrating the
+expenditure function's derivatives; deadweight-loss triangles computed from
+Marshallian curves inherit the income distortion and are wrong to the extent
+the budget share is large. For small budget shares the two measures nearly
+coincide, which is the practical content of the equation's income term.
+
+### 6. What the Lemmas Buy in Estimation
+
+The four results assemble into an estimation strategy. Estimate a flexible
+cost, expenditure, or profit function -- the translog is the standard choice --
+and the demands, supplies, and price elasticities follow by differentiation,
+one function doing the work of a whole system. Shephard and its consumer twin
+turn fitted surfaces into demands; Hotelling adds supplies; Slutsky converts
+the estimated slopes into welfare measures and testable structure. The
+testable part is the payoff: homogeneity of demands in prices and income,
+symmetry of the Hicksian cross-effects, and adding-up all follow from the
+lemmas plus regularity, and a demand system estimated without respecting them
+is not merely inefficient, it is internally inconsistent -- its "elasticities"
+cannot all come from one optimising agent. That consistency requirement is the
+duality lemmas' gift to econometrics, and it is why chapter one's machinery is
+aimed at structural equations rather than free-form projections.
+
+:::note[Quick check]
+
+1. (E) State the expenditure minimisation problem, define its minimiser, and
+   give the derivative identity that links the minimiser to the expenditure
+   function.
+2. (E) Show why the Hicksian cross-price matrix must be symmetric, naming the
+   order of differentiation that licenses the equality of the two mixed
+   partials.
+3. (M) Write the duality identity connecting Hicksian demand, Marshallian
+   demand, and indirect utility, and explain what differentiating it in income
+   yields.
+4. (M) From the Slutsky equation, derive the exact condition on the income
+   effect under which a good's Marshallian own-price slope is positive despite
+   negative compensated response, and name the class of goods that can satisfy
+   it.
+5. (M) A deadweight-loss triangle is computed by integrating a Marshallian
+   demand curve. Determine the direction of the error and the budget-share
+   condition under which the error is negligible.
+6. (H) Two goods appear as gross complements in household expenditure data.
+   Explain how they can still be net substitutes in the Hicksian sense,
+   identifying which term of the equation creates the disagreement and what
+   observable feature amplifies it.
+7. (H) The Marshallian own-price response is decomposed into a symmetric
+   negative semidefinite piece plus a rank-one income piece. Show that the
+   asymmetry of the Marshallian matrix is therefore entirely attributable to
+   income effects, and state what property the data would need to exhibit for
+   the two matrices to coincide.
+8. (H) An estimated demand system reports elasticities that violate
+   homogeneity and symmetry simultaneously. Diagnose what this says about the
+   system relative to the optimisation model, and explain why the failure is
+   worse than mere statistical inefficiency.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+
+Slot 4: arrange the equation so the compensated term sits alone on one side;
+the leftover expression is the income part, and positivity of the total needs
+that part to beat it.
+
+Slot 7: subtract the Hicksian matrix from the Marshallian one and look at the
+rank and symmetry of what remains.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The problem is $\min \{ p'x : u(x) \ge u \}$ and its solution is the
+Hicksian demand $h(p, u)$. The expenditure-function twin of Shephard's result
+reads $\partial e / \partial p_i = h_i(p, u)$: compensated purchases are the
+price derivatives of minimum spending. **2.** Since
+$\partial e / \partial p_i = h_i$, a second differentiation gives
+$\partial^2 e / \partial p_i \partial p_j = \partial h_i / \partial p_j$. The
+mixed partials of a smooth $e$ commute, so $\partial h_i / \partial p_j =
+\partial h_j / \partial p_i$: the matrix is the Hessian of a concave function,
+symmetric and negative semidefinite at once. **3.** The identity is
+$h(p, v(p, m)) = x(p, m)$. Differentiating in $m$ gives
+$\partial x_i / \partial m = (\partial h_i / \partial u)\,\alpha$ with
+$\alpha = \partial v / \partial m$, the duality fact that converts a utility
+derivative into the observable income response. **4.** Solving
+$\partial x_i / \partial p_i = \partial h_i / \partial p_i - x_i\,\partial x_i /
+\partial m \gt 0$ with $\partial h_i / \partial p_i \lt 0$ requires
+$x_i\,\partial x_i / \partial m$ negative and larger in magnitude than the
+substitution term: the good must be strongly inferior with a big budget share.
+Giffen goods are precisely this case, predicted by the equation rather than an
+oddity. **5.** The Marshallian curve is flatter or steeper than the Hicksian
+one depending on whether the good is normal, so the triangle mismeasures
+welfare by the income-feedback amount. When the budget share is small the
+income term vanishes relative to substitution and the two curves nearly
+coincide, making the error second-order. **6.** A joint purchase fall
+together because rising income, not substitution, drives them: the income
+term $-x_j\,\partial x_i / \partial m$ can outweigh a positive Hicksian
+cross-effect. Goods with large budget shares amplify the channel, since the
+income term is scaled by exactly that share. **7.** The difference is
+$-x\,(\mathrm{D}_m x)'$, a rank-one matrix proportional to the income-response
+vector, so all Marshallian asymmetry and semidefiniteness failure live there.
+With negligible income effects -- quasilinear preferences are the exact case --
+the income vector vanishes and the two matrices coincide. **8.** Homogeneity
+and symmetry are implications of one agent optimising, so simultaneous failure
+means the fitted system cannot be rationalised by any preference ordering: the
+"elasticities" are internally inconsistent fragments of different agents.
+Inefficiency loses precision, but this loses coherence -- welfare calculations
+built on such a system answer questions about no one.
+
+The naive reading treats the observed Marshallian slope as the welfare-
+relevant object: the fallacy forgets the income channel, and instead of
+splitting the response the error books substitution effects that income
+changes actually caused.
+
+</details>
+
+:::

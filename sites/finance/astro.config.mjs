@@ -54,6 +54,11 @@ export default defineConfig({
           items: [{ autogenerate: { directory: '3-derivatives' } }],
           collapsed: true,
         },
+        {
+          label: 'Econometrics',
+          items: [{ autogenerate: { directory: '4-econometrics' } }],
+          collapsed: true,
+        },
         { label: 'About', slug: 'about' },
         { label: 'Glossary', slug: 'glossary' },
       ],

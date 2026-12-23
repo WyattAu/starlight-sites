@@ -677,6 +677,1067 @@ The continuous-time models compress the tree's logic into a differential stateme
 stops at the threshold and says what is lost: the binomial argument is complete and checkable,
 and the Black--Scholes formula is its limit once stochastic calculus is on the table.
 
+## Econometrics
+
+---
+
+## Duality Lemmas
+URL: https://finance.wyattau.com/4-econometrics/02-duality-lemmas/
+
+{/*Breadcrumb Schema for SEO*/}
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}, {"name": "Shephard's Lemma, Hotelling's Lemma, and the Slutsky Equation", "url": "https://finance.wyattau.com/4-econometrics/02-duality-lemmas"}]
+    }),
+  }}
+/>
+
+A theory of behaviour states an optimisation problem; an applied worker
+estimates derivatives. The duality lemmas are the bridge between those two
+languages, and each one is an envelope theorem wearing different clothes:
+differentiate the optimised objective with respect to a price and the optimal
+choice itself falls out. Shephard's lemma and Hotelling's lemma do this for the
+producer, the expenditure function and the Slutsky equation do it for the
+consumer, and every demand system ever estimated leans on at least one of them.
+
+### 1. Two Representations of One Behaviour
+
+A production technology can be described from inside, as a production function
+$f(x)$ mapping inputs to output, or from outside, as a **cost function** that
+answers a different question: given input prices $w$ and a target output $y$,
+what is the cheapest bill that reaches the target?
+
+$$
+c(w, y) = \min \{ w'x \;:\; f(x) \ge y \}.
+$$
+
+The two descriptions carry the same information when $f$ is well behaved, and
+the cost function is called the **dual** representation. Duals earn their keep
+in estimation: $c$ is defined directly on the objects an applied worker observes
+(prices and quantities), it inherits convenient curvature by construction --
+it is nondecreasing in each price, homogeneous of degree one in $w$, and
+concave in $w$, each property following from it being the minimum of linear
+functions -- and its derivatives turn out to be the factor demands themselves.
+
+Consumer theory has the mirror-image pair. The primal is a utility function
+$u(x)$; the dual is the **expenditure function**
+
+$$
+e(p, u) = \min \{ p'x \;:\; u(x) \ge u \},
+$$
+
+the smallest budget that reaches utility level $u$ at prices $p$. The
+structural similarity with the cost function is exact, and every result proved
+below transfers by swapping inputs for goods and output for utility.
+
+### 2. Shephard's Lemma
+
+**Theorem 2.1 (Shephard's lemma).** If the cost minimiser $x^*(w, y)$ is
+interior and the cost function is differentiable in $w$, then
+
+$$
+\frac{\partial c}{\partial w_i}(w, y) = x_i^*(w, y), \qquad i = 1, \ldots, n.
+$$
+
+The conditional factor demand *is* the price derivative of the cost function.
+
+**Proof.** At an interior optimum the Lagrangian first-order conditions give
+$w = \lambda \nabla f(x^*)$ for some $\lambda \gt 0$. The cost function
+equals the optimal bill, $c(w, y) = w'x^*$, so differentiating with respect to
+the price vector and applying the product rule,
+
+$$
+\nabla_w c = x^* + \big(\mathrm{D}x^*\big)' w,
+$$
+
+where $\mathrm{D}x^*$ is the Jacobian of $x^*$ in $w$. Substitute the
+first-order condition into the second term:
+
+$$
+\big(\mathrm{D}x^*\big)' w = \lambda \big(\mathrm{D}x^*\big)' \nabla f(x^*)
+= \lambda \nabla_w \big[f(x^*(w, y))\big] = \lambda \nabla_w y = 0,
+$$
+
+because the optimiser reaches the target exactly: $f(x^*(w, y)) = y$ for every
+$(w, y)$, a constant along the path the derivative explores. The indirect
+effect of a price change -- how the optimal bundle shifts -- drops out of the
+derivative, and only the direct effect, the bundle itself, survives. That
+disappearance of the adjustment term is the **envelope theorem**, and this
+proof *is* the envelope argument specialised to cost minimisation. $\blacksquare$
+
+Two remarks before the twin lemma. First, the lemma is a statement about an
+identity, not an assumption bolted on: any cost function consistent with some
+technology automatically satisfies it, which is why estimated cost functions
+can be differentiated to recover demands with no further estimation. Second,
+the proof shows exactly where regularity is spent: interior optimum and
+differentiability. At a kink -- the cheapest bundle jumps as a price crosses a
+threshold -- the lemma holds only for one-sided derivatives, and an estimated
+elasticity taken from the wrong side describes no firm at all.
+
+### 3. Hotelling's Lemma
+
+The profit function asks the producer's full question at once:
+
+$$
+\pi(p, w) = \max \{ p f(x) - w'x \},
+$$
+
+revenue at output price $p$ minus cost at input prices $w$, optimised over
+inputs.
+
+**Theorem 3.1 (Hotelling's lemma).** If the profit-maximising input choice
+$x^*(p, w)$ is interior and $\pi$ is differentiable, then
+
+$$
+\frac{\partial \pi}{\partial p} = y^*(p, w), \qquad
+\frac{\partial \pi}{\partial w_i} = -x_i^*(p, w).
+$$
+
+Output supply is the derivative of profit in the output price; conditional
+factor demands are minus the derivatives in the input prices.
+
+**Proof.** The same envelope logic, with one sign change and one extra
+dimension. Optimality gives $p \nabla f(x^*) = w$. Write
+$\pi = p f(x^*) - w'x^*$ and differentiate:
+
+$$
+\frac{\partial \pi}{\partial p} = f(x^*) + \big(p \nabla f(x^*) - w\big)' \frac{\partial x^*}{\partial p}
+= f(x^*) + 0 = y^*(p, w),
+$$
+
+since the bracket vanishes by the first-order condition. The price of output
+does not enter optimality directly, so the indirect adjustment term dies and
+the derivative reads off the supply. Differentiating in $w_i$ instead,
+
+$$
+\frac{\partial \pi}{\partial w_i} = -x_i^* + \big(p \nabla f(x^*) - w\big)' \frac{\partial x^*}{\partial w_i}
+= -x_i^*,
+$$
+
+with the minus sign because inputs are costs, not benefits. $\blacksquare$
+
+The curvature of $\pi$ comes free: it is the maximum of linear functions of
+$(p, w)$, hence convex. Convexity plus Hotelling's lemma implies supply slopes
+up and factor demands slope down in their own prices, in the compensated sense
+the lemma fixes the technology. As with Shephard, the regularity conditions are
+the content: with a nonconvex technology the profit function is discontinuous
+and the maximiser fails to exist somewhere, and at kinks the derivatives exist
+only one-sidedly -- both classic reasons estimated "supplies" from such data
+refuse to behave.
+
+The two lemmas are the same theorem. Shephard differentiates a minimum against
+a price entering the objective; Hotelling differentiates a maximum against
+prices entering with both signs. The consumer twin in the next section
+completes the set, and the Slutsky equation is what the twin buys.
+
+:::note[Quick check]
+
+1. (E) State the cost minimisation problem that defines the cost function, and
+   name the three curvature or homogeneity properties it inherits purely by
+   being a minimum of linear functions.
+2. (E) In Shephard's proof, write the two terms that the product rule produces
+   when the optimal bill is differentiated, and identify which term dies and
+   why.
+3. (M) Derive the sign of the adjustment term in Hotelling's output-price
+   derivative, and explain why the input-price derivative carries a minus sign
+   while the output-price derivative does not.
+4. (M) The profit function is a maximum of linear functions of prices. Show
+   what curvature this implies and what supply and demand slopes follow from
+   combining it with the lemma.
+5. (H) A firm's cheapest bundle jumps discontinuously as one input price
+   crosses a threshold. Diagnose what happens to Shephard's lemma at that
+   point, and what an estimated elasticity taken across the jump describes.
+6. (H) The proof of Shephard's lemma used $f(x^*(w, y)) = y$. Explain the role
+   of this constant-target fact in killing the indirect term, and why a
+   version of the argument would fail if the firm overshot the target.
+7. (H) Compare the two lemmas at the structural level: identify the single
+   argument pattern both proofs share, and explain why differentiating a
+   minimum and differentiating a maximum yield demands with opposite signs in
+   the input prices.
+8. (H) An analyst estimates a cost function, differentiates it for factor
+   demands, and obtains demands violating cost-minimising behaviour. Explain
+   whether the discrepancy indicts the lemma, the functional form, or the
+   estimator, and justify by reference to the identity status of the lemma.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+
+Slot 3: look at where the price multiplies in the profit expression -- one
+place adds revenue, the other subtracts cost -- and let that decide the signs.
+
+Slot 6: the derivative follows a path of re-optimised bundles; ask what value
+of the constraint stays fixed along that whole path, and what would happen if
+it drifted.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The problem is $\min \{ w'x : f(x) \ge y \}$. Because the objective is
+linear in prices and the solution takes the lower envelope, the cost function
+is nondecreasing in every input price, homogeneous of degree one in $w$, and
+concave in $w$. **2.** Differentiating $w'x^*(w,y)$ gives the bundle itself
+plus a correction term $\big(\mathrm{D}x^*\big)'w$. The correction dies because
+optimality sets $w = \lambda \nabla f(x^*)$, turning it into the derivative of
+the constant output target. **3.** In
+$\partial\pi/\partial p = f(x^*) + (p\nabla f - w)'\partial x^*/\partial p$ the
+bracket is zero by the first-order condition, leaving positive supply. For
+$w_i$, the optimal bill enters with a minus because inputs are payments, so
+the direct term is $-x_i^*$ while the same zero-bracket logic kills the
+adjustment. **4.** A pointwise maximum of linear functions is convex. With
+Hotelling's lemma, convexity in $p$ makes supply nondecreasing in its own
+price, and convexity in each $w_i$ makes factor demands nonincreasing in their
+own prices. **5.** The derivative exists only one-sidedly at the jump, so the
+lemma holds separately on each side and fails as a two-sided statement.
+An elasticity estimated across the jump mixes two distinct optimising regimes
+and describes neither: it is a blend of behaviour, not a firm's response.
+**6.** The indirect term collapses because $\big(\mathrm{D}x^*\big)'\nabla f$
+is the derivative of $f(x^*(w,y))$ along the re-optimisation path, and that
+quantity is pinned at $y$ everywhere on it. If the firm overshot, the target
+would move with prices, the derivative of $f(x^*)$ would not vanish, and the
+computed derivative would overstate the true cost sensitivity by the shadow
+cost of the overshoot. **7.** Both are the envelope theorem: differentiate the
+optimised value and the behavioural response to the parameter drops the
+adjustment channel. The sign difference is bookkeeping -- Shephard's prices
+appear only in the costed objective, while Hotelling's input prices subtract
+revenue, and output prices add it -- so the derivatives read off demands with
+a minus where prices are payments. **8.** The lemma is an identity holding for
+every cost function that solves a well-posed minimisation, so it cannot be
+indicted. The suspects are a functional form flexible enough to violate the
+regularity the minimisation imposes, or numerical error in differentiation;
+the discrepancy signals that the fitted surface is not a genuine cost function,
+and the cure is a better form, not a different theorem.
+
+The tempting shortcut is memorising the two lemmas as separate formulas to
+recite: the mistake is missing that both are one envelope argument, and the
+error compounds at kinks, where the naive act of differentiating through a
+discontinuity describes no optimising agent at all.
+
+</details>
+
+:::
+
+### 4. The Expenditure Function and Hicksian Demand
+
+Consumer theory needs one more object before Slutsky. Given prices $p$ and a
+utility target $u$, the **expenditure function** is
+
+$$
+e(p, u) = \min \{ p'x \;:\; u(x) \ge u \},
+$$
+
+and its minimiser $h(p, u)$ is the **Hicksian** or **compensated** demand: the
+bundle chosen when the consumer reaches exactly utility $u$ as cheaply as
+possible. The structure is Shephard's problem with utility in place of output,
+so the proof of Theorem 2.1 transfers verbatim:
+
+$$
+\frac{\partial e}{\partial p_i}(p, u) = h_i(p, u).
+$$
+
+The expenditure function inherits the cost function's regularity -- nondecreasing,
+homogeneous of degree one, concave in $p$ -- and concavity has a measurable
+consequence: differentiating twice in prices,
+
+$$
+\frac{\partial^2 e}{\partial p_i \, \partial p_j} = \frac{\partial h_i}{\partial p_j}
+= \frac{\partial h_j}{\partial p_i},
+$$
+
+the Hicksian cross-price effects are **symmetric**, and the matrix of them is
+negative semidefinite. Symmetry is a testable restriction: estimated demand
+systems either satisfy it or the data have spoken against the underlying
+optimisation model.
+
+The Hicksian construction answers a counterfactual: how would purchases respond
+to a price change if the consumer were compensated to stay on the *same*
+utility level? Marshallian demand, the object an unconstrained budget produces,
+answers a different question, because a price change also moves real income.
+Keeping the two answers apart -- and relating them -- is the Slutsky equation.
+
+### 5. The Slutsky Equation
+
+The **Marshallian** demand $x(p, m)$ solves utility maximisation under the
+budget $p'x = m$. It and the Hicksian demand describe the same preferences, and
+the link runs through the indirect utility function $v(p, m)$, the best utility
+reachable at prices $p$ with income $m$:
+
+$$
+h\big(p, v(p, m)\big) = x(p, m).
+$$
+
+Differentiate both sides with respect to $p_j$ and let the chain rule split the
+response into the two channels:
+
+$$
+\frac{\partial x_i}{\partial p_j}
+= \underbrace{\frac{\partial h_i}{\partial p_j}}_{\text{substitution}}
+\;+\;
+\underbrace{\frac{\partial h_i}{\partial u} \cdot \frac{\partial v}{\partial p_j}}_{\text{income}}.
+$$
+
+The first term is the compensated response: the movement along a fixed
+indifference curve. The second converts the purchasing-power loss from the
+price rise into a quantity response. Two duality identities finish it. Roy's
+identity gives $\partial v / \partial p_j = -\alpha x_j$ where
+$\alpha = \partial v / \partial m$ is the marginal utility of income, and
+differentiating the identity above in $m$ instead gives
+$\partial x_i / \partial m = (\partial h_i / \partial u)\,\alpha$. Substituting
+both:
+
+**Theorem 5.1 (Slutsky equation).**
+
+$$
+\frac{\partial x_i}{\partial p_j}
+= \frac{\partial h_i}{\partial p_j} \;-\; x_j \, \frac{\partial x_i}{\partial m}.
+$$
+
+Every Marshallian price response is a Hicksian substitution effect plus an
+income effect scaled by the good's budget share $x_j$.
+
+The decomposition does real analytic work. The substitution matrix
+$\mathrm{D}_p h$ is symmetric and negative semidefinite, so *compensated* own-
+price responses are never positive and cross-effects are symmetric; the
+Marshallian matrix enjoys no such structure, because the income term destroys
+both properties. A **Giffen good** is exactly the case the equation predicts:
+an inferior good with a large budget share can carry an income term so positive
+that the Marshallian own-price slope turns upward even though the Hicksian
+slope below it stays negative. Similarly, two goods can be gross complements in
+Marshallian data yet net substitutes in Hicksian terms -- the income channel
+pulled the observed correlation negative.
+
+Welfare analysis must use the right object. Compensating and equivalent
+variations are areas under Hicksian curves, obtained by integrating the
+expenditure function's derivatives; deadweight-loss triangles computed from
+Marshallian curves inherit the income distortion and are wrong to the extent
+the budget share is large. For small budget shares the two measures nearly
+coincide, which is the practical content of the equation's income term.
+
+### 6. What the Lemmas Buy in Estimation
+
+The four results assemble into an estimation strategy. Estimate a flexible
+cost, expenditure, or profit function -- the translog is the standard choice --
+and the demands, supplies, and price elasticities follow by differentiation,
+one function doing the work of a whole system. Shephard and its consumer twin
+turn fitted surfaces into demands; Hotelling adds supplies; Slutsky converts
+the estimated slopes into welfare measures and testable structure. The
+testable part is the payoff: homogeneity of demands in prices and income,
+symmetry of the Hicksian cross-effects, and adding-up all follow from the
+lemmas plus regularity, and a demand system estimated without respecting them
+is not merely inefficient, it is internally inconsistent -- its "elasticities"
+cannot all come from one optimising agent. That consistency requirement is the
+duality lemmas' gift to econometrics, and it is why chapter one's machinery is
+aimed at structural equations rather than free-form projections.
+
+:::note[Quick check]
+
+1. (E) State the expenditure minimisation problem, define its minimiser, and
+   give the derivative identity that links the minimiser to the expenditure
+   function.
+2. (E) Show why the Hicksian cross-price matrix must be symmetric, naming the
+   order of differentiation that licenses the equality of the two mixed
+   partials.
+3. (M) Write the duality identity connecting Hicksian demand, Marshallian
+   demand, and indirect utility, and explain what differentiating it in income
+   yields.
+4. (M) From the Slutsky equation, derive the exact condition on the income
+   effect under which a good's Marshallian own-price slope is positive despite
+   negative compensated response, and name the class of goods that can satisfy
+   it.
+5. (M) A deadweight-loss triangle is computed by integrating a Marshallian
+   demand curve. Determine the direction of the error and the budget-share
+   condition under which the error is negligible.
+6. (H) Two goods appear as gross complements in household expenditure data.
+   Explain how they can still be net substitutes in the Hicksian sense,
+   identifying which term of the equation creates the disagreement and what
+   observable feature amplifies it.
+7. (H) The Marshallian own-price response is decomposed into a symmetric
+   negative semidefinite piece plus a rank-one income piece. Show that the
+   asymmetry of the Marshallian matrix is therefore entirely attributable to
+   income effects, and state what property the data would need to exhibit for
+   the two matrices to coincide.
+8. (H) An estimated demand system reports elasticities that violate
+   homogeneity and symmetry simultaneously. Diagnose what this says about the
+   system relative to the optimisation model, and explain why the failure is
+   worse than mere statistical inefficiency.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 7)</summary>
+
+Slot 4: arrange the equation so the compensated term sits alone on one side;
+the leftover expression is the income part, and positivity of the total needs
+that part to beat it.
+
+Slot 7: subtract the Hicksian matrix from the Marshallian one and look at the
+rank and symmetry of what remains.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The problem is $\min \{ p'x : u(x) \ge u \}$ and its solution is the
+Hicksian demand $h(p, u)$. The expenditure-function twin of Shephard's result
+reads $\partial e / \partial p_i = h_i(p, u)$: compensated purchases are the
+price derivatives of minimum spending. **2.** Since
+$\partial e / \partial p_i = h_i$, a second differentiation gives
+$\partial^2 e / \partial p_i \partial p_j = \partial h_i / \partial p_j$. The
+mixed partials of a smooth $e$ commute, so $\partial h_i / \partial p_j =
+\partial h_j / \partial p_i$: the matrix is the Hessian of a concave function,
+symmetric and negative semidefinite at once. **3.** The identity is
+$h(p, v(p, m)) = x(p, m)$. Differentiating in $m$ gives
+$\partial x_i / \partial m = (\partial h_i / \partial u)\,\alpha$ with
+$\alpha = \partial v / \partial m$, the duality fact that converts a utility
+derivative into the observable income response. **4.** Solving
+$\partial x_i / \partial p_i = \partial h_i / \partial p_i - x_i\,\partial x_i /
+\partial m \gt 0$ with $\partial h_i / \partial p_i \lt 0$ requires
+$x_i\,\partial x_i / \partial m$ negative and larger in magnitude than the
+substitution term: the good must be strongly inferior with a big budget share.
+Giffen goods are precisely this case, predicted by the equation rather than an
+oddity. **5.** The Marshallian curve is flatter or steeper than the Hicksian
+one depending on whether the good is normal, so the triangle mismeasures
+welfare by the income-feedback amount. When the budget share is small the
+income term vanishes relative to substitution and the two curves nearly
+coincide, making the error second-order. **6.** A joint purchase fall
+together because rising income, not substitution, drives them: the income
+term $-x_j\,\partial x_i / \partial m$ can outweigh a positive Hicksian
+cross-effect. Goods with large budget shares amplify the channel, since the
+income term is scaled by exactly that share. **7.** The difference is
+$-x\,(\mathrm{D}_m x)'$, a rank-one matrix proportional to the income-response
+vector, so all Marshallian asymmetry and semidefiniteness failure live there.
+With negligible income effects -- quasilinear preferences are the exact case --
+the income vector vanishes and the two matrices coincide. **8.** Homogeneity
+and symmetry are implications of one agent optimising, so simultaneous failure
+means the fitted system cannot be rationalised by any preference ordering: the
+"elasticities" are internally inconsistent fragments of different agents.
+Inefficiency loses precision, but this loses coherence -- welfare calculations
+built on such a system answer questions about no one.
+
+The naive reading treats the observed Marshallian slope as the welfare-
+relevant object: the fallacy forgets the income channel, and instead of
+splitting the response the error books substitution effects that income
+changes actually caused.
+
+</details>
+
+:::
+
+---
+
+## Index
+URL: https://finance.wyattau.com/4-econometrics/
+
+{/*Breadcrumb Schema for SEO*/}
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}]
+    }),
+  }}
+/>
+
+Statistics supplies estimators; economics supplies the objects those estimators
+are meant to measure. Econometrics is the discipline that lives between the two,
+and its central question is easy to state: when a regression coefficient, a cost
+elasticity, or a substitution effect is estimated from data, what exactly is
+being estimated, and how tightly is it known? Neither half of the subject can
+answer alone. A statistician can report a standard error for any number, but a
+standard error attaches meaning only once the number has a definition; an
+economist can define a marginal propensity or a Hicksian substitution term
+precisely, but the definition says nothing about how well the data pin it down.
+
+This track keeps both halves in view. The first chapter builds the estimation
+machinery: ordinary least squares, the assumptions under which it is unbiased
+and best linear unbiased, the failures of each assumption, and the robust
+variance estimator that repairs inference when the classical variance formula
+lies. The second chapter builds the meaning: the duality lemmas of producer and
+consumer theory, which convert optimisation problems into the derivatives that
+economists actually estimate.
+
+## The chapters
+
+- **OLS and the Gauss--Markov theorem**; the least-squares estimator derived
+  from the normal equations, unbiasedness and the BLUE property proved in full,
+  and a section-by-section account of what happens when every assumption
+  breaks. The chapter closes with the Eicker--Huber--White heteroskedasticity-
+  robust standard errors: the sandwich variance that made cross-sectional
+  regression honest, and the reason modern output reports robust $t$-statistics
+  by default.
+- **Duality lemmas**; Shephard's lemma extracting conditional factor demands
+  from a cost function, Hotelling's lemma extracting supply and factor demands
+  from a profit function, and the Slutsky equation splitting a price response
+  into substitution and income parts. Each lemma is an envelope theorem in
+  disguise, and each one is the bridge from an optimisation problem to an
+  estimable equation.
+
+Opening pages landing next in this track.
+
+## Prerequisites
+
+Expectation, variance, covariance, and matrix algebra at the level of the
+portfolio-theory track: matrix inverses, quadratic forms, and the derivative of
+a linear form. Chapter one uses conditional expectation heavily; the
+portfolio-theory track's treatment of the mean--variance problem is enough.
+Chapter two uses constrained optimisation and Lagrangian reasoning; the
+principles track's no-arbitrage chapter and the portfolio track's Lagrangian
+derivation supply the comfort required. No measure theory and no time-series
+analysis is assumed; the track is deliberately cross-sectional.
+
+## What the track is for
+
+Most treatments split the subject the way universities do: econometrics taught
+as a statistics course, duality taught as microeconomic theory, and the two
+never reconnected. The split hides the reason the lemmas matter for empirical
+work. Shephard's lemma and Hotelling's lemma are not bookkeeping identities;
+they are the statements that turn a structural model (a technology, a
+preference ordering) into a set of estimating equations whose parameters are
+the derivatives an applied worker actually reports. The Slutsky equation is not
+just a decomposition; it tells you which estimated slope coefficients carry
+welfare meaning and which ones merely trace a demand curve. Read the lemmas
+without the estimation machinery and the theory floats; read the machinery
+without the lemmas and the regressions are empty.
+
+The same pairing explains the track's choice of proofs. Unbiasedness and the
+BLUE theorem are proved in full because every failure discussion downstream
+depends on knowing exactly which assumption buys which property. The duality
+lemmas are proved by the envelope argument because the envelope structure is
+what fails at kinks and corners, and knowing where it fails tells you when an
+estimated elasticity is not what the model claimed.
+
+## Notation used in the track
+
+Data come as pairs $(x_i, y_i)$, $i = 1, \ldots, n$, with $x_i \in \mathbb{R}^k$
+a row vector of regressors; stacking them gives the design matrix $X$. The OLS
+estimator is $b = (X'X)^{-1}X'y$, fitted values are $\hat{y} = Xb$, and residuals
+are $e = y - Xb$. Population quantities use Greek letters: the coefficient
+vector $\beta$, the error $u$, and error variance $\sigma^2$. Producer theory
+uses the price vector $w$ for inputs and $y$ for output, the cost function
+$c(w, y)$, and the profit function $\pi(p, w)$; consumer theory uses prices
+$p$, income $m$, and the expenditure function $e(p, u)$. Marshallian demands
+are $x(p, m)$ and Hicksian demands are $h(p, u)$; keeping the two apart is half
+of chapter two.
+
+## Reading order
+
+Read the chapters in order. Chapter one is self-contained; chapter two does not
+use it, but the habit of asking which assumption carries which conclusion is
+built in chapter one and exercised in chapter two. Within chapter one, the
+Gauss--Markov assumptions in section three are the reference point for
+everything after them: when a later proof cites exogeneity or homoskedasticity,
+that section is where the assumption was stated and what it excluded. Within
+chapter two, read Shephard's lemma before Hotelling's: the profit-function
+argument is the same envelope calculation run one level up, and Slutsky needs
+the expenditure-function material that precedes it.
+
+## Reading the results
+
+Two results carry the track. The Gauss--Markov theorem says OLS is the best
+linear unbiased estimator under its assumptions; the sandwich variance says the
+inference survives heteroskedasticity even though the optimality claim does
+not. On the theory side, the three lemmas say the derivatives of the dual
+objective are the demands and supplies themselves. Everything else in the track
+is the bookkeeping that makes those statements precise, and the failure
+analysis that says what survives when the premises are dropped.
+
+---
+
+## Ols And Gauss Markov
+URL: https://finance.wyattau.com/4-econometrics/01-ols-and-gauss-markov/
+
+{/*Breadcrumb Schema for SEO*/}
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Econometrics", "url": "https://finance.wyattau.com/4-econometrics"}, {"name": "Ordinary Least Squares, the Gauss--Markov Theorem, and Robust Inference", "url": "https://finance.wyattau.com/4-econometrics/01-ols-and-gauss-markov"}]
+    }),
+  }}
+/>
+
+Regression is the workhorse of applied finance: betas against the market,
+factor loadings, event-study abnormal returns, cross-sectional return
+predictions. Every one of those applications reports an ordinary-least-squares
+coefficient and a standard error, and every one inherits the fine print of this
+chapter: which assumptions make the coefficient unbiased, which make it
+efficient, and which keep the standard error honest. The plan is to build the
+estimator, prove what the assumptions buy, catalog the failures, and then fix
+the most common one with the sandwich variance of Eicker, Huber, and White.
+
+### 1. From Population to Sample
+
+**Definition.** The population regression is the conditional expectation
+
+$$
+\mathrm{E}[y \mid x] = x'\beta,
+$$
+
+with the error defined by the residual of that expectation: $y = x'\beta + u$
+and $\mathrm{E}[u \mid x] = 0$ by construction. The coefficient vector $\beta$
+is a property of the joint distribution of $(x, y)$; it says how the mean of
+$y$ moves when $x$ moves.
+
+Data arrive as a sample $(x_i, y_i)$, $i = 1, \ldots, n$, treated as an
+independent draw from that joint distribution. The econometric problem is to
+recover $\beta$ from the sample and to state how far the recovered vector can
+sit from the population value. Two distinct errors enter: sampling error (the
+particular draw) and specification error (the population line not describing
+the object the analyst cares about). Only the first is measurable from the
+sample; this chapter's assumptions are aimed at keeping it the only error.
+
+Note what the definition does not say. Nothing here asserts causation and
+nothing asserts linearity in the raw variables: $x_i$ may be any fixed
+transformations of underlying data, and $\beta$ then measures the linear
+projection of $y$ on those transformed regressors. The linearity assumption is
+linearity *in the parameters*, and transformed regressors keep it.
+
+### 2. The OLS Estimator
+
+Choose coefficients to minimise the sum of squared residuals:
+
+$$
+S(b) = \sum_{i=1}^n (y_i - x_i'b)^2 = (y - Xb)'(y - Xb).
+$$
+
+The first-order condition sets the gradient to zero, giving the **normal
+equations** $X'Xb = X'y$. When $X$ has full column rank, $X'X$ is invertible
+and the unique minimiser is the **OLS estimator**
+
+$$
+b = (X'X)^{-1}X'y.
+$$
+
+The fitted values are $\hat{y} = Xb$ and the residuals are $e = y - Xb$. The
+normal equations are worth remembering as a pair of moment conditions: each
+regressor is orthogonal to the residual vector, $X'e = 0$, and with an
+intercept the residuals sum to zero as well. Two algebraic facts follow: $\hat{y}$
+is the projection of $y$ on the column space of $X$, and the decomposition
+$y = \hat{y} + e$ is orthogonal, which is what makes $R^2$ the ratio of
+explained to total sum of squares.
+
+Full column rank fails when one regressor is an exact linear combination of
+others: a dummy for every category plus an intercept, or returns expressed in
+two currencies without dropping one. Then $X'X$ is singular, the minimiser is
+not unique, and no formula can rescue the estimate; the coefficients are simply
+not separately identified by the data at hand.
+
+### 3. The Gauss--Markov Assumptions
+
+Number the assumptions, because every later proof and every failure section
+cites them by number.
+
+- **A1 (linearity).** The model is linear in parameters: $y_i = x_i'\beta + u_i$.
+- **A2 (random sampling).** $(x_i, y_i)$ are drawn independently across $i$
+  from the same joint distribution.
+- **A3 (rank).** $X$ has full column rank $k$; no regressor is a perfect linear
+  combination of the others.
+- **A4 (exogeneity).** Zero conditional mean: $\mathrm{E}[u \mid X] = 0$. Each
+  error is on average zero *given every regressor value in the sample*, which
+  is stronger than each regressor being merely uncorrelated with the error.
+- **A5 (homoskedasticity).** $\mathrm{Var}(u_i \mid X) = \sigma^2$ for every
+  $i$: one error variance, shared by all observations.
+
+Normality is *not* on the list. The Gauss--Markov theorem needs none; normal
+errors enter only if one wants exact finite-sample $t$ and $F$ distributions
+rather than large-sample approximations. Real return data are heavy-tailed, so
+the large-sample reading is the one that matters in practice.
+
+### 4. Unbiasedness
+
+**Theorem 4.1.** Under A1 through A4, $\mathrm{E}[b \mid X] = \beta$, and hence
+$\mathrm{E}[b] = \beta$.
+
+**Proof.** Substitute the model into the estimator:
+
+$$
+b = (X'X)^{-1}X'y = (X'X)^{-1}X'(X\beta + u) = \beta + (X'X)^{-1}X'u.
+$$
+
+A3 gives the inverse; treat $X$ as fixed and take conditional expectations:
+
+$$
+\mathrm{E}[b \mid X] = \beta + (X'X)^{-1}X'\,\mathrm{E}[u \mid X] = \beta.
+$$
+
+Only A1, A3, and A4 were used. $\blacksquare$
+
+Two observations on what the proof does and does not need. Homoskedasticity
+played no role: unbiasedness survives arbitrary heteroskedasticity. And A4 is
+where the proof could fail: if an omitted variable lives in $u$ and is
+correlated with a regressor, the second term stops vanishing, and the bias does
+not shrink as the sample grows. That is why endogeneity, discussed in section
+6, is qualitatively worse than any of the variance problems.
+
+### 5. The Gauss--Markov Theorem
+
+Under A5 the variance of the estimator is computable. Using
+$b - \beta = (X'X)^{-1}X'u$ from the proof above and
+$\mathrm{Var}(u \mid X) = \sigma^2 I_n$:
+
+$$
+\mathrm{Var}(b \mid X) = (X'X)^{-1}X'\,\sigma^2 I_n\,X(X'X)^{-1}
+= \sigma^2 (X'X)^{-1}.
+$$
+
+**Theorem 5.1 (Gauss--Markov).** Under A1 through A5, OLS is **BLUE**: the
+Best (minimum variance) Linear Unbiased Estimator of $\beta$. That is, for any
+estimator of the form $\tilde{a} = C'y$ that is unbiased under A1 through A5,
+$\mathrm{Var}(\tilde{a}) - \mathrm{Var}(b)$ is positive semidefinite.
+
+**Proof.** Any linear estimator of $\beta$ has the form $\tilde{a} = C'y$ for
+an $n \times k$ matrix $C$. Unbiasedness for *every* $\beta$ pins $C$ down.
+Since $y = X\beta + u$,
+
+$$
+\mathrm{E}[\tilde{a} \mid X] = C'X\beta,
+$$
+
+and this equals $\beta$ for all $\beta$ exactly when $C'X = I_k$. Now define
+the difference matrix
+
+$$
+D = C' - (X'X)^{-1}X', \qquad \text{so that} \qquad DX = C'X - I_k = 0,
+$$
+
+and note $\tilde{a} - b = D'y$. Compute the two variances conditionally on $X$:
+$\mathrm{Var}(\tilde{a} \mid X) = \sigma^2 C'C$ and
+$\mathrm{Var}(b \mid X) = \sigma^2 (X'X)^{-1}$. Expand $DD'$ in blocks:
+
+$$
+DD' = \big[C' - (X'X)^{-1}X'\big]\big[C - X(X'X)^{-1}\big]
+= C'C - (X'X)^{-1} - (X'X)^{-1}X'C + (X'X)^{-1}.
+$$
+
+Each of the two middle terms equals $(X'X)^{-1}$: the first by $C'X = I_k$, the
+second by its transpose $X'C = I_k$. So
+
+$$
+\mathrm{Var}(\tilde{a}) - \mathrm{Var}(b) = \sigma^2\big[C'C - (X'X)^{-1}\big] = \sigma^2 DD',
+$$
+
+and a matrix of the form $DD'$ is positive semidefinite: for any vector $v$,
+$v'DD'v = \|D'v\|^2 \ge 0$. So every linear combination $v'\tilde{a}$ has
+variance at least that of $v'b$, and equality on the diagonal entries gives
+$\mathrm{Var}(\tilde{a}_j) \ge \mathrm{Var}(b_j)$ for each coefficient. $\blacksquare$
+
+The inequality is tight exactly when $D = 0$, that is, when $\tilde{a} = b$:
+OLS ties only with itself. With normal errors in place of A5's mere variance
+restriction, OLS is best unbiased among *all* estimators, linear or not, by the
+Cramer--Rao argument; without normality, nonlinear estimators can beat OLS in
+finite samples, which is one more reason the theorem's "linear" qualifier is
+not decoration.
+
+The theorem is often oversold as "OLS is best." It is best *within a class
+defined by A1 through A5*; drop a premise and both the claim and the variance
+formula $\sigma^2(X'X)^{-1}$ can fail together. The next section maps which
+failure kills which property.
+
+:::note[Quick check]
+
+1. (E) Write the normal equations and explain in one sentence why they double
+   as the statement that every regressor is orthogonal to the residual vector.
+2. (E) Show the single algebraic identity that converts the estimator into a
+   signal-plus-noise form, and state which assumption licenses the inverse in
+   it.
+3. (M) Unbiasedness used only three of the five assumptions. Identify them and
+   explain why the other two never entered the argument.
+4. (M) In the BLUE proof, derive the condition the comparison matrix $C$ must
+   satisfy for $\tilde{a}$ to be unbiased for all parameter values, and
+   explain why the expansion of $DD'$ needs that condition's transpose just as
+   much as the condition itself.
+5. (M) Prove that the matrix $DD'$ is positive semidefinite and explain why
+   that establishes the claim for every linear combination of coefficients,
+   not just each coefficient on its own.
+6. (H) Suppose an analyst replaces OLS with an estimator that subtracts a fixed
+   constant $c$ from every fitted value. Determine whether it can be unbiased
+   under the chapter's assumptions, and what that says about how restrictive
+   the unbiasedness requirement is in the theorem.
+7. (H) The theorem's conclusion covers linear estimators only. Construct the
+   argument for why adding normal errors removes that qualifier, naming the
+   bound that makes nonlinear competitors lose.
+8. (H) Both the optimality claim and the formula
+   $\sigma^2(X'X)^{-1}$ were derived under the full assumption set. Explain
+   which single assumption's failure leaves unbiasedness intact while
+   destroying the variance formula, and why the two have different remedies.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 4 and 8)</summary>
+
+Slot 4: write the conditional expectation of $C'y$ and ask what must hold for
+*every* coefficient vector; the resulting matrix identity is what cancels the
+cross terms later.
+
+Slot 8: separate the two conclusions of section 5 and ask which premises each
+one cited; one of them never touched the error variances at all.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** The first-order conditions of the least-squares problem read
+$X'Xb = X'y$, equivalently $X'(y - Xb) = 0$. Transposing, each column of $X$
+dots to zero with $e = y - Xb$, which is precisely the orthogonality of
+regressors and residuals; with an intercept included, the residuals also sum to
+zero. **2.** Substituting $y = X\beta + u$ into $(X'X)^{-1}X'y$ and expanding
+gives $b = \beta + (X'X)^{-1}X'u$, the population vector plus a pure
+error-driven term. The inverse is licensed by A3, the full-rank condition on
+the design matrix, without which $X'X$ is singular and the expression has no
+unique meaning. **3.** Only A1, A3, and A4 appeared: linearity to write the
+model, rank to invert $X'X$, exogeneity to kill the error term in conditional
+expectation. Random sampling was not needed because the argument conditions on
+$X$ and never crosses observations, and homoskedasticity is a variance
+statement, irrelevant to a mean. **4.** Requiring
+$\mathrm{E}[C'y \mid X] = C'X\beta$ to equal $\beta$ for all $\beta$ forces
+$C'X = I_k$. When $DD'$ is expanded in blocks, one middle term carries $C'X$
+and the other carries $X'C$; each collapses to $(X'X)^{-1}$ by that identity or
+its transpose, which is what reduces the variance difference to $\sigma^2 DD'$. **5.** For any vector $v$, the quadratic form is
+$v'DD'v = (D'v)'(D'v)$, a sum of squares, hence nonnegative. Semidefiniteness
+in the matrix sense means every scalar combination $v'\tilde{a}$ is noisier
+than the same combination of $b$, which is stronger than a coefficient-by-coefficient comparison: an estimator could tie on each slope yet lose on
+linear contrasts, and the PSD statement catches that. **6.** The shifted
+estimator has expectation $\beta$ minus $c$ times a fixed vector, so unbiased
+for all $\beta$ only if $c = 0$: the requirement is restrictive enough to pin
+down this whole family. Its power in the theorem comes from pairing it with
+the entire linear class, where it fixes $C'X = I$ but still leaves variance
+free to differ across choices of $C$. **7.** Normal errors make OLS attain the
+Cramer--Rao lower bound, which no unbiased estimator of any functional form can
+beat. The linearity restriction then stops mattering: nonlinear candidates were
+only excluded because the Gauss--Markov comparison had no hold over them, and
+the information bound now rules the whole class. **8.** Heteroskedasticity,
+the failure of A5, is exactly this case: means are untouched, so $b$ stays
+unbiased and consistent, but $\sigma^2(X'X)^{-1}$ misstates the variances and
+the optimality ranking can flip toward GLS. The remedies differ because bias
+is a specification problem needing new structure, while variance misstatement
+needs only a corrected variance estimator, which section 7 supplies.
+
+The tempting shortcut here is assuming homoskedasticity is needed for
+unbiasedness: the mistake runs through half of applied work, and the error
+consists of blaming the estimator for what the standard errors alone were
+suffering.
+
+</details>
+
+:::
+
+### 6. When the Assumptions Fail
+
+Each assumption has a named failure mode and a distinct casualty. The
+diagnosis matters more than the list: applied regressions die from applying the
+wrong repair.
+
+- **Heteroskedasticity (A5 fails).** Error variance varies across observations:
+  large firms, high-volume names, or high-income households scatter more. OLS
+  remains unbiased and consistent, but the classical variance formula is wrong,
+  so $t$-statistics mislead, and OLS is no longer BLUE (generalised least
+  squares would be more efficient). Inference repair comes in section 7;
+  efficiency repair requires modelling the variance, which is usually not worth
+  it in cross-sections.
+- **Serial correlation (A2 fails, time-series settings).** Errors correlated
+  across observations. Same casualty pattern as heteroskedasticity -- unbiased
+  but misstated variances -- plus a subtler danger: lagged regressors and
+  persistent errors together can invalidate the large-sample arguments.
+- **Omitted variables (A4 fails).** A variable that belongs in the regression
+  is absent and correlated with an included regressor. The coefficient absorbs
+  the omitted influence: bias that does not vanish with sample size, because
+  the estimand itself was misdefined. Sign of the bias follows the product of
+  the omitted variable's correlations with the regressor and with the response.
+- **Measurement error in a regressor (A4 fails).** The measured $x$ equals the
+  true regressor plus noise. The noise leaks into the composite error and is
+  negatively correlated with the measured regressor, so the coefficient is
+  biased toward zero -- attenuation -- with the severity set by the noise-to-signal ratio. Instruments are the standard cure, and they replace A4 with a
+  different orthogonality condition.
+- **Simultaneity (A4 fails).** The response feeds back into the regressor
+  (quantities and prices set jointly, holdings and returns set jointly). The
+  regressor correlates with the error mechanically; OLS estimates a mixture of
+  the demand and supply sides rather than either structural equation.
+- **Near multicollinearity (A3 nearly fails).** Regressors highly but not
+  perfectly correlated. Estimation stays unbiased, but $(X'X)^{-1}$ is nearly
+  singular and variances blow up: coefficients swing between samples and
+  standard errors widen. No bias is introduced and dropping a collinear
+  regressor does not fix the information problem, it just relabels it.
+- **Non-normality (off-list).** Heavy tails leave the large-sample theory
+  intact but break exact small-sample tables. With the sample sizes typical in
+  finance panels, this is the least worrying entry.
+
+The pattern to internalise: variance problems damage the *precision claims*
+and are repairable after the fact; exogeneity problems damage the *meaning* of
+the coefficient and no variance fix touches them.
+
+### 7. Heteroskedasticity-Robust Standard Errors
+
+The classical variance formula assumed one error variance. Drop that and
+recompute: with $\Omega = \mathrm{diag}(\sigma_1^2, \ldots, \sigma_n^2)$,
+
+$$
+\mathrm{Var}(b \mid X) = (X'X)^{-1}X'\,\Omega\,X(X'X)^{-1}.
+$$
+
+This is the **sandwich**: two slices of $(X'X)^{-1}$ around a meat of error
+variances weighted by regressor cross-products. Setting every $\sigma_i^2$
+equal collapses it back to $\sigma^2(X'X)^{-1}$, so the sandwich generalises
+the classical formula rather than replacing it. The name comes from the shape
+of the expression; the economics comes from what the meat picks up -- each
+observation's own scatter contributes in proportion to how extreme its
+regressors are.
+
+The formula is unusable as written because the $\sigma_i^2$ are unknown. The
+Eicker--Huber--White idea is to estimate each one by its own squared residual:
+residuals are consistent for the errors one-for-one even under heteroskedasticity, so
+
+$$
+\widehat{\mathrm{Var}}(b) = (X'X)^{-1}\Big(\sum_{i=1}^n e_i^2\, x_i'x_i\Big)(X'X)^{-1}
+$$
+
+estimates the sandwich consistently as $n$ grows. This variant is called HC0;
+the common correction HC1 scales by $n/(n-k)$ to offset the slight downward
+bias that squaring fitted residuals introduces, since each $e_i^2$ tends to
+undershoot $\sigma_i^2$ in small samples. White's 1980 result is what the
+robust standard errors in every regression package report.
+
+Why this matters for cross-sectional finance specifically: return and volume
+data are scale-laden. A regression across firms mixes mega-caps and micro-caps,
+and error dispersion rises with firm size, market capitalisation, and trading
+volume; a cross-section of households mixes incomes the same way. Under A5 the
+single $\sigma^2$ would have to average over those scales, and the classical
+$t$-statistics would then understate precision on the low-variance side and
+overstate it on the high-variance side -- the reported significance becomes an
+artefact of which observations are big. The sandwich lets each observation
+carry its own scatter, restoring honest inference without modelling where the
+heteroskedasticity comes from.
+
+Three honest limits. First, robustness repairs variances, not coefficients:
+if A4 fails, the robust standard error is a precise statement about the wrong
+number. Second, the estimator is asymptotic; in small samples HC0 can
+understate, and the research convention is HC1 or the cluster-robust variant
+when observations share a group. Third, robustifying forfeits the Gauss--Markov
+efficiency claim -- OLS under heteroskedasticity is beaten by GLS if the
+variance function is known, and the sandwich simply declines to claim otherwise.
+
+### 8. Reading the Output
+
+Modern regression output pairs each coefficient with a robust standard error,
+and the pairing deserves a careful reading. The coefficient estimates the slope
+of the conditional-mean function as specified; the standard error, robust
+version, estimates the sampling uncertainty of that slope while making no
+homoskedasticity assumption. What the pair does not certify: that the
+conditional mean is linear in the right variables, that the regressors are
+exogenous, or that the estimated slope is a causal effect. Those are the
+assumptions of sections 3 and 4, and they live upstream of any sandwich.
+
+A practice rule follows from the failure table. Report robust standard errors
+by default in cross-sectional work; reach for cluster-robust versions when
+observations share a group (same firm over time, same industry); treat
+variance-repair tools as the finishing touch on a specification whose
+exogeneity has been argued separately. The econometrics track's next chapter
+moves from estimating to meaning: the duality lemmas that say what the
+coefficients of a cost, profit, or demand system are supposed to *be*.
+
+:::note[Quick check]
+
+1. (E) State the sandwich variance of the OLS estimator and verify that it
+   collapses to the classical formula when all error variances are equal.
+2. (E) Show why replacing each true error variance by the corresponding squared
+   residual is a consistent strategy, and name the small-sample issue that HC1
+   corrects.
+3. (M) A cross-section mixes mega-cap and micro-cap firms and the analyst
+   reports classical $t$-statistics. Predict the direction of the distortion
+   on each side of the size distribution and explain the mechanism.
+4. (M) Measurement error in a regressor biases the coefficient toward zero.
+   Lay out the correlation chain that produces the attenuation, identifying
+   where the composite error picks up its negative dependence on the measured
+   regressor.
+5. (M) Two cross-sectional regressions share an omitted industry-level driver;
+   one includes an industry dummy, one does not. Trace what the omitted term
+   does to the coefficient in each case and which assumption of section 3 is
+   at stake.
+6. (H) An analyst reports robust standard errors alongside a coefficient
+   estimated with an endogenous regressor, calling the inference valid. Assess
+   the claim: separate what the sandwich certifies from what the coefficient
+   requires, and state which assumption is still doing unpaid work.
+7. (H) Suppose the variance function $\sigma_i^2 = h(z_i)$ is known up to a
+   constant. Compare the efficiency of feasible GLS against OLS with HC1
+   standard errors, and explain why the comparison survives the failure of
+   A5.
+8. (H) Near multicollinearity and an omitted correlated variable can both
+   produce wide confidence intervals. Explain why the two situations demand
+   opposite responses -- one is a data limitation to live with, the other a
+   specification error to fix -- and give the diagnostic that tells them
+   apart.
+
+<details class="wn-spoiler">
+<summary>Nudges (slots 3 and 6)</summary>
+
+Slot 3: the single shared sigma must average the two size groups; ask which
+group's significance gets overstated when big scatter is attributed to
+everyone.
+
+Slot 6: go back to the proof of Theorem 4.1 and locate the line where an
+endogenous regressor breaks it; no variance formula enters that line.
+
+</details>
+
+<details class="wn-spoiler">
+<summary>Answers</summary>
+
+**1.** With $\Omega = \mathrm{diag}(\sigma_i^2)$ the variance is
+$(X'X)^{-1}X'\Omega X(X'X)^{-1}$. Setting every $\sigma_i^2$ to a common
+$\sigma^2$ turns the middle factor into $\sigma^2 X'X$, and the $X'X$ terms
+cancel to leave $\sigma^2(X'X)^{-1}$, so the classical expression is the
+special case, not a rival. **2.** Each residual $e_i$ converges to the
+corresponding error $u_i$ as the sample grows, so $e_i^2$ converges to
+$\sigma_i^2$ observation by observation, letting the meat of the sandwich be
+estimated without specifying its shape. Fitted residuals slightly undershoot in
+small samples, and HC1's $n/(n-k)$ factor corrects that downward bias. **3.**
+The shared variance sits between the two groups' true scatters: large firms get
+standard errors that are too small and thus overstated significance, while
+small firms get conservative inference that hides real effects. Mechanism: the
+classical formula pools heterogeneous scatters into one sigma, so each side
+inherits the average instead of its own. **4.** The true regressor equals the
+measured one minus noise, so the composite error contains that noise. Since the
+measured value moves with the noise it carries, the regressor correlates
+negatively with the composite error, violating exogeneity; the coefficient then
+absorbs the relation and shrinks toward zero in proportion to the noise share.
+**5.** Without the dummy, the industry driver lives in the error and, being
+correlated with included regressors, biases them -- A4 broken. With the dummy,
+the driver is absorbed by the fixed effect, the error is cleaned, and
+exogeneity is restored for the remaining slopes. **6.** The claim is wrong.
+The sandwich certifies that the *sampling variance* of the slope estimate is
+correctly sized; the coefficient itself is inconsistent because the endogenous
+regressor correlates with the error, violating A4 exactly where Theorem 4.1's
+proof needed it. Precision about a biased estimand is not validity; an
+instrument or design argument remains required. **7.** Feasible GLS weights
+each observation by its known variance shape and is the efficient estimator
+under that heteroskedasticity, so its coefficient standard errors are smaller
+than OLS's even after OLS is dressed with HC1. Robust standard errors repair
+the *reported* precision of OLS; they do not make OLS itself optimal when the
+variance function is informative. **8.** Multicollinearity means the data
+genuinely cannot separate two regressors' effects; the honest response is more
+data or acceptance, since dropping a variable only hides the question.
+Omission is a misdefined estimand: fixing it means adding the missing variable
+or instrument, and the interval then narrows because the bias disappears. The
+diagnostic is stability: collinear coefficients swing wildly across samples
+while predictions stay stable, whereas omitted-variable bias persists
+regardless of sample size and moves with the correlation structure.
+
+The naive reading treats robust standard errors as a licence to ignore
+endogeneity: the fallacy mistakes a repair of the variance report for a repair
+of the coefficient, instead of recognising that exogeneity must be established
+separately, and the error survives every sandwich ever computed.
+
+</details>
+
+:::
+
 ## Overview
 
 ---

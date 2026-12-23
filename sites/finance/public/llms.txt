@@ -20,6 +20,12 @@ All pages are open-access, ad-free, and licensed under AGPLv3.
 - [Binomial Model](https://finance.wyattau.com/3-derivatives/1_binomial-model/)
 - [Index](https://finance.wyattau.com/3-derivatives/)
 
+## Econometrics
+
+- [Duality Lemmas](https://finance.wyattau.com/4-econometrics/02-duality-lemmas/)
+- [Index](https://finance.wyattau.com/4-econometrics/)
+- [Ols And Gauss Markov](https://finance.wyattau.com/4-econometrics/01-ols-and-gauss-markov/)
+
 ## Overview
 
 - [About](https://finance.wyattau.com/about/)
