@@ -14,6 +14,10 @@ function shortenSlug({ entry }: { entry: string }) {
   // `track` (dropping `/index`) -- hardcoded sidebar slugs reference that
   // form, so index handling must match the default exactly.
   if (last === 'index') {
+    // The docs-root index keeps its id (`index` -- astro's default never
+    // strips it because there is no leading slash); a subdir index becomes
+    // its directory (the form hardcoded sidebar slugs reference).
+    if (parts.length === 1) return 'index'
     parts.pop()
     return parts.join('/')
   }
