@@ -442,3 +442,4 @@ Absolutely. These notes are designed to complement resources like the Oxford IB 
 - [IB Glossary, Key Terms and Definitions](/glossary/)
 - [IB Practice Test, 50 Questions Across All Subjects](/practice-test-mega/)
 - [IB Theory of Knowledge (TOK)](/ib-theory-of-knowledge/)
+- [IB Introduction, Chinese Edition (i18n)](/i18n/zh/intro/)

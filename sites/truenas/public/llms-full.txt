@@ -7433,6 +7433,8 @@ zfs set compression=lz4 <ds>  # Enable compression
 
 Setting up TrueNAS correctly from the start prevents headaches later.
 
+- [Setting Up Home Server](/setup/home-server-setup/), a complete homelab build: hardware selection, installation, and first configuration
+
 ### Hardware Requirements
 
 - **CPU**, 64-bit processor; 2+ cores for basic use, 4+ for apps and VMs

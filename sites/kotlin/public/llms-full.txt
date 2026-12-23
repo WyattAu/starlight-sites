@@ -708,6 +708,7 @@ Kotlin's null safety system is one of its defining features. By distinguishing b
 - Nullable Types, the `?` operator, safe calls, and the !! operator
 - Safe Casts and Let, as?, let blocks, and the Elvis operator
 - Platform Types, Java interop, nullability annotations, and platform type inference
+- [Java Interoperability](/advanced/interoperability/), calling Java from Kotlin, exposing Kotlin APIs to Java, and interop annotations
 - [Nullable Collections](/intermediate/collections/), List?, List<String?>, and List<String>?
 
 ### Key Concepts

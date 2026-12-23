@@ -418,6 +418,7 @@ Understanding algorithms and data structures is essential for writing efficient 
 
 ### Practice
 
+- [Complexity Analysis](/algorithms/01-complexity-analysis/complexity-analysis/), big-O notation, growth rates, and practical cost models
 - Algorithms Guide, topic-by-topic notes with complexity analysis
 - [Algorithm Practice Problems](/practice-algorithms/), worked examples and challenge problems
 
@@ -509,3 +510,7 @@ Not necessarily. Docker adds complexity that is only justified when you need con
 - [About This Site](/about/)
 - [Developer Tools Glossary, Key Terms and Definitions](/glossary/)
 - [Kubernetes and Docker](/kubernetes-docker/)
+- [Introduction to Git](/git/01-intro/)
+- [Introduction to General Notes](/general/intro/)
+- [Introduction to Licensing](/licensing/intro/)
+- [Introduction to Probabilistic ML](/probabilisticml/0_intro/)

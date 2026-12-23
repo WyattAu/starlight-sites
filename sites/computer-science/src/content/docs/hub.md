@@ -298,3 +298,6 @@ Algorithms power search engines, routing systems, and recommendation engines. Da
 - [Algorithms and Data Structures](/algorithms-and-data-structures/)
 - [Before You Begin: The Abstractions CS Assumes You Already Have](/before-you-begin/)
 - [Computer Networks](/computer-networks/)
+- [Discrete Mathematics](/1-discrete-mathematics/)
+- [Systems](/2-systems/)
+- [Theory](/3-theory/)

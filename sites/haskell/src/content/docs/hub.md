@@ -75,11 +75,13 @@ Haskell is the purest functional programming language in mainstream use. Functio
 
 ### Topic Notes
 
+- [Introduction to Haskell](/00-intro/1_haskell-intro/), what Haskell is, purity, and the toolchain
 - Syntax Basics, function definitions, guards, and where clauses
 - [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), map, filter, fold, and function composition
 - Currying and Partial Application, all functions take one argument, function application
 - Laziness, lazy evaluation, infinite data structures, and thunks
 - Lists and Recursion, list comprehension, pattern matching, and recursive data structures
+- [Pattern Matching](/02-pattern-matching/1_pattern-matching/), the pattern matching track, case expressions, and destructuring
 
 ### Key Concepts
 
@@ -97,6 +99,7 @@ Haskell's type system is one of its greatest strengths. Types are inferred, you 
 
 ### Topic Notes
 
+- [Types and Functions](/01-basics/1_types-and-functions/), the basics track, types and function signatures first
 - Basic Types, Int, Integer, Float, Double, Bool, Char, and String
 - Type Inference, how the compiler deduces types
 - Type Annotations, explicit type signatures and why they matter
@@ -119,6 +122,7 @@ Type classes define interfaces for groups of types. They are similar to interfac
 
 ### Topic Notes
 
+- [Type Classes](/03-type-classes/1_type-classes/), the type classes track from Eq to Monad
 - Type Class Basics, defining type classes, deriving instances
 - [Standard Type Classes](https://java.wyattau.com/03-object-oriented/01-classes/), Eq, Ord, Show, Read, Num, Functor, Applicative, Monad
 - Instance Resolution, how the compiler finds the right instance
@@ -161,6 +165,7 @@ Monads are the most discussed and least understood concept in Haskell. They are 
 
 ### Topic Notes
 
+- [Monads and Functors](/04-monads/1_monads-and-functors/), the monads track, Functor through Monad in one progression
 - Monad Basics, return, bind (>>=), and do notation
 - IO Monad, sequencing side effects in a pure language
 - Maybe and Either, monadic error handling
@@ -183,6 +188,7 @@ These topics cover Haskell's deeper layers, applicatives, monoids, lenses, and p
 
 ### Topic Notes
 
+- [Advanced Types](/05-advanced/1_advanced-types/), the advanced track, GADTs and the algebra of types
 - Applicative Functors, pure, (<*>), and applicative style
 - Monoids and Folds, Monoid type class, foldMap, and monoidal aggregation
 - Lenses, focusing on parts of nested data structures

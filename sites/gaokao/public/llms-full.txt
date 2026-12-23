@@ -589,6 +589,7 @@ The Chinese section tests literature, language use, classical Chinese (文言文
 ### Core Topics
 
 - **Modern Reading Comprehension (现代文阅读)**, understanding and analysing literary and non-fiction texts
+- **[Reading](/chinese/reading/)**, the Chinese reading track, comprehension of modern and classical texts
 - **Classical Chinese (文言文阅读)**, translating and comprehending classical Chinese passages
 - **Poetry Appreciation (古代诗歌鉴赏)**, analysing classical Chinese poetry for meaning, technique, and emotion
 - **Language Use (语言文字运用)**, idioms, sentence correction, compression, and rhetoric

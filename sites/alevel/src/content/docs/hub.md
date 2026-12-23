@@ -40,6 +40,7 @@ A-Levels are the standard qualifications for university entry in the UK, taken b
 - **[English](/english/)**, Language and literature analysis
 - **[Geography](/geography/)**, Physical and human geography
 - **[History](/history/)**, British and world history
+- **[Psychology](/psychology/)**, Research methods, cognitive, social, developmental, and biopsychology
 
 #### Technology
 - **[Computer Science](/computer-science/)**, Programming, algorithms, data structures, and theory

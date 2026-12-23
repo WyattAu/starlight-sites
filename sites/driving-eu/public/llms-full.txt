@@ -307,6 +307,7 @@ The European Union has established common standards for driving licences through
 ### Topic Notes
 
 - EU Driving Law Overview -- the legal framework governing driving across Europe
+- [EU Driving Laws](/driving-laws/eu-driving-laws/) -- the driving laws track, national rules built on the EU framework
 - Licence Categories -- AM, A1, A2, A, B, BE, C1, C, D1, D, and their restrictions
 - [Minimum Age Requirements](https://computer-science.wyattau.com/3-theory/automata-and-formal-languages/) -- minimum ages for each licence category across EU states
 - Medical Fitness -- eyesight standards, fitness to drive, and medical declarations
@@ -331,6 +332,7 @@ European road signs follow the Vienna Convention system, creating a broadly reco
 ### Topic Notes
 
 - European Road Signs Overview -- the Vienna Convention system and its adoption
+- [Vienna Convention Road Signs](/road-signs/vienna-convention-signs/) -- the Vienna Convention sign catalogue and how each sign class works
 - Warning Signs -- triangular signs with red borders alerting to hazards
 - Prohibitory Signs -- circular signs with red borders indicating restrictions
 - Mandatory Signs -- blue circular signs giving positive instructions

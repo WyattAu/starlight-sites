@@ -739,6 +739,7 @@ Go's interfaces are implicit, a type satisfies an interface by implementing its 
 
 ### Topic Notes
 
+- [Standard Library I/O](/standard-library/io/), io.Reader, io.Writer, io.Closer, and composition patterns
 - Interface Basics, interface satisfaction, the empty interface, and type assertions
 - Interface Design, small interfaces, accept interfaces return structs, and the io.Reader/Writer pattern
 - Type Switches and Embedding, type switches, interface embedding, and composing interfaces
@@ -803,6 +804,7 @@ Go handles errors with return values, not exceptions. Every function that can fa
 
 ### Topic Notes
 
+- [Error Handling](/intermediate/error-handling/), the full chapter, from the error interface to wrapping and sentinel errors
 - Error Basics, the error interface, errors.New, and fmt.Errorf
 - Error Wrapping, %w verb, errors.Is, errors.As, and error chains
 - Custom Error Types, defining error types, sentinel errors, and the errors package
@@ -844,6 +846,7 @@ Go is deliberately simple. The learning path is shorter than most languages, but
 - Build HTTP servers with chi or gin router
 - Learn database access with database/sql
 - Study testing, profiling, and deployment
+- [Advanced](/advanced/), project architecture, networking, reflection, and testing at production depth
 
 ---
 

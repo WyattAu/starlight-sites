@@ -112,6 +112,7 @@ C++ is a statically typed language, understanding how types work at the memory l
 
 ### Topics
 
+- [Types](/types/), the full types track: data layout, pointers, references, views, and initialization
 - Data Layout, object size, alignment, padding, and struct layout
 - Pointers, References, and Views, raw pointers, smart pointers, and non-owning views
 - Initialization and Lifetime, default initialization, value initialization, and object lifetime rules
@@ -372,6 +373,8 @@ Yes. Each section includes worked code examples, common pitfalls, and best pract
 - [About This Site](/about/)
 - [C++ Programming Practice Test, 30 Problems](/practice-test-mega/)
 - [Programming Concepts Glossary, Key Terms](/glossary/)
+- [The Compilation Model Track](/compilation_model/)
+- [The Environment and Toolchain Track](/enviroment_and_toolchain/)
 
 ## Performance Engineering
 

@@ -13855,6 +13855,7 @@ Lifetimes are Rust's way of tracking reference validity. Every reference has a l
 
 - Lifetime Basics, lifetime elision rules, function signatures, and the 'static lifetime
 - [Struct Lifetimes](https://languages.wyattau.com/rust/02-ownership-borrowing/lifetimes/), storing references in structs and the need for lifetime annotations
+- [Lifetimes](/02-ownership-borrowing/lifetimes/), lifetime syntax, elision, and reference validity
 - Lifetime Bounds and Traits, where clauses, lifetime bounds, and the relationship between lifetimes and generics
 
 ### Key Concepts
@@ -13873,7 +13874,9 @@ Rust has a rich type system with structs, enums, tuples, arrays, vectors, and ha
 
 ### Topic Notes
 
+- [Types and Variables](/01-fundamentals/types-and-variables/), scalar and compound types, variables, mutability, and shadowing
 - [Structs](https://alevel.wyattau.com/computer-science/programming/01-programming-constructs/), field initialization, methods, associated functions, and tuple structs
+- [Structs and Enums](/03-structs-enums/structs-and-enums/), defining custom types with structs and enum variants
 - [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/01-pattern-matching/), enum variants, match expressions, and destructuring
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), Vec, HashMap, HashSet, and BTreeMap
 - String Types, String vs &str, UTF-8, and string manipulation
@@ -13894,6 +13897,7 @@ Traits define shared behavior. A trait is a set of methods that a type can imple
 
 ### Topic Notes
 
+- [Traits and Generics](/05-traits-generics/traits-and-generics/), trait definitions, implementations, and generic type parameters
 - Trait Basics, defining traits, implementing traits, and the trait bound syntax
 - Trait Objects, dynamic dispatch, the dyn keyword, and object safety
 - [Generics](https://kotlin.wyattau.com/intermediate/generics/), generic functions, structs, enums, and monomorphization
@@ -13916,6 +13920,7 @@ Rust handles errors with `Result<T, E>` and `Option<T>`no exceptions. `Result` r
 
 ### Topic Notes
 
+- [Error Handling](/04-error-handling/error-handling/), panics versus recoverable errors, Result, and the ? operator
 - Result and Option, creating, pattern matching, and unwrapping
 - The ? Operator, error propagation, the From trait, and ergonomic error handling
 - Custom Error Types, defining error types, the thiserror and anyhow crates
@@ -13940,6 +13945,7 @@ Rust's async/await provides asynchronous programming with zero-cost abstractions
 - Async Basics, async fn, .await, and the Future trait
 - Async Runtime, Tokio, async-std, and the executor model
 - Streams and Async Traits, Stream trait, async streams, and async in traits
+- [Channels and Message Passing](/06-concurrency/channels-and-message-passing/), mpsc channels and the actor model for task communication
 - [Concurrency Patterns](https://java.wyattau.com/06-concurrency/01-concurrency/), tokio::spawn, join!, select!, and channels
 
 ### Key Concepts
@@ -13959,6 +13965,7 @@ Rust is designed for systems programming, operating systems, device drivers, emb
 ### Topic Notes
 
 - [Unsafe Rust](https://languages.wyattau.com/rust/07-cargo-ecosystem/unsafe-rust/), unsafe blocks, raw pointers, and when to use unsafe
+- [Cargo and Ecosystem](/07-cargo-ecosystem/cargo-and-ecosystem/), the Cargo.toml manifest, dependency management, and crates.io
 - FFI and Interop, extern "C", bindgen, and calling C from Rust
 - Memory Layout, repr, alignment, padding, and size
 - Embedded and No-std, no_std, embedded Rust, and bare-metal programming

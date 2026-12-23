@@ -5833,10 +5833,13 @@ Elixir's fundamentals build on functional programming principles. Everything is 
 
 ### Topic Notes
 
+- [Introduction to Elixir](/00-intro/1_elixir-intro/), what Elixir is and how it runs on the BEAM
 - [Basics](https://dart.wyattau.com/flashcards-dart-basics/), variables, atoms, tuples, lists, and maps
 - [Pattern Matching](https://dart.wyattau.com/07-dart3-features/01-pattern-matching/), the match operator, pin operator, and destructuring
+- [Basics and Pattern Matching](/01-basics/1_basics-and-pattern-matching/), the basics track with pattern matching throughout
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/05-functions/), named functions, anonymous functions, guards, and clauses
 - Modules and Attributes, module definitions, module attributes, and documentation
+- [Functions and Modules](/02-functions-modules/1_functions-and-modules/), the functions and modules track, code organisation end to end
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), case, cond, with, and do blocks
 
 ### Key Concepts
@@ -5876,6 +5879,7 @@ Elixir's process model is its most distinctive feature. Processes are lightweigh
 
 ### Topic Notes
 
+- [Concurrency and OTP](/03-concurrency/1_concurrency-otp/), the concurrency track from processes through supervision
 - Process Basics, spawn, send, receive, and process IDs
 - GenServer, the generic server behaviour for stateful processes
 - Agent and Task, simple state management and concurrent tasks
@@ -5981,6 +5985,7 @@ Elixir's learning curve is moderate. The functional paradigm is approachable, an
 ### Stage 4: Advanced (Weeks 13–16)
 
 - Study distributed Elixir and clustering
+- Study [Metaprogramming](/04-advanced/1_metaprogramming/), macros, the AST, and quote
 - Learn testing with Mox and property-based testing
 - Build a production-ready application with supervision trees
 

@@ -691,3 +691,4 @@ Keep it updated. Minimise installed packages. Use firewall rules. Enable SELinux
 - [Introduction to Linux](/intro/)
 - [LVM and Disk Partitioning](/lvm-and-disk-partitioning/)
 - [Linux Glossary, Key Terms and Definitions](/glossary/)
+- [Package Management](/07-package-management/package-management/)

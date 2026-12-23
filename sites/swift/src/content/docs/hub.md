@@ -67,11 +67,15 @@ Swift's fundamentals are designed for safety and clarity. The type system catche
 
 ### Topic Notes
 
+- [Introduction to Swift](/00-intro/1_swift-intro/), the language, its design goals, and getting started
 - Variables and Types, let vs var, type inference, and basic types
+- [Variables and Types](/01-basics/1_variables-and-types/), constants, variables, type annotations, and tuples
 - Strings and Characters, string interpolation, multi-line strings, and Unicode
 - Collections, Array, Set, Dictionary, and their mutability
 - Control Flow, if/else, switch, for/while, and where clauses
 - Functions and Closures, parameters, return types, trailing closures, and capture lists
+- [Functions](/02-functions-closures/1_functions/), parameters, return values, argument labels, and overloading
+- [Classes and Structs](/03-oop/1_classes-and-structs/), reference types versus value types, properties, and initializers
 
 ### Key Concepts
 
@@ -92,6 +96,7 @@ Optionals are Swift's most distinctive feature. An optional type (`Type?`) can h
 - Optionals, nil, optional binding, and force unwrapping
 - Optional Chaining, ?. operator and nil coalescing ??
 - Error Handling, throws, try/catch, and Result type
+- [Error Handling](/04-advanced/1_error-handling/), the Error protocol, throwing functions, and do/catch blocks
 - Guard Statements, early returns and unwrapping
 
 ### Key Concepts

@@ -29,6 +29,9 @@ from it, and the proofs are short enough to actually learn rather than memorise.
 - **[Derivatives](/3-derivatives/)**; the binomial model as the cleanest laboratory: the
   replication argument proved, risk-neutral probabilities constructed, put-call parity from
   no-arbitrage, and the road toward the continuous-time limit.
+- **[Econometrics](/4-econometrics/)**; the empirical continuation: regression and time series
+  with estimators derived and assumptions stated, so factor models are tested against data
+  rather than asserted.
 
 ## What the proofs buy
 

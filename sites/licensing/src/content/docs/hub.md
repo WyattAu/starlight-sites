@@ -519,3 +519,4 @@ Consult the recommended textbooks and additional resources.
 - [Apache License](/apache-license/)
 - [Attribution](/attribution/)
 - [Compliance](/compliance/)
+- [Open Source Licences Guide](/os-licenses/open-source-licenses/)

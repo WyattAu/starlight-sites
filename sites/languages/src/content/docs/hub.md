@@ -493,6 +493,16 @@ Knowing multiple languages makes you a more versatile engineer. You can choose t
 - [Programming Languages](./)
 - [About This Site](/about/)
 - [Setup](/dart/02-setup/)
+- [Python](/python/)
+- [Java](/java/)
+- [Rust](/rust/)
+- [Go](/go/basics/)
+- [TypeScript](/typescript/)
+- [Kotlin](/kotlin/)
+- [Swift](/swift/)
+- [Ruby](/ruby/)
+- [Haskell](/haskell/)
+- [Elixir](/elixir/)
 
 ## Related in this track
 
