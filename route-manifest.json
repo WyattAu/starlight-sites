@@ -2,10 +2,10 @@
   "fmt": "estate.data",
   "ver": 1,
   "kind": "starlight-sites.route-manifest",
-  "updated_at": "2026-12-23T03:55:59.547Z",
+  "updated_at": "2026-12-23T04:08:50.983Z",
   "data": {
     "accounting": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/1-foundations/",
       "/1-foundations/1_the-accounting-equation/",
       "/2-the-accounting-cycle/",
@@ -17,7 +17,7 @@
       "/hub/"
     ],
     "admissions": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/bmo-preparation/",
       "/flashcards-admissions/",
@@ -31,7 +31,7 @@
       "/tmua-preparation/"
     ],
     "alevel": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/biology/",
       "/biology/biodiversity-classification-evolution/",
@@ -456,7 +456,7 @@
       "/psychology/practice-social-influence/"
     ],
     "ap": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/ap-computer-science-a/",
       "/ap-computer-science-principles/",
@@ -569,7 +569,7 @@
       "/statistics/practice-statistics/"
     ],
     "cbse": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/chemistry/",
       "/chemistry/alcohols/",
@@ -629,7 +629,7 @@
       "/practice-physics/"
     ],
     "chemistry": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/1-physical-chemistry/",
       "/1-physical-chemistry/chemical-kinetics/",
       "/1-physical-chemistry/practice-chemical-kinetics/",
@@ -665,7 +665,7 @@
       "/practice-test-mega/"
     ],
     "civics-tests": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/amendments/",
       "/bill-of-rights/",
@@ -691,7 +691,7 @@
       "/us-citizenship/study-guide/"
     ],
     "computer-science": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/1-algorithms/",
       "/1-algorithms/algorithm-design/",
       "/1-algorithms/complexity-theory/",
@@ -814,7 +814,7 @@
       "/theory-of-computation/"
     ],
     "cpp": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/before-you-begin/",
       "/compilation_model/1_translation/",
@@ -972,7 +972,7 @@
       "/types/practice-types-resources/"
     ],
     "dart": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/01-intro/",
       "/02-setup/01-installation/",
       "/02-setup/02-dev-enviroment/",
@@ -1004,7 +1004,7 @@
       "/testing/"
     ],
     "databases": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/01-relational-theory/normalization/",
       "/01-relational-theory/relational-theory/",
       "/02-sql-fundamentals/advanced-sql/",
@@ -1028,7 +1028,7 @@
       "/practice-database-design/"
     ],
     "driving-eu": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/driving-laws/eu-driving-laws/",
       "/glossary/",
@@ -1039,7 +1039,7 @@
       "/theory-test/traffic-signs/"
     ],
     "driving-uk": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/cyclist-awareness/",
       "/emergency-techniques/",
@@ -1070,7 +1070,7 @@
       "/vehicle-safety/"
     ],
     "driving-us": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/adverse-weather/",
       "/defensive-driving/",
@@ -1109,7 +1109,7 @@
       "/written-test/traffic-signs/"
     ],
     "dse": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/biology/",
       "/biology/1-cell-biology/",
@@ -1327,7 +1327,7 @@
       "/practice-test-mega/"
     ],
     "economics": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/1-microeconomic-theory/",
       "/1-microeconomic-theory/1_preferences-and-utility/",
       "/1-microeconomic-theory/2_utility-maximisation/",
@@ -1351,7 +1351,7 @@
       "/hub/"
     ],
     "elixir": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/00-intro/1_elixir-intro/",
       "/01-basics/1_basics-and-pattern-matching/",
       "/02-functions-modules/1_functions-and-modules/",
@@ -1366,7 +1366,7 @@
       "/practice-phoenix/"
     ],
     "finance": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/1-principles/",
       "/1-principles/1_no-arbitrage/",
       "/1-principles/2_bond-pricing/",
@@ -1383,7 +1383,7 @@
       "/hub/"
     ],
     "gaokao": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/chemistry/",
       "/chemistry/inorganic/",
@@ -1409,7 +1409,7 @@
       "/practice-mathematics/"
     ],
     "gcse": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/biology/",
       "/biology/1-cell-biology/",
@@ -1525,7 +1525,7 @@
       "/practice-test-mega/"
     ],
     "go": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/advanced/",
       "/advanced/architecture/",
@@ -1558,7 +1558,7 @@
       "/standard-library/strings-and-time/"
     ],
     "haskell": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/00-intro/1_haskell-intro/",
       "/01-basics/1_types-and-functions/",
       "/02-pattern-matching/1_pattern-matching/",
@@ -1577,7 +1577,7 @@
       "/practice-type-classes/"
     ],
     "highers": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/biology/",
       "/biology/1-cell-biology/",
@@ -1654,7 +1654,7 @@
       "/physics/practice-physics/"
     ],
     "hsc": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/chemistry/",
       "/chemistry/inorganic/",
@@ -1678,7 +1678,7 @@
       "/practice-physics/"
     ],
     "ib": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/biology/",
       "/biology/1-cell-biology/1_cell-biology/",
@@ -2057,7 +2057,7 @@
       "/psychology/sociocultural/social-identity-theory/"
     ],
     "java": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/02-fundamentals/01-types-and-variables/",
       "/02-fundamentals/02-control-flow/",
       "/02-fundamentals/03-strings/",
@@ -2093,7 +2093,7 @@
       "/practice-test-mega/"
     ],
     "kotlin": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/advanced/interoperability/",
       "/advanced/metaprogramming/",
@@ -2120,7 +2120,7 @@
       "/practice-null-safety/"
     ],
     "language-tests": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/cefr-levels/",
       "/cefr-levels/a1-beginner/",
@@ -2133,7 +2133,7 @@
       "/hub/"
     ],
     "languages": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/dart/",
       "/dart/01-intro/",
@@ -2403,7 +2403,7 @@
       "/typescript/typescript/"
     ],
     "leaving-cert": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/biology/",
       "/biology/1-cell/",
@@ -2479,7 +2479,7 @@
       "/physics/practice-physics/"
     ],
     "licensing": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/apache-license/",
       "/attribution/",
@@ -2503,7 +2503,7 @@
       "/trade-secret/"
     ],
     "linux": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/01-cli-fundamentals/bash-scripting/",
       "/01-cli-fundamentals/core-utilities/",
       "/01-cli-fundamentals/shell-basics/",
@@ -2532,7 +2532,7 @@
       "/practice-linux-admin/"
     ],
     "machine-learning": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/1-probabilistic-machine-learning/",
       "/1-probabilistic-machine-learning/10_research-frontier/",
       "/1-probabilistic-machine-learning/1_measure-theoretic-probability/",
@@ -2554,7 +2554,7 @@
       "/practice-ml-fundamentals/"
     ],
     "mathematics": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/1-abstract-algebra/",
       "/1-abstract-algebra/10_polynomial-rings/",
       "/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/",
@@ -2779,7 +2779,7 @@
       "/terms-of-art/"
     ],
     "networking": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/01-osi-model/",
       "/01-osi-model/osi-and-tcp-ip/",
       "/02-ip-addressing/",
@@ -2818,7 +2818,7 @@
       "/practice-test-mega/"
     ],
     "physics": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/1-classical-mechanics/",
       "/1-classical-mechanics/10_rigid-body-dynamics-advanced-topics/",
       "/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/",
@@ -3048,7 +3048,7 @@
       "/thermodynamics/"
     ],
     "professional-certs": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/aws/cloud-practitioner-essentials/",
       "/aws/cloud-practitioner/",
@@ -3056,7 +3056,7 @@
       "/hub/"
     ],
     "programming": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/compilation_model/",
       "/compilation_model/1_translation/",
@@ -3236,7 +3236,7 @@
       "/types/practice-types-resources/"
     ],
     "python": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/02-fundamentals/",
       "/02-fundamentals/01-types-and-variables/",
       "/02-fundamentals/02-control-flow/",
@@ -3279,7 +3279,7 @@
       "/practice-test-mega/"
     ],
     "ruby": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/00-intro/1_ruby-intro/",
       "/01-basics/1_variables-and-types/",
       "/02-control-flow/1_control-flow/",
@@ -3296,7 +3296,7 @@
       "/practice-ruby-basics/"
     ],
     "rust": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/01-fundamentals/control-flow/",
       "/01-fundamentals/types-and-variables/",
       "/02-ownership-borrowing/interior-mutability/",
@@ -3324,7 +3324,7 @@
       "/practice-test-mega/"
     ],
     "sat": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/advanced-strategies/",
       "/flashcards-math-advanced/",
@@ -3349,7 +3349,7 @@
       "/writing/language/"
     ],
     "security": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/01-security-fundamentals/",
       "/01-security-fundamentals/security-fundamentals/",
       "/02-cryptography/",
@@ -3385,7 +3385,7 @@
       "/practice-test-mega/"
     ],
     "swift": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/00-intro/1_swift-intro/",
       "/01-basics/1_variables-and-types/",
       "/02-functions-closures/1_functions/",
@@ -3401,7 +3401,7 @@
       "/practice-swiftui/"
     ],
     "tools": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/algorithms/01-complexity-analysis/complexity-analysis/",
       "/algorithms/02-arrays-strings/arrays-and-strings/",
@@ -3476,7 +3476,7 @@
       "/search/"
     ],
     "truenas": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/01-zfs/zfs-deep-dive/",
       "/02-sharing-and-permissions/sharing-and-permissions/",
       "/03-backup-and-replication/backup-and-replication/",
@@ -3495,7 +3495,7 @@
       "/zfs-encryption/"
     ],
     "tuning": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/01-cpu-tuning/cpu-fundamentals/",
       "/02-memory-tuning/memory-tuning/",
       "/03-gpu-tuning/gpu-tuning/",
@@ -3512,7 +3512,7 @@
       "/undervolting-and-overclocking/"
     ],
     "typescript": [
-      "/../../../../../../../../../../../../",
+      "/",
       "/about/",
       "/advanced-patterns/",
       "/advanced-types/",

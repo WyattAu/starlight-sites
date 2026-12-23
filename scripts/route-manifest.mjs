@@ -40,16 +40,17 @@ const SITES = fs
 function routesOf(siteDir) {
   const routes = new Set(['/'])
   const docs = path.join(siteDir, 'src', 'content', 'docs')
+  const files = []
   const walk = dir => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
       if (e.name === 'zh') continue
       const p = path.join(dir, e.name)
       if (e.isDirectory()) walk(p)
-      else if (/\.mdx?$/.test(e.name)) routes.add(p)
+      else if (/\.mdx?$/.test(e.name)) files.push(p)
     }
   }
   if (fs.existsSync(docs)) walk(docs)
-  for (const file of [...routes]) {
+  for (const file of files) {
     const parts = path
       .relative(docs, file)
       .replace(/\.mdx?$/, '')
