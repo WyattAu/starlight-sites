@@ -77,6 +77,29 @@ monthly crawl pair shows what conversion did to physics practice pages
   bun audit ZERO (was 134), biome 2.5.15 exact, TS ~6, vitest/coverage-v8
   4.1.12. The dependency surface is now deliberate and documented (31
   overrides). Deploy/rollout on 43 sites: verdict via the pipeline.
+- Audit gate (2026-12-23): domutils 4.1.2 + es-toolkit 1.53.1 overrides
+  cleared the new advisory clusters; the parse5 GHSA-wp8c-jm64-5g84 HIGH is
+  the documented machine-checked accept (--ignore in ci.yml + audit.yml:
+  the only patched release 8.1.1 breaks the markdown pipeline, deploy
+  51024205089). Remove the ignore when parse5 ships a patched release that
+  renders.
+- Post-deploy deep-URL smoke (2026-12-23): scripts/smoke-deep-urls.mjs
+  samples root/hub/first/newest/mid per deployed site after the rollout;
+  404 = hard fail; 429/5xx warn-only. mark-good no longer advances past a
+  404ing deploy.
+- Route manifest as data (2026-12-23): route-manifest.json (estate.data v1,
+  3433 routes/48 sites) + scripts/route-manifest.mjs; removals block CI,
+  additions noted. This is the safety net for the URL-shortening migration
+  (strip numeric prefixes via slug overrides) -- which stays a dedicated
+  session: it rewrites every internal cross-reference and needs a redirect
+  map built and reviewed before any slug change lands.
+- Hub coverage detector (2026-12-23): scripts/hub-coverage.mjs, advisory in
+  CI. First readout: 86 uncovered tracks/48 sites (the languages hub alone
+  skips 10 language tracks; programming skips 3; the maths sidebar was
+  missing six graduate-track groups -- fixed same day). Cleanup then
+  promote to --fail-strict.
+- astro 8 prep (2026-12-23): docs/astro-8-prep.md -- watch triggers, the
+  proxy-site trial plan, and the parse5 lesson applied forward.
 - zh translation cadence: DECISION PENDING (translate-on-ship vs lag).
 - Stage A logic depth: DECISION PENDING (deepen vs mark divergent).
 
