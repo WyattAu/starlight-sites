@@ -73,6 +73,39 @@ graph TD
 14. [WKB Approximation](/5-quantum-mechanics/14_wkb-approximation/)
 15. [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
 
+## Suggested reading order
+
+The first nine chapters are the spine and are numbered in teaching order;
+the remaining chapters deepen the approximation toolkit and extend the
+postulates to many-particle systems. Read in this order:
+
+1. [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/) -- why classical physics fails: blackbody radiation, the photoelectric effect, and atomic spectra.
+2. [Postulates of Quantum Mechanics](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/) -- the rules of the game, stated once and precisely.
+3. [Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/) -- states as wavefunctions, and how they evolve in time.
+4. [Operators and Observables](/5-quantum-mechanics/4_operators-and-observables/) -- the algebra of measurement: commutators, eigenvalues, and the uncertainty principle.
+5. [One-Dimensional Problems](/5-quantum-mechanics/5_one-dimensional-problems/) -- the solvable canon: wells, oscillators, barriers, and tunnelling.
+6. [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/) -- the real three-dimensional problem, solved from the angular momentum algebra alone.
+7. [Spin](/5-quantum-mechanics/7_spin/) -- the angular momentum that is not motion, carried by the Pauli matrices.
+8. [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/) -- perturbation theory: what to do when the problem is not one of the solvable ones.
+9. [Problem Set](/5-quantum-mechanics/9_problem-set/) -- the checkpoint: everything past it assumes the spine is yours.
+10. [Variational Methods](/5-quantum-mechanics/11_variational-methods/) -- guaranteed upper bounds from trial states: the workhorse of quantum chemistry.
+11. [Time-Dependent Perturbation Theory](/5-quantum-mechanics/12_time-dependent-perturbation-theory/) -- transitions and Fermi's golden rule: how systems jump.
+12. [WKB Approximation](/5-quantum-mechanics/14_wkb-approximation/) -- the semiclassical limit: tunnelling rates and quantisation conditions.
+13. [Scattering Theory](/5-quantum-mechanics/13_scattering-theory/) -- cross sections and phase shifts: how experiments actually interrogate a system.
+14. [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/10_identical-particles-and-exchange-symmetry/) -- bosons and fermions: why the periodic table has its shape.
+15. [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/) -- where the track leads: many-electron systems made computable.
+16. [Quantum Mechanics II](/5-quantum-mechanics/18_quantum-mechanics-ii/) -- the continuation past the first course.
+
+The [flashcard deck](/5-quantum-mechanics/16_flashcards-quantum-mechanics/) and [practice set](/5-quantum-mechanics/17_practice-quantum-mechanics/) pair with the problem set for spaced-repetition retention.
+
+## What you will be able to do
+
+- State the postulates precisely and compute measurement-outcome probabilities from a state and an observable.
+- Solve the canonical one-dimensional systems and derive the hydrogen spectrum from angular momentum algebra and spin.
+- Apply time-independent and time-dependent perturbation theory, and say when each approximation is legal.
+- Estimate energies and tunnelling rates with variational and WKB methods where exact solutions do not exist.
+- Explain exchange symmetry and its consequences, from the periodic table to degenerate gases.
+
 ## Overview
 
 University-level quantum mechanics notes covering postulates, operators, and approximation methods.
@@ -85,6 +118,8 @@ University-level quantum mechanics notes covering postulates, operators, and app
 - **Approximation Methods**: Perturbation theory, variational method, WKB. Exact solutions are rare; approximation methods make quantum mechanics practical for real systems.
 
 ## Prerequisites
+
+Track 1 through [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/), plus linear algebra (vector spaces, eigenvalues) -- the operator formalism is built in the track's fourth chapter, but prior linear algebra is what makes it read as physics rather than symbol shuffling.
 
 - Classical mechanics (Lagrangian, Hamiltonian)
 - Linear algebra (vector spaces, operators, eigenvalues)

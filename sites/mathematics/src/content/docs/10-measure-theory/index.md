@@ -61,6 +61,32 @@ sources:
 9. [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/)
 10. [Summary of Key Results](/10-measure-theory/10_summary-of-key-results/)
 
+## Suggested reading order
+
+The track is dependency-ordered, so read the chapters in number order;
+these are the reasons each stage is there:
+
+1. [Sigma-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/) -- deciding which sets can be measured before measuring anything: complements and countable unions.
+2. [Measures](/10-measure-theory/2_measures/) -- the axioms of size, and their immediate consequences: continuity from below and above.
+3. [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/) -- the construction: outer measure, the Caratheodory condition, and extension from intervals to a vast class of sets.
+4. [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/) -- the boundary of the theory: the Vitali construction shows why not everything can be measured.
+5. [Measurable Functions](/10-measure-theory/5_measurable-functions/) -- the class of functions the integral can handle, closed under the operations analysis needs.
+6. [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/) -- the payoff chapter: the integral, and the convergence theorems that let limits pass through it.
+7. [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/) -- integration turned into geometry: norms, completeness, and the duals functional analysis lives on.
+8. [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/) -- when an iterated integral equals a double integral, and why each hypothesis is doing work.
+9. [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/) -- comparing measures: densities, and the birthplace of conditional expectation.
+10. [Summary of Key Results](/10-measure-theory/10_summary-of-key-results/) -- the whole track on one page: use it as the retrieval checklist.
+
+Pair the track with the [flashcards](/10-measure-theory/11_flashcards-measure-theory/) and the [practice set](/10-measure-theory/12_practice-measure-theory/) for spaced-repetition retention.
+
+## What you will be able to do
+
+- Construct Lebesgue measure through the Caratheodory extension, and explain why a non-measurable set must exist.
+- Evaluate integrals with the monotone convergence, Fatou, and dominated convergence theorems, stating which hypothesis each application consumes.
+- Work in $L^p$: prove completeness, identify the duals, and know what makes $L^2$ special.
+- Use Fubini and Tonelli correctly, and produce the counterexample that each one's hypotheses exclude.
+- Read probability as measure theory: random variables as measurable functions, expectation as integration, conditional expectation as Radon-Nikodym.
+
 ## Overview
 
 University-level measure theory notes covering sigma-algebras, measures, and Lebesgue integration.
@@ -73,6 +99,8 @@ University-level measure theory notes covering sigma-algebras, measures, and Leb
 - **Lp Spaces**: Norms, completeness, dual spaces
 
 ## Prerequisites
+
+Track 3 ([Real Analysis](/3-real-analysis/)) through uniform convergence -- the Riemann integral built there is the one being replaced here -- plus the basic topology of the real line.
 
 - Real analysis (sequences, series, continuity, differentiation)
 - Basic topology (open sets, compactness)

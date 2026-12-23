@@ -78,6 +78,42 @@ graph TD
 19. [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/)
 20. [Thermodynamics of Information Processing](/2-thermal-physics/20_thermodynamics-of-information-processing/)
 
+## Suggested reading order
+
+The numbering above is a catalogue, not a teaching order -- the ensemble
+foundations sit in its second half. Read in this order:
+
+1. [The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/) -- the empirical core: temperature, energy, entropy, and the second law, before any statistics.
+2. [Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/) -- the bridge: microstates, entropy as counting, and the partition function that encodes everything.
+3. [Microcanonical Ensemble](/2-thermal-physics/14_microcanonical-ensemble/) -- the ensemble hierarchy from first principles, worked in detail for isolated systems.
+4. [The Grand Canonical Ensemble](/2-thermal-physics/3_the-grand-canonical-ensemble/) -- systems that exchange energy and particles: the most used ensemble in practice.
+5. [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/) -- where quantum statistics collapse into the classical ideal gas.
+6. [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/) -- the first quantum application: electrons in metals and in stars.
+7. [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/) -- the bosonic counterpart: macroscopic occupation of a single state.
+8. [Quantum Statistics in Detail](/2-thermal-physics/15_quantum-statistics-in-detail/) -- the two quantum distributions compared carefully, with complete derivations.
+9. [The Debye Model of Solids](/2-thermal-physics/16_the-debye-model-of-solids/) -- the machinery applied: the heat capacity of real crystals.
+10. [Thermodynamic Response Functions](/2-thermal-physics/17_thermodynamic-response-functions/) -- how the susceptibilities you actually measure encode the state functions.
+11. [Problem Set](/2-thermal-physics/9_problem-set/) -- the checkpoint before the interacting and non-equilibrium material.
+12. [The Ising Model](/2-thermal-physics/6_the-ising-model/) -- the simplest interacting system, and the doorway to everything that follows it.
+13. [Ising Model and Mean-Field Theory](/2-thermal-physics/12_ising-model-and-mean-field-theory/) -- the mean-field approximation worked out on the model you just met.
+14. [Phase Transitions](/2-thermal-physics/10_phase-transitions/) -- the phenomenology: order parameters, critical points, and universality.
+15. [Landau Theory of Phase Transitions](/2-thermal-physics/11_landau-theory-of-phase-transitions/) -- symmetry breaking as the organising principle of transitions.
+16. [Fluctuation-Dissipation Theorem](/2-thermal-physics/13_fluctuation-dissipation-theorem/) -- equilibrium noise and macroscopic response shown to be the same physics.
+17. [Quantum Statistical Mechanics: Advanced Topics](/2-thermal-physics/18_quantum-statistical-mechanics-advanced-topics/) -- the quantum many-body techniques pushed further.
+18. [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/) -- transport outside equilibrium, where the classical theory stops.
+19. [Thermodynamics of Information Processing](/2-thermal-physics/20_thermodynamics-of-information-processing/) -- Landauer's principle and Maxwell's demon: entropy meets computation.
+20. [Thermodynamics and Statistical Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/) -- the synthesis: the whole track in one view.
+
+Read [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/) alongside the problem set -- it is the list of ways the above goes wrong -- and use the [practice set](/2-thermal-physics/22_practice-thermal-physics/) for spaced-repetition retention.
+
+## What you will be able to do
+
+- Derive the Maxwell relations from the state postulates and compute response functions from them.
+- Compute a partition function for a standard system and read temperature, pressure, entropy, and heat capacity off it without new physics.
+- Evaluate the ideal Fermi and Bose gases, and state precisely when the classical limit applies.
+- Sketch a phase diagram with Landau or mean-field theory, naming the symmetry that breaks and the order parameter that tracks it.
+- Connect microscopic fluctuations to measured response with the fluctuation-dissipation theorem.
+
 ## Overview
 
 University-level thermal physics notes covering thermodynamics, statistical mechanics, and phase transitions.
@@ -90,6 +126,8 @@ University-level thermal physics notes covering thermodynamics, statistical mech
 - **Advanced Topics**: Fluctuation-dissipation theorem, irreversible thermodynamics. These extend thermodynamics to non-equilibrium systems.
 
 ## Prerequisites
+
+Track 1 through its Lagrangian chapters supplies the microscopic dynamics that statistical mechanics counts; multivariable calculus and basic probability cover the mathematical rest.
 
 - Classical mechanics (Newton's laws, energy, momentum)
 - Multivariable calculus (partial derivatives, integrals)
