@@ -13,7 +13,7 @@ description: "Hamiltonian mechanics: the Legendre transform, Hamilton's equation
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "4_hamiltonian Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics/4_hamiltonian-mechanics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "4_hamiltonian Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics/hamiltonian-mechanics"}]
 }
 </script>
 
@@ -519,9 +519,9 @@ you compute.
 
 ## Cross-References
 
-- **[Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)**: The Lagrangian formulation provides the foundation for deriving the Hamiltonian via Legendre transform.
-- **[Noether's Theorem](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/)**: Noether's theorem connects symmetries to conserved quantities, which are expressed as Poisson brackets in Hamiltonian mechanics.
-- **[Quantum Mechanics](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/)**: The Hamiltonian becomes an operator in quantum mechanics, and Poisson brackets become commutators.
+- **[Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)**: The Lagrangian formulation provides the foundation for deriving the Hamiltonian via Legendre transform.
+- **[Noether's Theorem](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/)**: Noether's theorem connects symmetries to conserved quantities, which are expressed as Poisson brackets in Hamiltonian mechanics.
+- **[Quantum Mechanics](/5-quantum-mechanics/postulates-of-quantum-mechanics/)**: The Hamiltonian becomes an operator in quantum mechanics, and Poisson brackets become commutators.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -541,7 +541,7 @@ The Poisson bracket ${f, g}$ is antisymmetric: ${f, g} = -{g, f}$. A common erro
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
-- [Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)
+- [Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)

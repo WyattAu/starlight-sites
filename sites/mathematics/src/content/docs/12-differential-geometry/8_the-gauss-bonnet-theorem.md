@@ -13,7 +13,7 @@ description: 'Let be a compact, oriented Riemannian 2-manifold without boundary.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "8_the Gauss Bonnet Theorem", "url": "https://mathematics.wyattau.com/12-differential-geometry/8_the-gauss-bonnet-theorem"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "8_the Gauss Bonnet Theorem", "url": "https://mathematics.wyattau.com/12-differential-geometry/the-gauss-bonnet-theorem"}]
 }
 </script>
 
@@ -163,9 +163,9 @@ giving $\mathrm{Area} = \pi$. $\blacksquare$
 
 ## Cross-References
 
-- **[Curvature](/12-differential-geometry/7_curvature/)**: Defines the Gaussian curvature whose integral appears in the Gauss-Bonnet formula, along with the Riemann tensor that generalises it to higher dimensions.
-- **[Applications](/12-differential-geometry/9_applications/)**: Uses the Gauss-Bonnet theorem to explain cartographic constraints and as a special case of the Atiyah-Singer index theorem.
-- **[Tangent Spaces and Tangent Bundles](/12-differential-geometry/2_tangent-spaces-and-tangent-bundles/)**: Provides the tangent bundle structure needed to define curvature and geodesics on surfaces.
+- **[Curvature](/12-differential-geometry/curvature/)**: Defines the Gaussian curvature whose integral appears in the Gauss-Bonnet formula, along with the Riemann tensor that generalises it to higher dimensions.
+- **[Applications](/12-differential-geometry/applications/)**: Uses the Gauss-Bonnet theorem to explain cartographic constraints and as a special case of the Atiyah-Singer index theorem.
+- **[Tangent Spaces and Tangent Bundles](/12-differential-geometry/tangent-spaces-and-tangent-bundles/)**: Provides the tangent bundle structure needed to define curvature and geodesics on surfaces.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -198,7 +198,7 @@ The Euler characteristic $\chi = V - E + F$ is well-defined for all surfaces, bu
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

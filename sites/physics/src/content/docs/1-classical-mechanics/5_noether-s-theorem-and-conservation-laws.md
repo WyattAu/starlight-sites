@@ -13,7 +13,7 @@ description: "Noether's theorem: every continuous symmetry of the action gives a
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "5_noether S Theorem And Conservation Laws", "url": "https://physics.wyattau.com/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "5_noether S Theorem And Conservation Laws", "url": "https://physics.wyattau.com/1-classical-mechanics/noether-s-theorem-and-conservation-laws"}]
 }
 </script>
 
@@ -372,15 +372,15 @@ The trap is treating Noether's theorem as a physics-only result: it is a stateme
 
 ## Cross-References
 
-- **[Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)**: The Hamiltonian formalism expresses conserved quantities as functions of phase space variables.
-- **[Central Force Problems](/1-classical-mechanics/6_central-force-problems/)**: Central potentials exhibit rotational symmetry, leading to angular momentum conservation via Noether's theorem.
+- **[Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)**: The Hamiltonian formalism expresses conserved quantities as functions of phase space variables.
+- **[Central Force Problems](/1-classical-mechanics/central-force-problems/)**: Central potentials exhibit rotational symmetry, leading to angular momentum conservation via Noether's theorem.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)

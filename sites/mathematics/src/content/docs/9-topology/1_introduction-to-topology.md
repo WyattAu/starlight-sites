@@ -12,7 +12,7 @@ description: "is the branch of mathematics that studies properties of spaces tha
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "1_introduction To Topology", "url": "https://mathematics.wyattau.com/9-topology/1_introduction-to-topology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "1_introduction To Topology", "url": "https://mathematics.wyattau.com/9-topology/introduction-to-topology"}]
 }
 </script>
 
@@ -199,9 +199,9 @@ Homeomorphism preserves topological properties but not geometric ones. A coffee 
 
 ## Cross-References
 
-- **[Metric Spaces](/9-topology/7_metric-spaces/)**: Metric spaces induce topologies through open balls, providing concrete examples of topological concepts.
-- **[Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/)**: Continuous functions and homeomorphisms are fundamental morphisms in topology.
-- **[Topological Spaces](/9-topology/2_topological-spaces/)**: Detailed study of topological space definitions, bases, and subspace topologies.
+- **[Metric Spaces](/9-topology/metric-spaces/)**: Metric spaces induce topologies through open balls, providing concrete examples of topological concepts.
+- **[Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)**: Continuous functions and homeomorphisms are fundamental morphisms in topology.
+- **[Topological Spaces](/9-topology/topological-spaces/)**: Detailed study of topological space definitions, bases, and subspace topologies.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -210,7 +210,7 @@ Homeomorphism preserves topological properties but not geometric ones. A coffee 
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)

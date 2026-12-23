@@ -13,7 +13,7 @@ description: "$L^p$ Spaces: comprehensive educational content notes with precise
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "7_l P Spaces", "url": "https://mathematics.wyattau.com/10-measure-theory/7_l-p-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "7_l P Spaces", "url": "https://mathematics.wyattau.com/10-measure-theory/l-p-spaces"}]
 }
 </script>
 
@@ -175,10 +175,10 @@ Weak $L^p$ spaces are larger than $L^p$: $L^p \subseteq L^{p,\infty}$ with $\|f\
 
 ## Cross-References
 
-- **[Measurable Functions](/10-measure-theory/5_measurable-functions/)**: Defines the measurability requirement for functions in $L^p$ spaces and the convergence modes that connect to $L^p$ convergence.
-- **[Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)**: Justifies iterated integration over product spaces, essential for computing integrals of functions in $L^p(\mu \times \nu)$.
-- **[Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/)**: Places $L^p$ spaces in the broader framework of Banach space theory, where they serve as fundamental examples.
-- **[Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)**: Specialises the theory to $L^2$, where the inner product structure enables orthogonal projections and spectral theory.
+- **[Measurable Functions](/10-measure-theory/measurable-functions/)**: Defines the measurability requirement for functions in $L^p$ spaces and the convergence modes that connect to $L^p$ convergence.
+- **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**: Justifies iterated integration over product spaces, essential for computing integrals of functions in $L^p(\mu \times \nu)$.
+- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**: Places $L^p$ spaces in the broader framework of Banach space theory, where they serve as fundamental examples.
+- **[Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)**: Specialises the theory to $L^2$, where the inner product structure enables orthogonal projections and spectral theory.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -212,7 +212,7 @@ $\blacksquare$
 
 ## Related in this track
 
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
-- [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)
+- [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)

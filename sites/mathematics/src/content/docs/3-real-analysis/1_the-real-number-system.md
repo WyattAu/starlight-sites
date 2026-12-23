@@ -13,7 +13,7 @@ description: 'This chapter assumes the reader is comfortable with: Comprehensive
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "1_the Real Number System", "url": "https://mathematics.wyattau.com/3-real-analysis/1_the-real-number-system"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "1_the Real Number System", "url": "https://mathematics.wyattau.com/3-real-analysis/the-real-number-system"}]
 }
 </script>
 
@@ -324,14 +324,14 @@ Cauchy sequence converges; (c) every bounded monotone sequence converges;
 (d) the intermediate value theorem holds for every continuous function. Proving
 the equivalences is the cleanest way to see that completeness is one idea with
 four faces, and [Sequences and
-Limits](/3-real-analysis/2_sequences-and-limits/) uses (a) and (b) while
-[Continuity](/3-real-analysis/4_continuity/) uses (d).
+Limits](/3-real-analysis/sequences-and-limits/) uses (a) and (b) while
+[Continuity](/3-real-analysis/continuity/) uses (d).
 
 ## Interleaving problems
 
 Mix these with material from [Sequences and
-Limits](/3-real-analysis/2_sequences-and-limits/), [Series](/3-real-analysis/3_series/)
-and [Continuity](/3-real-analysis/4_continuity/).
+Limits](/3-real-analysis/sequences-and-limits/), [Series](/3-real-analysis/series/)
+and [Continuity](/3-real-analysis/continuity/).
 
 1. (Suprema.) Find $\sup\{x \in \mathbb{Q} : x^2 < 2\}$ in $\mathbb{R}$,
    and prove it is the supremum using $x^2 < 2 \implies x < \sqrt 2$.
@@ -368,7 +368,7 @@ and [Continuity](/3-real-analysis/4_continuity/).
 
 ## Related in this track
 
-- [Continuity](/3-real-analysis/4_continuity/)
-- [Differentiability](/3-real-analysis/5_differentiability/)
-- [Problem Set](/3-real-analysis/8_problem-set/)
-- [Riemann Integration](/3-real-analysis/6_riemann-integration/)
+- [Continuity](/3-real-analysis/continuity/)
+- [Differentiability](/3-real-analysis/differentiability/)
+- [Problem Set](/3-real-analysis/problem-set/)
+- [Riemann Integration](/3-real-analysis/riemann-integration/)

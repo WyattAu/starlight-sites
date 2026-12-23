@@ -13,7 +13,7 @@ description: "Express in polar form and find all values of . Comprehensive educa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "15_problem Set", "url": "https://mathematics.wyattau.com/6-complex-analysis/15_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "15_problem Set", "url": "https://mathematics.wyattau.com/6-complex-analysis/problem-set"}]
 }
 </script>
 
@@ -490,12 +490,12 @@ Complex analysis is the study of functions that respect the geometry of the comp
 ## See Also
 
 - [Complex Analysis](./)
-- [Complex Numbers Review](/6-complex-analysis/1_complex-numbers-review/)
-- [Conformal Mappings](/6-complex-analysis/10_conformal-mappings/)
+- [Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)
+- [Conformal Mappings](/6-complex-analysis/conformal-mappings/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

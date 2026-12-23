@@ -13,7 +13,7 @@ description: "(Candes, Tao, Donoho, 2006) shows that signals that are in some ba
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "23_computational Imaging And Adaptive Optics", "url": "https://physics.wyattau.com/4-optics-and-waves/23_computational-imaging-and-adaptive-optics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "23_computational Imaging And Adaptive Optics", "url": "https://physics.wyattau.com/4-optics-and-waves/computational-imaging-and-adaptive-optics"}]
 }
 </script>
 
@@ -168,12 +168,12 @@ $\blacksquare$
 ## See Also
 
 - [Optics and Wave Physics](./)
-- [The Wave Equation](/4-optics-and-waves/1_the-wave-equation/)
-- [Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/)
+- [The Wave Equation](/4-optics-and-waves/the-wave-equation/)
+- [Fresnel Equations](/4-optics-and-waves/fresnel-equations/)
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

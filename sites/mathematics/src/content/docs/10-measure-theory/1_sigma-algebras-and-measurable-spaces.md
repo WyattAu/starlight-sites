@@ -13,7 +13,7 @@ description: 'Sigma-Algebras and Measurable Spaces: comprehensive educational co
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "1_sigma Algebras And Measurable Spaces", "url": "https://mathematics.wyattau.com/10-measure-theory/1_sigma-algebras-and-measurable-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "1_sigma Algebras And Measurable Spaces", "url": "https://mathematics.wyattau.com/10-measure-theory/sigma-algebras-and-measurable-spaces"}]
 }
 </script>
 
@@ -152,9 +152,9 @@ The Borel sigma-algebra is foundational for modern probability theory. Kolmogoro
 
 ## Cross-References
 
-- **[Measures](/10-measure-theory/2_measures/)**: Measures are countably additive set functions defined on sigma-algebras, assigning sizes to measurable sets.
-- **[Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)**: Lebesgue integration is built on measures defined on sigma-algebras, generalising the Riemann integral.
-- **[Continuity](/3-real-analysis/4_continuity/)**: Continuous functions generate Borel sigma-algebras, and continuity is a measurable property.
+- **[Measures](/10-measure-theory/measures/)**: Measures are countably additive set functions defined on sigma-algebras, assigning sizes to measurable sets.
+- **[Lebesgue Integration](/10-measure-theory/lebesgue-integration/)**: Lebesgue integration is built on measures defined on sigma-algebras, generalising the Riemann integral.
+- **[Continuity](/3-real-analysis/continuity/)**: Continuous functions generate Borel sigma-algebras, and continuity is a measurable property.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
@@ -164,7 +164,7 @@ The Borel sigma-algebra is foundational for modern probability theory. Kolmogoro
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)

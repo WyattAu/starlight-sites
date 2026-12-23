@@ -13,7 +13,7 @@ description: "By the late 19th century, classical physics could not explain seve
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "1_historical Motivation", "url": "https://physics.wyattau.com/5-quantum-mechanics/1_historical-motivation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "1_historical Motivation", "url": "https://physics.wyattau.com/5-quantum-mechanics/historical-motivation"}]
 }
 </script>
 
@@ -277,9 +277,9 @@ Quantum mechanics emerged because classical physics kept hitting walls. Imagine 
 
 ## Cross-References
 
-- **[Postulates of Quantum Mechanics](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/)**: The postulates provide the mathematical framework for understanding the wave-particle duality discovered experimentally.
-- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation describes how quantum states evolve in time, building on the historical motivation.
-- **[Electromagnetism](/3-electromagnetism/1_maxwell-s-equations/)**: Maxwell's equations describe classical electromagnetism, which fails to explain blackbody radiation and the photoelectric effect.
+- **[Postulates of Quantum Mechanics](/5-quantum-mechanics/postulates-of-quantum-mechanics/)**: The postulates provide the mathematical framework for understanding the wave-particle duality discovered experimentally.
+- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation describes how quantum states evolve in time, building on the historical motivation.
+- **[Electromagnetism](/3-electromagnetism/maxwell-s-equations/)**: Maxwell's equations describe classical electromagnetism, which fails to explain blackbody radiation and the photoelectric effect.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -288,7 +288,7 @@ Quantum mechanics emerged because classical physics kept hitting walls. Imagine 
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/10_identical-particles-and-exchange-symmetry/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/identical-particles-and-exchange-symmetry/)

@@ -130,13 +130,13 @@ $4^{340} \equiv 4^{10} = 1048576$. Then $1048576 = 33824 \cdot 31 + 12$, so $4^{
 
 ## See Also
 
-- [Congruences](/7-number-theory/3_congruences/)
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Number Theory and Cryptography](/7-number-theory/12_number-theory-and-cryptography/)
+- [Congruences](/7-number-theory/congruences/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Number Theory and Cryptography](/7-number-theory/number-theory-and-cryptography/)
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)

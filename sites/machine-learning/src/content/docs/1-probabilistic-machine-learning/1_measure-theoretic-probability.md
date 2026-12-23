@@ -400,9 +400,9 @@ $2\operatorname{Cov}(e^U, e^{1-U}) = 6e - e^2 - 1 - 2(e-1)^2 < 0$.
 ## Cross-References
 
 - **[Measure Theory](https://mathematics.wyattau.com/10-measure-theory/)**; σ-algebras, Carathéodory, $L^p$ completeness.
-- **[Introduction to Algebraic Topology](https://mathematics.wyattau.com/9-topology/9_introduction-to-algebraic-topology/)**; Borel–Cantelli's "infinitely often", the same limsup sets.
+- **[Introduction to Algebraic Topology](https://mathematics.wyattau.com/9-topology/introduction-to-algebraic-topology/)**; Borel–Cantelli's "infinitely often", the same limsup sets.
 - **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the next page: risks, rules, and sufficiency.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the LAN machinery, of which the CLT is the special case.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the LAN machinery, of which the CLT is the special case.
 
 ## Related in this track
 

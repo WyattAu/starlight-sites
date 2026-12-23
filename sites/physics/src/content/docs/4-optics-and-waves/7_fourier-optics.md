@@ -13,7 +13,7 @@ description: "In the Fraunhofer limit, the diffraction pattern is the of the ape
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "7_fourier Optics", "url": "https://physics.wyattau.com/4-optics-and-waves/7_fourier-optics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "7_fourier Optics", "url": "https://physics.wyattau.com/4-optics-and-waves/fourier-optics"}]
 }
 </script>
 
@@ -198,9 +198,9 @@ A thin lens adds a quadratic phase factor $\exp(-ik(x^2+y^2)/(2f))$. The Fourier
 
 ## Cross-References
 
-- **[Diffraction](/4-optics-and-waves/4_diffraction/)**: Establishes the Huygens-Fresnel principle and Fraunhofer diffraction integral that the Fourier transform relationship formalises.
-- **[Coherence](/4-optics-and-waves/8_coherence/)**: The spatial and temporal coherence of the source determines whether the Fourier transform relationship between aperture and far-field pattern holds.
-- **[Fourier Optics](/4-optics-and-waves/14_fourier-optics-10/)**: Provides the mathematical framework for diffraction as Fourier decomposition, including the convolution theorem and Airy pattern.
+- **[Diffraction](/4-optics-and-waves/diffraction/)**: Establishes the Huygens-Fresnel principle and Fraunhofer diffraction integral that the Fourier transform relationship formalises.
+- **[Coherence](/4-optics-and-waves/coherence/)**: The spatial and temporal coherence of the source determines whether the Fourier transform relationship between aperture and far-field pattern holds.
+- **[Fourier Optics](/4-optics-and-waves/fourier-optics-10/)**: Provides the mathematical framework for diffraction as Fourier decomposition, including the convolution theorem and Airy pattern.
 
 **Mistake 3: Forgetting that the 4f system inverts the image**
 The second lens in a 4f system performs another Fourier transform, which introduces a coordinate inversion: $U_{\text{out}}(x,y) \propto U_{\text{in}}(-x,-y)$ when no filter is present. Students sometimes forget this inversion when designing spatial filtering experiments, leading to unexpectedly mirrored output images.
@@ -209,7 +209,7 @@ Fourier optics treats lenses as analog computers that perform Fourier transforms
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

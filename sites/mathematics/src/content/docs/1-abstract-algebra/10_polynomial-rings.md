@@ -13,7 +13,7 @@ description: "Polynomial Rings: comprehensive educational content notes with pre
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "10_polynomial Rings", "url": "https://mathematics.wyattau.com/1-abstract-algebra/10_polynomial-rings"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "10_polynomial Rings", "url": "https://mathematics.wyattau.com/1-abstract-algebra/polynomial-rings"}]
 }
 </script>
 
@@ -152,16 +152,16 @@ By Eisenstein with $p = 2$: $2 \mid 0, 4, 2$ but $2 \nmid 1$ (leading coefficien
 
 ## Cross-References
 
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/) -- The classification of $F[x]$ as a Euclidean domain, PID, and UFD is central to polynomial ring theory.
-- [Worked Examples](/1-abstract-algebra/15_worked-examples/) -- Several worked examples apply irreducibility criteria and division algorithms developed in this chapter.
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/) -- The common pitfalls section addresses frequent errors in applying Eisenstein's criterion and checking irreducibility.
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/) -- The classification of $F[x]$ as a Euclidean domain, PID, and UFD is central to polynomial ring theory.
+- [Worked Examples](/1-abstract-algebra/worked-examples/) -- Several worked examples apply irreducibility criteria and division algorithms developed in this chapter.
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/) -- The common pitfalls section addresses frequent errors in applying Eisenstein's criterion and checking irreducibility.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

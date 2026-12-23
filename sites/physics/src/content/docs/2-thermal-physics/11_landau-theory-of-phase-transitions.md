@@ -13,7 +13,7 @@ description: "Landau theory provides a phenomenological framework for continuous
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "11_landau Theory Of Phase Transitions", "url": "https://physics.wyattau.com/2-thermal-physics/11_landau-theory-of-phase-transitions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "11_landau Theory Of Phase Transitions", "url": "https://physics.wyattau.com/2-thermal-physics/landau-theory-of-phase-transitions"}]
 }
 </script>
 
@@ -310,16 +310,16 @@ coefficients, the hybrid that Wilson's framework formalised.
 
 ## Cross-References
 
-- **[Phase Transitions](/2-thermal-physics/10_phase-transitions/)**: Landau theory provides the phenomenological foundation for the critical exponents and scaling relations discussed in the phase transitions chapter.
-- **[The Ising Model](/2-thermal-physics/12_ising-model-and-mean-field-theory/)**: The Ising model's mean-field solution recovers Landau free energy predictions near the critical point.
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: Landau theory connects the microscopic partition function to macroscopic thermodynamic behaviour through the free energy expansion.
+- **[Phase Transitions](/2-thermal-physics/phase-transitions/)**: Landau theory provides the phenomenological foundation for the critical exponents and scaling relations discussed in the phase transitions chapter.
+- **[The Ising Model](/2-thermal-physics/ising-model-and-mean-field-theory/)**: The Ising model's mean-field solution recovers Landau free energy predictions near the critical point.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: Landau theory connects the microscopic partition function to macroscopic thermodynamic behaviour through the free energy expansion.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

@@ -13,7 +13,7 @@ description: "Identical particles and exchange symmetry: the symmetrisation post
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "10_identical Particles And Exchange Symmetry", "url": "https://physics.wyattau.com/5-quantum-mechanics/10_identical-particles-and-exchange-symmetry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "10_identical Particles And Exchange Symmetry", "url": "https://physics.wyattau.com/5-quantum-mechanics/identical-particles-and-exchange-symmetry"}]
 }
 </script>
 
@@ -281,13 +281,13 @@ computing programme exists.
 
 ## Interleaving problems
 
-Mix these with [spin](/5-quantum-mechanics/7_spin/), [approximation
-methods](/5-quantum-mechanics/8_approximation-methods/), [Linear
-Algebra](https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces/),
+Mix these with [spin](/5-quantum-mechanics/spin/), [approximation
+methods](/5-quantum-mechanics/approximation-methods/), [Linear
+Algebra](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/),
 [Thermodynamics and Statistical
-Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/) and
+Mechanics](/2-thermal-physics/thermodynamics-and-statistical-mechanics/) and
 [Stochastic
-Calculus](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/1_ito-integration-and-formula/).
+Calculus](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/ito-integration-and-formula/).
 
 1. (Linear algebra.) Show that the exchange operator is Hermitian and that
    $\hat{P}^2 = I$, and hence that its eigenvalues are $\pm 1$. Then show that
@@ -315,9 +315,9 @@ Calculus](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/1_ito-
 
 ## Cross-References
 
-- **[Spin](/5-quantum-mechanics/7_spin/)**: Spin is an intrinsic angular momentum that determines particle statistics and exchange symmetry.
-- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)**: Angular momentum theory provides the foundation for understanding spin statistics.
-- **[Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)**: Perturbation theory and variational methods are essential for solving many-body quantum problems.
+- **[Spin](/5-quantum-mechanics/spin/)**: Spin is an intrinsic angular momentum that determines particle statistics and exchange symmetry.
+- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)**: Angular momentum theory provides the foundation for understanding spin statistics.
+- **[Approximation Methods](/5-quantum-mechanics/approximation-methods/)**: Perturbation theory and variational methods are essential for solving many-body quantum problems.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -326,7 +326,7 @@ Calculus](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/1_ito-
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

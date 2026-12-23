@@ -13,7 +13,7 @@ description: 'A linear operator is if the image of the closed unit ball, is rela
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "5_compact Operators", "url": "https://mathematics.wyattau.com/11-functional-analysis/5_compact-operators"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "5_compact Operators", "url": "https://mathematics.wyattau.com/11-functional-analysis/compact-operators"}]
 }
 </script>
 
@@ -47,9 +47,9 @@ most countably many nonzero eigenvalues, and $0$ is the only possible accumulati
 The spectral theorem for compact self-adjoint operators is proved here because
 it is the bridge between two theories the network has already built: the
 spectral theorem for self-adjoint operators on
-[the graduate analysis page](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/)
+[the graduate analysis page](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/)
 built a projection-valued measure by hand, and
-[the Sobolev page](/11-functional-analysis/10_sobolev-spaces/) built compactness
+[the Sobolev page](/11-functional-analysis/sobolev-spaces/) built compactness
 from Rellich–Kondrachov. The compact spectral theorem is what the two give when
 combined; and its proof via the Rayleigh quotient is the template for every
 existence-of-eigenfunctions argument in the subject, from the Sturm–Liouville
@@ -203,9 +203,9 @@ $\lambda \neq 0$. Then exactly one of the following holds:
 
 ## Cross-References
 
-- **[Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)**: Provides the framework of bounded linear maps between Banach spaces within which compact operators are defined.
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)**: The bounded inverse theorem and closed graph theorem are used in the Fredholm alternative for compact operators.
-- **[Weak and Weak* Convergence](/11-functional-analysis/6_weak-and-weak-convergence/)**: Compact operators map weakly convergent sequences to strongly convergent sequences, linking these two modes of convergence.
+- **[Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)**: Provides the framework of bounded linear maps between Banach spaces within which compact operators are defined.
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**: The bounded inverse theorem and closed graph theorem are used in the Fredholm alternative for compact operators.
+- **[Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/)**: Compact operators map weakly convergent sequences to strongly convergent sequences, linking these two modes of convergence.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -267,7 +267,7 @@ $\max_n |\lambda_n| = \|T\|$ by the spectral radius formula for self-adjoint ope
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
-- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)
+- [Applications](/11-functional-analysis/applications/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)
+- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)

@@ -354,11 +354,11 @@ uncountable (the Cantor set).
 
 - **[Before You Begin](/before-you-begin/)**; the school-to-university
   transition page: logic, sets, functions, proof techniques.
-- **[Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/)** -
+- **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)** -
   where "up to isomorphism" and "canonical" appear in context.
 - **[Measure Theory](/10-measure-theory/)**; where "almost everywhere" is
   defined on the measure-theoretic foundation.
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)** -
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)** -
   where "uniformly" and "dense" appear in their functional-analytic context.
 
 ## Related in this track

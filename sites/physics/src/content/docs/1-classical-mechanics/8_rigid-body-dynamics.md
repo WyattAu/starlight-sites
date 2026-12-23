@@ -13,7 +13,7 @@ description: "A is a system of particles in which the distance between every pai
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "8_rigid Body Dynamics", "url": "https://physics.wyattau.com/1-classical-mechanics/8_rigid-body-dynamics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "8_rigid Body Dynamics", "url": "https://physics.wyattau.com/1-classical-mechanics/rigid-body-dynamics"}]
 }
 </script>
 
@@ -490,15 +490,15 @@ The trap is reading Euler's equations as describing the body's orientation: they
 
 ## Cross-References
 
-- **[Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)**: The Hamiltonian formalism gives the total energy and phase space representation of rigid body dynamics.
-- **[Noether's Theorem](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/)**: Rotational symmetry leads to angular momentum conservation, which is fundamental to rigid body motion.
+- **[Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)**: The Hamiltonian formalism gives the total energy and phase space representation of rigid body dynamics.
+- **[Noether's Theorem](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/)**: Rotational symmetry leads to angular momentum conservation, which is fundamental to rigid body motion.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)

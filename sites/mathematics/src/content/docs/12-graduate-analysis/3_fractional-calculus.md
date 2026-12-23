@@ -11,7 +11,7 @@ description: "Fractional calculus: the Riemann-Liouville fractional integral bui
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Graduate Analysis", "url": "https://mathematics.wyattau.com/12-graduate-analysis"}, {"name": "3_fractional-calculus", "url": "https://mathematics.wyattau.com/12-graduate-analysis/3_fractional-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Graduate Analysis", "url": "https://mathematics.wyattau.com/12-graduate-analysis"}, {"name": "3_fractional-calculus", "url": "https://mathematics.wyattau.com/12-graduate-analysis/fractional-calculus"}]
 }
 </script>
 
@@ -36,7 +36,7 @@ whole subject into algebra, at the price of inverting transforms through the
 Mittag-Leffler function, the fractional exponential; and a worked relaxation
 equation displays the memory signature every application shares. The closing
 section meets the same power kernel again in
-[stochastic analysis](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/),
+[stochastic analysis](/14-graduate-stochastic-analysis/ito-integration-and-formula/),
 as the filter that turns Brownian motion into fractional Brownian motion.
 
 ## Intuition
@@ -294,7 +294,7 @@ $E_\alpha$ deserves the name fractional exponential: in every linear
 fractional ODE it plays the role $\exp$ plays in the integer-order theory,
 appearing as the impulse response, the relaxation mode, and the fundamental
 solution at once, and [the Laplace-transform
-method](/5-ordinary-differential-equations/5_laplace-transforms/) transfers
+method](/5-ordinary-differential-equations/laplace-transforms/) transfers
 unchanged once the pair above is on the shelf.
 
 ## 4. Worked example: the fractional relaxation equation
@@ -339,7 +339,7 @@ This crossover is what viscoelastic relaxation data look like, and it is why
 the single parameter $\alpha$ fits spectra that a sum of exponentials can
 only approximate with a distributed set of rates. At $\alpha = 1$ the whole
 picture collapses to $E_1(-\lambda t) = e^{-\lambda t}$: the classical
-[relaxation ODE](/5-ordinary-differential-equations/2_first-order-odes/) is
+[relaxation ODE](/5-ordinary-differential-equations/first-order-odes/) is
 the endpoint of the family, Markovian because its kernel has shrunk to a
 point mass.
 
@@ -356,7 +356,7 @@ point mass.
   loss spectra real polymers exhibit where springs and dashpots in series do
   not.
 - **Fractional powers of operators.** The [spectral
-  theorem](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/)'
+  theorem](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/)'
   functional calculus defines $A^\alpha$ for a positive self-adjoint operator
   by $A^\alpha = \int \lambda^\alpha\, \mathrm{d}P(\lambda)$: fractional
   calculus of functions lifts to fractional calculus of operators, and the
@@ -380,7 +380,7 @@ $$
 B_H(t) = \frac{1}{\Gamma(H+1/2)} \int_{-\infty}^{t} \big[(t-s)^{H-1/2} - (-s)_+^{\,H-1/2}\big]\,\mathrm{d}B(s),
 $$
 
-the integral an [Itô integral](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/)
+the integral an [Itô integral](/14-graduate-stochastic-analysis/ito-integration-and-formula/)
 against Brownian motion over the whole past. At $H = 1/2$ the kernel
 collapses to the indicator of $(0,t)$ and $B_H$ is ordinary Brownian motion;
 for $H \neq 1/2$ the power kernel persists, increments over disjoint
@@ -392,7 +392,7 @@ noise: fractional calculus is what the stochastic integral produces when
 Brownian motion is pushed through a memory, and the deterministic power-law
 tails of Section 4 and the statistical long memory of $B_H$ are one object
 viewed from the two sides, a link the
-[stochastic PDE page](/14-graduate-stochastic-analysis/2_stochastic-pdes-and-regularity-structures/)
+[stochastic PDE page](/14-graduate-stochastic-analysis/stochastic-pdes-and-regularity-structures/)
 exploits when it drives parabolic equations with rough noise.
 
 **Quick check (v1.4 ladder).**
@@ -478,9 +478,9 @@ properties (independent increments, Markov property) each retains.
 
 ## Cross-References
 
-- **[Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/)**; the functional calculus that lifts $t^\alpha$ to operator powers $A^\alpha$.
-- **[Stochastic Calculus: Itô Integration and the Itô Formula](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/)**; the integral driving the fractional Brownian motion construction in Section 6.
-- **[Stochastic PDEs: Multiplicative Noise and Regularity Structures](/14-graduate-stochastic-analysis/2_stochastic-pdes-and-regularity-structures/)**; memory kernels and rough noise, the SPDE consumer of the same convolutions.
-- **[Laplace Transforms](/5-ordinary-differential-equations/5_laplace-transforms/)**; the integer-order transform method this page extends, with $s^\alpha$ for $s$.
-- **[Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)**; the swap behind the semigroup proposition in Section 1.
-- **[Measures](/10-measure-theory/2_measures/)**; the integral structure, convolution kernels and absolute continuity the construction rests on.
+- **[Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/)**; the functional calculus that lifts $t^\alpha$ to operator powers $A^\alpha$.
+- **[Stochastic Calculus: Itô Integration and the Itô Formula](/14-graduate-stochastic-analysis/ito-integration-and-formula/)**; the integral driving the fractional Brownian motion construction in Section 6.
+- **[Stochastic PDEs: Multiplicative Noise and Regularity Structures](/14-graduate-stochastic-analysis/stochastic-pdes-and-regularity-structures/)**; memory kernels and rough noise, the SPDE consumer of the same convolutions.
+- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**; the integer-order transform method this page extends, with $s^\alpha$ for $s$.
+- **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**; the swap behind the semigroup proposition in Section 1.
+- **[Measures](/10-measure-theory/measures/)**; the integral structure, convolution kernels and absolute continuity the construction rests on.

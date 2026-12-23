@@ -13,7 +13,7 @@ description: "The WKB (Wentzel--Kramers--Brillouin) method provides approximate 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "14_wkb Approximation", "url": "https://physics.wyattau.com/5-quantum-mechanics/14_wkb-approximation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "14_wkb Approximation", "url": "https://physics.wyattau.com/5-quantum-mechanics/wkb-approximation"}]
 }
 </script>
 
@@ -197,9 +197,9 @@ WKB is the semiclassical bridge between classical and quantum mechanics. When th
 
 ## Cross-References
 
-- **[Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)**: The WKB approximation is one of the key semiclassical methods in quantum mechanics.
-- **[One-Dimensional Problems](/5-quantum-mechanics/5_one-dimensional-problems/)**: Exactly solvable 1D problems provide test cases for WKB approximation.
-- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for WKB analysis.
+- **[Approximation Methods](/5-quantum-mechanics/approximation-methods/)**: The WKB approximation is one of the key semiclassical methods in quantum mechanics.
+- **[One-Dimensional Problems](/5-quantum-mechanics/one-dimensional-problems/)**: Exactly solvable 1D problems provide test cases for WKB approximation.
+- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for WKB analysis.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -208,7 +208,7 @@ WKB is the semiclassical bridge between classical and quantum mechanics. When th
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

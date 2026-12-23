@@ -11,7 +11,7 @@ description: "Complex structures, the Kähler condition and its three equivalent
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "15_kahler-manifolds-and-calabi-yau", "url": "https://mathematics.wyattau.com/12-differential-geometry/15_kahler-manifolds-and-calabi-yau"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "15_kahler-manifolds-and-calabi-yau", "url": "https://mathematics.wyattau.com/12-differential-geometry/kahler-manifolds-and-calabi-yau"}]
 }
 </script>
 
@@ -20,7 +20,7 @@ metric and symplectic form are not three pieces of data but one, in three
 guises. That compatibility is the Kähler condition, and it is the reason complex
 geometry has a Hodge theory at all: on a Kähler manifold the Hodge Laplacian
 splits into pieces that respect the complex structure, so the cohomology
-computed in [Hodge theory](/12-differential-geometry/14_hodge-theory/) acquires
+computed in [Hodge theory](/12-differential-geometry/hodge-theory/) acquires
 a bigrading and the Betti numbers refine into Hodge numbers.
 
 The destination of the page is Yau's solution of the Calabi conjecture: a
@@ -146,7 +146,7 @@ is $\bar\partial$-harmonic, so the $d$-harmonic forms decompose according to the
 $(p,q)$-bigrading, which the $\bar\partial$-Laplacian respects. Complex
 conjugation exchanges $\partial$ and $\bar\partial$, giving the second
 identity; the Hodge star gives the third, as in
-[the real case](/12-differential-geometry/14_hodge-theory/). $\blacksquare$
+[the real case](/12-differential-geometry/hodge-theory/). $\blacksquare$
 
 The $h^{p,q} = h^{q,p}$ symmetry is why the Hodge diamond is drawn as a diamond,
 and it is a genuine restriction: the Betti numbers are not arbitrary, since
@@ -253,17 +253,17 @@ $h^{p,q}(M) = h^{n-p,q}(M^\vee)$; exchanges them.
 
 ## Cross-References
 
-- **[Hodge Theory](/12-differential-geometry/14_hodge-theory/)**; the real-case Hodge decomposition, here refined by the bigrading.
-- **[De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)**; the cohomology being refined into Hodge numbers.
-- **[Curvature](/12-differential-geometry/7_curvature/)**; Ricci curvature and the sectional curvature picture.
-- **[Riemannian Geometry](/12-differential-geometry/5_riemannian-geometry/)**; the Levi-Civita connection whose parallelism of $J$ defines the condition.
-- **[The Gauss–Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/)**; $\chi = \sum_{p,q}(-1)^{p+q}h^{p,q}$, the Hodge diamond's alternating sum.
-- **[Hodge Theory Applications in the Summary](/12-differential-geometry/10_summary/)**; where Calabi–Yau moduli enter the track's summary table.
-- [Beyond the Standard Model](https://physics.wyattau.com/7-particle-physics-and-cosmology/9_beyond-the-standard-model/); string compactification, the applied reason for the subject.
+- **[Hodge Theory](/12-differential-geometry/hodge-theory/)**; the real-case Hodge decomposition, here refined by the bigrading.
+- **[De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)**; the cohomology being refined into Hodge numbers.
+- **[Curvature](/12-differential-geometry/curvature/)**; Ricci curvature and the sectional curvature picture.
+- **[Riemannian Geometry](/12-differential-geometry/riemannian-geometry/)**; the Levi-Civita connection whose parallelism of $J$ defines the condition.
+- **[The Gauss–Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)**; $\chi = \sum_{p,q}(-1)^{p+q}h^{p,q}$, the Hodge diamond's alternating sum.
+- **[Hodge Theory Applications in the Summary](/12-differential-geometry/summary/)**; where Calabi–Yau moduli enter the track's summary table.
+- [Beyond the Standard Model](https://physics.wyattau.com/7-particle-physics-and-cosmology/beyond-the-standard-model/); string compactification, the applied reason for the subject.
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

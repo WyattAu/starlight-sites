@@ -13,7 +13,7 @@ description: "For bosons, the average occupation of a single-particle state of e
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "5_bose Einstein Condensation", "url": "https://physics.wyattau.com/2-thermal-physics/5_bose-einstein-condensation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "5_bose Einstein Condensation", "url": "https://physics.wyattau.com/2-thermal-physics/bose-einstein-condensation"}]
 }
 </script>
 
@@ -148,7 +148,7 @@ who achieved BEC at temperatures of a few hundred nanokelvin. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "5_bose Einstein Condensation", "url": "https://physics.wyattau.com/2-thermal-physics/5_bose-einstein-condensation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "5_bose Einstein Condensation", "url": "https://physics.wyattau.com/2-thermal-physics/bose-einstein-condensation"}]
 }
 </script>
 
@@ -303,9 +303,9 @@ realisations.)
 
 ## Cross-References
 
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: Bose-Einstein statistics are derived from the grand canonical ensemble for particles with integer spin.
-- **[The Grand Canonical Ensemble](/2-thermal-physics/3_the-grand-canonical-ensemble/)**: The grand canonical ensemble is the natural framework for deriving Bose-Einstein and Fermi-Dirac distributions.
-- **[Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)**: The contrast between Bose and Fermi statistics leads to fundamentally different low-temperature behaviours.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: Bose-Einstein statistics are derived from the grand canonical ensemble for particles with integer spin.
+- **[The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/)**: The grand canonical ensemble is the natural framework for deriving Bose-Einstein and Fermi-Dirac distributions.
+- **[Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)**: The contrast between Bose and Fermi statistics leads to fundamentally different low-temperature behaviours.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -314,7 +314,7 @@ realisations.)
 
 ## Related in this track
 
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
-- [Fluctuation-Dissipation Theorem](/2-thermal-physics/13_fluctuation-dissipation-theorem/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)
+- [Fluctuation-Dissipation Theorem](/2-thermal-physics/fluctuation-dissipation-theorem/)

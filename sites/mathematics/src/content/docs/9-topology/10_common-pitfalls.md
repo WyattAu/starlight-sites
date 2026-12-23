@@ -12,7 +12,7 @@ description: "1. False. Only finite intersections are guaranteed. Counterexample
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "10_common Pitfalls", "url": "https://mathematics.wyattau.com/9-topology/10_common-pitfalls"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "10_common Pitfalls", "url": "https://mathematics.wyattau.com/9-topology/common-pitfalls"}]
 }
 </script>
 
@@ -167,10 +167,10 @@ The pitfalls in topology arise from a single source: intuition from Euclidean sp
 
 ## Cross-References
 
-- **[Metric Spaces](/9-topology/7_metric-spaces/)**: Many pitfalls involve metric-specific properties like completeness and the Heine-Borel theorem that fail as a rule topological spaces.
-- **[Separation Axioms](/9-topology/8_separation-axioms/)**: Confusion between separation levels (T1 vs T2 vs T3) generates common errors about compactness and continuity.
-- **[Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)**: Several pitfalls involve misunderstanding the relationship between open, closed, and clopen sets.
-- **[Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/)**: The distinction between homotopy equivalence and homeomorphism is a frequent source of confusion.
+- **[Metric Spaces](/9-topology/metric-spaces/)**: Many pitfalls involve metric-specific properties like completeness and the Heine-Borel theorem that fail as a rule topological spaces.
+- **[Separation Axioms](/9-topology/separation-axioms/)**: Confusion between separation levels (T1 vs T2 vs T3) generates common errors about compactness and continuity.
+- **[Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)**: Several pitfalls involve misunderstanding the relationship between open, closed, and clopen sets.
+- **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)**: The distinction between homotopy equivalence and homeomorphism is a frequent source of confusion.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -179,7 +179,7 @@ The pitfalls in topology arise from a single source: intuition from Euclidean sp
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
-- [Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)
+- [Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)

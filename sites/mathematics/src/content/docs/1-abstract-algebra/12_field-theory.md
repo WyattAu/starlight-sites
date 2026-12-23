@@ -13,7 +13,7 @@ description: "A is an inclusion of fields. We write and call an of . Comprehensi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "12_field Theory", "url": "https://mathematics.wyattau.com/1-abstract-algebra/12_field-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "12_field Theory", "url": "https://mathematics.wyattau.com/1-abstract-algebra/field-theory"}]
 }
 </script>
 
@@ -181,8 +181,8 @@ Every finite field has order $p^n$ for some prime $p$ and integer $n \geq 1$. St
 
 ## Cross-References
 
-- **[Rings](/1-abstract-algebra/8_rings/)**: Fields are special commutative rings where every nonzero element is a unit.
-- **[Ideals and Quotient Rings](/1-abstract-algebra/9_ideals-and-quotient-rings/)**: Quotienting a polynomial ring by an irreducible ideal yields a field, the fundamental construction of field extensions.
+- **[Rings](/1-abstract-algebra/rings/)**: Fields are special commutative rings where every nonzero element is a unit.
+- **[Ideals and Quotient Rings](/1-abstract-algebra/ideals-and-quotient-rings/)**: Quotienting a polynomial ring by an irreducible ideal yields a field, the fundamental construction of field extensions.
 - **[Number Theory](/7-number-theory/)**: Number theory uses finite fields and field extensions in the study of Diophantine equations and cryptography.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
@@ -190,7 +190,7 @@ Every finite field has order $p^n$ for some prime $p$ and integer $n \geq 1$. St
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

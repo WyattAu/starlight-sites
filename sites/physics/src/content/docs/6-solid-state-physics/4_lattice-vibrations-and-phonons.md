@@ -13,7 +13,7 @@ description: "Consider atoms of mass connected by springs of constant with equil
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "4_lattice Vibrations And Phonons", "url": "https://physics.wyattau.com/6-solid-state-physics/4_lattice-vibrations-and-phonons"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "4_lattice Vibrations And Phonons", "url": "https://physics.wyattau.com/6-solid-state-physics/lattice-vibrations-and-phonons"}]
 }
 </script>
 
@@ -303,10 +303,10 @@ Phonons are confined to the Brillouin zone and have frequencies bounded by the m
 
 ## Cross-References
 
-- **[Crystal Structures](/6-solid-state-physics/1_crystal-structures/)**: The lattice geometry determines the phonon dispersion relations and the number of phonon branches.
-- **[Reciprocal Lattice](/6-solid-state-physics/2_reciprocal-lattice/)**: Phonon wavevectors are defined in the Brillouin zone of the reciprocal lattice.
-- **[Diffraction](/6-solid-state-physics/3_diffraction/)**: Inelastic neutron scattering measures phonon dispersion relations using the same diffraction framework.
-- **[Semiconductors](/6-solid-state-physics/6_semiconductors/)**: Phonon scattering limits carrier mobility and affects thermal conductivity in semiconductor materials.
+- **[Crystal Structures](/6-solid-state-physics/crystal-structures/)**: The lattice geometry determines the phonon dispersion relations and the number of phonon branches.
+- **[Reciprocal Lattice](/6-solid-state-physics/reciprocal-lattice/)**: Phonon wavevectors are defined in the Brillouin zone of the reciprocal lattice.
+- **[Diffraction](/6-solid-state-physics/diffraction/)**: Inelastic neutron scattering measures phonon dispersion relations using the same diffraction framework.
+- **[Semiconductors](/6-solid-state-physics/semiconductors/)**: Phonon scattering limits carrier mobility and affects thermal conductivity in semiconductor materials.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
@@ -314,7 +314,7 @@ Phonons are confined to the Brillouin zone and have frequencies bounded by the m
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

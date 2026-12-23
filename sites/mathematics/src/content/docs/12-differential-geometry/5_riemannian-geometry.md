@@ -13,7 +13,7 @@ description: 'A on a smooth manifold is a smooth family of inner products Compre
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "5_riemannian Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry/5_riemannian-geometry"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "5_riemannian Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry/riemannian-geometry"}]
 }
 </script>
 
@@ -178,9 +178,9 @@ A Riemannian metric is like a flexible, position-dependent ruler laid across spa
 
 ## Cross-References
 
-- **[Smooth Manifolds](/12-differential-geometry/1_smooth-manifolds/)**: A Riemannian metric is defined on a smooth manifold and assigns an inner product to each tangent space.
-- **[Differential Forms](/12-differential-geometry/4_differential-forms/)**: The Levi-Civita connection and curvature can be expressed using differential forms and the exterior derivative.
-- **[Geodesics](/12-differential-geometry/6_geodesics/)**: Geodesics are curves on a Riemannian manifold that locally minimise length, determined by the Christoffel symbols of the metric.
+- **[Smooth Manifolds](/12-differential-geometry/smooth-manifolds/)**: A Riemannian metric is defined on a smooth manifold and assigns an inner product to each tangent space.
+- **[Differential Forms](/12-differential-geometry/differential-forms/)**: The Levi-Civita connection and curvature can be expressed using differential forms and the exterior derivative.
+- **[Geodesics](/12-differential-geometry/geodesics/)**: Geodesics are curves on a Riemannian manifold that locally minimise length, determined by the Christoffel symbols of the metric.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -200,7 +200,7 @@ A manifold with zero Riemann curvature is *locally* isometric to Euclidean space
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

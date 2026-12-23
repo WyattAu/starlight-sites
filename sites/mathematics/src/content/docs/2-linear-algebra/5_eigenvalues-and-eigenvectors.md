@@ -13,7 +13,7 @@ description: "Eigenvalues and eigenvectors: the characteristic polynomial, diago
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "5_eigenvalues And Eigenvectors", "url": "https://mathematics.wyattau.com/2-linear-algebra/5_eigenvalues-and-eigenvectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "5_eigenvalues And Eigenvectors", "url": "https://mathematics.wyattau.com/2-linear-algebra/eigenvalues-and-eigenvectors"}]
 }
 </script>
 
@@ -465,7 +465,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "5_eigenvalues And Eigenvectors", "url": "https://mathematics.wyattau.com/2-linear-algebra/5_eigenvalues-and-eigenvectors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "5_eigenvalues And Eigenvectors", "url": "https://mathematics.wyattau.com/2-linear-algebra/eigenvalues-and-eigenvectors"}]
 }
 </script>
 
@@ -517,14 +517,14 @@ perturbation, which is why stability analysis of non-normal systems is subtle.
 ## Interleaving problems
 
 Mix these with [Systems of Linear
-Equations](/2-linear-algebra/4_systems-of-linear-equations/), [Systems of
+Equations](/2-linear-algebra/systems-of-linear-equations/), [Systems of
 Differential
-Equations](/5-ordinary-differential-equations/2_first-order-odes/), [Spectral
-Theory](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/),
+Equations](/5-ordinary-differential-equations/first-order-odes/), [Spectral
+Theory](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/),
 [Representation
-Theory](/15-graduate-representation-theory/1_representation-theory-of-finite-groups/)
+Theory](/15-graduate-representation-theory/representation-theory-of-finite-groups/)
 and [Quantum
-Operators](https://physics.wyattau.com/5-quantum-mechanics/4_operators-and-observables/).
+Operators](https://physics.wyattau.com/5-quantum-mechanics/operators-and-observables/).
 
 1. (Determinants.) Derive the characteristic polynomial of
    $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ and show that its roots
@@ -550,9 +550,9 @@ Operators](https://physics.wyattau.com/5-quantum-mechanics/4_operators-and-obser
 
 ## Cross-References
 
-- **[Matrices](/2-linear-algebra/3_matrices/)**: The characteristic polynomial whose roots are eigenvalues is defined via the determinant of $A - \lambda I$.
-- **[Singular Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/)**: The SVD relates singular values to eigenvalues of $A^T A$ and provides a diagonal-like decomposition for non-square matrices.
-- **[Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/)**: The spectral theorem for symmetric matrices guarantees an orthonormal basis of eigenvectors.
+- **[Matrices](/2-linear-algebra/matrices/)**: The characteristic polynomial whose roots are eigenvalues is defined via the determinant of $A - \lambda I$.
+- **[Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/)**: The SVD relates singular values to eigenvalues of $A^T A$ and provides a diagonal-like decomposition for non-square matrices.
+- **[Inner Product Spaces](/2-linear-algebra/inner-product-spaces/)**: The spectral theorem for symmetric matrices guarantees an orthonormal basis of eigenvectors.
 :::
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
@@ -560,7 +560,7 @@ Operators](https://physics.wyattau.com/5-quantum-mechanics/4_operators-and-obser
 
 ## Related in this track
 
-- [Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/)
-- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/)
-- [Matrices](/2-linear-algebra/3_matrices/)
-- [Problem Set](/2-linear-algebra/9_problem-set/)
+- [Inner Product Spaces](/2-linear-algebra/inner-product-spaces/)
+- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)
+- [Matrices](/2-linear-algebra/matrices/)
+- [Problem Set](/2-linear-algebra/problem-set/)

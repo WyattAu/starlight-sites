@@ -353,7 +353,7 @@ Gelman–Rubin statistic requires *dispersed* starting points, and why even $\ha
 - **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; conjugacy, which removes the need for MCMC in the cases it covers.
 - **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; EM, the optimisation cousin: same latent variables, integrate by sampling instead of maximising.
 - **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the other computational attack: approximate the posterior by optimisation rather than by sampling.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; why the posterior becomes Gaussian, which is what Laplace's approximation exploits.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; why the posterior becomes Gaussian, which is what Laplace's approximation exploits.
 
 ## Related in this track
 

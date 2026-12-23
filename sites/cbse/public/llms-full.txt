@@ -622,7 +622,7 @@ Chemistry is fundamentally about electron deals between atoms. Bonding is nature
 
 - [Chemical Kinetics](https://chemistry.wyattau.com/1-physical-chemistry/chemical-kinetics/) -- how fast reactions proceed
 - [Electrochemistry](https://alevel.wyattau.com/chemistry/electrochemistry/) -- electron transfer as electrical energy
-- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/6_series-solutions/) -- mixing and colligative behavior
+- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/series-solutions/) -- mixing and colligative behavior
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- thermodynamics and energy concepts
 
 ## Related in this track
@@ -3469,7 +3469,7 @@ The density formula $\rho = ZM / (N_A a^3)$ requires consistent units. If the ed
 
 ## Cross-References
 
-- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/6_series-solutions/) -- how solutes interact with crystal lattices
+- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/series-solutions/) -- how solutes interact with crystal lattices
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- solid-state physics and material properties
 - [CBSE Mathematics](https://ib.wyattau.com/maths/maths/) -- geometry and 3D coordinate systems
 ## See also
@@ -4509,7 +4509,7 @@ Chemical kinetics is about how fast reactions happen and why. Think of activatio
 ## Cross-References
 
 - [Electrochemistry](https://alevel.wyattau.com/chemistry/electrochemistry/) -- electron transfer rates
-- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/6_series-solutions/) -- concentration and reaction rates
+- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/series-solutions/) -- concentration and reaction rates
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- kinetic theory and energy concepts
 
 ---

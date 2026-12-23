@@ -436,8 +436,8 @@ unbounded and the parameter space is not locally identifiable.
 
 ## See Also
 
-- [Probability and Statistics](/8-probability-and-statistics/1_probability-spaces/): the Tier-F probability background
-- [Measure Theory](/10-measure-theory/2_measures/); the integral the
+- [Probability and Statistics](/8-probability-and-statistics/probability-spaces/): the Tier-F probability background
+- [Measure Theory](/10-measure-theory/measures/); the integral the
   posterior is defined with
-- [Functional Analysis](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/): Hilbert spaces in the white-noise model
+- [Functional Analysis](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/): Hilbert spaces in the white-noise model
 - [How to Use These Notes](/how-to-use/); the method

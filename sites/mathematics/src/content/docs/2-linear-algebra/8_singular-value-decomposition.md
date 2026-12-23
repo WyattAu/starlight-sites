@@ -13,7 +13,7 @@ description: "The singular value decomposition: existence, its relationship to e
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "8_singular Value Decomposition", "url": "https://mathematics.wyattau.com/2-linear-algebra/8_singular-value-decomposition"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "8_singular Value Decomposition", "url": "https://mathematics.wyattau.com/2-linear-algebra/singular-value-decomposition"}]
 }
 </script>
 
@@ -437,9 +437,9 @@ matter how good the algorithm is.
 ## Interleaving problems
 
 Mix these with [Eigenvalues and
-Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/), [Inner Product
-Spaces](/2-linear-algebra/7_inner-product-spaces/), [Systems of Linear
-Equations](/2-linear-algebra/4_systems-of-linear-equations/), [Real Analysis](https://mathematics.wyattau.com/3-real-analysis/3_series/).
+Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), [Inner Product
+Spaces](/2-linear-algebra/inner-product-spaces/), [Systems of Linear
+Equations](/2-linear-algebra/systems-of-linear-equations/), [Real Analysis](https://mathematics.wyattau.com/3-real-analysis/series/).
 
 1. (Eigenvalues.) Show that the singular values of $A$ are the square roots of
    the eigenvalues of $A^TA$, and hence that the largest singular value equals
@@ -465,16 +465,16 @@ Equations](/2-linear-algebra/4_systems-of-linear-equations/), [Real Analysis](ht
 
 ## Cross-References
 
-- **[Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)**: Singular values are the square roots of eigenvalues of $A^T A$, linking SVD to spectral theory.
-- **[Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/)**: The SVD uses orthonormal bases derived from inner products on the column and row spaces of a matrix.
-- **[Systems of Linear Equations](/2-linear-algebra/4_systems-of-linear-equations/)**: The pseudoinverse derived from the SVD provides minimum-norm least squares solutions to inconsistent linear systems.
+- **[Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)**: Singular values are the square roots of eigenvalues of $A^T A$, linking SVD to spectral theory.
+- **[Inner Product Spaces](/2-linear-algebra/inner-product-spaces/)**: The SVD uses orthonormal bases derived from inner products on the column and row spaces of a matrix.
+- **[Systems of Linear Equations](/2-linear-algebra/systems-of-linear-equations/)**: The pseudoinverse derived from the SVD provides minimum-norm least squares solutions to inconsistent linear systems.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 
 ## Related in this track
 
-- [Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)
-- [Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/)
-- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/)
-- [Matrices](/2-linear-algebra/3_matrices/)
+- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)
+- [Inner Product Spaces](/2-linear-algebra/inner-product-spaces/)
+- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)
+- [Matrices](/2-linear-algebra/matrices/)

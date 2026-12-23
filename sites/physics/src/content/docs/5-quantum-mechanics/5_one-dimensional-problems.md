@@ -13,7 +13,7 @@ description: "One-dimensional quantum problems: the infinite square well, the ha
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "5_one Dimensional Problems", "url": "https://physics.wyattau.com/5-quantum-mechanics/5_one-dimensional-problems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "5_one Dimensional Problems", "url": "https://physics.wyattau.com/5-quantum-mechanics/one-dimensional-problems"}]
 }
 </script>
 
@@ -368,7 +368,7 @@ these Hellmann-Feynman forces and uses them to relax molecular geometries:
 once the electronic state is converged, nuclei move under electrostatics
 alone, with no wave function derivatives taken. The same lever underlies the
 force calculations of modern
-[density functional theory](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/).
+[density functional theory](/5-quantum-mechanics/density-functional-theory-conceptual-overview/).
 One practical caveat keeps that community honest: when the basis functions
 themselves move with $\lambda$, extra basis-derivative terms (Pulay forces)
 join the formula. The theorem is exact for exact states; approximations must
@@ -683,11 +683,11 @@ gives eigenvalues that are close enough to look plausible.
 
 ## Interleaving problems
 
-Mix these with the [postulates](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/),
+Mix these with the [postulates](/5-quantum-mechanics/postulates-of-quantum-mechanics/),
 [wave
-functions](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/),
-[operators](/5-quantum-mechanics/4_operators-and-observables/), [Linear
-Algebra](https://mathematics.wyattau.com/2-linear-algebra/5_eigenvalues-and-eigenvectors/)
+functions](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/),
+[operators](/5-quantum-mechanics/operators-and-observables/), [Linear
+Algebra](https://mathematics.wyattau.com/2-linear-algebra/eigenvalues-and-eigenvectors/)
 and [Fourier
 methods](https://mathematics.wyattau.com/6-ordinary-differential-equations/1_introduction-to-odes/).
 
@@ -716,9 +716,9 @@ methods](https://mathematics.wyattau.com/6-ordinary-differential-equations/1_int
 
 ## Cross-References
 
-- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for solving 1D quantum problems.
-- **[Operators and Observables](/5-quantum-mechanics/4_operators-and-observables/)**: Operators like the Hamiltonian act on wave functions to extract energy eigenvalues.
-- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)**: The hydrogen atom extends 1D techniques to three dimensions with central potentials.
+- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for solving 1D quantum problems.
+- **[Operators and Observables](/5-quantum-mechanics/operators-and-observables/)**: Operators like the Hamiltonian act on wave functions to extract energy eigenvalues.
+- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)**: The hydrogen atom extends 1D techniques to three dimensions with central potentials.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -738,7 +738,7 @@ Tunnelling does not require the particle to "have" energy greater than the barri
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

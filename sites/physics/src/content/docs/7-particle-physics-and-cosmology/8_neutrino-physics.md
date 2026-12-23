@@ -13,7 +13,7 @@ description: "Neutrinos are produced and detected in flavour eigenstates But pro
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "8_neutrino Physics", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/8_neutrino-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "8_neutrino Physics", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/neutrino-physics"}]
 }
 </script>
 
@@ -173,17 +173,17 @@ Neutrinos are the most mysterious particles in the Standard Model: nearly massle
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: Neutrinos are fundamental fermions in the Standard Model, and their masses require extensions beyond the minimal framework.
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: Lepton family number conservation and its possible violation are central to understanding neutrino oscillations and Majorana mass.
-- **[Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)**: The seesaw mechanism and neutrino mass generation are key motivations for physics beyond the Standard Model.
-- **[Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)**: Neutrino decoupling and the effective number of relativistic species affect Big Bang nucleosynthesis and the CMB.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: Neutrinos are fundamental fermions in the Standard Model, and their masses require extensions beyond the minimal framework.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: Lepton family number conservation and its possible violation are central to understanding neutrino oscillations and Majorana mass.
+- **[Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)**: The seesaw mechanism and neutrino mass generation are key motivations for physics beyond the Standard Model.
+- **[Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)**: Neutrino decoupling and the effective number of relativistic species affect Big Bang nucleosynthesis and the CMB.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)

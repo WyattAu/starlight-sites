@@ -13,7 +13,7 @@ description: "In many physical situations, a system exchanges both energy and pa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "3_the Grand Canonical Ensemble", "url": "https://physics.wyattau.com/2-thermal-physics/3_the-grand-canonical-ensemble"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "3_the Grand Canonical Ensemble", "url": "https://physics.wyattau.com/2-thermal-physics/the-grand-canonical-ensemble"}]
 }
 </script>
 
@@ -299,9 +299,9 @@ quantum degeneracy waits for either cold (higher $\lambda$) or dense
 
 ## Cross-References
 
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: The canonical ensemble fixes particle number and derives thermodynamics from the partition function $Z$.
-- **[Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)**: The Sommerfeld expansion describes how Fermi-Dirac statistics modify the ideal gas at low temperatures.
-- **[Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)**: Bose-Einstein condensation arises from Bose statistics in the grand canonical ensemble when $\mu$ approaches the ground state energy.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The canonical ensemble fixes particle number and derives thermodynamics from the partition function $Z$.
+- **[Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)**: The Sommerfeld expansion describes how Fermi-Dirac statistics modify the ideal gas at low temperatures.
+- **[Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)**: Bose-Einstein condensation arises from Bose statistics in the grand canonical ensemble when $\mu$ approaches the ground state energy.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -321,7 +321,7 @@ The grand canonical ensemble is the most flexible statistical framework because 
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

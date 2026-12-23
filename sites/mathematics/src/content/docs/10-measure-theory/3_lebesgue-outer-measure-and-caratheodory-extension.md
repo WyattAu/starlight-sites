@@ -13,7 +13,7 @@ description: "Study notes for Lebesgue Outer Measure and Caratheodory Extension 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "3_lebesgue Outer Measure And Caratheodory Extension", "url": "https://mathematics.wyattau.com/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "3_lebesgue Outer Measure And Caratheodory Extension", "url": "https://mathematics.wyattau.com/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension"}]
 }
 </script>
 
@@ -340,10 +340,10 @@ The Lebesgue outer measure and Caratheodory extension theorem provide the founda
 
 ## Cross-References
 
-- **[Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)**: Further exploration of which subsets of $\mathbb{R}$ are measurable and the structure of the $\sigma$-algebra of measurable sets.
-- **[Measurable Functions](/10-measure-theory/5_measurable-functions/)**: Builds on the measure-theoretic foundation by defining functions that respect the $\sigma$-algebra structure established here.
-- **[$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)**: Defines Banach spaces of measurable functions with finite $p$-norm, relying on Lebesgue measure constructed via the Caratheodory extension.
-- **[Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/)**: Uses absolute continuity and decomposition concepts that depend on the measure theory developed here.
+- **[Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)**: Further exploration of which subsets of $\mathbb{R}$ are measurable and the structure of the $\sigma$-algebra of measurable sets.
+- **[Measurable Functions](/10-measure-theory/measurable-functions/)**: Builds on the measure-theoretic foundation by defining functions that respect the $\sigma$-algebra structure established here.
+- **[$L^p$ Spaces](/10-measure-theory/l-p-spaces/)**: Defines Banach spaces of measurable functions with finite $p$-norm, relying on Lebesgue measure constructed via the Caratheodory extension.
+- **[Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/radon-nikodym-derivative-and-lebesgue-decomposition/)**: Uses absolute continuity and decomposition concepts that depend on the measure theory developed here.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -354,7 +354,7 @@ The Lebesgue outer measure and Caratheodory extension theorem provide the founda
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)

@@ -515,11 +515,11 @@ Attempt these before track 1. Answers below; each links back to its section.
 
 ## Where to go next
 
-- [Complex Numbers Review](/6-complex-analysis/1_complex-numbers-review/); the
+- [Complex Numbers Review](/6-complex-analysis/complex-numbers-review/); the
   first page of the complex-analysis track, which extends this page's algebra.
-- [Introduction to Topology](/9-topology/1_introduction-to-topology/); the
+- [Introduction to Topology](/9-topology/introduction-to-topology/); the
   $\varepsilon$–$\delta$ definitions of §1 made into a subject.
-- [Smooth Manifolds](/12-differential-geometry/1_smooth-manifolds/); where the
+- [Smooth Manifolds](/12-differential-geometry/smooth-manifolds/); where the
   coordinate geometry of §7 becomes a theory.
 - [Measure-Theoretic Probability](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/1_measure-theoretic-probability/) -
   where §2's countability distinction decides which theorems hold.

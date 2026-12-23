@@ -13,7 +13,7 @@ description: "Study notes for Fourier Optics with worked examples, practice prob
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "19_fourier Optics 15", "url": "https://physics.wyattau.com/4-optics-and-waves/19_fourier-optics-15"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "19_fourier Optics 15", "url": "https://physics.wyattau.com/4-optics-and-waves/fourier-optics-15"}]
 }
 </script>
 
@@ -162,15 +162,15 @@ Fourier optics reveals that every lens is a frequency analyser. When light passe
 
 ## Cross-References
 
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/) -- Spatial coherence determines the visibility of diffraction patterns; the van Cittert-Zernike theorem connects source size to coherence width.
-- [Lasers](/4-optics-and-waves/9_lasers/) -- Gaussian beam propagation and spatial filtering of laser beams are direct applications of Fourier optics principles.
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) -- The wave equation and diffraction theory provide the physical foundation for the Fourier transform interpretation of lens systems.
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/) -- Spatial coherence determines the visibility of diffraction patterns; the van Cittert-Zernike theorem connects source size to coherence width.
+- [Lasers](/4-optics-and-waves/lasers/) -- Gaussian beam propagation and spatial filtering of laser beams are direct applications of Fourier optics principles.
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) -- The wave equation and diffraction theory provide the physical foundation for the Fourier transform interpretation of lens systems.
 
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

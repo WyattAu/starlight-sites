@@ -12,7 +12,7 @@ description: "Closed sets and the three derived operations: closure, interior, a
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "3_closed Sets Closure Interior And Boundary", "url": "https://mathematics.wyattau.com/9-topology/3_closed-sets-closure-interior-and-boundary"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "3_closed Sets Closure Interior And Boundary", "url": "https://mathematics.wyattau.com/9-topology/closed-sets-closure-interior-and-boundary"}]
 }
 </script>
 
@@ -311,10 +311,10 @@ Think of a set as a region of space with fuzzy edges. The interior is the core w
 
 ## Cross-References
 
-- **[Metric Spaces](/9-topology/7_metric-spaces/)**: Closure, interior, and boundary can be characterised using sequences and limits in metric spaces.
-- **[Separation Axioms](/9-topology/8_separation-axioms/)**: Dense sets and closure properties are used to prove Urysohn's lemma and the Tietze extension theorem.
-- **[Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/)**: The boundary operator in algebraic topology generalises the topological boundary concept to higher dimensions.
-- **[Common Pitfalls](/9-topology/10_common-pitfalls/)**: Confusing open with closed and misunderstanding closure under infinite operations are frequent errors.
+- **[Metric Spaces](/9-topology/metric-spaces/)**: Closure, interior, and boundary can be characterised using sequences and limits in metric spaces.
+- **[Separation Axioms](/9-topology/separation-axioms/)**: Dense sets and closure properties are used to prove Urysohn's lemma and the Tietze extension theorem.
+- **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)**: The boundary operator in algebraic topology generalises the topological boundary concept to higher dimensions.
+- **[Common Pitfalls](/9-topology/common-pitfalls/)**: Confusing open with closed and misunderstanding closure under infinite operations are frequent errors.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -323,7 +323,7 @@ Think of a set as a region of space with fuzzy edges. The interior is the core w
 
 ## Related in this track
 
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
-- [Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)
+- [Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)

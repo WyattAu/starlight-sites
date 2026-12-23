@@ -238970,7 +238970,7 @@ and past paper questions, is essential for success in examinations.
 
 - [Wave Properties](/physics/waves/01-wave-properties/): Provides the foundational definitions of wavelength, frequency, and wave speed needed to understand interference patterns.
 - [Refraction and Total Internal Reflection](/physics/waves/03-refraction-and-total-internal-reflection/): Explains how wave speed changes at boundaries, which affects path differences in interference.
-- [Diffraction](https://physics.wyattau.com/4-optics-and-waves/16_detailed-diffraction-theory/): Explores how waves spread around obstacles, a key phenomenon related to interference and superposition.
+- [Diffraction](https://physics.wyattau.com/4-optics-and-waves/detailed-diffraction-theory/): Explores how waves spread around obstacles, a key phenomenon related to interference and superposition.
 - [Standing Waves](https://hsc.wyattau.com/physics/waves/): Shows how interference of two identical waves traveling in opposite directions creates stationary patterns.
 
 ---
@@ -241422,7 +241422,7 @@ self-marking and building a personal test matrix.
 
 - [Superposition and Interference](/physics/waves/02-superposition-and-interference/): Expands on how multiple waves combine, building on the wave properties defined here.
 - [Refraction and Total Internal Reflection](/physics/waves/03-refraction-and-total-internal-reflection/): Applies wave speed and wavelength concepts to explain how waves change direction at boundaries.
-- [Electromagnetic Waves](https://physics.wyattau.com/3-electromagnetism/5_electromagnetic-waves/): Connects the EM spectrum covered here with detailed properties and applications of electromagnetic radiation.
+- [Electromagnetic Waves](https://physics.wyattau.com/3-electromagnetism/electromagnetic-waves/): Connects the EM spectrum covered here with detailed properties and applications of electromagnetic radiation.
 - [Sound Waves](https://hsc.wyattau.com/physics/waves/): Explores longitudinal wave behaviour in more depth, including resonance and musical applications.
 
 ---

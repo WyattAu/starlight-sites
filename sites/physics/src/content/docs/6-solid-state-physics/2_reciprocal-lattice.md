@@ -13,7 +13,7 @@ description: "Reciprocal Lattice: comprehensive educational content notes with p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "2_reciprocal Lattice", "url": "https://physics.wyattau.com/6-solid-state-physics/2_reciprocal-lattice"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "2_reciprocal Lattice", "url": "https://physics.wyattau.com/6-solid-state-physics/reciprocal-lattice"}]
 }
 </script>
 
@@ -239,17 +239,17 @@ Bragg diffraction peaks occur when the scattering vector $\mathbf{G}$ is a recip
 
 ## Cross-References
 
-- **[Crystal Structures](/6-solid-state-physics/1_crystal-structures/)**: The reciprocal lattice vectors are constructed from the real-space primitive lattice vectors using the cross-product formula.
-- **[Diffraction](/6-solid-state-physics/3_diffraction/)**: Bragg diffraction and the Laue condition are formulated most logically in terms of reciprocal lattice vectors.
-- **[Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)**: Phonon wavevectors are defined in the Brillouin zone, which is the Wigner-Seitz cell of the reciprocal lattice.
-- **[Semiconductors](/6-solid-state-physics/6_semiconductors/)**: Electronic band structures are computed in the Brillouin zone of the reciprocal lattice.
+- **[Crystal Structures](/6-solid-state-physics/crystal-structures/)**: The reciprocal lattice vectors are constructed from the real-space primitive lattice vectors using the cross-product formula.
+- **[Diffraction](/6-solid-state-physics/diffraction/)**: Bragg diffraction and the Laue condition are formulated most logically in terms of reciprocal lattice vectors.
+- **[Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)**: Phonon wavevectors are defined in the Brillouin zone, which is the Wigner-Seitz cell of the reciprocal lattice.
+- **[Semiconductors](/6-solid-state-physics/semiconductors/)**: Electronic band structures are computed in the Brillouin zone of the reciprocal lattice.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

@@ -13,7 +13,7 @@ description: "experiments (SLAC, 1968) scattered high-energy electrons off proto
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "11_advanced Topics In Particle Physics", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "11_advanced Topics In Particle Physics", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics"}]
 }
 </script>
 
@@ -242,10 +242,10 @@ Advanced particle physics explores the frontier where the Standard Model meets u
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: Deep inelastic scattering and the parton model provide experimental confirmation of the quark structure described in the Standard Model.
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: CP violation and flavour-changing transitions are constrained by the conservation laws and symmetry properties of the Standard Model.
-- **[Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/)**: The DGLAP equations and scaling violations are governed by the running of the strong coupling constant.
-- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics/)**: Anomalies and the strong CP problem involve the group-theoretic structure of SU(3) colour.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: Deep inelastic scattering and the parton model provide experimental confirmation of the quark structure described in the Standard Model.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: CP violation and flavour-changing transitions are constrained by the conservation laws and symmetry properties of the Standard Model.
+- **[Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/)**: The DGLAP equations and scaling violations are governed by the running of the strong coupling constant.
+- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/group-theory-in-particle-physics/)**: Anomalies and the strong CP problem involve the group-theoretic structure of SU(3) colour.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -254,7 +254,7 @@ Advanced particle physics explores the frontier where the Standard Model meets u
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
-- [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)
+- [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)

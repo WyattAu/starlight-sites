@@ -13,7 +13,7 @@ description: "At The valence band is completely filled and the conduction band i
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "6_semiconductors", "url": "https://physics.wyattau.com/6-solid-state-physics/6_semiconductors"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "6_semiconductors", "url": "https://physics.wyattau.com/6-solid-state-physics/semiconductors"}]
 }
 </script>
 
@@ -256,10 +256,10 @@ Doping increases conductivity only if the doping concentration is high enough to
 
 ## Cross-References
 
-- **[Crystal Structures](/6-solid-state-physics/1_crystal-structures/)**: The crystal structure and lattice constant determine the band structure and effective masses of charge carriers.
-- **[Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)**: Phonon scattering limits carrier mobility and determines the temperature dependence of conductivity.
-- **[Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)**: MOSFET operation, heterostructures, and the quantum Hall effect build on the basic semiconductor physics developed here.
-- **[Magnetism in Solids](/6-solid-state-physics/10_magnetism-in-solids/)**: Magnetic semiconductors and spin-dependent transport connect semiconductor physics to magnetic ordering.
+- **[Crystal Structures](/6-solid-state-physics/crystal-structures/)**: The crystal structure and lattice constant determine the band structure and effective masses of charge carriers.
+- **[Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)**: Phonon scattering limits carrier mobility and determines the temperature dependence of conductivity.
+- **[Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)**: MOSFET operation, heterostructures, and the quantum Hall effect build on the basic semiconductor physics developed here.
+- **[Magnetism in Solids](/6-solid-state-physics/magnetism-in-solids/)**: Magnetic semiconductors and spin-dependent transport connect semiconductor physics to magnetic ordering.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -268,7 +268,7 @@ Doping increases conductivity only if the doping concentration is high enough to
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

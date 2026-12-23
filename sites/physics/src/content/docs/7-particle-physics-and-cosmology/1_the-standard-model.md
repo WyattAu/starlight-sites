@@ -13,7 +13,7 @@ description: "The of particle physics describes the fundamental particles and th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "1_the Standard Model", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/1_the-standard-model"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "1_the Standard Model", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/the-standard-model"}]
 }
 </script>
 
@@ -271,10 +271,10 @@ Some particles are their own antiparticles (such as the photon, $Z^0$, and $\pi^
 
 ## Cross-References
 
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: The gauge symmetry structure of the Standard Model determines which quantum numbers are exactly conserved.
-- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics/)**: The SU(3) x SU(2) x U(1) gauge group structure is explained using group representations and Clebsch-Gordan decomposition.
-- **[The Higgs Mechanism](/7-particle-physics-and-cosmology/4_the-higgs-mechanism/)**: The Higgs mechanism breaks the electroweak symmetry, giving mass to the W and Z bosons while preserving gauge invariance.
-- **[Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/)**: The coupling constants of the Standard Model depend on the energy scale through the renormalisation group.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: The gauge symmetry structure of the Standard Model determines which quantum numbers are exactly conserved.
+- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/group-theory-in-particle-physics/)**: The SU(3) x SU(2) x U(1) gauge group structure is explained using group representations and Clebsch-Gordan decomposition.
+- **[The Higgs Mechanism](/7-particle-physics-and-cosmology/the-higgs-mechanism/)**: The Higgs mechanism breaks the electroweak symmetry, giving mass to the W and Z bosons while preserving gauge invariance.
+- **[Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/)**: The coupling constants of the Standard Model depend on the energy scale through the renormalisation group.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -283,7 +283,7 @@ Some particles are their own antiparticles (such as the photon, $Z^0$, and $\pi^
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)

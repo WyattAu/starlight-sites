@@ -13,7 +13,7 @@ description: "Let be non-empty and bounded above. Prove that Comprehensive educa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "8_problem Set", "url": "https://mathematics.wyattau.com/3-real-analysis/8_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "8_problem Set", "url": "https://mathematics.wyattau.com/3-real-analysis/problem-set"}]
 }
 </script>
 
@@ -562,7 +562,7 @@ $\blacksquare$
 
 ## Related in this track
 
-- [Continuity](/3-real-analysis/4_continuity/)
-- [Differentiability](/3-real-analysis/5_differentiability/)
-- [Riemann Integration](/3-real-analysis/6_riemann-integration/)
-- [Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)
+- [Continuity](/3-real-analysis/continuity/)
+- [Differentiability](/3-real-analysis/differentiability/)
+- [Riemann Integration](/3-real-analysis/riemann-integration/)
+- [Sequences and Limits](/3-real-analysis/sequences-and-limits/)

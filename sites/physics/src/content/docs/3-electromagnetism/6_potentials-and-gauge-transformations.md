@@ -13,7 +13,7 @@ description: "We can express the fields in terms of potentials: Comprehensive ed
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "6_potentials And Gauge Transformations", "url": "https://physics.wyattau.com/3-electromagnetism/6_potentials-and-gauge-transformations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "6_potentials And Gauge Transformations", "url": "https://physics.wyattau.com/3-electromagnetism/potentials-and-gauge-transformations"}]
 }
 </script>
 
@@ -403,9 +403,9 @@ Gauge symmetry is the idea that potentials are not unique but the fields they pr
 
 ## Cross-References
 
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) -- The wave equation derived from Maxwell's equations is the starting point for the retarded potential solutions.
-- [Special Relativity and Electromagnetism](/3-electromagnetism/7_special-relativity-and-electromagnetism/) -- The Lorenz gauge condition $\partial_\mu A^\mu = 0$ is the covariant form of the gauge choice developed here.
-- [Radiation from Accelerating Charges](/3-electromagnetism/10_radiation-from-accelerating-charges/) -- The Liénard-Wiechert potentials yield the radiation fields treated in the Larmor and dipole formulas.
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) -- The wave equation derived from Maxwell's equations is the starting point for the retarded potential solutions.
+- [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism/) -- The Lorenz gauge condition $\partial_\mu A^\mu = 0$ is the covariant form of the gauge choice developed here.
+- [Radiation from Accelerating Charges](/3-electromagnetism/radiation-from-accelerating-charges/) -- The Liénard-Wiechert potentials yield the radiation fields treated in the Larmor and dipole formulas.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -420,7 +420,7 @@ Gauge symmetry is the idea that potentials are not unique but the fields they pr
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-- [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electrodynamics](/3-electromagnetism/electrodynamics/)
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+- [Magnetostatics](/3-electromagnetism/magnetostatics/)

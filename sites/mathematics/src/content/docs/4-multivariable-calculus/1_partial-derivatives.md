@@ -13,7 +13,7 @@ description: "Partial Derivatives: comprehensive educational content notes with 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "1_partial Derivatives", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/1_partial-derivatives"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "1_partial Derivatives", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/partial-derivatives"}]
 }
 </script>
 
@@ -416,10 +416,10 @@ The key subtlety in multivariable calculus is that knowing all partial derivativ
 
 ## Cross-References
 
-- **[Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)**: Partial derivatives and multiple integrals are linked by the fundamental theorem of calculus in higher dimensions.
-- **[Vector Calculus](/4-multivariable-calculus/3_vector-calculus/)**: The gradient, divergence, and curl are built from partial derivatives and form the core operators of vector calculus.
-- **[Optimization](/4-multivariable-calculus/4_optimization/)**: Critical points are found by setting partial derivatives to zero, and the Hessian matrix of second partials determines their nature.
-- **[Curves and Surfaces](/4-multivariable-calculus/5_curves-and-surfaces/)**: Tangent vectors and normal vectors to surfaces are computed using partial derivatives of parametrisations.
+- **[Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)**: Partial derivatives and multiple integrals are linked by the fundamental theorem of calculus in higher dimensions.
+- **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: The gradient, divergence, and curl are built from partial derivatives and form the core operators of vector calculus.
+- **[Optimization](/4-multivariable-calculus/optimization/)**: Critical points are found by setting partial derivatives to zero, and the Hessian matrix of second partials determines their nature.
+- **[Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/)**: Tangent vectors and normal vectors to surfaces are computed using partial derivatives of parametrisations.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
@@ -427,7 +427,7 @@ The key subtlety in multivariable calculus is that knowing all partial derivativ
 
 ## Related in this track
 
-- [Curves and Surfaces](/4-multivariable-calculus/5_curves-and-surfaces/)
-- [Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)
-- [Optimization](/4-multivariable-calculus/4_optimization/)
-- [Problem Set](/4-multivariable-calculus/6_problem-set/)
+- [Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/)
+- [Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)
+- [Optimization](/4-multivariable-calculus/optimization/)
+- [Problem Set](/4-multivariable-calculus/problem-set/)

@@ -18,7 +18,7 @@ sources:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "12_nonlinear Dynamics And Chaos", "url": "https://physics.wyattau.com/1-classical-mechanics/12_nonlinear-dynamics-and-chaos"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "12_nonlinear Dynamics And Chaos", "url": "https://physics.wyattau.com/1-classical-mechanics/nonlinear-dynamics-and-chaos"}]
 }
 </script>
 
@@ -341,19 +341,19 @@ Nonlinear dynamics reveals that deterministic systems can produce unpredictable 
 
 ## Cross-References
 
-- **[Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)**: Hamiltonian mechanics provides the phase space framework for analyzing nonlinear dynamics and chaos.
-- **[Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)**: The KAM theorem and perturbation theory address the stability of Hamiltonian systems under perturbation.
-- **[Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/)**: Linear stability analysis near equilibrium points provides the foundation for understanding chaotic behavior.
+- **[Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)**: Hamiltonian mechanics provides the phase space framework for analyzing nonlinear dynamics and chaos.
+- **[Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)**: The KAM theorem and perturbation theory address the stability of Hamiltonian systems under perturbation.
+- **[Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/)**: Linear stability analysis near equilibrium points provides the foundation for understanding chaotic behavior.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)
 
 :::note[Quick check]
 

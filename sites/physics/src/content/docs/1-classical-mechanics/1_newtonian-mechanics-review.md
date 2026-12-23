@@ -16,7 +16,7 @@ sources:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "1_newtonian Mechanics Review", "url": "https://physics.wyattau.com/1-classical-mechanics/1_newtonian-mechanics-review"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "1_newtonian Mechanics Review", "url": "https://physics.wyattau.com/1-classical-mechanics/newtonian-mechanics-review"}]
 }
 </script>
 
@@ -547,16 +547,16 @@ $\mathbf{v}_1 \cdot \mathbf{v}_2 = 0$.
 
 ## Cross-References
 
-- **[The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/)**: The first law of thermodynamics extends conservation of energy to include heat transfer, building on mechanical energy conservation.
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: Statistical mechanics provides the microscopic foundation for thermodynamic laws by averaging over particle dynamics.
-- **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: Electromagnetic forces between charged particles are described by Maxwell's equations, extending Newtonian mechanics to electrodynamics.
+- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The first law of thermodynamics extends conservation of energy to include heat transfer, building on mechanical energy conservation.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: Statistical mechanics provides the microscopic foundation for thermodynamic laws by averaging over particle dynamics.
+- **[Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)**: Electromagnetic forces between charged particles are described by Maxwell's equations, extending Newtonian mechanics to electrodynamics.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)

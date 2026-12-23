@@ -233,7 +233,7 @@ inducing values; an assumption the data can then confirm or refute.
 ## Cross-References
 
 - **[Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)**; the same linear model, Bayesianised: the GP is the prior over functions.
-- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/4_the-fundamental-theorems/)**; the Hilbert-space conditioning, of which Gaussian conditioning is the finite-dimensional case, and the RKHS construction.
+- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; the Hilbert-space conditioning, of which Gaussian conditioning is the finite-dimensional case, and the RKHS construction.
 - **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; kernels, on the learning-theory side, as capacity control.
 - **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the inducing-point sparse GP as a variational objective.
 - **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; marginal-likelihood maximisation as hyperparameter estimation.

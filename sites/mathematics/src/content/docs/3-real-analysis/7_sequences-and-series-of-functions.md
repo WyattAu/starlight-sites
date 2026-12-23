@@ -13,7 +13,7 @@ description: "Pointwise versus uniform convergence: the distinction that decides
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "7_sequences And Series Of Functions", "url": "https://mathematics.wyattau.com/3-real-analysis/7_sequences-and-series-of-functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "7_sequences And Series Of Functions", "url": "https://mathematics.wyattau.com/3-real-analysis/sequences-and-series-of-functions"}]
 }
 </script>
 
@@ -365,10 +365,10 @@ enough.
 ## Interleaving problems
 
 Mix these with material from [Sequences and
-Limits](/3-real-analysis/2_sequences-and-limits/), [Continuity](/3-real-analysis/4_continuity/),
-[Differentiability](/3-real-analysis/5_differentiability/), [Riemann
-Integration](/3-real-analysis/6_riemann-integration/) and [Stochastic
-Calculus](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/).
+Limits](/3-real-analysis/sequences-and-limits/), [Continuity](/3-real-analysis/continuity/),
+[Differentiability](/3-real-analysis/differentiability/), [Riemann
+Integration](/3-real-analysis/riemann-integration/) and [Stochastic
+Calculus](/14-graduate-stochastic-analysis/ito-integration-and-formula/).
 
 1. (Sequences.) Show $f_n(x) = \frac{nx}{1+n^2x^2}$ converges pointwise to $0$
    on $\mathbb{R}$ but not uniformly, by computing $\sup_x |f_n(x)|$.
@@ -396,10 +396,10 @@ When applying the ratio or root test, students find $R$ but assume the series co
 
 ## Cross-References
 
-- **[Series](/3-real-analysis/3_series/)**: The Weierstrass M-test and convergence criteria for function series build directly on the numerical series tests from this chapter.
-- **[Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)**: Pointwise and uniform convergence are generalisations of the sequence convergence concepts from the first chapter.
-- **[Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)**: Taylor series convergence and analyticity connect real analysis to the partial derivative computations in multivariable calculus.
-- **[Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)**: Fourier series are function series whose convergence properties are analysed using the uniform convergence theory developed here.
+- **[Series](/3-real-analysis/series/)**: The Weierstrass M-test and convergence criteria for function series build directly on the numerical series tests from this chapter.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: Pointwise and uniform convergence are generalisations of the sequence convergence concepts from the first chapter.
+- **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: Taylor series convergence and analyticity connect real analysis to the partial derivative computations in multivariable calculus.
+- **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Fourier series are function series whose convergence properties are analysed using the uniform convergence theory developed here.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
@@ -410,7 +410,7 @@ A sequence of functions converges pointwise if each point eventually stabilises,
 
 ## Related in this track
 
-- [Continuity](/3-real-analysis/4_continuity/)
-- [Differentiability](/3-real-analysis/5_differentiability/)
-- [Problem Set](/3-real-analysis/8_problem-set/)
-- [Riemann Integration](/3-real-analysis/6_riemann-integration/)
+- [Continuity](/3-real-analysis/continuity/)
+- [Differentiability](/3-real-analysis/differentiability/)
+- [Problem Set](/3-real-analysis/problem-set/)
+- [Riemann Integration](/3-real-analysis/riemann-integration/)

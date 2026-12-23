@@ -13,7 +13,7 @@ description: "Laplace Transforms: comprehensive educational content notes with p
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "5_laplace Transforms", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/5_laplace-transforms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "5_laplace Transforms", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/laplace-transforms"}]
 }
 </script>
 
@@ -393,17 +393,17 @@ follows From the **Gronwall inequality** applied to the difference of two soluti
 
 ## Cross-References
 
-- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/3_second-order-linear-odes/)**: The Laplace transform converts the characteristic equation approach into algebraic manipulation in the frequency domain.
-- **[Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)**: Both Fourier and Laplace transforms decompose signals into frequency components, but Laplace handles transient and aperiodic signals.
-- **[Complex Numbers Review](/6-complex-analysis/1_complex-numbers-review/)**: The Laplace variable $s$ is complex, and poles and zeros in the complex plane determine system behaviour.
-- **[Systems of ODEs](/5-ordinary-differential-equations/4_systems-of-odes/)**: The Laplace transform extends logically to systems of ODEs, converting coupled differential equations into algebraic systems.
+- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: The Laplace transform converts the characteristic equation approach into algebraic manipulation in the frequency domain.
+- **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Both Fourier and Laplace transforms decompose signals into frequency components, but Laplace handles transient and aperiodic signals.
+- **[Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)**: The Laplace variable $s$ is complex, and poles and zeros in the complex plane determine system behaviour.
+- **[Systems of ODEs](/5-ordinary-differential-equations/systems-of-odes/)**: The Laplace transform extends logically to systems of ODEs, converting coupled differential equations into algebraic systems.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)

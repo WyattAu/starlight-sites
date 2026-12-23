@@ -13,7 +13,7 @@ description: "A source has finite if the emitted light has a finite bandwidth . 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "15_coherence Theory", "url": "https://physics.wyattau.com/4-optics-and-waves/15_coherence-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "15_coherence Theory", "url": "https://physics.wyattau.com/4-optics-and-waves/coherence-theory"}]
 }
 </script>
 
@@ -217,9 +217,9 @@ The coherence length $L_c = \lambda^2/\Delta\lambda$ depends on the spectral ban
 
 ## Cross-References
 
-- **[Coherence](/4-optics-and-waves/8_coherence/)**: Provides the foundational definitions of temporal and spatial coherence, the mutual coherence function, and the Wiener-Khinchin theorem.
-- **[Diffraction](/4-optics-and-waves/4_diffraction/)**: The formation of diffraction fringes depends on source coherence; partially coherent illumination reduces fringe visibility.
-- **[Fourier Optics](/4-optics-and-waves/7_fourier-optics/)**: The van Cittert-Zernike theorem relates source intensity distributions to spatial coherence via Fourier transforms.
+- **[Coherence](/4-optics-and-waves/coherence/)**: Provides the foundational definitions of temporal and spatial coherence, the mutual coherence function, and the Wiener-Khinchin theorem.
+- **[Diffraction](/4-optics-and-waves/diffraction/)**: The formation of diffraction fringes depends on source coherence; partially coherent illumination reduces fringe visibility.
+- **[Fourier Optics](/4-optics-and-waves/fourier-optics/)**: The van Cittert-Zernike theorem relates source intensity distributions to spatial coherence via Fourier transforms.
 
 **Mistake 3: Assuming fringe visibility of 1 requires perfect coherence**
 Fringe visibility also depends on the intensity ratio of the two beams. For equal intensities $I_1 = I_2$, the visibility equals $|\gamma_{12}|$. But if $I_1 \neq I_2$, the visibility is reduced even for fully coherent light. The correct formula is $V = (2\sqrt{I_1 I_2}/(I_1 + I_2))|\gamma_{12}|$.
@@ -231,7 +231,7 @@ Coherence measures how predictable the phase relationship is between different p
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
-- [Computational Imaging and Adaptive Optics](/4-optics-and-waves/23_computational-imaging-and-adaptive-optics/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)
+- [Computational Imaging and Adaptive Optics](/4-optics-and-waves/computational-imaging-and-adaptive-optics/)

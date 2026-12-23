@@ -13,7 +13,7 @@ description: "Inner product spaces: the axioms, the norm they induce, orthogonal
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "7_inner Product Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/7_inner-product-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "7_inner Product Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/inner-product-spaces"}]
 }
 </script>
 
@@ -346,7 +346,7 @@ The Cauchy-Schwarz inequality is the foundation: it says the "correlation" betwe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "7_inner Product Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/7_inner-product-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "7_inner Product Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/inner-product-spaces"}]
 }
 </script>
 
@@ -379,7 +379,7 @@ $L^p$ for other $p$.
 - **Hilbert spaces.** Completing an inner product space gives a Hilbert space,
   and everything finite-dimensional carries over except compactness of the unit
   ball. That is the boundary crossed on the [functional analysis
-  track](/11-functional-analysis/1_normed-spaces-and-banach-spaces/).
+  track](/11-functional-analysis/normed-spaces-and-banach-spaces/).
 - **Numerical stability of Gram-Schmidt.** The classical algorithm is
   numerically unstable and the modified version is not; why, and what that
   costs, is an active question in numerical analysis.
@@ -395,12 +395,12 @@ $L^p$ for other $p$.
 ## Interleaving problems
 
 Mix these with [Eigenvalues and
-Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/), [Vectors and
-Vector Spaces](/2-linear-algebra/1_vectors-and-vector-spaces/), [Quantum
-Operators](https://physics.wyattau.com/5-quantum-mechanics/4_operators-and-observables/), [Inner Product
+Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), [Vectors and
+Vector Spaces](/2-linear-algebra/vectors-and-vector-spaces/), [Quantum
+Operators](https://physics.wyattau.com/5-quantum-mechanics/operators-and-observables/), [Inner Product
 and Hilbert
-Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/) and
-[Spectral Theory](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/).
+Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/) and
+[Spectral Theory](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/).
 
 1. (Axioms.) Show that $\langle u, v\rangle = u^T \begin{pmatrix} 2 & 0 \\ 0 &
    1 \end{pmatrix} v$ satisfies the inner product axioms on $\mathbb{R}^2$,
@@ -424,9 +424,9 @@ Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/) and
 
 ## Cross-References
 
-- **[Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)**: The spectral theorem for symmetric matrices guarantees an orthonormal eigenbasis, which is an inner product space concept.
-- **[Vectors and Vector Spaces](/2-linear-algebra/1_vectors-and-vector-spaces/)**: Inner product spaces are vector spaces equipped with an inner product that generalises the dot product.
-- **[Singular Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/)**: The SVD decomposes a matrix using orthonormal bases derived from inner products on $A^T A$ and $AA^T$.
+- **[Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)**: The spectral theorem for symmetric matrices guarantees an orthonormal eigenbasis, which is an inner product space concept.
+- **[Vectors and Vector Spaces](/2-linear-algebra/vectors-and-vector-spaces/)**: Inner product spaces are vector spaces equipped with an inner product that generalises the dot product.
+- **[Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/)**: The SVD decomposes a matrix using orthonormal bases derived from inner products on $A^T A$ and $AA^T$.
 :::
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
@@ -434,7 +434,7 @@ Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/) and
 
 ## Related in this track
 
-- [Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)
-- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/)
-- [Matrices](/2-linear-algebra/3_matrices/)
-- [Problem Set](/2-linear-algebra/9_problem-set/)
+- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)
+- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)
+- [Matrices](/2-linear-algebra/matrices/)
+- [Problem Set](/2-linear-algebra/problem-set/)

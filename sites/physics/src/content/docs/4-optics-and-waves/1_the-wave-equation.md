@@ -13,7 +13,7 @@ description: "In vacuum, with no sources ( ), Maxwell' s equations give: Compreh
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "1_the Wave Equation", "url": "https://physics.wyattau.com/4-optics-and-waves/1_the-wave-equation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "1_the Wave Equation", "url": "https://physics.wyattau.com/4-optics-and-waves/the-wave-equation"}]
 }
 </script>
 
@@ -494,9 +494,9 @@ The block-specific trap is reading a dB-per-length figure as a linear percentage
 
 ## Cross-References
 
-- **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: The electromagnetic wave equation is derived from Maxwell's equations in free space by taking curls of Faraday's and Ampere-Maxwell's laws.
-- **[Electrodynamics](/3-electromagnetism/4_electrodynamics/)**: Electrodynamics provides the foundation for understanding how changing electric and magnetic fields propagate as waves.
-- **[Interference](/4-optics-and-waves/3_interference/)**: The superposition of wave solutions to the wave equation produces interference patterns used in Young's double slit and Fabry-Perot interferometers.
+- **[Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)**: The electromagnetic wave equation is derived from Maxwell's equations in free space by taking curls of Faraday's and Ampere-Maxwell's laws.
+- **[Electrodynamics](/3-electromagnetism/electrodynamics/)**: Electrodynamics provides the foundation for understanding how changing electric and magnetic fields propagate as waves.
+- **[Interference](/4-optics-and-waves/interference/)**: The superposition of wave solutions to the wave equation produces interference patterns used in Young's double slit and Fabry-Perot interferometers.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
@@ -504,8 +504,8 @@ The block-specific trap is reading a dB-per-length figure as a linear percentage
 
 ## Related in this track
 
-- [Optical Fibres](/4-optics-and-waves/12_optical-fibres/)
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Optical Fibres](/4-optics-and-waves/optical-fibres/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

@@ -13,7 +13,7 @@ description: "The following table provides a quick reference for the major theor
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "19_summary Of Key Results", "url": "https://mathematics.wyattau.com/1-abstract-algebra/19_summary-of-key-results"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "19_summary Of Key Results", "url": "https://mathematics.wyattau.com/1-abstract-algebra/summary-of-key-results"}]
 }
 </script>
 
@@ -187,7 +187,7 @@ $\blacksquare$
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

@@ -13,7 +13,7 @@ description: "Study notes for Interference with worked examples, practice proble
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "3_interference", "url": "https://physics.wyattau.com/4-optics-and-waves/3_interference"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "3_interference", "url": "https://physics.wyattau.com/4-optics-and-waves/interference"}]
 }
 </script>
 
@@ -283,16 +283,16 @@ Interference can occur with a single source split and recombined (as in Young's 
 
 ## Cross-References
 
-- **[The Wave Equation](/4-optics-and-waves/1_the-wave-equation/)**: Interference arises from the superposition principle applied to solutions of the wave equation.
-- **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: Electromagnetic waves obey Maxwell's equations, and interference patterns are observed in their superposition.
-- **[Coherence Theory](/4-optics-and-waves/8_coherence/)**: Coherence theory explains the conditions under which stable interference patterns can be observed.
+- **[The Wave Equation](/4-optics-and-waves/the-wave-equation/)**: Interference arises from the superposition principle applied to solutions of the wave equation.
+- **[Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)**: Electromagnetic waves obey Maxwell's equations, and interference patterns are observed in their superposition.
+- **[Coherence Theory](/4-optics-and-waves/coherence/)**: Coherence theory explains the conditions under which stable interference patterns can be observed.
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Quantum Computing](https://computer-science.wyattau.com/docs/quantum-computing)
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

@@ -11,7 +11,7 @@ description: "The Peter-Weyl theorem for compact groups: matrix coefficients for
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "15 Graduate Representation Theory", "url": "https://mathematics.wyattau.com/15-graduate-representation-theory"}, {"name": "2_peter-weyl-theorem", "url": "https://mathematics.wyattau.com/15-graduate-representation-theory/2_peter-weyl-theorem"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "15 Graduate Representation Theory", "url": "https://mathematics.wyattau.com/15-graduate-representation-theory"}, {"name": "2_peter-weyl-theorem", "url": "https://mathematics.wyattau.com/15-graduate-representation-theory/peter-weyl-theorem"}]
 }
 </script>
 
@@ -27,7 +27,7 @@ cannot see: completeness, which is the statement that there is nothing else.
 
 The reason to prove it rather than cite it is that the proof is a
 translation exercise. It is the finite-group theory of
-[the previous page](/15-graduate-representation-theory/1_representation-theory-of-finite-groups/)
+[the previous page](/15-graduate-representation-theory/representation-theory-of-finite-groups/)
 with `sum over g` replaced by `integral over G`; and the two steps where the
 infinite case genuinely differs are the two steps worth understanding: where
 density is needed in place of finiteness, and where a *finite* subgroup
@@ -192,7 +192,7 @@ representation with $\rho(x) \neq \rho(y)$ must exist, or else all matrix
 coefficients agree on $x$ and $y$ and nothing in $\mathcal{C}$ separates them.
 That irreducible representations separate points is the Gelfand–Raikov theorem,
 proved in outline in
-**[Banach Algebras and the Gelfand Representation](/12-graduate-analysis/2_banach-algebras-and-the-gelfand-representation/)**:
+**[Banach Algebras and the Gelfand Representation](/12-graduate-analysis/banach-algebras-and-the-gelfand-representation/)**:
 a continuous positive-definite function built from a neighbourhood of the
 identity avoiding $g$, read as a matrix coefficient of the cyclic representation
 its translates generate. What this page uses is the consequence: $\mathcal{C}$
@@ -282,10 +282,10 @@ limit arguments rather than by direct analogy.
 
 ## Cross-References
 
-- **[Representation Theory of Finite Groups](/15-graduate-representation-theory/1_representation-theory-of-finite-groups/)**; the finite case, whose averaging trick this page repeats with integrals.
-- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems/)**; quotients, which is what the inverse-limit statement is made of.
-- **[Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/)**; completeness of $L^2$, which is what the Hilbert direct sum needs.
-- **[Compactness](/9-topology/5_compactness/)**; the hypothesis doing the work in all three places it is used.
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)**; the spectral theorem, of which Peter–Weyl is the group-representation specialisation.
+- **[Representation Theory of Finite Groups](/15-graduate-representation-theory/representation-theory-of-finite-groups/)**; the finite case, whose averaging trick this page repeats with integrals.
+- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/homomorphisms-and-isomorphism-theorems/)**; quotients, which is what the inverse-limit statement is made of.
+- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**; completeness of $L^2$, which is what the Hilbert direct sum needs.
+- **[Compactness](/9-topology/compactness/)**; the hypothesis doing the work in all three places it is used.
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**; the spectral theorem, of which Peter–Weyl is the group-representation specialisation.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/); spin, which is the representation theory of $SU(2)$ read backwards.
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/); the $S^1$ case, met first without the representation-theoretic language.
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/); the $S^1$ case, met first without the representation-theoretic language.

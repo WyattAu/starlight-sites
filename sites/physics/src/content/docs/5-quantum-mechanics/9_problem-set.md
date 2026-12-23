@@ -13,7 +13,7 @@ description: "(Photoelectric effect) A sodium surface has work function eV. When
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "9_problem Set", "url": "https://physics.wyattau.com/5-quantum-mechanics/9_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "9_problem Set", "url": "https://physics.wyattau.com/5-quantum-mechanics/problem-set"}]
 }
 </script>
 
@@ -161,9 +161,9 @@ Working through quantum mechanics problems builds physical intuition about the c
 
 ## Cross-References
 
-- **[Postulates of Quantum Mechanics](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/)**: The postulates provide the mathematical framework for solving quantum problems.
-- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for the problems in this set.
-- **[Operators and Observables](/5-quantum-mechanics/4_operators-and-observables/)**: Operators represent physical observables and their properties are tested in these problems.
+- **[Postulates of Quantum Mechanics](/5-quantum-mechanics/postulates-of-quantum-mechanics/)**: The postulates provide the mathematical framework for solving quantum problems.
+- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for the problems in this set.
+- **[Operators and Observables](/5-quantum-mechanics/operators-and-observables/)**: Operators represent physical observables and their properties are tested in these problems.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -180,7 +180,7 @@ Working through quantum mechanics problems builds physical intuition about the c
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

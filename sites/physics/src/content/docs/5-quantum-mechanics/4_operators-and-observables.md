@@ -13,7 +13,7 @@ description: "Operators and Observables: comprehensive educational content notes
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "4_operators And Observables", "url": "https://physics.wyattau.com/5-quantum-mechanics/4_operators-and-observables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "4_operators And Observables", "url": "https://physics.wyattau.com/5-quantum-mechanics/operators-and-observables"}]
 }
 </script>
 
@@ -356,15 +356,15 @@ commute and still leave you unable to assign both eigenvalues at once.
 
 ## Interleaving problems
 
-Mix these with the [postulates](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/),
+Mix these with the [postulates](/5-quantum-mechanics/postulates-of-quantum-mechanics/),
 [wave
-functions](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/),
-[spin](/5-quantum-mechanics/7_spin/), [Linear
-Algebra](https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces/),
+functions](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/),
+[spin](/5-quantum-mechanics/spin/), [Linear
+Algebra](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/),
 [Functional
-Analysis](https://mathematics.wyattau.com/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)
+Analysis](https://mathematics.wyattau.com/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)
 and [Spectral
-Theory](https://mathematics.wyattau.com/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/).
+Theory](https://mathematics.wyattau.com/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/).
 
 1. (Linear algebra.) Prove that a Hermitian operator on a finite-dimensional
    space has an orthonormal eigenbasis. Identify every step of the proof that
@@ -392,17 +392,17 @@ Theory](https://mathematics.wyattau.com/12-graduate-analysis/1_spectral-theory-o
 
 ## Cross-References
 
-- **[Postulates of Quantum Mechanics](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/)**: The postulates establish that observables are represented by Hermitian operators.
-- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/)**: Wave functions are the state vectors that operators act upon to extract physical information.
-- **[Spin](/5-quantum-mechanics/7_spin/)**: Spin operators illustrate the algebraic properties of angular momentum in quantum mechanics.
+- **[Postulates of Quantum Mechanics](/5-quantum-mechanics/postulates-of-quantum-mechanics/)**: The postulates establish that observables are represented by Hermitian operators.
+- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: Wave functions are the state vectors that operators act upon to extract physical information.
+- **[Spin](/5-quantum-mechanics/spin/)**: Spin operators illustrate the algebraic properties of angular momentum in quantum mechanics.
 
-- [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces/)
-- [Hilbert Spaces](https://mathematics.wyattau.com/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)
-- [Bounded Linear Operators](https://mathematics.wyattau.com/11-functional-analysis/3_bounded-linear-operators/)
+- [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/)
+- [Hilbert Spaces](https://mathematics.wyattau.com/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)
+- [Bounded Linear Operators](https://mathematics.wyattau.com/11-functional-analysis/bounded-linear-operators/)
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

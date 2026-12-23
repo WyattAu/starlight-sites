@@ -14,7 +14,7 @@ description: "Study notes for Summary | Mathematics - Wyatt's Notes with worked 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "10_summary", "url": "https://mathematics.wyattau.com/12-differential-geometry/10_summary"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "10_summary", "url": "https://mathematics.wyattau.com/12-differential-geometry/summary"}]
 }
 </script>
 
@@ -197,10 +197,10 @@ Differential geometry studies curved spaces by doing calculus on them. A manifol
 
 ## Cross-References
 
-- [Vector Fields and Flows](/12-differential-geometry/3_vector-fields-and-flows/) -- Integral curves, Lie brackets, and flows are foundational to the differential geometry covered in this summary.
-- [Geodesics](/12-differential-geometry/6_geodesics/) -- Geodesics, Jacobi fields, and the exponential map extend the metric geometry summarized here.
-- [Key Theorems in Functional Analysis](/11-functional-analysis/9_summary-of-key-theorems/) -- The spectral theorem and compact operator theory underpin the analytical methods used in differential geometry.
-- [Lagrange's Theorem](/1-abstract-algebra/3_lagrange-s-theorem/) -- Group-theoretic structures appear in the study of Lie groups and symmetry of manifolds.
+- [Vector Fields and Flows](/12-differential-geometry/vector-fields-and-flows/) -- Integral curves, Lie brackets, and flows are foundational to the differential geometry covered in this summary.
+- [Geodesics](/12-differential-geometry/geodesics/) -- Geodesics, Jacobi fields, and the exponential map extend the metric geometry summarized here.
+- [Key Theorems in Functional Analysis](/11-functional-analysis/summary-of-key-theorems/) -- The spectral theorem and compact operator theory underpin the analytical methods used in differential geometry.
+- [Lagrange's Theorem](/1-abstract-algebra/lagrange-s-theorem/) -- Group-theoretic structures appear in the study of Lie groups and symmetry of manifolds.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -211,7 +211,7 @@ Differential geometry studies curved spaces by doing calculus on them. A manifol
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

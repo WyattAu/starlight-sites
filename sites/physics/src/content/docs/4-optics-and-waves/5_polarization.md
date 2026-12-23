@@ -13,7 +13,7 @@ description: "For a plane wave propagating in the -direction: Comprehensive educ
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "5_polarization", "url": "https://physics.wyattau.com/4-optics-and-waves/5_polarization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "5_polarization", "url": "https://physics.wyattau.com/4-optics-and-waves/polarization"}]
 }
 </script>
 
@@ -239,9 +239,9 @@ Polarization describes the orientation of a light wave's electric field oscillat
 
 ## Cross-References
 
-- **[Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/)**: Derives the reflection and transmission coefficients that depend on polarisation, including Brewster's angle where p-polarised light has zero reflection.
-- **[Geometric Optics](/4-optics-and-waves/6_geometric-optics/)**: Provides the ray-tracing framework for understanding polarisation by reflection and Brewster windows.
-- **[Coherence](/4-optics-and-waves/8_coherence/)**: Partially polarised light is described by the mutual coherence function, connecting polarisation to the coherence theory of partially polarised fields.
+- **[Fresnel Equations](/4-optics-and-waves/fresnel-equations/)**: Derives the reflection and transmission coefficients that depend on polarisation, including Brewster's angle where p-polarised light has zero reflection.
+- **[Geometric Optics](/4-optics-and-waves/geometric-optics/)**: Provides the ray-tracing framework for understanding polarisation by reflection and Brewster windows.
+- **[Coherence](/4-optics-and-waves/coherence/)**: Partially polarised light is described by the mutual coherence function, connecting polarisation to the coherence theory of partially polarised fields.
 
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
 
@@ -261,7 +261,7 @@ Polarization describes the orientation of a light wave's electric field oscillat
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

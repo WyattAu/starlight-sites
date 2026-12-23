@@ -13,7 +13,7 @@ description: 'A linear operator between normed spaces is if there exists such th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "3_bounded Linear Operators", "url": "https://mathematics.wyattau.com/11-functional-analysis/3_bounded-linear-operators"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "3_bounded Linear Operators", "url": "https://mathematics.wyattau.com/11-functional-analysis/bounded-linear-operators"}]
 }
 </script>
 
@@ -205,7 +205,7 @@ This identity is why quotient-space duality works: $(X/M)^* \cong M^\perp$, and
 combined with $(M^\perp)^\perp = \bar M$ it says the dual of the quotient is
 exactly the functionals vanishing on $M$; the bridge between the
 quotient-space constructions of
-[the abstract algebra track](/1-abstract-algebra/9_ideals-and-quotient-rings/)
+[the abstract algebra track](/1-abstract-algebra/ideals-and-quotient-rings/)
 and the normed-space theory here.
 
 **Proposition 3.8.** For a subspace $M \subseteq X$, ${}^\perp(M^\perp) = \overline{M}$ (the closure
@@ -277,9 +277,9 @@ $(1, 1, 1, \ldots)$), $J$ is not surjective, so $c_0$ is not reflexive.
 
 ## Cross-References
 
-- **[Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/)**: Defines the domain and codomain spaces for bounded linear operators and establishes the dual space framework.
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)**: Presents the Hahn-Banach, open mapping, and closed graph theorems that govern the behaviour of bounded operators between Banach spaces.
-- **[Compact Operators](/11-functional-analysis/5_compact-operators/)**: Studies a subclass of bounded operators with finite-dimensional-like properties, crucial for spectral theory.
+- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**: Defines the domain and codomain spaces for bounded linear operators and establishes the dual space framework.
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**: Presents the Hahn-Banach, open mapping, and closed graph theorems that govern the behaviour of bounded operators between Banach spaces.
+- **[Compact Operators](/11-functional-analysis/compact-operators/)**: Studies a subclass of bounded operators with finite-dimensional-like properties, crucial for spectral theory.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -307,7 +307,7 @@ Since $\|Tf_n\|/\|f_n\| = n \to \infty$ as $n \to \infty$, the operator $T$ is u
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
-- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)
+- [Applications](/11-functional-analysis/applications/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)
+- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)

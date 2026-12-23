@@ -170,5 +170,5 @@ Chemical kinetics is about how fast reactions happen and why. Think of activatio
 ## Cross-References
 
 - [Electrochemistry](https://alevel.wyattau.com/chemistry/electrochemistry/) -- electron transfer rates
-- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/6_series-solutions/) -- concentration and reaction rates
+- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/series-solutions/) -- concentration and reaction rates
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- kinetic theory and energy concepts

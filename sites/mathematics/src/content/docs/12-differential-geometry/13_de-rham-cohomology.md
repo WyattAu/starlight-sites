@@ -11,12 +11,12 @@ description: "De Rham cohomology: closed forms modulo exact forms, the statement
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "13_de-rham-cohomology", "url": "https://mathematics.wyattau.com/12-differential-geometry/13_de-rham-cohomology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "13_de-rham-cohomology", "url": "https://mathematics.wyattau.com/12-differential-geometry/de-rham-cohomology"}]
 }
 </script>
 
 The exterior derivative $d$ from
-[differential forms](/12-differential-geometry/4_differential-forms/) satisfies
+[differential forms](/12-differential-geometry/differential-forms/) satisfies
 $d^2 = 0$. That single identity, which takes one line to verify, is the reason a
 branch of topology exists: any operator that squares to zero lets you form the
 quotient of the things it kills by the things that come from it, and the result
@@ -26,7 +26,7 @@ built from calculus, is the same as the singular cohomology built from
 combinatorics.
 
 The subject is the exact structural mirror of the measure theory in
-[the algebraic topology page](/9-topology/9_introduction-to-algebraic-topology/):
+[the algebraic topology page](/9-topology/introduction-to-algebraic-topology/):
 there, chains and a boundary operator with $\partial^2 = 0$; here, forms and an
 exterior derivative with $d^2 = 0$. The duality between them is why integration
 of forms is possible at all; Stokes' theorem is the statement that
@@ -260,17 +260,17 @@ in the language of differential forms.
 
 ## Cross-References
 
-- **[Differential Forms](/12-differential-geometry/4_differential-forms/)**; the exterior derivative and Stokes' theorem, both used from the first line.
-- **[Smooth Manifolds](/12-differential-geometry/1_smooth-manifolds/)**; the definition of the underlying object and of pullback.
-- **[The Gauss–Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/)**; $\chi$ as the alternating sum of Betti numbers.
-- **[Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/)**; the chain-level mirror: $\partial^2 = 0$ and singular homology, of which de Rham theory is the dual. Its §9.8 proves the Mayer–Vietoris sequence and computes $H^*(S^2)$ and $H^*(\Sigma_2)$ with it, which is the computation this page's §3 shows is needed before $H^1$ can be pinned down.
-- **[Hodge Theory](/12-differential-geometry/14_hodge-theory/)**; every de Rham class has a unique harmonic representative; the dimension of the harmonic forms is the Betti number.
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)**; the self-adjoint operator theory that the Hodge Laplacian rests on.
-- **[Applications of Differential Geometry](/12-differential-geometry/9_applications/)**; Maxwell's equations in the language of $d$, where $dF = 0$ and $d{*F} = J$ are the closed-form conditions.
+- **[Differential Forms](/12-differential-geometry/differential-forms/)**; the exterior derivative and Stokes' theorem, both used from the first line.
+- **[Smooth Manifolds](/12-differential-geometry/smooth-manifolds/)**; the definition of the underlying object and of pullback.
+- **[The Gauss–Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)**; $\chi$ as the alternating sum of Betti numbers.
+- **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)**; the chain-level mirror: $\partial^2 = 0$ and singular homology, of which de Rham theory is the dual. Its §9.8 proves the Mayer–Vietoris sequence and computes $H^*(S^2)$ and $H^*(\Sigma_2)$ with it, which is the computation this page's §3 shows is needed before $H^1$ can be pinned down.
+- **[Hodge Theory](/12-differential-geometry/hodge-theory/)**; every de Rham class has a unique harmonic representative; the dimension of the harmonic forms is the Betti number.
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**; the self-adjoint operator theory that the Hodge Laplacian rests on.
+- **[Applications of Differential Geometry](/12-differential-geometry/applications/)**; Maxwell's equations in the language of $d$, where $dF = 0$ and $d{*F} = J$ are the closed-form conditions.
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
-- [Elliptic Regularity](/12-differential-geometry/16_elliptic-regularity/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)
+- [Elliptic Regularity](/12-differential-geometry/elliptic-regularity/)

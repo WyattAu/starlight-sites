@@ -14,9 +14,9 @@ categories:
 ## Stochastic PDEs: Multiplicative Noise and Regularity Structures
 
 **Tier: R (Research).** Builds on [Itô
-Integration](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/),
-[Measure Theory](/10-measure-theory/2_measures/), [Functional
-Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/) and real
+Integration](/14-graduate-stochastic-analysis/ito-integration-and-formula/),
+[Measure Theory](/10-measure-theory/measures/), [Functional
+Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/) and real
 analysis.
 
 ## Recall prompts
@@ -308,11 +308,11 @@ technical estimate.
 ## Interleaving problems
 
 Mix these with [Itô
-Integration](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/),
-[Measure Theory](/10-measure-theory/2_measures/),
-[Functional Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/),
-[Ricci Flow](/16-graduate-geometry/1_ricci-flow-and-geometrisation/) and
-[Limit Theorems](/8-probability-and-statistics/4_limit-theorems/).
+Integration](/14-graduate-stochastic-analysis/ito-integration-and-formula/),
+[Measure Theory](/10-measure-theory/measures/),
+[Functional Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/),
+[Ricci Flow](/16-graduate-geometry/ricci-flow-and-geometrisation/) and
+[Limit Theorems](/8-probability-and-statistics/limit-theorems/).
 
 1. (Itô.) Solve $\mathrm{d}X_t = X_t^2\,\mathrm{d}W_t$ by taking logarithms
    where you can, and explain exactly where and why the Itô correction
@@ -339,10 +339,10 @@ Integration](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/),
 ## See Also
 
 - [Stochastic Calculus: Itô Integration and the Itô
-  Formula](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/) -
+  Formula](/14-graduate-stochastic-analysis/ito-integration-and-formula/) -
   the product rule this subject lives or dies by
-- [Measure Theory](/10-measure-theory/2_measures/); why white noise is not
+- [Measure Theory](/10-measure-theory/measures/); why white noise is not
   measurable in the spaces the estimates want
-- [Functional Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/): Banach-valued integration and the spaces solutions live in
-- [Ricci Flow and Geometrisation](/16-graduate-geometry/1_ricci-flow-and-geometrisation/): the same renormalisation thinking in geometry
+- [Functional Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/): Banach-valued integration and the spaces solutions live in
+- [Ricci Flow and Geometrisation](/16-graduate-geometry/ricci-flow-and-geometrisation/): the same renormalisation thinking in geometry
 - [How to Use These Notes](/how-to-use/); the method

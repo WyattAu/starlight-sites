@@ -13,7 +13,7 @@ description: "Approximation methods in quantum mechanics: time-independent pertu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "8_approximation Methods", "url": "https://physics.wyattau.com/5-quantum-mechanics/8_approximation-methods"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "8_approximation Methods", "url": "https://physics.wyattau.com/5-quantum-mechanics/approximation-methods"}]
 }
 </script>
 
@@ -370,10 +370,10 @@ approximating.
 ## Interleaving problems
 
 Mix these with [one-dimensional
-problems](/5-quantum-mechanics/5_one-dimensional-problems/), [angular
-momentum](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/),
-[operators](/5-quantum-mechanics/4_operators-and-observables/), [Real
-Analysis](https://mathematics.wyattau.com/3-real-analysis/3_series/) and
+problems](/5-quantum-mechanics/one-dimensional-problems/), [angular
+momentum](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/),
+[operators](/5-quantum-mechanics/operators-and-observables/), [Real
+Analysis](https://mathematics.wyattau.com/3-real-analysis/series/) and
 [Optimisation](https://mathematics.wyattau.com/9-optimisation/1_introduction-to-optimisation/).
 
 1. (Operators.) Derive the first-order energy correction
@@ -402,9 +402,9 @@ Analysis](https://mathematics.wyattau.com/3-real-analysis/3_series/) and
 
 ## Cross-References
 
-- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for approximation methods.
-- **[One-Dimensional Problems](/5-quantum-mechanics/5_one-dimensional-problems/)**: Exactly solvable 1D problems provide test cases for approximation methods.
-- **[Variational Methods](/5-quantum-mechanics/11_variational-methods/)**: The variational principle provides a systematic approach to estimating ground state energies.
+- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for approximation methods.
+- **[One-Dimensional Problems](/5-quantum-mechanics/one-dimensional-problems/)**: Exactly solvable 1D problems provide test cases for approximation methods.
+- **[Variational Methods](/5-quantum-mechanics/variational-methods/)**: The variational principle provides a systematic approach to estimating ground state energies.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -419,7 +419,7 @@ Analysis](https://mathematics.wyattau.com/3-real-analysis/3_series/) and
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
-- [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/10_identical-particles-and-exchange-symmetry/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)
+- [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/identical-particles-and-exchange-symmetry/)

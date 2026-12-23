@@ -18,7 +18,7 @@ sources:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "10_rigid Body Dynamics Advanced Topics", "url": "https://physics.wyattau.com/1-classical-mechanics/10_rigid-body-dynamics-advanced-topics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "10_rigid Body Dynamics Advanced Topics", "url": "https://physics.wyattau.com/1-classical-mechanics/rigid-body-dynamics-advanced-topics"}]
 }
 </script>
 
@@ -274,19 +274,19 @@ coupled or driven systems, numerical integration of the full Euler equations is 
 
 ## Cross-References
 
-- **[Rigid Body Dynamics](/1-classical-mechanics/8_rigid-body-dynamics/)**: Basic rigid body dynamics provides the foundation for understanding advanced topics like gyroscopic precession.
-- **[Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)**: The Lagrangian formulation gives the effective potential for analyzing tops and gyroscopes.
-- **[Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)**: The Hamiltonian formalism provides phase space representation of rigid body motion.
+- **[Rigid Body Dynamics](/1-classical-mechanics/rigid-body-dynamics/)**: Basic rigid body dynamics provides the foundation for understanding advanced topics like gyroscopic precession.
+- **[Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)**: The Lagrangian formulation gives the effective potential for analyzing tops and gyroscopes.
+- **[Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)**: The Hamiltonian formalism provides phase space representation of rigid body motion.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)
 
 :::note[Quick check]
 

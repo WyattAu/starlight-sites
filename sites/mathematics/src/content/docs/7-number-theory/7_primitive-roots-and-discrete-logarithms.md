@@ -62,7 +62,7 @@ $$
 
 They are the computational engine of old-style power-congruence problems, and their **one-way
 hardness** (computing $\operatorname{ind}$ from $g^k$) underlies Diffie–Hellman key exchange; see
-[Number Theory and Cryptography](/7-number-theory/12_number-theory-and-cryptography/).
+[Number Theory and Cryptography](/7-number-theory/number-theory-and-cryptography/).
 
 ### 7.4 Finding Primitive Roots
 
@@ -83,7 +83,7 @@ $\gcd(k, p-1) = 1$.
   $\operatorname{ind}(a) = b$) reduces to the linear congruence $m k \equiv b \pmod{p - 1}$ in
   indices; solvable iff $\gcd(m, p-1) \mid b$.
 - **Quadratic residues** are exactly the even-index powers: see
-  [Quadratic Residues](/7-number-theory/8_quadratic-residues/).
+  [Quadratic Residues](/7-number-theory/quadratic-residues/).
 - **Products of two squares** and related characterisations fall out of the index parity.
 
 ### 7.6 Common Pitfalls
@@ -97,9 +97,9 @@ $\gcd(k, p-1) = 1$.
 
 ## See Also
 
-- [Quadratic Residues](/7-number-theory/8_quadratic-residues/)
-- [Fermat, Euler and Wilson Theorems](/7-number-theory/4_fermat-euler-and-wilson-theorems/)
-- [Number Theory and Cryptography](/7-number-theory/12_number-theory-and-cryptography/)
+- [Quadratic Residues](/7-number-theory/quadratic-residues/)
+- [Fermat, Euler and Wilson Theorems](/7-number-theory/fermat-euler-and-wilson-theorems/)
+- [Number Theory and Cryptography](/7-number-theory/number-theory-and-cryptography/)
 
 ### 7.x Index Arithmetic in Action
 
@@ -125,7 +125,7 @@ $3^5 \equiv 5 \pmod 7$ from the power table. State the order reduction step expl
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)

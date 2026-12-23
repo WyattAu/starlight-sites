@@ -13,7 +13,7 @@ description: "Curves and Surfaces: comprehensive educational content notes with 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "5_curves And Surfaces", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/5_curves-and-surfaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "5_curves And Surfaces", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/curves-and-surfaces"}]
 }
 </script>
 
@@ -365,10 +365,10 @@ $\blacksquare$
 
 ## Cross-References
 
-- **[Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)**: Tangent vectors and normal vectors to surfaces are computed using partial derivatives of the parametrisation.
-- **[Vector Calculus](/4-multivariable-calculus/3_vector-calculus/)**: Surface integrals and flux integrals are computed using the normal vector and the tools of vector calculus.
-- **[Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)**: Surface area and surface integrals are evaluated as double integrals using the parametrisation and the cross product.
-- **[Curvature and Torsion](/4-multivariable-calculus/5_curves-and-surfaces/)**: The Frenet-Serret formulas describe how the tangent, normal, and binormal vectors move along a curve.
+- **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: Tangent vectors and normal vectors to surfaces are computed using partial derivatives of the parametrisation.
+- **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: Surface integrals and flux integrals are computed using the normal vector and the tools of vector calculus.
+- **[Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)**: Surface area and surface integrals are evaluated as double integrals using the parametrisation and the cross product.
+- **[Curvature and Torsion](/4-multivariable-calculus/curves-and-surfaces/)**: The Frenet-Serret formulas describe how the tangent, normal, and binormal vectors move along a curve.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
@@ -376,7 +376,7 @@ $\blacksquare$
 
 ## Related in this track
 
-- [Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)
-- [Optimization](/4-multivariable-calculus/4_optimization/)
-- [Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)
-- [Problem Set](/4-multivariable-calculus/6_problem-set/)
+- [Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)
+- [Optimization](/4-multivariable-calculus/optimization/)
+- [Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)
+- [Problem Set](/4-multivariable-calculus/problem-set/)

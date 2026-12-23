@@ -11,7 +11,7 @@ description: "Elliptic regularity: weak solutions are smooth. Weyl's lemma with 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "16_elliptic-regularity", "url": "https://mathematics.wyattau.com/12-differential-geometry/16_elliptic-regularity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "16_elliptic-regularity", "url": "https://mathematics.wyattau.com/12-differential-geometry/elliptic-regularity"}]
 }
 </script>
 
@@ -20,7 +20,7 @@ backwards from practice: a PDE is solved in a weak sense because that is what
 the variational method gives; a function in a Sobolev space satisfying the
 equation after integration by parts; and the theorem says this weak object is
 automatically differentiable as many times as the equation's coefficients and
-data allow. The [Hodge theorem](/12-differential-geometry/14_hodge-theory/)
+data allow. The [Hodge theorem](/12-differential-geometry/hodge-theory/)
 used it as a black box; this page opens the box.
 
 The theorem is also why the word *elliptic* is a classification. Ellipticity is
@@ -165,14 +165,14 @@ $|D_k^h v(x)| \leq \|\nabla v\|_{L^\infty}$ bounds the cutoff's derivative
 terms. Absorbing the common factor (small-$h$ control from the equation's
 coercivity) gives uniform $H^1$ bounds on the difference quotients, and the
 compactness argument of
-[Rellich–Kondrachov](/11-functional-analysis/10_sobolev-spaces/) extracts a
+[Rellich–Kondrachov](/11-functional-analysis/sobolev-spaces/) extracts a
 limit in $H^1$; which is the weak second derivative. Interior because the
 cutoff $\psi$ vanishes at the boundary. $\blacksquare$
 
 ## 3. Bootstrapping: from weak to classical
 
 The two theorems compose into the pipeline the
-[Sobolev page](/11-functional-analysis/10_sobolev-spaces/) assembled:
+[Sobolev page](/11-functional-analysis/sobolev-spaces/) assembled:
 
 $$
 u \in H_0^1 \;\xrightarrow{\;H^2 \text{ interior}\;}\; H^2_{\mathrm{loc}}
@@ -183,17 +183,17 @@ $$
 Each iteration gains two derivatives: $H^m \Rightarrow H^{m+2}$ locally, by the
 difference-quotient argument applied to $\partial^\alpha u$ for $|\alpha| = m$.
 The Sobolev embedding [page 3 of the functional-analysis
-track](/11-functional-analysis/10_sobolev-spaces/) then converts the $H^m$
+track](/11-functional-analysis/sobolev-spaces/) then converts the $H^m$
 control into classical differentiability at the threshold $m > n/2 + j$; the
 threshold that is the whole bookkeeping of the subject.
 
-For the [Hodge theorem](/12-differential-geometry/14_hodge-theory/), the same
+For the [Hodge theorem](/12-differential-geometry/hodge-theory/), the same
 argument applies to the form-Laplacian $dd^* + d^*d$ because it is elliptic:
 the principal symbol is $\pm|\xi|^2$, definite and nonzero off $\xi = 0$. The
 harmonic forms are smooth *because* the operator is elliptic, and the theorem's
 "analytic input" is exactly this page. The same applies to the eigenfunctions
 of the Dirichlet Laplacian on
-[the spectral theory page](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/):
+[the spectral theory page](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/):
 kernel elements of an elliptic operator are smooth, which is why "eigenfunction"
 is meaningful as a classical object.
 
@@ -215,7 +215,7 @@ difference-quotient estimates close.
   which is why boundary-value problems (the Dirichlet problem) and geometry
   live here.
 
-The Ricci flow on [the geometrisation page](/16-graduate-geometry/1_ricci-flow-and-geometrisation/)
+The Ricci flow on [the geometrisation page](/16-graduate-geometry/ricci-flow-and-geometrisation/)
 is weakly parabolic, which is exactly why its maximum principle works and why
 Hamilton's theorem could prove anything; a degenerate-elliptic equation with
 the smoothing surviving the degeneracy.
@@ -250,16 +250,16 @@ the smoothing surviving the degeneracy.
 
 ## Cross-References
 
-- **[Sobolev Spaces](/11-functional-analysis/10_sobolev-spaces/)**; weak derivatives, the embedding threshold, and Rellich–Kondrachov's compactness used in §1.
-- **[Hodge Theory](/12-differential-geometry/14_hodge-theory/)**; the black box this page opens: smooth harmonic representatives.
-- **[De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)**; the cohomology whose classes get the smooth representatives.
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)**; Lax–Milgram, which produces the weak solution regularity then promotes.
-- **[Ricci Flow and Geometrisation](/16-graduate-geometry/1_ricci-flow-and-geometrisation/)**; the maximum principle, the parabolic sibling of the elliptic theory.
-- **[Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/)**; eigenfunctions of the Laplacian, smooth by this page.
+- **[Sobolev Spaces](/11-functional-analysis/sobolev-spaces/)**; weak derivatives, the embedding threshold, and Rellich–Kondrachov's compactness used in §1.
+- **[Hodge Theory](/12-differential-geometry/hodge-theory/)**; the black box this page opens: smooth harmonic representatives.
+- **[De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)**; the cohomology whose classes get the smooth representatives.
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**; Lax–Milgram, which produces the weak solution regularity then promotes.
+- **[Ricci Flow and Geometrisation](/16-graduate-geometry/ricci-flow-and-geometrisation/)**; the maximum principle, the parabolic sibling of the elliptic theory.
+- **[Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/)**; eigenfunctions of the Laplacian, smooth by this page.
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

@@ -13,7 +13,7 @@ description: "Maxwell' s equations are the foundation of classical electromagnet
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "1_maxwell S Equations", "url": "https://physics.wyattau.com/3-electromagnetism/1_maxwell-s-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "1_maxwell S Equations", "url": "https://physics.wyattau.com/3-electromagnetism/maxwell-s-equations"}]
 }
 </script>
 
@@ -389,9 +389,9 @@ The integral form of Gauss's law $\oint \mathbf{E} \cdot d\mathbf{A} = Q_{\text{
 
 ## Cross-References
 
-- **[Magnetostatics](/3-electromagnetism/3_magnetostatics/)**: Magnetostatics is the static limit of Maxwell's equations where time derivatives vanish, describing steady currents and magnetic fields.
-- **[Electrodynamics](/3-electromagnetism/4_electrodynamics/)**: Electrodynamics extends Maxwell's equations to time-varying fields, with Faraday's law and the displacement current.
-- **[The Wave Equation](/4-optics-and-waves/1_the-wave-equation/)**: Electromagnetic waves are solutions to Maxwell's equations in free space, with speed $c = 1/\sqrt{\mu_0 \varepsilon_0}$.
+- **[Magnetostatics](/3-electromagnetism/magnetostatics/)**: Magnetostatics is the static limit of Maxwell's equations where time derivatives vanish, describing steady currents and magnetic fields.
+- **[Electrodynamics](/3-electromagnetism/electrodynamics/)**: Electrodynamics extends Maxwell's equations to time-varying fields, with Faraday's law and the displacement current.
+- **[The Wave Equation](/4-optics-and-waves/the-wave-equation/)**: Electromagnetic waves are solutions to Maxwell's equations in free space, with speed $c = 1/\sqrt{\mu_0 \varepsilon_0}$.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -399,7 +399,7 @@ The integral form of Gauss's law $\oint \mathbf{E} \cdot d\mathbf{A} = Q_{\text{
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-- [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electrodynamics](/3-electromagnetism/electrodynamics/)
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+- [Magnetostatics](/3-electromagnetism/magnetostatics/)

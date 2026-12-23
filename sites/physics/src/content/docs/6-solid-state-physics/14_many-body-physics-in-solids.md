@@ -13,7 +13,7 @@ description: "In a metal, the Coulomb interaction between electrons is screened 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "14_many Body Physics In Solids", "url": "https://physics.wyattau.com/6-solid-state-physics/14_many-body-physics-in-solids"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "14_many Body Physics In Solids", "url": "https://physics.wyattau.com/6-solid-state-physics/many-body-physics-in-solids"}]
 }
 </script>
 
@@ -166,10 +166,10 @@ Many-body physics studies how enormous numbers of interacting particles produce 
 
 ## Cross-References
 
-- **[Crystal Structures](/6-solid-state-physics/1_crystal-structures/)**: The lattice geometry and crystal symmetry determine the electronic band structure and the validity of the tight-binding model.
-- **[Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)**: Electron-phonon coupling leads to Cooper pairing in conventional superconductors and affects quasiparticle properties.
-- **[Semiconductors](/6-solid-state-physics/6_semiconductors/)**: The Fermi liquid concept and quasiparticle picture build on the semiconductor band structure framework.
-- **[Magnetism in Solids](/6-solid-state-physics/10_magnetism-in-solids/)**: The Hubbard model and exchange interactions connect many-body physics to magnetic ordering in solids.
+- **[Crystal Structures](/6-solid-state-physics/crystal-structures/)**: The lattice geometry and crystal symmetry determine the electronic band structure and the validity of the tight-binding model.
+- **[Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)**: Electron-phonon coupling leads to Cooper pairing in conventional superconductors and affects quasiparticle properties.
+- **[Semiconductors](/6-solid-state-physics/semiconductors/)**: The Fermi liquid concept and quasiparticle picture build on the semiconductor band structure framework.
+- **[Magnetism in Solids](/6-solid-state-physics/magnetism-in-solids/)**: The Hubbard model and exchange interactions connect many-body physics to magnetic ordering in solids.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -178,7 +178,7 @@ Many-body physics studies how enormous numbers of interacting particles produce 
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

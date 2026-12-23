@@ -13,7 +13,7 @@ description: ': the time over which the wave maintains a well-defined phase. Com
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "8_coherence", "url": "https://physics.wyattau.com/4-optics-and-waves/8_coherence"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "8_coherence", "url": "https://physics.wyattau.com/4-optics-and-waves/coherence"}]
 }
 </script>
 
@@ -209,9 +209,9 @@ The coherence time $\tau_c \approx 1/\Delta\nu$ characterises how long the field
 
 ## Cross-References
 
-- **[Diffraction](/4-optics-and-waves/4_diffraction/)**: The formation of diffraction fringes depends on the coherence of the source; partially coherent light produces reduced-visibility fringes.
-- **[Fourier Optics](/4-optics-and-waves/7_fourier-optics/)**: Uses the Wiener-Khinchin theorem to relate the power spectrum of the source to the mutual coherence function via Fourier transforms.
-- **[Polarization](/4-optics-and-waves/5_polarization/)**: The coherence matrix extends to vector fields, connecting coherence theory to the polarisation state of partially polarised light.
+- **[Diffraction](/4-optics-and-waves/diffraction/)**: The formation of diffraction fringes depends on the coherence of the source; partially coherent light produces reduced-visibility fringes.
+- **[Fourier Optics](/4-optics-and-waves/fourier-optics/)**: Uses the Wiener-Khinchin theorem to relate the power spectrum of the source to the mutual coherence function via Fourier transforms.
+- **[Polarization](/4-optics-and-waves/polarization/)**: The coherence matrix extends to vector fields, connecting coherence theory to the polarisation state of partially polarised light.
 
 **Mistake 3: Assuming that spatial coherence requires a point source**
 The van Cittert-Zernike theorem shows that even an extended incoherent source produces spatially coherent light over a finite area $A_c \approx \lambda^2/\Omega$. The coherence area increases as the source becomes more compact. Students sometimes think only lasers or point sources produce spatially coherent light, when in fact any source produces some degree of spatial coherence over sufficiently small transverse distances.
@@ -220,7 +220,7 @@ Coherence is the predictability of a wave's phase over time and space. A laser m
 
 ## Related in this track
 
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
-- [Computational Imaging and Adaptive Optics](/4-optics-and-waves/23_computational-imaging-and-adaptive-optics/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)
+- [Computational Imaging and Adaptive Optics](/4-optics-and-waves/computational-imaging-and-adaptive-optics/)

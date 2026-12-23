@@ -13,7 +13,7 @@ description: "The general second-order linear PDE in two variables is Comprehens
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "8_introduction To Partial Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/8_introduction-to-partial-differential-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "8_introduction To Partial Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/introduction-to-partial-differential-equations"}]
 }
 </script>
 
@@ -328,10 +328,10 @@ Partial differential equations extend ODEs to functions of multiple variables, d
 
 ## Cross-References
 
-- **[Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)**: Fourier series provide the eigenfunction expansions needed to solve PDEs by separation of variables.
-- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/3_second-order-linear-odes/)**: The spatial ODEs arising from separation of variables are second-order linear equations with boundary conditions.
-- **[Laplace Transforms](/5-ordinary-differential-equations/5_laplace-transforms/)**: The Laplace transform can solve the heat equation in the time variable, converting the PDE to an ODE.
-- **[Vector Calculus](/4-multivariable-calculus/3_vector-calculus/)**: The gradient, divergence, and curl operators appearing in PDE formulations are central concepts in vector calculus.
+- **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Fourier series provide the eigenfunction expansions needed to solve PDEs by separation of variables.
+- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: The spatial ODEs arising from separation of variables are second-order linear equations with boundary conditions.
+- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform can solve the heat equation in the time variable, converting the PDE to an ODE.
+- **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: The gradient, divergence, and curl operators appearing in PDE formulations are central concepts in vector calculus.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -340,7 +340,7 @@ Partial differential equations extend ODEs to functions of multiple variables, d
 
 ## Related in this track
 
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)

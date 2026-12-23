@@ -25,7 +25,7 @@ An integer $n > 1$ that is not prime is **composite**.
 
 1 is neither prime nor composite; a convention that makes unique factorisation statements clean.
 
-**Euclid's lemma** (from [Divisibility](/7-number-theory/1_divisibility-and-euclidean-algorithm/)):
+**Euclid's lemma** (from [Divisibility](/7-number-theory/divisibility-and-euclidean-algorithm/)):
 if $p$ is prime and $p \mid ab$, then $p \mid a$ or $p \mid b$. This *fails* for composite $p$
 ($6 \mid 4 \cdot 9$ but $6 \nmid 4$ and $6 \nmid 9$), and is precisely what makes primes special.
 
@@ -118,16 +118,16 @@ $\leq \sqrt{N}$, so the survivors are exactly the primes. Cost: $O(N \log \log N
 
 ## See Also
 
-- [Congruences](/7-number-theory/3_congruences/)
-- [The Distribution of Primes](/7-number-theory/10_distribution-of-primes/)
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [The Distribution of Primes](/7-number-theory/distribution-of-primes/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
 
 For exam proofs, write factorisations in canonical ascending-prime form before comparing; order-free multisets earn no method marks unless the canonical form is stated first.
 Every exam answer should conclude with the canonical form restated: the uniqueness statement is about the multiset of prime factors, not the written order of the product.
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)

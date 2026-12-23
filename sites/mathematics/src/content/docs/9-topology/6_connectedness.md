@@ -12,7 +12,7 @@ description: "Connectedness and path-connectedness, with the fundamental theorem
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "6_connectedness", "url": "https://mathematics.wyattau.com/9-topology/6_connectedness"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "6_connectedness", "url": "https://mathematics.wyattau.com/9-topology/connectedness"}]
 }
 </script>
 
@@ -425,9 +425,9 @@ A space is totally disconnected if its only connected subsets are singletons. A 
 
 ## Cross-References
 
-- **[Compactness](/9-topology/5_compactness/)**: Compactness and connectedness are both fundamental topological properties that characterize space structure.
-- **[Topological Spaces](/9-topology/2_topological-spaces/)**: Topological spaces provide the framework for defining connectedness through separation properties.
-- **[Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/)**: Continuous functions preserve connectedness, and homeomorphisms preserve all topological invariants.
+- **[Compactness](/9-topology/compactness/)**: Compactness and connectedness are both fundamental topological properties that characterize space structure.
+- **[Topological Spaces](/9-topology/topological-spaces/)**: Topological spaces provide the framework for defining connectedness through separation properties.
+- **[Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)**: Continuous functions preserve connectedness, and homeomorphisms preserve all topological invariants.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -436,7 +436,7 @@ A space is totally disconnected if its only connected subsets are singletons. A 
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)

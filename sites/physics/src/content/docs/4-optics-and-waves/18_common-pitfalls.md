@@ -13,7 +13,7 @@ description: "- Fraunhofer (far-field) patterns are Fourier transforms; Fresnel 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "18_common Pitfalls", "url": "https://physics.wyattau.com/4-optics-and-waves/18_common-pitfalls"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "18_common Pitfalls", "url": "https://physics.wyattau.com/4-optics-and-waves/common-pitfalls"}]
 }
 </script>
 
@@ -163,9 +163,9 @@ Optics pitfalls stem from conflating wave and ray descriptions. Fraunhofer and F
 
 ## Cross-References
 
-- [Fourier Optics](/4-optics-and-waves/19_fourier-optics-15/) -- The Fraunhofer/Fresnel distinction and spatial filtering concepts are developed systematically in the Fourier optics chapter.
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/) -- Temporal and spatial coherence, fringe visibility, and the van Cittert-Zernike theorem are treated in detail here.
-- [Lasers](/4-optics-and-waves/9_lasers/) -- Coherence length, mode structure, and the relationship between linewidth and coherence are covered in the laser chapter.
+- [Fourier Optics](/4-optics-and-waves/fourier-optics-15/) -- The Fraunhofer/Fresnel distinction and spatial filtering concepts are developed systematically in the Fourier optics chapter.
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/) -- Temporal and spatial coherence, fringe visibility, and the van Cittert-Zernike theorem are treated in detail here.
+- [Lasers](/4-optics-and-waves/lasers/) -- Coherence length, mode structure, and the relationship between linewidth and coherence are covered in the laser chapter.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -173,7 +173,7 @@ Optics pitfalls stem from conflating wave and ray descriptions. Fraunhofer and F
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Computational Imaging and Adaptive Optics](/4-optics-and-waves/23_computational-imaging-and-adaptive-optics/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Computational Imaging and Adaptive Optics](/4-optics-and-waves/computational-imaging-and-adaptive-optics/)

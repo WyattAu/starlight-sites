@@ -13,7 +13,7 @@ description: "A plasma screens electric fields over the : Comprehensive educatio
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "13_plasma Physics Brief Overview", "url": "https://physics.wyattau.com/3-electromagnetism/13_plasma-physics-brief-overview"}]}
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "13_plasma Physics Brief Overview", "url": "https://physics.wyattau.com/3-electromagnetism/plasma-physics-brief-overview"}]}
 
 </script>
 
@@ -227,12 +227,12 @@ $\blacksquare$
 ## See Also
 
 - [Electromagnetism](./)
-- [Radiation from Accelerating Charges](/3-electromagnetism/10_radiation-from-accelerating-charges/)
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
+- [Radiation from Accelerating Charges](/3-electromagnetism/radiation-from-accelerating-charges/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-- [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electrodynamics](/3-electromagnetism/electrodynamics/)
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+- [Magnetostatics](/3-electromagnetism/magnetostatics/)

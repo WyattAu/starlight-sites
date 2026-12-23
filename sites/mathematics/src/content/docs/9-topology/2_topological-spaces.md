@@ -12,7 +12,7 @@ description: 'A is a pair where is a set and is a collection of subsets of calle
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "2_topological Spaces", "url": "https://mathematics.wyattau.com/9-topology/2_topological-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "2_topological Spaces", "url": "https://mathematics.wyattau.com/9-topology/topological-spaces"}]
 }
 </script>
 
@@ -279,9 +279,9 @@ $\blacksquare$
 
 ## Cross-References
 
-- **[Introduction to Topology](/9-topology/1_introduction-to-topology/)**: Foundational concepts including open sets, continuity, and the motivation for topology.
-- **[Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/)**: Continuous functions between topological spaces preserve structure without requiring metrics.
-- **[Compactness](/9-topology/5_compactness/)**: Compactness is a key property of topological spaces related to finite subcovers and sequential convergence.
+- **[Introduction to Topology](/9-topology/introduction-to-topology/)**: Foundational concepts including open sets, continuity, and the motivation for topology.
+- **[Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)**: Continuous functions between topological spaces preserve structure without requiring metrics.
+- **[Compactness](/9-topology/compactness/)**: Compactness is a key property of topological spaces related to finite subcovers and sequential convergence.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -300,7 +300,7 @@ The real power of topological spaces is that they let you define continuity with
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)

@@ -13,7 +13,7 @@ description: "In an n-channel MOSFET, the gate voltage controls the channel char
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "15_advanced Semiconductor Physics", "url": "https://physics.wyattau.com/6-solid-state-physics/15_advanced-semiconductor-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "15_advanced Semiconductor Physics", "url": "https://physics.wyattau.com/6-solid-state-physics/advanced-semiconductor-physics"}]
 }
 </script>
 
@@ -322,10 +322,10 @@ Advanced semiconductor physics goes beyond the simple pn junction to describe ho
 
 ## Cross-References
 
-- **[Semiconductors](/6-solid-state-physics/6_semiconductors/)**: The basic semiconductor physics of carrier concentration, Fermi level, and band structure provides the foundation for understanding MOSFETs and heterostructures.
-- **[Crystal Structures](/6-solid-state-physics/1_crystal-structures/)**: The crystal structure and lattice constant determine the band structure and effective masses used in semiconductor device physics.
-- **[Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)**: Phonon scattering limits carrier mobility in semiconductors and affects device performance at high temperatures.
-- **[Magnetism in Solids](/6-solid-state-physics/10_magnetism-in-solids/)**: The quantum Hall effect involves Landau levels formed by electrons in magnetic fields, connecting to the magnetic properties of solids.
+- **[Semiconductors](/6-solid-state-physics/semiconductors/)**: The basic semiconductor physics of carrier concentration, Fermi level, and band structure provides the foundation for understanding MOSFETs and heterostructures.
+- **[Crystal Structures](/6-solid-state-physics/crystal-structures/)**: The crystal structure and lattice constant determine the band structure and effective masses used in semiconductor device physics.
+- **[Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)**: Phonon scattering limits carrier mobility in semiconductors and affects device performance at high temperatures.
+- **[Magnetism in Solids](/6-solid-state-physics/magnetism-in-solids/)**: The quantum Hall effect involves Landau levels formed by electrons in magnetic fields, connecting to the magnetic properties of solids.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -334,7 +334,7 @@ Advanced semiconductor physics goes beyond the simple pn junction to describe ho
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
-- [Defects in Crystals](/6-solid-state-physics/9_defects-in-crystals/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)
+- [Defects in Crystals](/6-solid-state-physics/defects-in-crystals/)

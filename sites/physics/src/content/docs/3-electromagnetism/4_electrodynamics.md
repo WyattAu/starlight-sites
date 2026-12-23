@@ -13,7 +13,7 @@ description: "A changing magnetic field induces an electric field: Comprehensive
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "4_electrodynamics", "url": "https://physics.wyattau.com/3-electromagnetism/4_electrodynamics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "4_electrodynamics", "url": "https://physics.wyattau.com/3-electromagnetism/electrodynamics"}]
 }
 </script>
 
@@ -270,9 +270,9 @@ Faraday's law $\nabla \times \mathbf{E} = -\partial\mathbf{B}/\partial t$ applie
 
 ## Cross-References
 
-- **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: Faraday's law and the displacement current are two of Maxwell's four equations that govern electrodynamics.
-- **[Magnetostatics](/3-electromagnetism/3_magnetostatics/)**: Magnetostatics is the static limit where time derivatives vanish, describing steady currents without induction.
-- **[The Wave Equation](/4-optics-and-waves/1_the-wave-equation/)**: The wave equation for electromagnetic fields follows from Maxwell's equations and describes light propagation.
+- **[Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)**: Faraday's law and the displacement current are two of Maxwell's four equations that govern electrodynamics.
+- **[Magnetostatics](/3-electromagnetism/magnetostatics/)**: Magnetostatics is the static limit where time derivatives vanish, describing steady currents without induction.
+- **[The Wave Equation](/4-optics-and-waves/the-wave-equation/)**: The wave equation for electromagnetic fields follows from Maxwell's equations and describes light propagation.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -280,7 +280,7 @@ Faraday's law $\nabla \times \mathbf{E} = -\partial\mathbf{B}/\partial t$ applie
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-- [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
-- [Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+- [Magnetostatics](/3-electromagnetism/magnetostatics/)
+- [Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)

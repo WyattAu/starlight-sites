@@ -16,7 +16,7 @@ sources:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "3_lagrangian Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics/3_lagrangian-mechanics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "3_lagrangian Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics/lagrangian-mechanics"}]
 }
 </script>
 
@@ -649,9 +649,9 @@ low mode is the in-phase swing where the middle rod barely rotates.
 
 ## Cross-References
 
-- **[Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)**: Generalised coordinates and constraints provide the foundation for formulating the Lagrangian.
-- **[Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)**: The Hamiltonian formalism extends Lagrangian mechanics to phase space and provides energy conservation.
-- **[Noether's Theorem](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/)**: Noether's theorem connects symmetries of the Lagrangian to conserved quantities.
+- **[Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)**: Generalised coordinates and constraints provide the foundation for formulating the Lagrangian.
+- **[Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)**: The Hamiltonian formalism extends Lagrangian mechanics to phase space and provides energy conservation.
+- **[Noether's Theorem](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/)**: Noether's theorem connects symmetries of the Lagrangian to conserved quantities.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -669,7 +669,7 @@ Hamilton's principle states the action is stationary ($\delta S = 0$), not neces
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)

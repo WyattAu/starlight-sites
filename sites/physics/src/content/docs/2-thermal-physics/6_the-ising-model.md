@@ -13,7 +13,7 @@ description: 'The is the simplest model of a phase transition. On a lattice of s
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "6_the Ising Model", "url": "https://physics.wyattau.com/2-thermal-physics/6_the-ising-model"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "6_the Ising Model", "url": "https://physics.wyattau.com/2-thermal-physics/the-ising-model"}]
 }
 </script>
 
@@ -245,9 +245,9 @@ The Ising model is the simplest system showing how local interactions create glo
 
 ## Cross-References
 
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: The Ising model partition function is computed using the same statistical mechanics framework as the canonical ensemble.
-- **[Phase Transitions](/2-thermal-physics/10_phase-transitions/)**: The Ising model exhibits a second-order phase transition with universal critical exponents described by Landau theory.
-- **[The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/)**: The Ising model free energy minimisation at equilibrium follows from the second law of thermodynamics.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The Ising model partition function is computed using the same statistical mechanics framework as the canonical ensemble.
+- **[Phase Transitions](/2-thermal-physics/phase-transitions/)**: The Ising model exhibits a second-order phase transition with universal critical exponents described by Landau theory.
+- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The Ising model free energy minimisation at equilibrium follows from the second law of thermodynamics.
 
 ---
 
@@ -256,7 +256,7 @@ The Ising model is the simplest system showing how local interactions create glo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "6_the Ising Model", "url": "https://physics.wyattau.com/2-thermal-physics/6_the-ising-model"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "6_the Ising Model", "url": "https://physics.wyattau.com/2-thermal-physics/the-ising-model"}]
 }
 </script>
 
@@ -266,7 +266,7 @@ The Ising model is the simplest system showing how local interactions create glo
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

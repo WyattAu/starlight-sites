@@ -13,7 +13,7 @@ description: '(near-field): the observation screen is close enough that the curv
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "16_detailed Diffraction Theory", "url": "https://physics.wyattau.com/4-optics-and-waves/16_detailed-diffraction-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "16_detailed Diffraction Theory", "url": "https://physics.wyattau.com/4-optics-and-waves/detailed-diffraction-theory"}]
 }
 </script>
 
@@ -210,9 +210,9 @@ The Huygens-Fresnel integral includes a $\cos\theta$ obliquity factor that suppr
 
 ## Cross-References
 
-- **[Diffraction](/4-optics-and-waves/4_diffraction/)**: Establishes the Huygens-Fresnel principle and Fraunhofer diffraction patterns that the detailed theory formalises with Fresnel integrals and Kirchhoff theory.
-- **[Fourier Optics](/4-optics-and-waves/14_fourier-optics-10/)**: The Fraunhofer diffraction pattern is the Fourier transform of the aperture function, connecting diffraction to frequency analysis.
-- **[Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/)**: Determines the boundary conditions for electromagnetic fields at aperture edges, affecting the Kirchhoff diffraction integral.
+- **[Diffraction](/4-optics-and-waves/diffraction/)**: Establishes the Huygens-Fresnel principle and Fraunhofer diffraction patterns that the detailed theory formalises with Fresnel integrals and Kirchhoff theory.
+- **[Fourier Optics](/4-optics-and-waves/fourier-optics-10/)**: The Fraunhofer diffraction pattern is the Fourier transform of the aperture function, connecting diffraction to frequency analysis.
+- **[Fresnel Equations](/4-optics-and-waves/fresnel-equations/)**: Determines the boundary conditions for electromagnetic fields at aperture edges, affecting the Kirchhoff diffraction integral.
 
 **Mistake 3: Confusing the Cornu spiral representation with the actual diffraction pattern**
 The Cornu spiral is a parametric plot of $(C(u), S(u))$ whose arc length and tangent angle encode the amplitude and phase of Fresnel diffraction. Students sometimes interpret the spiral itself as the intensity pattern, when in fact the intensity at each point is found by computing the chord length from the spiral's endpoint to the origin.
@@ -225,7 +225,7 @@ Fresnel diffraction is the transition zone between near-field and far-field beha
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

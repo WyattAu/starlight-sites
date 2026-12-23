@@ -13,7 +13,7 @@ description: 'An -dimensional is a topological space that is: Comprehensive educ
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "1_smooth Manifolds", "url": "https://mathematics.wyattau.com/12-differential-geometry/1_smooth-manifolds"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "1_smooth Manifolds", "url": "https://mathematics.wyattau.com/12-differential-geometry/smooth-manifolds"}]
 }
 </script>
 
@@ -192,9 +192,9 @@ Local objects like Riemannian metrics or differential forms can be defined on ea
 
 ## Cross-References
 
-- **[Differential Forms](/12-differential-geometry/4_differential-forms/)**: Differential forms are sections of exterior powers of the cotangent bundle on a smooth manifold.
-- **[Riemannian Geometry](/12-differential-geometry/5_riemannian-geometry/)**: A Riemannian metric assigns an inner product to each tangent space of a smooth manifold.
-- **[Vector Fields and Flows](/12-differential-geometry/3_vector-fields-and-flows/)**: Vector fields assign a tangent vector to each point of a manifold and generate flows via integral curves.
+- **[Differential Forms](/12-differential-geometry/differential-forms/)**: Differential forms are sections of exterior powers of the cotangent bundle on a smooth manifold.
+- **[Riemannian Geometry](/12-differential-geometry/riemannian-geometry/)**: A Riemannian metric assigns an inner product to each tangent space of a smooth manifold.
+- **[Vector Fields and Flows](/12-differential-geometry/vector-fields-and-flows/)**: Vector fields assign a tangent vector to each point of a manifold and generate flows via integral curves.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -203,7 +203,7 @@ Local objects like Riemannian metrics or differential forms can be defined on ea
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

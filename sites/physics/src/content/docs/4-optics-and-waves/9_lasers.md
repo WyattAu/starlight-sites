@@ -13,7 +13,7 @@ description: "Einstein's coefficients: (spontaneous emission), (stimulated emiss
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "9_lasers", "url": "https://physics.wyattau.com/4-optics-and-waves/9_lasers"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "9_lasers", "url": "https://physics.wyattau.com/4-optics-and-waves/lasers"}]
 }
 </script>
 
@@ -200,9 +200,9 @@ The spontaneous emission factor $\beta$ distributes a small fraction of spontane
 
 ## Cross-References
 
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/) -- Laser coherence length and linewidth are determined by the cavity finesse and spontaneous emission processes described here.
-- [Fourier Optics](/4-optics-and-waves/19_fourier-optics-15/) -- Gaussian beam propagation and spatial filtering of laser output are applications of the Fourier optics framework.
-- [Nonlinear Optics](/4-optics-and-waves/22_nonlinear-optics/) -- High peak powers from mode-locked and Q-switched lasers drive the nonlinear optical effects treated in that chapter.
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/) -- Laser coherence length and linewidth are determined by the cavity finesse and spontaneous emission processes described here.
+- [Fourier Optics](/4-optics-and-waves/fourier-optics-15/) -- Gaussian beam propagation and spatial filtering of laser output are applications of the Fourier optics framework.
+- [Nonlinear Optics](/4-optics-and-waves/nonlinear-optics/) -- High peak powers from mode-locked and Q-switched lasers drive the nonlinear optical effects treated in that chapter.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -210,7 +210,7 @@ The spontaneous emission factor $\beta$ distributes a small fraction of spontane
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

@@ -13,7 +13,7 @@ description: "The Higgs mechanism gives mass to the and bosons while preserving 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "4_the Higgs Mechanism", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/4_the-higgs-mechanism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "4_the Higgs Mechanism", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/the-higgs-mechanism"}]
 }
 </script>
 
@@ -217,17 +217,17 @@ The Higgs mechanism in particle physics is a relativistic generalisation of the 
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: The Higgs mechanism explains how the W and Z bosons acquire mass within the electroweak sector of the Standard Model.
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: Spontaneous symmetry breaking preserves the underlying gauge invariance while breaking the symmetry of the vacuum state.
-- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics/)**: The Higgs doublet transforms under SU(2) x U(1), and the Goldstone bosons correspond to broken generators of the gauge group.
-- **[Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)**: Extensions to the Higgs sector, such as supersymmetry and two-Higgs-doublet models, address the hierarchy problem.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: The Higgs mechanism explains how the W and Z bosons acquire mass within the electroweak sector of the Standard Model.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: Spontaneous symmetry breaking preserves the underlying gauge invariance while breaking the symmetry of the vacuum state.
+- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/group-theory-in-particle-physics/)**: The Higgs doublet transforms under SU(2) x U(1), and the Goldstone bosons correspond to broken generators of the gauge group.
+- **[Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)**: Extensions to the Higgs sector, such as supersymmetry and two-Higgs-doublet models, address the hierarchy problem.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)

@@ -13,7 +13,7 @@ description: 'An integral domain is a if there exists a function Comprehensive e
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "11_euclidean Domains Pids And Ufds", "url": "https://mathematics.wyattau.com/1-abstract-algebra/11_euclidean-domains-pids-and-ufds"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "11_euclidean Domains Pids And Ufds", "url": "https://mathematics.wyattau.com/1-abstract-algebra/euclidean-domains-pids-and-ufds"}]
 }
 </script>
 
@@ -158,16 +158,16 @@ only polynomials with even constant term, so $1 \notin I$. Thus $I$ is not princ
 
 ## Cross-References
 
-- [Polynomial Rings](/1-abstract-algebra/10_polynomial-rings/) -- The polynomial ring $F[x]$ is a key example of a Euclidean domain; irreducibility in $F[x]$ connects to the UFD structure here.
-- [Worked Examples](/1-abstract-algebra/15_worked-examples/) -- The worked examples use Euclidean division and factorisation arguments that depend on the ring classifications in this chapter.
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/) -- The pitfalls section warns against confusing irreducibility with primality and assuming PIDs are always Euclidean.
+- [Polynomial Rings](/1-abstract-algebra/polynomial-rings/) -- The polynomial ring $F[x]$ is a key example of a Euclidean domain; irreducibility in $F[x]$ connects to the UFD structure here.
+- [Worked Examples](/1-abstract-algebra/worked-examples/) -- The worked examples use Euclidean division and factorisation arguments that depend on the ring classifications in this chapter.
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/) -- The pitfalls section warns against confusing irreducibility with primality and assuming PIDs are always Euclidean.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Field Theory](/1-abstract-algebra/12_field-theory/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Field Theory](/1-abstract-algebra/field-theory/)

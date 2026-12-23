@@ -19,7 +19,7 @@ The vector space was introduced by Giuseppe Peano (1888), building on Grassmann'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "1_vectors And Vector Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "1_vectors And Vector Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces"}]
 }
 </script>
 
@@ -355,7 +355,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "1_vectors And Vector Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "1_vectors And Vector Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces"}]
 }
 </script>
 
@@ -372,7 +372,7 @@ The connection to function spaces is where the abstraction pays off most. In qua
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "1_vectors And Vector Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "1_vectors And Vector Spaces", "url": "https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces"}]
 }
 </script>
 
@@ -412,7 +412,7 @@ structure with part of the definition is how people end up trying to take
 - **Infinite-dimensional spaces.** Everything here carries over, but bases
   become unconstructible and dimension becomes a cardinal. That is the
   boundary between algebra and functional analysis, and it is crossed on the
-  [functional analysis track](/11-functional-analysis/1_normed-spaces-and-banach-spaces/).
+  [functional analysis track](/11-functional-analysis/normed-spaces-and-banach-spaces/).
 - **Fields other than $\mathbb{R}$ and $\mathbb{C}$.** Vector spaces over a
   finite field underpin error-correcting codes and cryptography, and the theory
   changes character when the field is not ordered.
@@ -428,12 +428,12 @@ structure with part of the definition is how people end up trying to take
 ## Interleaving problems
 
 Mix these with [Linear Independence, Span, Basis and
-Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/),
+Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/),
 [Systems of Linear
-Equations](/2-linear-algebra/4_systems-of-linear-equations/), [Newtonian Mechanics
-Review](https://physics.wyattau.com/1-classical-mechanics/1_newtonian-mechanics-review/) and
+Equations](/2-linear-algebra/systems-of-linear-equations/), [Newtonian Mechanics
+Review](https://physics.wyattau.com/1-classical-mechanics/newtonian-mechanics-review/) and
 [Functional
-Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/).
+Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/).
 
 1. (Axioms.) Verify that the set of all $2\times2$ matrices is a vector space
    over $\mathbb{R}$, listing each axiom as you check it. Then show that the
@@ -453,15 +453,15 @@ Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/).
 
 ## Cross-References
 
-- **[Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/)**: Basis and dimension are defined in terms of linear independence and span of vector space elements.
-- **[Matrices](/2-linear-algebra/3_matrices/)**: Matrices represent linear transformations between finite-dimensional vector spaces.
-- **[Linear Transformations](/2-linear-algebra/6_linear-transformations/)**: Linear transformations are maps between vector spaces that preserve linear structure.
+- **[Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)**: Basis and dimension are defined in terms of linear independence and span of vector space elements.
+- **[Matrices](/2-linear-algebra/matrices/)**: Matrices represent linear transformations between finite-dimensional vector spaces.
+- **[Linear Transformations](/2-linear-algebra/linear-transformations/)**: Linear transformations are maps between vector spaces that preserve linear structure.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 
 ## Related in this track
 
-- [Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)
-- [Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/)
-- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/)
-- [Matrices](/2-linear-algebra/3_matrices/)
+- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)
+- [Inner Product Spaces](/2-linear-algebra/inner-product-spaces/)
+- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)
+- [Matrices](/2-linear-algebra/matrices/)

@@ -13,7 +13,7 @@ description: "The treats conduction electrons as a classical gas scattering off 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "8_transport Properties", "url": "https://physics.wyattau.com/6-solid-state-physics/8_transport-properties"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "8_transport Properties", "url": "https://physics.wyattau.com/6-solid-state-physics/transport-properties"}]
 }
 </script>
 
@@ -177,9 +177,9 @@ The electronic specific heat $\gamma_{\mathrm{electron}}$ is only one contributi
 
 ## Cross-References
 
-- **[Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/)**: The Fermi surface geometry and effective mass from band theory determine the transport coefficients measured in the Drude and Boltzmann frameworks.
-- **[Defects in Crystals](/6-solid-state-physics/9_defects-in-crystals/)**: Point defects and dislocations act as scattering centres that contribute to the residual resistivity in Matthiessen's rule.
-- **[Superconductivity](/6-solid-state-physics/7_superconductivity/)**: Represents the extreme limit where scattering vanishes entirely, producing zero resistivity below the critical temperature.
+- **[Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/)**: The Fermi surface geometry and effective mass from band theory determine the transport coefficients measured in the Drude and Boltzmann frameworks.
+- **[Defects in Crystals](/6-solid-state-physics/defects-in-crystals/)**: Point defects and dislocations act as scattering centres that contribute to the residual resistivity in Matthiessen's rule.
+- **[Superconductivity](/6-solid-state-physics/superconductivity/)**: Represents the extreme limit where scattering vanishes entirely, producing zero resistivity below the critical temperature.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -192,7 +192,7 @@ Electrical conductivity is like traffic flow: electrons are cars, the electric f
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

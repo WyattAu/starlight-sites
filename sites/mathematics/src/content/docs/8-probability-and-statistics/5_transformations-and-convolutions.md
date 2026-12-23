@@ -13,7 +13,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "8 Probability And Statistics", "url": "https://mathematics.wyattau.com/8-probability-and-statistics"}, {"name": "5_transformations And Convolutions", "url": "https://mathematics.wyattau.com/8-probability-and-statistics/5_transformations-and-convolutions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "8 Probability And Statistics", "url": "https://mathematics.wyattau.com/8-probability-and-statistics"}, {"name": "5_transformations And Convolutions", "url": "https://mathematics.wyattau.com/8-probability-and-statistics/transformations-and-convolutions"}]
 }
 </script>
 
@@ -207,12 +207,12 @@ When you transform a random variable, its distribution changes according to how 
 ## See Also
 
 - [Probability Theory](./)
-- [Probability and Statistics](/8-probability-and-statistics/6_probability-and-statistics/)
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)
+- [Probability and Statistics](/8-probability-and-statistics/probability-and-statistics/)
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/)
 
 ## Related in this track
 
-- [Estimation and Hypothesis Testing](/8-probability-and-statistics/7_estimation-and-hypothesis-testing/)
-- [Joint Distributions and Independence](/8-probability-and-statistics/3_joint-distributions-and-independence/)
-- [Limit Theorems](/8-probability-and-statistics/4_limit-theorems/)
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)
+- [Estimation and Hypothesis Testing](/8-probability-and-statistics/estimation-and-hypothesis-testing/)
+- [Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/)
+- [Limit Theorems](/8-probability-and-statistics/limit-theorems/)
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/)

@@ -13,7 +13,7 @@ description: "Differentiability. The partial derivatives must also be continuous
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "14_common Pitfalls", "url": "https://mathematics.wyattau.com/6-complex-analysis/14_common-pitfalls"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "14_common Pitfalls", "url": "https://mathematics.wyattau.com/6-complex-analysis/common-pitfalls"}]
 }
 </script>
 
@@ -161,15 +161,15 @@ The pitfalls in complex analysis stem from the deceptive similarity between real
 
 ## Cross-References
 
-- **[Complex Functions and Analyticity](/6-complex-analysis/2_complex-functions-and-analyticity/)**: Analytic functions are infinitely differentiable and satisfy the Cauchy-Riemann equations.
-- **[Cauchy's Theorem](/6-complex-analysis/5_cauchy-s-theorem/)**: Cauchy's theorem requires analyticity on a simply connected domain for the integral to vanish.
-- **[Singularities and Residue Theory](/6-complex-analysis/8_singularities-and-residue-theory/)**: The residue theorem computes contour integrals by summing contributions from singularities.
+- **[Complex Functions and Analyticity](/6-complex-analysis/complex-functions-and-analyticity/)**: Analytic functions are infinitely differentiable and satisfy the Cauchy-Riemann equations.
+- **[Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/)**: Cauchy's theorem requires analyticity on a simply connected domain for the integral to vanish.
+- **[Singularities and Residue Theory](/6-complex-analysis/singularities-and-residue-theory/)**: The residue theorem computes contour integrals by summing contributions from singularities.
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

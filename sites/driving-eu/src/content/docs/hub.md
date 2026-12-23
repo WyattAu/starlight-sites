@@ -98,7 +98,7 @@ European road signs follow the Vienna Convention system, creating a broadly reco
 - Warning Signs -- triangular signs with red borders alerting to hazards
 - Prohibitory Signs -- circular signs with red borders indicating restrictions
 - Mandatory Signs -- blue circular signs giving positive instructions
-- [Information and Direction Signs](https://physics.wyattau.com/2-thermal-physics/20_thermodynamics-of-information-processing/) -- rectangular signs for guidance and services
+- [Information and Direction Signs](https://physics.wyattau.com/2-thermal-physics/thermodynamics-of-information-processing/) -- rectangular signs for guidance and services
 - Country-Specific Signs -- signs unique to individual EU nations
 - [Motorway Signs](https://driving-uk.wyattau.com/highway-code/motorway-driving/) -- the blue or green motorway sign system and on-ramp markings
 

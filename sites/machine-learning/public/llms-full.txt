@@ -356,7 +356,7 @@ Gelman–Rubin statistic requires *dispersed* starting points, and why even $\ha
 - **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; conjugacy, which removes the need for MCMC in the cases it covers.
 - **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; EM, the optimisation cousin: same latent variables, integrate by sampling instead of maximising.
 - **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the other computational attack: approximate the posterior by optimisation rather than by sampling.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; why the posterior becomes Gaussian, which is what Laplace's approximation exploits.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; why the posterior becomes Gaussian, which is what Laplace's approximation exploits.
 
 ## Related in this track
 
@@ -678,8 +678,8 @@ executed.
 
 - **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the risk framework judging these estimators, and admissibility.
 - **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)**; the CLT and Slutsky used in the asymptotics.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the same LAN machinery, in the Bayesian setting.
-- **[Hodge Theory](https://mathematics.wyattau.com/12-differential-geometry/14_hodge-theory/)**; the other consumer of elliptic regularity; the pattern "kernel of an operator" recurs.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the same LAN machinery, in the Bayesian setting.
+- **[Hodge Theory](https://mathematics.wyattau.com/12-differential-geometry/hodge-theory/)**; the other consumer of elliptic regularity; the pattern "kernel of an operator" recurs.
 - **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the ELBO bound of §4, made the objective.
 
 ## Related in this track
@@ -920,7 +920,7 @@ inducing values; an assumption the data can then confirm or refute.
 ## Cross-References
 
 - **[Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)**; the same linear model, Bayesianised: the GP is the prior over functions.
-- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/4_the-fundamental-theorems/)**; the Hilbert-space conditioning, of which Gaussian conditioning is the finite-dimensional case, and the RKHS construction.
+- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; the Hilbert-space conditioning, of which Gaussian conditioning is the finite-dimensional case, and the RKHS construction.
 - **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; kernels, on the learning-theory side, as capacity control.
 - **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the inducing-point sparse GP as a variational objective.
 - **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; marginal-likelihood maximisation as hyperparameter estimation.
@@ -1350,9 +1350,9 @@ executing.
 ## Cross-References
 
 - **[Measure Theory](https://mathematics.wyattau.com/10-measure-theory/)**; σ-algebras, the Carathéodory extension and $L^p$ spaces, assumed from page 1.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the frequentist–Bayes bridge, proved on the mathematics site and used in page 5.
-- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/4_the-fundamental-theorems/)**; Hilbert space geometry behind least squares and the kernel trick.
-- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/10_sobolev-spaces/)**; the regularity machinery behind nonparametric posterior contraction.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the frequentist–Bayes bridge, proved on the mathematics site and used in page 5.
+- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; Hilbert space geometry behind least squares and the kernel trick.
+- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/sobolev-spaces/)**; the regularity machinery behind nonparametric posterior contraction.
 - [Statistical Learning](/statistical-learning/)
 
 ---
@@ -1636,7 +1636,7 @@ from any start.
 
 ## Cross-References
 
-- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/4_the-fundamental-theorems/)**; the Hilbert-space projection, from which §1 is a corollary.
+- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; the Hilbert-space projection, from which §1 is a corollary.
 - **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; exponential families and conjugacy, the GLM engine.
 - **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; bias–variance, which §2's $\lambda$ trades.
 - **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; the capacity control that the penalties instantiate.
@@ -2047,9 +2047,9 @@ $2\operatorname{Cov}(e^U, e^{1-U}) = 6e - e^2 - 1 - 2(e-1)^2 < 0$.
 ## Cross-References
 
 - **[Measure Theory](https://mathematics.wyattau.com/10-measure-theory/)**; σ-algebras, Carathéodory, $L^p$ completeness.
-- **[Introduction to Algebraic Topology](https://mathematics.wyattau.com/9-topology/9_introduction-to-algebraic-topology/)**; Borel–Cantelli's "infinitely often", the same limsup sets.
+- **[Introduction to Algebraic Topology](https://mathematics.wyattau.com/9-topology/introduction-to-algebraic-topology/)**; Borel–Cantelli's "infinitely often", the same limsup sets.
 - **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the next page: risks, rules, and sufficiency.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the LAN machinery, of which the CLT is the special case.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the LAN machinery, of which the CLT is the special case.
 
 ## Related in this track
 
@@ -2104,7 +2104,7 @@ nobody has a complete account of why.
 
 The finite-dimensional theory says the posterior contracts at rate
 $n^{-1/2}$; the Bernstein–von Mises theorem of the
-[mathematics site](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/).
+[mathematics site](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/).
 In infinite dimensions the rate depends on the prior's smoothness relative to
 the truth's, and the failure modes are sharp.
 
@@ -2241,9 +2241,9 @@ nuisance functions without contaminating the causal parameter).
 
 ## Cross-References
 
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the finite-dimensional result whose infinite-dimensional failure opens §1.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the finite-dimensional result whose infinite-dimensional failure opens §1.
 - **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; the capacity theory the deep-learning problem stress-tests.
-- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/10_sobolev-spaces/)**; the smoothness scale in which contraction rates are stated.
+- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/sobolev-spaces/)**; the smoothness scale in which contraction rates are stated.
 - **[Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)**; the permutation argument, of which conformal validity is a corollary.
 - **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; scalable approximate inference, the enabling technology for nonparametric Bayes.
 
@@ -2634,7 +2634,7 @@ and loses near the tails; no rule dominates, which is the non-comparability of
 - **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)**; expectation, independence, and Fubini, used from §2.
 - **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; Cramér–Rao and MLE, which judge the rules this page defined.
 - **[Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)**; the posterior mean as Bayes rule, computed when it cannot be integrated.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; where Bayes and classical answers meet, and where they stop.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; where Bayes and classical answers meet, and where they stop.
 - **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; the same risk, but with $\theta$ replaced by a function.
 
 ## Related in this track
@@ -2996,7 +2996,7 @@ for depth in [1, 3, 6, None]:                # None = unlimited depth
 - **[Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)**; the union bound and multiple testing, which symmetrisation replaces.
 - **[Linear and Generalised Linear Models](/1-probabilistic-machine-learning/8_linear-and-generalised-linear-models/)**; ridge and lasso, the capacity-control recipe instantiated.
 - **[Gaussian Processes](/1-probabilistic-machine-learning/9_gaussian-processes/)**; the Bayesian route to the same capacity control, through priors rather than penalties.
-- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/10_sobolev-spaces/)**; the smoothness scale behind nonparametric rates.
+- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/sobolev-spaces/)**; the smoothness scale behind nonparametric rates.
 
 ## Related in this track
 
@@ -3248,7 +3248,7 @@ the failure is systematic.
 
 - **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; the ELBO identity's origin in the EM decomposition.
 - **[Bayesian Inference and Computation](/1-probabilistic-machine-learning/5_bayesian-inference-and-computation/)**; MCMC, the complementary sampler, and the two-chain caution.
-- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/4_the-fundamental-theorems/)**; Gibbs' inequality and convexity, the two facts doing the work.
+- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; Gibbs' inequality and convexity, the two facts doing the work.
 - **[Exponential Families](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; $\nabla^2 A$ as covariance, the convexity behind well-posed coordinate ascent.
 - **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; generalisation, the question VI's posterior is supposed to answer.
 

@@ -13,9 +13,9 @@ categories:
 ## Estimation and Hypothesis Testing
 
 **Tier: U-A.** Builds on [Probability
-Spaces](/8-probability-and-statistics/1_probability-spaces/), [Random
-Variables](/8-probability-and-statistics/2_random-variables/) and [Limit
-Theorems](/8-probability-and-statistics/4_limit-theorems/).
+Spaces](/8-probability-and-statistics/probability-spaces/), [Random
+Variables](/8-probability-and-statistics/random-variables/) and [Limit
+Theorems](/8-probability-and-statistics/limit-theorems/).
 
 ## Recall prompts
 
@@ -558,7 +558,7 @@ fix is to be strict about the wording every single time.
 ## Where the research frontier is
 
 - **Bayes and frequency reconciled.** The [Bernstein-von Mises
-  theorem](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)
+  theorem](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)
   says the Bayesian posterior and the frequentist sampling distribution agree
   asymptotically -- and the conditions under which it *fails* are where the two
   schools genuinely disagree.
@@ -579,12 +579,12 @@ fix is to be strict about the wording every single time.
 ## Interleaving problems
 
 Mix these with [Random
-Variables](/8-probability-and-statistics/2_random-variables/), [Limit
-Theorems](/8-probability-and-statistics/4_limit-theorems/), [Transformations
+Variables](/8-probability-and-statistics/random-variables/), [Limit
+Theorems](/8-probability-and-statistics/limit-theorems/), [Transformations
 and
-Convolutions](/8-probability-and-statistics/5_transformations-and-convolutions/),
-[Measure Theory](/10-measure-theory/6_lebesgue-integration/) and
-[Bernstein-von Mises](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/).
+Convolutions](/8-probability-and-statistics/transformations-and-convolutions/),
+[Measure Theory](/10-measure-theory/lebesgue-integration/) and
+[Bernstein-von Mises](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/).
 
 1. (Random variables.) Show that for an iid sample from $N(\mu, \sigma^2)$
    with $\sigma^2$ known, the MLE of $\mu$ is the sample mean, by maximising
@@ -608,15 +608,15 @@ Convolutions](/8-probability-and-statistics/5_transformations-and-convolutions/)
 
 ## See Also
 
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)
-- [Random Variables](/8-probability-and-statistics/2_random-variables/)
-- [Limit Theorems](/8-probability-and-statistics/4_limit-theorems/)
-- [Bernstein-von Mises](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/)
+- [Random Variables](/8-probability-and-statistics/random-variables/)
+- [Limit Theorems](/8-probability-and-statistics/limit-theorems/)
+- [Bernstein-von Mises](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)
 - [How to Use These Notes](/how-to-use/)
 
 ## Related in this track
 
-- [Joint Distributions and Independence](/8-probability-and-statistics/3_joint-distributions-and-independence/)
-- [Limit Theorems](/8-probability-and-statistics/4_limit-theorems/)
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)
-- [Probability and Statistics](/8-probability-and-statistics/6_probability-and-statistics/)
+- [Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/)
+- [Limit Theorems](/8-probability-and-statistics/limit-theorems/)
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/)
+- [Probability and Statistics](/8-probability-and-statistics/probability-and-statistics/)

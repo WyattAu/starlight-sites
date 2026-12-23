@@ -13,7 +13,7 @@ description: "The (or density operator) provides the most general description of
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "18_quantum Statistical Mechanics Advanced Topics", "url": "https://physics.wyattau.com/2-thermal-physics/18_quantum-statistical-mechanics-advanced-topics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "18_quantum Statistical Mechanics Advanced Topics", "url": "https://physics.wyattau.com/2-thermal-physics/quantum-statistical-mechanics-advanced-topics"}]
 }
 </script>
 
@@ -406,9 +406,9 @@ blackbody radiation is the purest $\mu = 0$ system in physics.
 
 ## Cross-References
 
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: The density matrix formalism extends the canonical ensemble framework to quantum systems with mixed states.
-- **[The Grand Canonical Ensemble](/2-thermal-physics/3_the-grand-canonical-ensemble/)**: The grand canonical density matrix generalises the results here to systems with particle exchange.
-- **[The Debye Model of Solids](/2-thermal-physics/16_the-debye-model-of-solids/)**: Phonon quantisation in the Debye model uses the same Bose-Einstein occupation statistics developed in this chapter.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The density matrix formalism extends the canonical ensemble framework to quantum systems with mixed states.
+- **[The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/)**: The grand canonical density matrix generalises the results here to systems with particle exchange.
+- **[The Debye Model of Solids](/2-thermal-physics/the-debye-model-of-solids/)**: Phonon quantisation in the Debye model uses the same Bose-Einstein occupation statistics developed in this chapter.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -417,7 +417,7 @@ blackbody radiation is the purest $\mu = 0$ system in physics.
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

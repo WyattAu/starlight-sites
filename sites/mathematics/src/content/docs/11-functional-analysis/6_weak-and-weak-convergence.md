@@ -13,7 +13,7 @@ description: "A sequence in a normed space to (written Comprehensive educational
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "6_weak And Weak Convergence", "url": "https://mathematics.wyattau.com/11-functional-analysis/6_weak-and-weak-convergence"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "6_weak And Weak Convergence", "url": "https://mathematics.wyattau.com/11-functional-analysis/weak-and-weak-convergence"}]
 }
 </script>
 
@@ -117,7 +117,7 @@ $x_n \rightharpoonup x$, then $\sup_n \|x_n\| < \infty$.
 $\varphi \in X^*$, so $\sup_n |\varphi(x_n)| < \infty$ for each *fixed*
 $\varphi$. The family ${x_n} \subseteq X \subseteq X^{**}$ is therefore
 pointwise bounded as a family of functionals on $X^*$, and
-[the uniform boundedness principle](/11-functional-analysis/4_the-fundamental-theorems/): page 4's Theorem 4.11, with $X^*$ in the role of the complete space – gives
+[the uniform boundedness principle](/11-functional-analysis/the-fundamental-theorems/): page 4's Theorem 4.11, with $X^*$ in the role of the complete space – gives
 $\sup_n \|x_n\| = \sup_n \|(x_n)^{**}\| < \infty$. $\blacksquare$
 
 Note the proof's direction: weak convergence is convergence in the weak*
@@ -130,7 +130,7 @@ for this proposition.
 $x_n \rightharpoonup x$ then $\|x\| \leq \liminf_n \|x_n\|$.
 
 *Proof.* By [Hahn–Banach's norm-attaining corollary
-4.4](/11-functional-analysis/4_the-fundamental-theorems/), for each $x \neq 0$
+4.4](/11-functional-analysis/the-fundamental-theorems/), for each $x \neq 0$
 there is $\varphi_x \in X^*$ with $\|\varphi_x\| = 1$ and
 $\varphi_x(x) = \|x\|$. Fix such $\varphi_x$ once; weak convergence gives
 $\varphi_x(x_n) \to \varphi_x(x) = \|x\|$, and
@@ -267,9 +267,9 @@ $f_n \rightharpoonup 0$. Note that $\|f_n\|_2 = \sqrt{\pi}$, so $f_n$ does not c
 
 ## Cross-References
 
-- **[Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/)**: Defines the dual spaces and weak topologies that underpin the notions of weak and weak* convergence.
-- **[Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)**: Bounded operators are weakly continuous, and compact operators upgrade weak convergence to strong convergence.
-- **[Compact Operators](/11-functional-analysis/5_compact-operators/)**: Compact operators map weakly convergent sequences to strongly convergent sequences, connecting the two convergence modes.
+- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**: Defines the dual spaces and weak topologies that underpin the notions of weak and weak* convergence.
+- **[Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)**: Bounded operators are weakly continuous, and compact operators upgrade weak convergence to strong convergence.
+- **[Compact Operators](/11-functional-analysis/compact-operators/)**: Compact operators map weakly convergent sequences to strongly convergent sequences, connecting the two convergence modes.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -298,7 +298,7 @@ If $x_n \rightharpoonup x$, then $\sup_n \|x_n\| < \infty$ (uniform boundedness 
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
+- [Applications](/11-functional-analysis/applications/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)

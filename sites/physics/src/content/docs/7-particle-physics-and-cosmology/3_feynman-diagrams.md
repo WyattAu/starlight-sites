@@ -13,7 +13,7 @@ description: "Feynman diagrams are a pictorial representation of perturbation th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "3_feynman Diagrams", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/3_feynman-diagrams"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "3_feynman Diagrams", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/feynman-diagrams"}]
 }
 </script>
 
@@ -240,9 +240,9 @@ Feynman diagrams are like sheet music for particle interactions. Each note repre
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: Feynman diagrams encode the interaction vertices defined by the Standard Model Lagrangian.
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: Each vertex in a Feynman diagram must conserve the quantum numbers governed by the symmetry principles in this chapter.
-- **[Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/)**: Loop corrections in Feynman diagrams drive the energy dependence of coupling constants through renormalisation group evolution.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: Feynman diagrams encode the interaction vertices defined by the Standard Model Lagrangian.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: Each vertex in a Feynman diagram must conserve the quantum numbers governed by the symmetry principles in this chapter.
+- **[Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/)**: Loop corrections in Feynman diagrams drive the energy dependence of coupling constants through renormalisation group evolution.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -258,7 +258,7 @@ Feynman diagrams are like sheet music for particle interactions. Each note repre
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)

@@ -12,7 +12,7 @@ description: "Let be a topological space. An of is a collection Comprehensive ed
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "5_compactness", "url": "https://mathematics.wyattau.com/9-topology/5_compactness"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "5_compactness", "url": "https://mathematics.wyattau.com/9-topology/compactness"}]
 }
 </script>
 
@@ -190,9 +190,9 @@ A space is locally compact if every point has a compact neighbourhood, but this 
 
 ## Cross-References
 
-- **[Topological Spaces](/9-topology/2_topological-spaces/)**: Topological spaces provide the framework for defining compactness through open covers.
-- **[Connectedness](/9-topology/6_connectedness/)**: Compactness and connectedness are both fundamental topological properties that characterize space structure.
-- **[Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/)**: Continuous functions preserve compactness, and homeomorphisms preserve all topological properties.
+- **[Topological Spaces](/9-topology/topological-spaces/)**: Topological spaces provide the framework for defining compactness through open covers.
+- **[Connectedness](/9-topology/connectedness/)**: Compactness and connectedness are both fundamental topological properties that characterize space structure.
+- **[Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)**: Continuous functions preserve compactness, and homeomorphisms preserve all topological properties.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -201,7 +201,7 @@ A space is locally compact if every point has a compact neighbourhood, but this 
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Connectedness](/9-topology/6_connectedness/)
-- [Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Connectedness](/9-topology/connectedness/)
+- [Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)

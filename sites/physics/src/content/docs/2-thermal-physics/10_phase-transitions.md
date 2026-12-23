@@ -13,7 +13,7 @@ description: "A is a discontinuity in a thermodynamic quantity or its derivative
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "10_phase Transitions", "url": "https://physics.wyattau.com/2-thermal-physics/10_phase-transitions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "10_phase Transitions", "url": "https://physics.wyattau.com/2-thermal-physics/phase-transitions"}]
 }
 </script>
 
@@ -320,9 +320,9 @@ folklore.)
 
 ## Cross-References
 
-- **[The Ising Model](/2-thermal-physics/6_the-ising-model/)**: The Ising model is the simplest model exhibiting a second-order phase transition with well-characterised critical exponents.
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: Phase transitions are understood through the partition function and free energy minima in statistical mechanics.
-- **[Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)**: Bose-Einstein condensation is a quantum phase transition driven purely by Bose statistics.
+- **[The Ising Model](/2-thermal-physics/the-ising-model/)**: The Ising model is the simplest model exhibiting a second-order phase transition with well-characterised critical exponents.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: Phase transitions are understood through the partition function and free energy minima in statistical mechanics.
+- **[Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)**: Bose-Einstein condensation is a quantum phase transition driven purely by Bose statistics.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -331,7 +331,7 @@ folklore.)
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

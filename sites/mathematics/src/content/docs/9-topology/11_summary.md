@@ -13,7 +13,7 @@ description: "Study notes for Summary | Mathematics - Wyatt's Notes with worked 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "11_summary", "url": "https://mathematics.wyattau.com/9-topology/11_summary"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "11_summary", "url": "https://mathematics.wyattau.com/9-topology/summary"}]
 }
 </script>
 
@@ -222,7 +222,7 @@ Tychonoff's theorem guarantees that products of compact spaces are compact, and 
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)

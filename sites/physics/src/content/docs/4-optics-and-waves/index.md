@@ -58,29 +58,29 @@ graph TD
 
 ## Contents
 
-1. [The Wave Equation](/4-optics-and-waves/1_the-wave-equation/)
-2. [Electromagnetic Waves](/4-optics-and-waves/2_electromagnetic-waves/)
-3. [Interference](/4-optics-and-waves/3_interference/)
-4. [Diffraction](/4-optics-and-waves/4_diffraction/)
-5. [Polarization](/4-optics-and-waves/5_polarization/)
-6. [Geometric Optics](/4-optics-and-waves/6_geometric-optics/)
-7. [Fourier Optics](/4-optics-and-waves/7_fourier-optics/)
-8. [Coherence](/4-optics-and-waves/8_coherence/)
-9. [Lasers](/4-optics-and-waves/9_lasers/)
-10. [Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/)
-11. [Dispersion](/4-optics-and-waves/11_dispersion/)
-12. [Optical Fibres](/4-optics-and-waves/12_optical-fibres/)
-13. [Problem Set](/4-optics-and-waves/13_problem-set/)
-14. [Fourier Optics](/4-optics-and-waves/14_fourier-optics-10/)
-15. [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-16. [Detailed Diffraction Theory](/4-optics-and-waves/16_detailed-diffraction-theory/)
-17. [Polarisation in Detail](/4-optics-and-waves/17_polarisation-in-detail/)
-18. [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
-19. [Fourier Optics](/4-optics-and-waves/19_fourier-optics-15/)
-20. [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-21. [Lasers](/4-optics-and-waves/21_lasers-17/)
-22. [Nonlinear Optics](/4-optics-and-waves/22_nonlinear-optics/)
-23. [Computational Imaging and Adaptive Optics](/4-optics-and-waves/23_computational-imaging-and-adaptive-optics/)
+1. [The Wave Equation](/4-optics-and-waves/the-wave-equation/)
+2. [Electromagnetic Waves](/4-optics-and-waves/electromagnetic-waves/)
+3. [Interference](/4-optics-and-waves/interference/)
+4. [Diffraction](/4-optics-and-waves/diffraction/)
+5. [Polarization](/4-optics-and-waves/polarization/)
+6. [Geometric Optics](/4-optics-and-waves/geometric-optics/)
+7. [Fourier Optics](/4-optics-and-waves/fourier-optics/)
+8. [Coherence](/4-optics-and-waves/coherence/)
+9. [Lasers](/4-optics-and-waves/lasers/)
+10. [Fresnel Equations](/4-optics-and-waves/fresnel-equations/)
+11. [Dispersion](/4-optics-and-waves/dispersion/)
+12. [Optical Fibres](/4-optics-and-waves/optical-fibres/)
+13. [Problem Set](/4-optics-and-waves/problem-set/)
+14. [Fourier Optics](/4-optics-and-waves/fourier-optics-10/)
+15. [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+16. [Detailed Diffraction Theory](/4-optics-and-waves/detailed-diffraction-theory/)
+17. [Polarisation in Detail](/4-optics-and-waves/polarisation-in-detail/)
+18. [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)
+19. [Fourier Optics](/4-optics-and-waves/fourier-optics-15/)
+20. [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+21. [Lasers](/4-optics-and-waves/lasers-17/)
+22. [Nonlinear Optics](/4-optics-and-waves/nonlinear-optics/)
+23. [Computational Imaging and Adaptive Optics](/4-optics-and-waves/computational-imaging-and-adaptive-optics/)
 
 ## Suggested reading order
 
@@ -88,25 +88,25 @@ The wave chapters come first, the technology chapters last, and the deep
 second treatments in the middle of the numbering slot in after the
 chapters they deepen. Read in this order:
 
-1. [The Wave Equation](/4-optics-and-waves/1_the-wave-equation/) -- the one equation the whole track solves: derivation, solutions, and the superposition principle.
-2. [Electromagnetic Waves](/4-optics-and-waves/2_electromagnetic-waves/) -- light as a solution of Maxwell's equations: transverse, polarised, travelling at c.
-3. [Interference](/4-optics-and-waves/3_interference/) -- superposition made visible: Young's slits, thin films, and the interferometer.
-4. [Diffraction](/4-optics-and-waves/4_diffraction/) -- what apertures do to waves, and the resolution limit that follows.
-5. [Polarization](/4-optics-and-waves/5_polarization/) -- the vector nature of light: Malus's law, birefringence, and wave plates.
-6. [Geometric Optics](/4-optics-and-waves/6_geometric-optics/) -- the short-wavelength limit: lenses, mirrors, and when ray thinking is legal.
-7. [Fourier Optics](/4-optics-and-waves/7_fourier-optics/) -- the diffraction pattern as a Fourier transform of the aperture: the chapter that repays the whole track.
-8. [Coherence](/4-optics-and-waves/8_coherence/) -- when interference actually happens: what "in phase" means over finite bandwidth and finite time.
-9. [Lasers](/4-optics-and-waves/9_lasers/) -- gain, cavities, and threshold: the coherence ideas made into a device.
-10. [Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/) -- exact reflection and transmission amplitudes at an interface: Brewster angles fall out for free.
-11. [Dispersion](/4-optics-and-waves/11_dispersion/) -- frequency-dependent speed: why prisms work and why pulses spread.
-12. [Optical Fibres](/4-optics-and-waves/12_optical-fibres/) -- from total internal reflection to guided modes: dispersion made engineering-critical.
-13. [Problem Set](/4-optics-and-waves/13_problem-set/) -- the checkpoint before the specialised and second-treatment chapters.
-14. [Detailed Diffraction Theory](/4-optics-and-waves/16_detailed-diffraction-theory/) -- Fresnel and Fraunhofer regimes done rigorously.
-15. [Polarisation in Detail](/4-optics-and-waves/17_polarisation-in-detail/) -- chapter 5's vector treatment, taken to full depth.
-16. [Nonlinear Optics](/4-optics-and-waves/22_nonlinear-optics/) -- where the response becomes intensity-dependent: frequency doubling and beyond.
-17. [Computational Imaging and Adaptive Optics](/4-optics-and-waves/23_computational-imaging-and-adaptive-optics/) -- wavefront control and image reconstruction: the modern applications chapter.
+1. [The Wave Equation](/4-optics-and-waves/the-wave-equation/) -- the one equation the whole track solves: derivation, solutions, and the superposition principle.
+2. [Electromagnetic Waves](/4-optics-and-waves/electromagnetic-waves/) -- light as a solution of Maxwell's equations: transverse, polarised, travelling at c.
+3. [Interference](/4-optics-and-waves/interference/) -- superposition made visible: Young's slits, thin films, and the interferometer.
+4. [Diffraction](/4-optics-and-waves/diffraction/) -- what apertures do to waves, and the resolution limit that follows.
+5. [Polarization](/4-optics-and-waves/polarization/) -- the vector nature of light: Malus's law, birefringence, and wave plates.
+6. [Geometric Optics](/4-optics-and-waves/geometric-optics/) -- the short-wavelength limit: lenses, mirrors, and when ray thinking is legal.
+7. [Fourier Optics](/4-optics-and-waves/fourier-optics/) -- the diffraction pattern as a Fourier transform of the aperture: the chapter that repays the whole track.
+8. [Coherence](/4-optics-and-waves/coherence/) -- when interference actually happens: what "in phase" means over finite bandwidth and finite time.
+9. [Lasers](/4-optics-and-waves/lasers/) -- gain, cavities, and threshold: the coherence ideas made into a device.
+10. [Fresnel Equations](/4-optics-and-waves/fresnel-equations/) -- exact reflection and transmission amplitudes at an interface: Brewster angles fall out for free.
+11. [Dispersion](/4-optics-and-waves/dispersion/) -- frequency-dependent speed: why prisms work and why pulses spread.
+12. [Optical Fibres](/4-optics-and-waves/optical-fibres/) -- from total internal reflection to guided modes: dispersion made engineering-critical.
+13. [Problem Set](/4-optics-and-waves/problem-set/) -- the checkpoint before the specialised and second-treatment chapters.
+14. [Detailed Diffraction Theory](/4-optics-and-waves/detailed-diffraction-theory/) -- Fresnel and Fraunhofer regimes done rigorously.
+15. [Polarisation in Detail](/4-optics-and-waves/polarisation-in-detail/) -- chapter 5's vector treatment, taken to full depth.
+16. [Nonlinear Optics](/4-optics-and-waves/nonlinear-optics/) -- where the response becomes intensity-dependent: frequency doubling and beyond.
+17. [Computational Imaging and Adaptive Optics](/4-optics-and-waves/computational-imaging-and-adaptive-optics/) -- wavefront control and image reconstruction: the modern applications chapter.
 
-The remaining chapters are second treatments of the core: [Fourier Optics](/4-optics-and-waves/14_fourier-optics-10/), [Fourier Optics](/4-optics-and-waves/19_fourier-optics-15/), [Coherence Theory](/4-optics-and-waves/15_coherence-theory/), [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/), and [Lasers](/4-optics-and-waves/21_lasers-17/) deepen chapters 7 to 9 -- read each right after the chapter it extends. [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/) sits next to the problem set, and the [practice set](/4-optics-and-waves/24_practice-optics-waves/) is the spaced-repetition companion.
+The remaining chapters are second treatments of the core: [Fourier Optics](/4-optics-and-waves/fourier-optics-10/), [Fourier Optics](/4-optics-and-waves/fourier-optics-15/), [Coherence Theory](/4-optics-and-waves/coherence-theory/), [Coherence Theory](/4-optics-and-waves/coherence-theory-16/), and [Lasers](/4-optics-and-waves/lasers-17/) deepen chapters 7 to 9 -- read each right after the chapter it extends. [Common Pitfalls](/4-optics-and-waves/common-pitfalls/) sits next to the problem set, and the [practice set](/4-optics-and-waves/practice-optics-waves/) is the spaced-repetition companion.
 
 ## What you will be able to do
 
@@ -129,7 +129,7 @@ University-level optics and wave physics notes covering interference, diffractio
 
 ## Prerequisites
 
-Track 3 through its [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) chapter supplies Maxwell's equations; complex numbers and Fourier transforms cover the mathematical rest.
+Track 3 through its [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) chapter supplies Maxwell's equations; complex numbers and Fourier transforms cover the mathematical rest.
 
 - Electromagnetism (Maxwell's equations, waves)
 - Multivariable calculus (partial derivatives, Fourier transforms)

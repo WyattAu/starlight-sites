@@ -13,7 +13,7 @@ description: "The represents the polarisation state of a monochromatic plane wav
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "17_polarisation In Detail", "url": "https://physics.wyattau.com/4-optics-and-waves/17_polarisation-in-detail"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "17_polarisation In Detail", "url": "https://physics.wyattau.com/4-optics-and-waves/polarisation-in-detail"}]
 }
 </script>
 
@@ -186,9 +186,9 @@ The Poincare sphere uses the normalised Stokes parameters $(S_1/S_0, S_2/S_0, S_
 
 ## Cross-References
 
-- **[Polarization](/4-optics-and-waves/5_polarization/)**: Introduces the fundamental polarisation states, Malus's law, and birefringence that the Jones calculus and Stokes parameters formalise.
-- **[Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/)**: The polarisation-dependent reflection and transmission coefficients at interfaces are described by the Fresnel equations.
-- **[Geometric Optics](/4-optics-and-waves/6_geometric-optics/)**: Brewster's angle and polarisation by reflection arise from the boundary conditions in the ray optics limit.
+- **[Polarization](/4-optics-and-waves/polarization/)**: Introduces the fundamental polarisation states, Malus's law, and birefringence that the Jones calculus and Stokes parameters formalise.
+- **[Fresnel Equations](/4-optics-and-waves/fresnel-equations/)**: The polarisation-dependent reflection and transmission coefficients at interfaces are described by the Fresnel equations.
+- **[Geometric Optics](/4-optics-and-waves/geometric-optics/)**: Brewster's angle and polarisation by reflection arise from the boundary conditions in the ray optics limit.
 
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -200,7 +200,7 @@ Polarisation describes the direction in which light's electric field oscillates.
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

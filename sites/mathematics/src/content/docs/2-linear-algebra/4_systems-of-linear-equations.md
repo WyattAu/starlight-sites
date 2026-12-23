@@ -13,7 +13,7 @@ description: "Systems of linear equations: Gaussian elimination, existence and u
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "4_systems Of Linear Equations", "url": "https://mathematics.wyattau.com/2-linear-algebra/4_systems-of-linear-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "4_systems Of Linear Equations", "url": "https://mathematics.wyattau.com/2-linear-algebra/systems-of-linear-equations"}]
 }
 </script>
 
@@ -404,7 +404,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "4_systems Of Linear Equations", "url": "https://mathematics.wyattau.com/2-linear-algebra/4_systems-of-linear-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "4_systems Of Linear Equations", "url": "https://mathematics.wyattau.com/2-linear-algebra/systems-of-linear-equations"}]
 }
 </script>
 
@@ -455,16 +455,16 @@ equations answer it.
   old, and extending them to structured and low-rank matrices is active.
 - **Complexity.** Whether Gaussian elimination is optimal, and the exponent of
   matrix multiplication, connect this page to the open problem on the
-  [matrices page](/2-linear-algebra/3_matrices/).
+  [matrices page](/2-linear-algebra/matrices/).
 
 ## Interleaving problems
 
 Mix these with [Linear Independence, Span, Basis and
-Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/),
-[Matrices](/2-linear-algebra/3_matrices/), [Eigenvalues and
-Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/), [Singular
-Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/) and
-[Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/).
+Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/),
+[Matrices](/2-linear-algebra/matrices/), [Eigenvalues and
+Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), [Singular
+Value Decomposition](/2-linear-algebra/singular-value-decomposition/) and
+[Inner Product Spaces](/2-linear-algebra/inner-product-spaces/).
 
 1. (Dimension.) A consistent system with rank $r$ in $n$ unknowns has $n - r$
    free parameters. Derive that from rank-nullity rather than from elimination,
@@ -488,9 +488,9 @@ Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/) and
 
 ## Cross-References
 
-- **[Matrices](/2-linear-algebra/3_matrices/)**: The coefficient matrix of a linear system determines its solvability via rank and determinant.
-- **[Linear Transformations](/2-linear-algebra/6_linear-transformations/)**: A system $A\mathbf{x} = \mathbf{b}$ can be viewed as finding the preimage of $\mathbf{b}$ under the linear transformation defined by $A$.
-- **[Singular Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/)**: The pseudoinverse derived from the SVD provides the minimum-norm least squares solution to inconsistent systems.
+- **[Matrices](/2-linear-algebra/matrices/)**: The coefficient matrix of a linear system determines its solvability via rank and determinant.
+- **[Linear Transformations](/2-linear-algebra/linear-transformations/)**: A system $A\mathbf{x} = \mathbf{b}$ can be viewed as finding the preimage of $\mathbf{b}$ under the linear transformation defined by $A$.
+- **[Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/)**: The pseudoinverse derived from the SVD provides the minimum-norm least squares solution to inconsistent systems.
 
 ---
 
@@ -499,7 +499,7 @@ Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/) and
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "4_systems Of Linear Equations", "url": "https://mathematics.wyattau.com/2-linear-algebra/4_systems-of-linear-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "4_systems Of Linear Equations", "url": "https://mathematics.wyattau.com/2-linear-algebra/systems-of-linear-equations"}]
 }
 </script>
 
@@ -508,7 +508,7 @@ Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/) and
 
 ## Related in this track
 
-- [Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)
-- [Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/)
-- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/)
-- [Matrices](/2-linear-algebra/3_matrices/)
+- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)
+- [Inner Product Spaces](/2-linear-algebra/inner-product-spaces/)
+- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)
+- [Matrices](/2-linear-algebra/matrices/)

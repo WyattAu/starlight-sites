@@ -87,7 +87,7 @@ Mathematics is cumulative, each topic builds on previous ones. If you encounter 
 - **[Abstract Algebra](/1-abstract-algebra/)**: Groups, rings, and fields form the algebraic foundation for many areas of modern mathematics.
 - **[Real Analysis](/3-real-analysis/)**: Rigorous treatment of limits, continuity, and integration underpins calculus and its extensions.
 - **[Linear Algebra](/2-linear-algebra/)**: Vector spaces and linear maps are used throughout mathematics, physics, and engineering.
-- **[Topology](/9-topology/1_introduction-to-topology/)**: Topological spaces generalise notions of closeness and continuity beyond metric spaces.
+- **[Topology](/9-topology/introduction-to-topology/)**: Topological spaces generalise notions of closeness and continuity beyond metric spaces.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)

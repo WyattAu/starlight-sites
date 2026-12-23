@@ -13,7 +13,7 @@ description: "Geodesics from the equation up: existence and uniqueness, the expo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "6_geodesics", "url": "https://mathematics.wyattau.com/12-differential-geometry/6_geodesics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "6_geodesics", "url": "https://mathematics.wyattau.com/12-differential-geometry/geodesics"}]
 }
 </script>
 
@@ -424,10 +424,10 @@ Geodesics are the straightest possible paths on a curved surface. On a flat plan
 
 ## Cross-References
 
-- [Vector Fields and Flows](/12-differential-geometry/3_vector-fields-and-flows/) -- Geodesics are integral curves of the geodesic spray vector field on the tangent bundle, linking flow theory to metric geometry.
-- [Differential Geometry Summary](/12-differential-geometry/10_summary/) -- The summary table of Christoffel symbols and curvature tensors provides the computational tools used throughout this chapter.
-- [Electromagnetic Waves](https://physics.wyattau.com/3-electromagnetism/5_electromagnetic-waves/) -- The wave equation in curved spacetime uses geodesic deviation to describe tidal forces in general relativity.
-- [Special Relativity and Electromagnetism](https://physics.wyattau.com/3-electromagnetism/7_special-relativity-and-electromagnetism/) -- Minkowski spacetime is a flat Lorentzian manifold whose geodesics are the worldlines of free particles.
+- [Vector Fields and Flows](/12-differential-geometry/vector-fields-and-flows/) -- Geodesics are integral curves of the geodesic spray vector field on the tangent bundle, linking flow theory to metric geometry.
+- [Differential Geometry Summary](/12-differential-geometry/summary/) -- The summary table of Christoffel symbols and curvature tensors provides the computational tools used throughout this chapter.
+- [Electromagnetic Waves](https://physics.wyattau.com/3-electromagnetism/electromagnetic-waves/) -- The wave equation in curved spacetime uses geodesic deviation to describe tidal forces in general relativity.
+- [Special Relativity and Electromagnetism](https://physics.wyattau.com/3-electromagnetism/special-relativity-and-electromagnetism/) -- Minkowski spacetime is a flat Lorentzian manifold whose geodesics are the worldlines of free particles.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -436,7 +436,7 @@ Geodesics are the straightest possible paths on a curved surface. On a flat plan
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

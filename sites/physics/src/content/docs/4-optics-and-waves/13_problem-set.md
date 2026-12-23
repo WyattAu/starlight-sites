@@ -13,7 +13,7 @@ description: "A string of length m is fixed at both ends and has wave speed m/s.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "13_problem Set", "url": "https://physics.wyattau.com/4-optics-and-waves/13_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "13_problem Set", "url": "https://physics.wyattau.com/4-optics-and-waves/problem-set"}]
 }
 </script>
 
@@ -98,7 +98,7 @@ Using the thin lens equation applied twice.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "13_problem Set", "url": "https://physics.wyattau.com/4-optics-and-waves/13_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "13_problem Set", "url": "https://physics.wyattau.com/4-optics-and-waves/problem-set"}]
 }
 </script>
 
@@ -218,7 +218,7 @@ $M = A - s'C = 1 - (-15)(1/60) = 1 + 1/4 = 5/4 = 1.25$ (upright, slightly magnif
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "13_problem Set", "url": "https://physics.wyattau.com/4-optics-and-waves/13_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "13_problem Set", "url": "https://physics.wyattau.com/4-optics-and-waves/problem-set"}]
 }
 </script>
 
@@ -228,9 +228,9 @@ Optics problems revolve around a central theme: light behaves as a wave when the
 
 ## Cross-References
 
-- **[The Wave Equation](/4-optics-and-waves/1_the-wave-equation/)**: The string and wave problems here apply the classical wave equation solutions derived in this chapter.
-- **[Interference](/4-optics-and-waves/3_interference/)**: The thin-film and double-slit problems use the path difference and phase shift principles from interference theory.
-- **[Diffraction](/4-optics-and-waves/4_diffraction/)**: The grating and single-slit problems require the Fraunhofer diffraction formulas developed in this chapter.
+- **[The Wave Equation](/4-optics-and-waves/the-wave-equation/)**: The string and wave problems here apply the classical wave equation solutions derived in this chapter.
+- **[Interference](/4-optics-and-waves/interference/)**: The thin-film and double-slit problems use the path difference and phase shift principles from interference theory.
+- **[Diffraction](/4-optics-and-waves/diffraction/)**: The grating and single-slit problems require the Fraunhofer diffraction formulas developed in this chapter.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -247,7 +247,7 @@ Optics problems revolve around a central theme: light behaves as a wave when the
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

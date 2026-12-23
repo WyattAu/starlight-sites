@@ -839,7 +839,7 @@ The UK uses a comprehensive system of road signs governed by the Traffic Signs R
 - [Road Signs Overview](/road-signs/), categories, classification, and legal status
 - Warning Signs, triangular signs alerting you to hazards ahead
 - Regulatory Signs, circular signs giving orders (speed limits, no entry, etc.)
-- [Information Signs](https://physics.wyattau.com/2-thermal-physics/20_thermodynamics-of-information-processing/), rectangular signs providing directions and guidance
+- [Information Signs](https://physics.wyattau.com/2-thermal-physics/thermodynamics-of-information-processing/), rectangular signs providing directions and guidance
 - Road Markings, centre lines, hatched areas, bus lanes, and cycle lanes
 - [Temporary Signs](https://alevel.wyattau.com/geography/2-human-geography/3_contemporary-urban-environments/), roadworks, diversions, and contraflow systems
 
@@ -909,7 +909,7 @@ The hazard perception test is the second part of the theory exam. It shows you 1
 
 - [Hazard Perception Overview](/theory-test/hazard-perception/), test format, scoring, and the developing hazard concept
 - Scoring System, up to 5 points per hazard, the earlier you click, the higher the score
-- [Common Hazards](https://mathematics.wyattau.com/1-abstract-algebra/17_common-pitfalls/), pedestrians, cyclists, junctions, parked cars, and roadworks
+- [Common Hazards](https://mathematics.wyattau.com/1-abstract-algebra/common-pitfalls/), pedestrians, cyclists, junctions, parked cars, and roadworks
 - [Practice Clips](https://admissions.wyattau.com/practice-admissions/), sample video clips with timed responses
 
 ### Practice and Review

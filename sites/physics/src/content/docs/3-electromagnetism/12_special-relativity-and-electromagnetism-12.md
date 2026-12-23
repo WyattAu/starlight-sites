@@ -13,7 +13,7 @@ description: "Study notes for Special Relativity and Electromagnetism with worke
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "12_special Relativity And Electromagnetism 12", "url": "https://physics.wyattau.com/3-electromagnetism/12_special-relativity-and-electromagnetism-12"}]}
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "12_special Relativity And Electromagnetism 12", "url": "https://physics.wyattau.com/3-electromagnetism/special-relativity-and-electromagnetism-12"}]}
 
 </script>
 
@@ -221,9 +221,9 @@ width $\sim 1/\gamma$ around the plane perpendicular to the motion. This is the 
 
 ## Cross-References
 
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) -- The plane-wave solutions and energy-momentum tensor provide the starting point for the covariant field analysis.
-- [Special Relativity and Electromagnetism (Ch. 7)](/3-electromagnetism/7_special-relativity-and-electromagnetism/) -- The field tensor and Lorentz transformation laws are developed in detail in the earlier chapter on special relativity.
-- [Radiation from Accelerating Charges](/3-electromagnetism/10_radiation-from-accelerating-charges/) -- The synchrotron radiation patterns arise from the field configurations of ultrarelativistic charges treated here.
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) -- The plane-wave solutions and energy-momentum tensor provide the starting point for the covariant field analysis.
+- [Special Relativity and Electromagnetism (Ch. 7)](/3-electromagnetism/special-relativity-and-electromagnetism/) -- The field tensor and Lorentz transformation laws are developed in detail in the earlier chapter on special relativity.
+- [Radiation from Accelerating Charges](/3-electromagnetism/radiation-from-accelerating-charges/) -- The synchrotron radiation patterns arise from the field configurations of ultrarelativistic charges treated here.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -232,7 +232,7 @@ width $\sim 1/\gamma$ around the plane perpendicular to the motion. This is the 
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-- [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electrodynamics](/3-electromagnetism/electrodynamics/)
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+- [Magnetostatics](/3-electromagnetism/magnetostatics/)

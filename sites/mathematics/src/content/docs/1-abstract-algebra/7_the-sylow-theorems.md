@@ -13,7 +13,7 @@ description: "Let be a finite group of order where is prime and . A **Sylow Comp
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "7_the Sylow Theorems", "url": "https://mathematics.wyattau.com/1-abstract-algebra/7_the-sylow-theorems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "7_the Sylow Theorems", "url": "https://mathematics.wyattau.com/1-abstract-algebra/the-sylow-theorems"}]
 }
 </script>
 
@@ -169,14 +169,14 @@ the Sylow Conditions. Always verify that $n_p \equiv 1 \pmod{p}$ and $n_p$ divid
 
 ## Cross-References
 
-- [Group Actions](/1-abstract-algebra/6_group-actions/) -- The proofs of Sylow's theorems rely heavily on group actions, orbits, and fixed-point counting.
-- [Lagrange's Theorem](/1-abstract-algebra/3_lagrange-s-theorem/) -- Lagrange's theorem constrains the possible orders of subgroups, which Sylow's theorems refine for prime-power orders.
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/) -- Sylow's theorems are the main tool for determining which groups of a given order can exist.
-- [Worked Examples](/1-abstract-algebra/15_worked-examples/) -- The worked examples apply Sylow counting arguments to classify groups of specific orders.
+- [Group Actions](/1-abstract-algebra/group-actions/) -- The proofs of Sylow's theorems rely heavily on group actions, orbits, and fixed-point counting.
+- [Lagrange's Theorem](/1-abstract-algebra/lagrange-s-theorem/) -- Lagrange's theorem constrains the possible orders of subgroups, which Sylow's theorems refine for prime-power orders.
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/) -- Sylow's theorems are the main tool for determining which groups of a given order can exist.
+- [Worked Examples](/1-abstract-algebra/worked-examples/) -- The worked examples apply Sylow counting arguments to classify groups of specific orders.
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

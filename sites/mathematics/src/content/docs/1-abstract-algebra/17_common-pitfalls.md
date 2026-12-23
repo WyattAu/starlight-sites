@@ -13,7 +13,7 @@ description: "only ideal containing ). This is a common source of confusion when
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "17_common Pitfalls", "url": "https://mathematics.wyattau.com/1-abstract-algebra/17_common-pitfalls"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "17_common Pitfalls", "url": "https://mathematics.wyattau.com/1-abstract-algebra/common-pitfalls"}]
 }
 </script>
 
@@ -156,10 +156,10 @@ The pitfalls in abstract algebra arise from treating algebraic structures as if 
 
 ## Cross-References
 
-- [Polynomial Rings](/1-abstract-algebra/10_polynomial-rings/) -- Misapplying Eisenstein's criterion and confusing irreducibility over $\mathbb{Q}$ with irreducibility over $\mathbb{Z}$ are frequent errors addressed here.
-- [Lagrange's Theorem](/1-abstract-algebra/3_lagrange-s-theorem/) -- Assuming the converse of Lagrange's theorem and confusing index with order are common group-theory mistakes.
-- [The Sylow Theorems](/1-abstract-algebra/7_the-sylow-theorems/) -- Miscounting Sylow subgroups and forgetting the congruence conditions are pitfalls that arise from incomplete application of Sylow theory.
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/) -- Confusing irreducibles with primes and assuming every PID is Euclidean are ring-theory errors covered in this chapter.
+- [Polynomial Rings](/1-abstract-algebra/polynomial-rings/) -- Misapplying Eisenstein's criterion and confusing irreducibility over $\mathbb{Q}$ with irreducibility over $\mathbb{Z}$ are frequent errors addressed here.
+- [Lagrange's Theorem](/1-abstract-algebra/lagrange-s-theorem/) -- Assuming the converse of Lagrange's theorem and confusing index with order are common group-theory mistakes.
+- [The Sylow Theorems](/1-abstract-algebra/the-sylow-theorems/) -- Miscounting Sylow subgroups and forgetting the congruence conditions are pitfalls that arise from incomplete application of Sylow theory.
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/) -- Confusing irreducibles with primes and assuming every PID is Euclidean are ring-theory errors covered in this chapter.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
@@ -167,7 +167,7 @@ The pitfalls in abstract algebra arise from treating algebraic structures as if 
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
-- [Field Theory](/1-abstract-algebra/12_field-theory/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)
+- [Field Theory](/1-abstract-algebra/field-theory/)

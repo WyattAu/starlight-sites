@@ -283,7 +283,7 @@ from any start.
 
 ## Cross-References
 
-- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/4_the-fundamental-theorems/)**; the Hilbert-space projection, from which §1 is a corollary.
+- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; the Hilbert-space projection, from which §1 is a corollary.
 - **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; exponential families and conjugacy, the GLM engine.
 - **[Estimation Theory](/1-probabilistic-machine-learning/3_estimation-theory/)**; bias–variance, which §2's $\lambda$ trades.
 - **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; the capacity control that the penalties instantiate.

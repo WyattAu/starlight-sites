@@ -13,7 +13,7 @@ description: 'Let and be measurable spaces. A function is if for every . When, w
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "5_measurable Functions", "url": "https://mathematics.wyattau.com/10-measure-theory/5_measurable-functions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "5_measurable Functions", "url": "https://mathematics.wyattau.com/10-measure-theory/measurable-functions"}]
 }
 </script>
 
@@ -150,9 +150,9 @@ $\mu(A_n) \to \mu(A)$. This is continuity from above.
 
 ## Cross-References
 
-- **[Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)**: Establishes the measurable sets upon which the definition of measurable functions depends.
-- **[$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)**: Defines function spaces using measurable functions with finite $p$-norms, directly building on the convergence modes studied here.
-- **[Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)**: Applies measurability of functions on product spaces to justify interchanging the order of integration.
+- **[Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)**: Establishes the measurable sets upon which the definition of measurable functions depends.
+- **[$L^p$ Spaces](/10-measure-theory/l-p-spaces/)**: Defines function spaces using measurable functions with finite $p$-norms, directly building on the convergence modes studied here.
+- **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**: Applies measurability of functions on product spaces to justify interchanging the order of integration.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
@@ -190,7 +190,7 @@ Measurable functions can be highly discontinuous -- in fact, a function is measu
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)

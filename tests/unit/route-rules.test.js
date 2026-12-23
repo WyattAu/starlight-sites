@@ -28,8 +28,8 @@ const ROOT = path.join(__dirname, '..', '..')
 describe('docsUrlPath: the base derivation', () => {
   it('maps a plain file to its slashed path', () => {
     assert.equal(
-      docsUrlPath('physics', '1-classical-mechanics/6_central-force-problems.md'),
-      '/1-classical-mechanics/6_central-force-problems/',
+      docsUrlPath('accounting', '1-foundations/1_the-accounting-equation.md'),
+      '/1-foundations/1_the-accounting-equation/',
     )
   })
   it('maps index.md to its directory', () => {
@@ -42,7 +42,7 @@ describe('docsUrlPath: the base derivation', () => {
     assert.equal(docsUrlPath('physics', 'index.md'), '/')
   })
   it('does not shorten a non-shortened site', () => {
-    assert.equal(docsUrlPath('physics', 'x/01_intro.md'), '/x/01_intro/')
+    assert.equal(docsUrlPath('accounting', 'x/01_intro.md'), '/x/01_intro/')
   })
 })
 
@@ -55,6 +55,14 @@ describe('docsUrlPath: the shortening rule', () => {
     assert.equal(
       docsUrlPath('programming', 'compilation_model/1_translation/1_preprocessing_ast_object.md'),
       '/compilation_model/1_translation/preprocessing_ast_object/',
+    )
+    assert.equal(
+      docsUrlPath('physics', '1-classical-mechanics/10_rigid-body-dynamics-advanced-topics.md'),
+      '/1-classical-mechanics/rigid-body-dynamics-advanced-topics/',
+    )
+    assert.equal(
+      docsUrlPath('mathematics', '1-abstract-algebra/10_polynomial-rings.md'),
+      '/1-abstract-algebra/polynomial-rings/',
     )
   })
   it('keeps track directories prefixed (file-level migration scope)', () => {

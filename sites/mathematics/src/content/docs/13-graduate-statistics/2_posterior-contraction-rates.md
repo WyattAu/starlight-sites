@@ -12,7 +12,7 @@ description: "Posterior contraction rates: the definition, the prior-mass and en
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "13 Graduate Statistics", "url": "https://mathematics.wyattau.com/13-graduate-statistics"}, {"name": "2_posterior-contraction-rates", "url": "https://mathematics.wyattau.com/13-graduate-statistics/2_posterior-contraction-rates"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "13 Graduate Statistics", "url": "https://mathematics.wyattau.com/13-graduate-statistics"}, {"name": "2_posterior-contraction-rates", "url": "https://mathematics.wyattau.com/13-graduate-statistics/posterior-contraction-rates"}]
 }
 </script>
 
@@ -26,7 +26,7 @@ achieved rate depends on the smoothness of the truth and the flexibility of the
 prior in a way that the theorem makes precise.
 
 The prerequisite is the [Bernstein–von Mises
-page](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/):
+page](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/):
 the contraction proof there (Step 4's tail estimate) is exactly the mechanism
 generalised here, with sieves replacing compact sets and entropy replacing
 finiteness.
@@ -94,7 +94,7 @@ $$
 $$
 
 *Proof structure.* The proof is a generalisation of [the Bernstein–von Mises
-page's Step 4](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/):
+page's Step 4](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/):
 the prior mass condition provides the lower bound on the denominator (the
 marginal likelihood over the $\varepsilon_n$-ball), and the entropy condition
 provides the upper bound on the numerator (the posterior mass outside it) via a
@@ -127,7 +127,7 @@ what the entropy condition formalises; and if the prior spreads its mass over
 too many directions, the posterior chases noise instead of signal.
 
 **Freedman's counterexample, located.** The [frontier
-page](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)
+page](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)
 notes Freedman (1999) showed the posterior can be inconsistent in shape even
 while concentrating. The mechanism is the prior mass condition failing *in
 shape*: the prior places mass near the truth in $L^1$ but not in the directions
@@ -177,9 +177,9 @@ priors for densities. The open questions are at the boundaries:
 
 ## Cross-References
 
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the parametric ancestor of this theory, and the proof whose Step 4 generalises here.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the parametric ancestor of this theory, and the proof whose Step 4 generalises here.
 - **[Measure Theory](https://mathematics.wyattau.com/10-measure-theory/)**; the $L^p$ spaces and covering-number machinery behind the entropy condition.
-- **[Sobolev Spaces](/11-functional-analysis/10_sobolev-spaces/)**; the smoothness scale in which the rate $\beta$ is measured.
+- **[Sobolev Spaces](/11-functional-analysis/sobolev-spaces/)**; the smoothness scale in which the rate $\beta$ is measured.
 - **[Gaussian Processes](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/9_gaussian-processes/)**; the prior class whose contraction theory is the most developed.
 - **[Statistical Decision Theory](https://machine-learning.wyattau.com/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the loss framework in which the minimax rate is defined.
-- [The Research Frontier](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/); where this theory meets its open questions.
+- [The Research Frontier](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/); where this theory meets its open questions.

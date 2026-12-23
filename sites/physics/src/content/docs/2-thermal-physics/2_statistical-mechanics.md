@@ -13,7 +13,7 @@ description: "A is a complete specification of the state of a system (positions 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "2_statistical Mechanics", "url": "https://physics.wyattau.com/2-thermal-physics/2_statistical-mechanics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "2_statistical Mechanics", "url": "https://physics.wyattau.com/2-thermal-physics/statistical-mechanics"}]
 }
 </script>
 
@@ -294,7 +294,7 @@ Statistical mechanics bridges the microscopic world of individual atoms to the m
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "2_statistical Mechanics", "url": "https://physics.wyattau.com/2-thermal-physics/2_statistical-mechanics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "2_statistical Mechanics", "url": "https://physics.wyattau.com/2-thermal-physics/statistical-mechanics"}]
 }
 </script>
 
@@ -396,9 +396,9 @@ millikelvin temperatures.
 
 ## Cross-References
 
-- **[The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/)**: Statistical mechanics provides the microscopic foundation for the thermodynamic laws through the partition function and entropy.
-- **[The Grand Canonical Ensemble](/2-thermal-physics/3_the-grand-canonical-ensemble/)**: The grand canonical ensemble extends the canonical formalism to systems that exchange particles with a reservoir.
-- **[The Ising Model](/2-thermal-physics/6_the-ising-model/)**: The Ising model is a foundational statistical mechanics model for studying phase transitions and magnetic ordering.
+- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: Statistical mechanics provides the microscopic foundation for the thermodynamic laws through the partition function and entropy.
+- **[The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/)**: The grand canonical ensemble extends the canonical formalism to systems that exchange particles with a reservoir.
+- **[The Ising Model](/2-thermal-physics/the-ising-model/)**: The Ising model is a foundational statistical mechanics model for studying phase transitions and magnetic ordering.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -407,7 +407,7 @@ millikelvin temperatures.
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

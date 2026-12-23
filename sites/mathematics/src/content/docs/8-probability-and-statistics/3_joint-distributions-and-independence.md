@@ -13,7 +13,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "8 Probability And Statistics", "url": "https://mathematics.wyattau.com/8-probability-and-statistics"}, {"name": "3_joint Distributions And Independence", "url": "https://mathematics.wyattau.com/8-probability-and-statistics/3_joint-distributions-and-independence"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "8 Probability And Statistics", "url": "https://mathematics.wyattau.com/8-probability-and-statistics"}, {"name": "3_joint Distributions And Independence", "url": "https://mathematics.wyattau.com/8-probability-and-statistics/joint-distributions-and-independence"}]
 }
 </script>
 
@@ -209,9 +209,9 @@ around -- not because data is normal, but because theorems are provable.
 ## Interleaving problems
 
 Mix these with material from [Random
-Variables](/8-probability-and-statistics/2_random-variables/), [Limit
-Theorems](/8-probability-and-statistics/4_limit-theorems/) and [Measure
-Theory](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/).
+Variables](/8-probability-and-statistics/random-variables/), [Limit
+Theorems](/8-probability-and-statistics/limit-theorems/) and [Measure
+Theory](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/).
 
 1. (Probability.) Show that if $X$ and $Y$ are independent then
    $\operatorname{Cov}(X, Y) = 0$, and give the counterexample showing the
@@ -302,9 +302,9 @@ Joint distributions describe how two or more random variables vary together. Ind
 
 ## Cross-References
 
-- **[Random Variables](/8-probability-and-statistics/2_random-variables/)**: Random variables provide the building blocks for constructing joint distributions and analyzing dependence.
-- **[Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)**: Probability spaces provide the measure-theoretic foundation for defining joint distributions.
-- **[Limit Theorems](/8-probability-and-statistics/4_limit-theorems/)**: The central limit theorem extends to sums of independent random variables with different distributions.
+- **[Random Variables](/8-probability-and-statistics/random-variables/)**: Random variables provide the building blocks for constructing joint distributions and analyzing dependence.
+- **[Probability Spaces](/8-probability-and-statistics/probability-spaces/)**: Probability spaces provide the measure-theoretic foundation for defining joint distributions.
+- **[Limit Theorems](/8-probability-and-statistics/limit-theorems/)**: The central limit theorem extends to sums of independent random variables with different distributions.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -315,7 +315,7 @@ Joint distributions describe how two or more random variables vary together. Ind
 
 ## Related in this track
 
-- [Estimation and Hypothesis Testing](/8-probability-and-statistics/7_estimation-and-hypothesis-testing/)
-- [Limit Theorems](/8-probability-and-statistics/4_limit-theorems/)
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)
-- [Probability and Statistics](/8-probability-and-statistics/6_probability-and-statistics/)
+- [Estimation and Hypothesis Testing](/8-probability-and-statistics/estimation-and-hypothesis-testing/)
+- [Limit Theorems](/8-probability-and-statistics/limit-theorems/)
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/)
+- [Probability and Statistics](/8-probability-and-statistics/probability-and-statistics/)

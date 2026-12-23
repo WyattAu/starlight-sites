@@ -11,7 +11,7 @@ description: "Zero resistance, the Meissner effect, London and Ginzburg-Landau t
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "7_superconductivity", "url": "https://physics.wyattau.com/6-solid-state-physics/7_superconductivity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "7_superconductivity", "url": "https://physics.wyattau.com/6-solid-state-physics/superconductivity"}]
 }
 </script>
 
@@ -343,18 +343,18 @@ no consensus has formed.
 
 ## Cross-References
 
-- **[Crystal Structures](/6-solid-state-physics/1_crystal-structures/)** -- the lattice whose vibrations mediate the pairing interaction.
-- **[Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)** -- the Debye frequency $\omega_D$ entering every BCS formula.
-- **[Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/)** -- the Fermi surface and $N(E_F)$ that set the coupling scale.
-- **[Magnetism in Solids](/6-solid-state-physics/10_magnetism-in-solids/)** -- the magnetic response being expelled, and antiferromagnetic fluctuations as the candidate cuprate mechanism.
-- **[Many-Body Physics in Solids](/6-solid-state-physics/14_many-body-physics-in-solids/)** -- quasiparticles and the broken-symmetry description of the condensate.
+- **[Crystal Structures](/6-solid-state-physics/crystal-structures/)** -- the lattice whose vibrations mediate the pairing interaction.
+- **[Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)** -- the Debye frequency $\omega_D$ entering every BCS formula.
+- **[Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/)** -- the Fermi surface and $N(E_F)$ that set the coupling scale.
+- **[Magnetism in Solids](/6-solid-state-physics/magnetism-in-solids/)** -- the magnetic response being expelled, and antiferromagnetic fluctuations as the candidate cuprate mechanism.
+- **[Many-Body Physics in Solids](/6-solid-state-physics/many-body-physics-in-solids/)** -- quasiparticles and the broken-symmetry description of the condensate.
 - **[Superconductivity in the BCS Frame](https://physics.wyattau.com/docs/superconductivity)** -- the companion overview page.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/) -- the coherent order parameter and phase, which is what the Josephson effects measure.
-- [Statistical Mechanics](https://physics.wyattau.com/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/) -- the free-energy argument behind $B_c(T)$.
+- [Statistical Mechanics](https://physics.wyattau.com/2-thermal-physics/thermodynamics-and-statistical-mechanics/) -- the free-energy argument behind $B_c(T)$.
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

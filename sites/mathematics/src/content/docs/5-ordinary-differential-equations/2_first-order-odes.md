@@ -13,7 +13,7 @@ description: "First-Order ODEs: comprehensive educational content notes with pre
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "2_first Order Odes", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/2_first-order-odes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "2_first Order Odes", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/first-order-odes"}]
 }
 </script>
 
@@ -388,16 +388,16 @@ $K$. The inflection point occurs at $P = K/2$, where the growth rate is maximal.
 
 ## Cross-References
 
-- **[Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)**: First-order ODEs are classified as separable, linear, exact, or Bernoulli as part of the broader ODE taxonomy.
-- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/3_second-order-linear-odes/)**: Reduction of order converts certain second-order equations to first-order, linking these two chapters.
-- **[Laplace Transforms](/5-ordinary-differential-equations/5_laplace-transforms/)**: The Laplace transform provides an alternative algebraic method for solving linear first-order ODEs with initial conditions.
-- **[Stability and Phase Plane Analysis](/5-ordinary-differential-equations/9_stability-and-phase-plane-analysis/)**: Equilibria and their stability for first-order autonomous ODEs form the foundation for phase plane analysis.
+- **[Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)**: First-order ODEs are classified as separable, linear, exact, or Bernoulli as part of the broader ODE taxonomy.
+- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: Reduction of order converts certain second-order equations to first-order, linking these two chapters.
+- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform provides an alternative algebraic method for solving linear first-order ODEs with initial conditions.
+- **[Stability and Phase Plane Analysis](/5-ordinary-differential-equations/stability-and-phase-plane-analysis/)**: Equilibria and their stability for first-order autonomous ODEs form the foundation for phase plane analysis.
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
-- [Introduction to Partial Differential Equations](/5-ordinary-differential-equations/8_introduction-to-partial-differential-equations/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)
+- [Introduction to Partial Differential Equations](/5-ordinary-differential-equations/introduction-to-partial-differential-equations/)

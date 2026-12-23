@@ -57,54 +57,54 @@ graph TD
 
 ## Contents
 
-1. [The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/)
-2. [Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)
-3. [The Grand Canonical Ensemble](/2-thermal-physics/3_the-grand-canonical-ensemble/)
-4. [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
-5. [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-6. [The Ising Model](/2-thermal-physics/6_the-ising-model/)
-7. [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-8. [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-9. [Problem Set](/2-thermal-physics/9_problem-set/)
-10. [Phase Transitions](/2-thermal-physics/10_phase-transitions/)
-11. [Landau Theory of Phase Transitions](/2-thermal-physics/11_landau-theory-of-phase-transitions/)
-12. [Ising Model and Mean-Field Theory](/2-thermal-physics/12_ising-model-and-mean-field-theory/)
-13. [Fluctuation-Dissipation Theorem](/2-thermal-physics/13_fluctuation-dissipation-theorem/)
-14. [Microcanonical Ensemble](/2-thermal-physics/14_microcanonical-ensemble/)
-15. [Quantum Statistics in Detail](/2-thermal-physics/15_quantum-statistics-in-detail/)
-16. [The Debye Model of Solids](/2-thermal-physics/16_the-debye-model-of-solids/)
-17. [Thermodynamic Response Functions](/2-thermal-physics/17_thermodynamic-response-functions/)
-18. [Quantum Statistical Mechanics: Advanced Topics](/2-thermal-physics/18_quantum-statistical-mechanics-advanced-topics/)
-19. [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/)
-20. [Thermodynamics of Information Processing](/2-thermal-physics/20_thermodynamics-of-information-processing/)
+1. [The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)
+2. [Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)
+3. [The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/)
+4. [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)
+5. [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+6. [The Ising Model](/2-thermal-physics/the-ising-model/)
+7. [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+8. [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+9. [Problem Set](/2-thermal-physics/problem-set/)
+10. [Phase Transitions](/2-thermal-physics/phase-transitions/)
+11. [Landau Theory of Phase Transitions](/2-thermal-physics/landau-theory-of-phase-transitions/)
+12. [Ising Model and Mean-Field Theory](/2-thermal-physics/ising-model-and-mean-field-theory/)
+13. [Fluctuation-Dissipation Theorem](/2-thermal-physics/fluctuation-dissipation-theorem/)
+14. [Microcanonical Ensemble](/2-thermal-physics/microcanonical-ensemble/)
+15. [Quantum Statistics in Detail](/2-thermal-physics/quantum-statistics-in-detail/)
+16. [The Debye Model of Solids](/2-thermal-physics/the-debye-model-of-solids/)
+17. [Thermodynamic Response Functions](/2-thermal-physics/thermodynamic-response-functions/)
+18. [Quantum Statistical Mechanics: Advanced Topics](/2-thermal-physics/quantum-statistical-mechanics-advanced-topics/)
+19. [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/)
+20. [Thermodynamics of Information Processing](/2-thermal-physics/thermodynamics-of-information-processing/)
 
 ## Suggested reading order
 
 The numbering above is a catalogue, not a teaching order -- the ensemble
 foundations sit in its second half. Read in this order:
 
-1. [The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/) -- the empirical core: temperature, energy, entropy, and the second law, before any statistics.
-2. [Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/) -- the bridge: microstates, entropy as counting, and the partition function that encodes everything.
-3. [Microcanonical Ensemble](/2-thermal-physics/14_microcanonical-ensemble/) -- the ensemble hierarchy from first principles, worked in detail for isolated systems.
-4. [The Grand Canonical Ensemble](/2-thermal-physics/3_the-grand-canonical-ensemble/) -- systems that exchange energy and particles: the most used ensemble in practice.
-5. [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/) -- where quantum statistics collapse into the classical ideal gas.
-6. [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/) -- the first quantum application: electrons in metals and in stars.
-7. [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/) -- the bosonic counterpart: macroscopic occupation of a single state.
-8. [Quantum Statistics in Detail](/2-thermal-physics/15_quantum-statistics-in-detail/) -- the two quantum distributions compared carefully, with complete derivations.
-9. [The Debye Model of Solids](/2-thermal-physics/16_the-debye-model-of-solids/) -- the machinery applied: the heat capacity of real crystals.
-10. [Thermodynamic Response Functions](/2-thermal-physics/17_thermodynamic-response-functions/) -- how the susceptibilities you actually measure encode the state functions.
-11. [Problem Set](/2-thermal-physics/9_problem-set/) -- the checkpoint before the interacting and non-equilibrium material.
-12. [The Ising Model](/2-thermal-physics/6_the-ising-model/) -- the simplest interacting system, and the doorway to everything that follows it.
-13. [Ising Model and Mean-Field Theory](/2-thermal-physics/12_ising-model-and-mean-field-theory/) -- the mean-field approximation worked out on the model you just met.
-14. [Phase Transitions](/2-thermal-physics/10_phase-transitions/) -- the phenomenology: order parameters, critical points, and universality.
-15. [Landau Theory of Phase Transitions](/2-thermal-physics/11_landau-theory-of-phase-transitions/) -- symmetry breaking as the organising principle of transitions.
-16. [Fluctuation-Dissipation Theorem](/2-thermal-physics/13_fluctuation-dissipation-theorem/) -- equilibrium noise and macroscopic response shown to be the same physics.
-17. [Quantum Statistical Mechanics: Advanced Topics](/2-thermal-physics/18_quantum-statistical-mechanics-advanced-topics/) -- the quantum many-body techniques pushed further.
-18. [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/) -- transport outside equilibrium, where the classical theory stops.
-19. [Thermodynamics of Information Processing](/2-thermal-physics/20_thermodynamics-of-information-processing/) -- Landauer's principle and Maxwell's demon: entropy meets computation.
-20. [Thermodynamics and Statistical Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/) -- the synthesis: the whole track in one view.
+1. [The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/) -- the empirical core: temperature, energy, entropy, and the second law, before any statistics.
+2. [Statistical Mechanics](/2-thermal-physics/statistical-mechanics/) -- the bridge: microstates, entropy as counting, and the partition function that encodes everything.
+3. [Microcanonical Ensemble](/2-thermal-physics/microcanonical-ensemble/) -- the ensemble hierarchy from first principles, worked in detail for isolated systems.
+4. [The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/) -- systems that exchange energy and particles: the most used ensemble in practice.
+5. [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/) -- where quantum statistics collapse into the classical ideal gas.
+6. [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/) -- the first quantum application: electrons in metals and in stars.
+7. [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/) -- the bosonic counterpart: macroscopic occupation of a single state.
+8. [Quantum Statistics in Detail](/2-thermal-physics/quantum-statistics-in-detail/) -- the two quantum distributions compared carefully, with complete derivations.
+9. [The Debye Model of Solids](/2-thermal-physics/the-debye-model-of-solids/) -- the machinery applied: the heat capacity of real crystals.
+10. [Thermodynamic Response Functions](/2-thermal-physics/thermodynamic-response-functions/) -- how the susceptibilities you actually measure encode the state functions.
+11. [Problem Set](/2-thermal-physics/problem-set/) -- the checkpoint before the interacting and non-equilibrium material.
+12. [The Ising Model](/2-thermal-physics/the-ising-model/) -- the simplest interacting system, and the doorway to everything that follows it.
+13. [Ising Model and Mean-Field Theory](/2-thermal-physics/ising-model-and-mean-field-theory/) -- the mean-field approximation worked out on the model you just met.
+14. [Phase Transitions](/2-thermal-physics/phase-transitions/) -- the phenomenology: order parameters, critical points, and universality.
+15. [Landau Theory of Phase Transitions](/2-thermal-physics/landau-theory-of-phase-transitions/) -- symmetry breaking as the organising principle of transitions.
+16. [Fluctuation-Dissipation Theorem](/2-thermal-physics/fluctuation-dissipation-theorem/) -- equilibrium noise and macroscopic response shown to be the same physics.
+17. [Quantum Statistical Mechanics: Advanced Topics](/2-thermal-physics/quantum-statistical-mechanics-advanced-topics/) -- the quantum many-body techniques pushed further.
+18. [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/) -- transport outside equilibrium, where the classical theory stops.
+19. [Thermodynamics of Information Processing](/2-thermal-physics/thermodynamics-of-information-processing/) -- Landauer's principle and Maxwell's demon: entropy meets computation.
+20. [Thermodynamics and Statistical Mechanics](/2-thermal-physics/thermodynamics-and-statistical-mechanics/) -- the synthesis: the whole track in one view.
 
-Read [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/) alongside the problem set -- it is the list of ways the above goes wrong -- and use the [practice set](/2-thermal-physics/22_practice-thermal-physics/) for spaced-repetition retention.
+Read [Common Pitfalls](/2-thermal-physics/common-pitfalls/) alongside the problem set -- it is the list of ways the above goes wrong -- and use the [practice set](/2-thermal-physics/practice-thermal-physics/) for spaced-repetition retention.
 
 ## What you will be able to do
 

@@ -13,7 +13,7 @@ description: "Vector Calculus: comprehensive educational content notes with prec
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "3_vector Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/3_vector-calculus"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "3_vector Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/vector-calculus"}]
 }
 </script>
 
@@ -483,10 +483,10 @@ Therefore $\phi(x,y,z) = x^2 y + xz^2 + y^2 z + C$. $\blacksquare$
 
 ## Cross-References
 
-- **[Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)**: The gradient, curl, and divergence are differential operators defined using partial derivatives.
-- **[Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)**: Green's, Stokes', and the divergence theorems relate line and surface integrals to double and triple integrals.
-- **[Curves and Surfaces](/4-multivariable-calculus/5_curves-and-surfaces/)**: Line integrals and surface integrals require parametrisation of curves and surfaces using the tools from this chapter.
-- **[Optimization](/4-multivariable-calculus/4_optimization/)**: Conservative vector fields and potential functions connect to the theory of exact differentials and constrained optimisation.
+- **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: The gradient, curl, and divergence are differential operators defined using partial derivatives.
+- **[Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)**: Green's, Stokes', and the divergence theorems relate line and surface integrals to double and triple integrals.
+- **[Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/)**: Line integrals and surface integrals require parametrisation of curves and surfaces using the tools from this chapter.
+- **[Optimization](/4-multivariable-calculus/optimization/)**: Conservative vector fields and potential functions connect to the theory of exact differentials and constrained optimisation.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -539,7 +539,7 @@ $(k-1)$-form, And $d\omega$ is its exterior derivative.
 
 ## Related in this track
 
-- [Curves and Surfaces](/4-multivariable-calculus/5_curves-and-surfaces/)
-- [Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)
-- [Optimization](/4-multivariable-calculus/4_optimization/)
-- [Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)
+- [Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/)
+- [Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)
+- [Optimization](/4-multivariable-calculus/optimization/)
+- [Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)

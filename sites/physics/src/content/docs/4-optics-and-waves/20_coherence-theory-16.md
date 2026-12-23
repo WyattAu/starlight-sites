@@ -13,7 +13,7 @@ description: 'describes the correlation of a wave with itself at different times
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "20_coherence Theory 16", "url": "https://physics.wyattau.com/4-optics-and-waves/20_coherence-theory-16"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "20_coherence Theory 16", "url": "https://physics.wyattau.com/4-optics-and-waves/coherence-theory-16"}]
 }
 </script>
 
@@ -174,16 +174,16 @@ Coherence theory bridges the gap between perfectly monochromatic waves and reali
 
 ## Cross-References
 
-- [Fourier Optics](/4-optics-and-waves/19_fourier-optics-15/) -- The Abbe theory of microscopy and spatial filtering depend directly on the coherence properties developed in this chapter.
-- [Lasers](/4-optics-and-waves/9_lasers/) -- Laser linewidth determines temporal coherence; single-mode lasers achieve long coherence lengths essential for interferometry.
-- [Common Pitfalls in Optics](/4-optics-and-waves/18_common-pitfalls/) -- Confusing temporal and spatial coherence and misidentifying coherence length are among the most common errors in optics.
+- [Fourier Optics](/4-optics-and-waves/fourier-optics-15/) -- The Abbe theory of microscopy and spatial filtering depend directly on the coherence properties developed in this chapter.
+- [Lasers](/4-optics-and-waves/lasers/) -- Laser linewidth determines temporal coherence; single-mode lasers achieve long coherence lengths essential for interferometry.
+- [Common Pitfalls in Optics](/4-optics-and-waves/common-pitfalls/) -- Confusing temporal and spatial coherence and misidentifying coherence length are among the most common errors in optics.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
-- [Computational Imaging and Adaptive Optics](/4-optics-and-waves/23_computational-imaging-and-adaptive-optics/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)
+- [Computational Imaging and Adaptive Optics](/4-optics-and-waves/computational-imaging-and-adaptive-optics/)

@@ -13,7 +13,7 @@ description: "The following problems test understanding across all major topics.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "18_problem Set", "url": "https://mathematics.wyattau.com/1-abstract-algebra/18_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "18_problem Set", "url": "https://mathematics.wyattau.com/1-abstract-algebra/problem-set"}]
 }
 </script>
 
@@ -563,10 +563,10 @@ Groups of order $p^2$ (for prime $p$) are always abelian, but groups of order $p
 
 ## Cross-References
 
-- **[Groups](/1-abstract-algebra/1_groups/)**: Problem 1 directly applies group order and element order from the foundational groups chapter.
-- **[Rings](/1-abstract-algebra/8_rings/)**: Several problems involve ring-theoretic constructions such as polynomial rings and ideals.
-- **[Field Theory](/1-abstract-algebra/12_field-theory/)**: The field extension problems in this set build on irreducibility and algebraic closure.
-- **[Sylow Theorems](/1-abstract-algebra/7_the-sylow-theorems/)**: Problems on group classification rely on Sylow analysis for determining subgroup structure.
+- **[Groups](/1-abstract-algebra/groups/)**: Problem 1 directly applies group order and element order from the foundational groups chapter.
+- **[Rings](/1-abstract-algebra/rings/)**: Several problems involve ring-theoretic constructions such as polynomial rings and ideals.
+- **[Field Theory](/1-abstract-algebra/field-theory/)**: The field extension problems in this set build on irreducibility and algebraic closure.
+- **[Sylow Theorems](/1-abstract-algebra/the-sylow-theorems/)**: Problems on group classification rely on Sylow analysis for determining subgroup structure.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -577,7 +577,7 @@ Groups of order $p^2$ (for prime $p$) are always abelian, but groups of order $p
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

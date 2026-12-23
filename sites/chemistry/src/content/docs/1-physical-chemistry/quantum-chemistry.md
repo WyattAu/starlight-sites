@@ -600,7 +600,7 @@ Quantum chemistry reveals that electrons do not orbit nuclei like planets around
 | Thermodynamics           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
 | Statistical Mechanics    | WyattsNotes | [View](/1-physical-chemistry/statistical-mechanics/)             |
 | Spectroscopy (Organic)   | WyattsNotes | [View](/2-organic-chemistry/spectroscopy/)                       |
-| Quantum Mechanics        | WyattsNotes | [View](https://physics.wyattau.com/5-quantum-mechanics/16_flashcards-quantum-mechanics/)                    |
+| Quantum Mechanics        | WyattsNotes | [View](https://physics.wyattau.com/5-quantum-mechanics/flashcards-quantum-mechanics/)                    |
 | Quantum Chemistry, MIT 5.61 | MIT OCW | [View](https://ocw.mit.edu/courses/5-61-physical-chemistry-fall-2013/) |
 
 </div>

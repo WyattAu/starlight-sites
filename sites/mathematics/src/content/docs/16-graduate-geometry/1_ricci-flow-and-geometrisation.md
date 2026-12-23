@@ -330,11 +330,11 @@ appears.
 
 ## Interleaving problems
 
-Mix these with material from [Curvature](/12-differential-geometry/7_curvature/),
-[Geodesics](/12-differential-geometry/6_geodesics/), [Measure
-Theory](/10-measure-theory/2_measures/), [Functional
-Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/) and
-[Stochastic Calculus](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/).
+Mix these with material from [Curvature](/12-differential-geometry/curvature/),
+[Geodesics](/12-differential-geometry/geodesics/), [Measure
+Theory](/10-measure-theory/measures/), [Functional
+Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/) and
+[Stochastic Calculus](/14-graduate-stochastic-analysis/ito-integration-and-formula/).
 
 1. (Curvature.) Show that on a surface, $\operatorname{Ric} = K g$ where $K$ is
    the Gaussian curvature, so the Ricci flow on surfaces is
@@ -353,10 +353,10 @@ Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/) and
 
 ## See Also
 
-- [Curvature](/12-differential-geometry/7_curvature/); the Ricci tensor and
+- [Curvature](/12-differential-geometry/curvature/); the Ricci tensor and
   the scalar curvature
-- [Geodesics](/12-differential-geometry/6_geodesics/); the flow's geodesics
+- [Geodesics](/12-differential-geometry/geodesics/); the flow's geodesics
   and how they deform
-- [The Gauss-Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/): the 2-dimensional case of uniformisation
-- [Functional Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/): the PDE theory the flow needs
+- [The Gauss-Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/): the 2-dimensional case of uniformisation
+- [Functional Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/): the PDE theory the flow needs
 - [How to Use These Notes](/how-to-use/); the method

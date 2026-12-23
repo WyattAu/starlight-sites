@@ -13,7 +13,7 @@ description: "The Fraunhofer diffraction pattern of an aperture with transmittan
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "14_fourier Optics 10", "url": "https://physics.wyattau.com/4-optics-and-waves/14_fourier-optics-10"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "14_fourier Optics 10", "url": "https://physics.wyattau.com/4-optics-and-waves/fourier-optics-10"}]
 }
 </script>
 
@@ -218,9 +218,9 @@ The pattern is a product of two sinc$^2$ functions. The first zero along $u$ occ
 
 ## Cross-References
 
-- **[Diffraction](/4-optics-and-waves/4_diffraction/)**: Provides the physical foundation for Fraunhofer diffraction through the Huygens-Fresnel principle and Kirchhoff integral.
-- **[Fourier Optics](/4-optics-and-waves/7_fourier-optics/)**: Develops the 4f imaging system, optical transfer function, and spatial filtering applications that build on the Fourier transform framework.
-- **[Coherence](/4-optics-and-waves/15_coherence-theory/)**: The coherence properties of the source determine whether the Fourier transform relationship between aperture and far-field pattern is valid.
+- **[Diffraction](/4-optics-and-waves/diffraction/)**: Provides the physical foundation for Fraunhofer diffraction through the Huygens-Fresnel principle and Kirchhoff integral.
+- **[Fourier Optics](/4-optics-and-waves/fourier-optics/)**: Develops the 4f imaging system, optical transfer function, and spatial filtering applications that build on the Fourier transform framework.
+- **[Coherence](/4-optics-and-waves/coherence-theory/)**: The coherence properties of the source determine whether the Fourier transform relationship between aperture and far-field pattern is valid.
 
 ## Intuition
 
@@ -228,7 +228,7 @@ Fourier optics reveals that diffraction is fundamentally a frequency decompositi
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

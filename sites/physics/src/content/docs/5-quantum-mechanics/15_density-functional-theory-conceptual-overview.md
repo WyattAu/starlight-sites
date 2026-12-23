@@ -13,7 +13,7 @@ description: "The ground-state electron density uniquely determines the external
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "15_density Functional Theory Conceptual Overview", "url": "https://physics.wyattau.com/5-quantum-mechanics/15_density-functional-theory-conceptual-overview"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "15_density Functional Theory Conceptual Overview", "url": "https://physics.wyattau.com/5-quantum-mechanics/density-functional-theory-conceptual-overview"}]
 }
 </script>
 
@@ -165,7 +165,7 @@ Density functional theory replaces the complicated many-body wavefunction with t
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
-- [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/10_identical-particles-and-exchange-symmetry/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)
+- [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/identical-particles-and-exchange-symmetry/)

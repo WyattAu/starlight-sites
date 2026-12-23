@@ -13,7 +13,7 @@ description: "For a non-negative measurable simple function with and disjoint, d
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "6_lebesgue Integration", "url": "https://mathematics.wyattau.com/10-measure-theory/6_lebesgue-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "6_lebesgue Integration", "url": "https://mathematics.wyattau.com/10-measure-theory/lebesgue-integration"}]
 }
 </script>
 
@@ -178,9 +178,9 @@ The key advantage is that the Lebesgue integral can handle functions with wild d
 
 ## Cross-References
 
-- **[Measures](/10-measure-theory/2_measures/)**: Lebesgue integration is built on measure theory, with the integral defined as a supremum over simple functions.
-- **[Sigma-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/)**: Measurable functions and their integrals are defined with respect to a sigma-algebra on the domain.
-- **[Riemann Integration](/3-real-analysis/6_riemann-integration/)**: Every Riemann integrable function is Lebesgue integrable, but the Lebesgue integral handles a strictly larger class of functions.
+- **[Measures](/10-measure-theory/measures/)**: Lebesgue integration is built on measure theory, with the integral defined as a supremum over simple functions.
+- **[Sigma-Algebras and Measurable Spaces](/10-measure-theory/sigma-algebras-and-measurable-spaces/)**: Measurable functions and their integrals are defined with respect to a sigma-algebra on the domain.
+- **[Riemann Integration](/3-real-analysis/riemann-integration/)**: Every Riemann integrable function is Lebesgue integrable, but the Lebesgue integral handles a strictly larger class of functions.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
@@ -203,7 +203,7 @@ $\blacksquare$
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
-- [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)
+- [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)

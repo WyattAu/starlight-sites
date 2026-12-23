@@ -279,10 +279,10 @@ framework.
 ## Interleaving problems
 
 Mix these with material from [Abstract
-Algebra](/1-abstract-algebra/1_groups/), [Linear
-Algebra](/2-linear-algebra/1_vectors-and-vector-spaces/), [Spectral
-Theory](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/) and
-[Measure Theory](/10-measure-theory/2_measures/).
+Algebra](/1-abstract-algebra/groups/), [Linear
+Algebra](/2-linear-algebra/vectors-and-vector-spaces/), [Spectral
+Theory](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/) and
+[Measure Theory](/10-measure-theory/measures/).
 
 1. (Group theory.) Show that every group of order $p^2$ is abelian, and deduce
    that all its irreducibles are 1-dimensional.
@@ -299,10 +299,10 @@ Theory](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/) and
 
 ## See Also
 
-- [Groups and Subgroups](/1-abstract-algebra/1_groups/); the
+- [Groups and Subgroups](/1-abstract-algebra/groups/); the
   group theory background
-- [Field Theory](/1-abstract-algebra/12_field-theory/); where the
+- [Field Theory](/1-abstract-algebra/field-theory/); where the
   characteristic comes from
-- [Galois Theory Fundamentals](/1-abstract-algebra/13_galois-theory-fundamentals/): the standard representation of $S_3$ and the cubic
-- [Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/): the parallel decomposition theorem
+- [Galois Theory Fundamentals](/1-abstract-algebra/galois-theory-fundamentals/): the standard representation of $S_3$ and the cubic
+- [Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/): the parallel decomposition theorem
 - [How to Use These Notes](/how-to-use/); the method

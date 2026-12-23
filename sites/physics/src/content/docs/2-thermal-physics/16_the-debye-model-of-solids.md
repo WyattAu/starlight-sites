@@ -13,7 +13,7 @@ description: "The treats all atoms as independent quantum oscillators with the s
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "16_the Debye Model Of Solids", "url": "https://physics.wyattau.com/2-thermal-physics/16_the-debye-model-of-solids"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "16_the Debye Model Of Solids", "url": "https://physics.wyattau.com/2-thermal-physics/the-debye-model-of-solids"}]
 }
 </script>
 
@@ -332,9 +332,9 @@ solid-state physics.)
 
 ## Cross-References
 
-- [Thermodynamic Response Functions](/2-thermal-physics/17_thermodynamic-response-functions/) -- The heat capacity $C_V$ derived from the Debye model is an example of the response functions treated in that chapter.
-- [Ising Model and Mean-Field Theory](/2-thermal-physics/12_ising-model-and-mean-field-theory/) -- Both the Debye model and mean-field theory illustrate how simplified models capture essential physics of phase transitions and collective excitations.
-- [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/) -- Phonon transport and thermal conductivity connect the equilibrium Debye model to irreversible thermodynamic processes.
+- [Thermodynamic Response Functions](/2-thermal-physics/thermodynamic-response-functions/) -- The heat capacity $C_V$ derived from the Debye model is an example of the response functions treated in that chapter.
+- [Ising Model and Mean-Field Theory](/2-thermal-physics/ising-model-and-mean-field-theory/) -- Both the Debye model and mean-field theory illustrate how simplified models capture essential physics of phase transitions and collective excitations.
+- [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/) -- Phonon transport and thermal conductivity connect the equilibrium Debye model to irreversible thermodynamic processes.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -342,7 +342,7 @@ solid-state physics.)
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

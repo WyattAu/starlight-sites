@@ -13,7 +13,7 @@ description: "The five postulates of quantum mechanics: state space, observables
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "2_postulates Of Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics/2_postulates-of-quantum-mechanics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "2_postulates Of Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics/postulates-of-quantum-mechanics"}]
 }
 </script>
 
@@ -86,7 +86,7 @@ to $|a_n\rangle$.
 
 _Physical motivation._ The Born rule $P = |\langle a_n|\psi\rangle|^2$ was postulated by Born (1926)
 to connect wave functions to observable probabilities. It correctly predicts the intensity
-distribution in diffraction experiments and the [statistics](/2-thermal-physics/15_quantum-statistics-in-detail/)
+distribution in diffraction experiments and the [statistics](/2-thermal-physics/quantum-statistics-in-detail/)
 of particle detections.
 
 **Postulate 4 (Time Evolution).** The time evolution of the state is governed by the
@@ -181,12 +181,12 @@ matrices via partial trace), open quantum systems, and decoherence.
 
 ## Cross-References
 
-- **[Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/)**: Applies the quantum postulates to electrons in periodic potentials, yielding Bloch states and energy bands.
+- **[Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/)**: Applies the quantum postulates to electrons in periodic potentials, yielding Bloch states and energy bands.
 
-- [Vectors and Vector Spaces](https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces/)
-- [Hilbert Spaces](https://mathematics.wyattau.com/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Thermodynamics and Statistical Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/)
+- [Vectors and Vector Spaces](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/)
+- [Hilbert Spaces](https://mathematics.wyattau.com/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Thermodynamics and Statistical Mechanics](/2-thermal-physics/thermodynamics-and-statistical-mechanics/)
 
 ## Intuition
 
@@ -252,12 +252,12 @@ interpretation is extra structure layered on top.
 ## Interleaving problems
 
 Mix these with [Linear
-Algebra](https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces/),
+Algebra](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/),
 [Angular Momentum and the Hydrogen
-Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/), [Symplectic
-Structure and KAM Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/)
+Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/), [Symplectic
+Structure and KAM Theory](/1-classical-mechanics/symplectic-structure-and-kam-theory/)
 and [Hamiltonian
-Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/).
+Mechanics](/1-classical-mechanics/hamiltonian-mechanics/).
 
 1. (Linear algebra.) Prove that a self-adjoint operator on a finite-dimensional
    Hilbert space has an orthonormal eigenbasis, and identify exactly which step
@@ -288,7 +288,7 @@ Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/).
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

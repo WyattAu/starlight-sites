@@ -513,7 +513,7 @@ Chemistry is fundamentally about electron deals between atoms. Bonding is nature
 
 - [Chemical Kinetics](https://chemistry.wyattau.com/1-physical-chemistry/chemical-kinetics/) -- how fast reactions proceed
 - [Electrochemistry](https://alevel.wyattau.com/chemistry/electrochemistry/) -- electron transfer as electrical energy
-- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/6_series-solutions/) -- mixing and colligative behavior
+- [Solutions](https://mathematics.wyattau.com/5-ordinary-differential-equations/series-solutions/) -- mixing and colligative behavior
 - [CBSE Physics](https://ib.wyattau.com/physics/physics/) -- thermodynamics and energy concepts
 
 ## Related in this track

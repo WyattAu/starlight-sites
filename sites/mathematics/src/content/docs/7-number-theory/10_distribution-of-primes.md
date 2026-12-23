@@ -179,9 +179,9 @@ the $s \to 1$ edge of that analytic theory.
 
 ## See Also
 
-- [Primes and the Fundamental Theorem of Arithmetic](/7-number-theory/2_primes-and-the-fundamental-theorem-of-arithmetic/)
-- [Quadratic Residues](/7-number-theory/8_quadratic-residues/)
-- [Number Theory and Cryptography](/7-number-theory/12_number-theory-and-cryptography/)
+- [Primes and the Fundamental Theorem of Arithmetic](/7-number-theory/primes-and-the-fundamental-theorem-of-arithmetic/)
+- [Quadratic Residues](/7-number-theory/quadratic-residues/)
+- [Number Theory and Cryptography](/7-number-theory/number-theory-and-cryptography/)
 
 ### 10.x Worked Estimate
 
@@ -205,7 +205,7 @@ A useful sanity check for estimates: $\pi(x)$ increases by exactly 1 at each pri
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)

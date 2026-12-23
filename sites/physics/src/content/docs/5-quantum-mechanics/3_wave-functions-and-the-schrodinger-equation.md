@@ -13,7 +13,7 @@ description: "Wave functions and the Schrodinger equation: the position represen
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "3_wave Functions And The Schrodinger Equation", "url": "https://physics.wyattau.com/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "3_wave Functions And The Schrodinger Equation", "url": "https://physics.wyattau.com/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation"}]
 }
 </script>
 
@@ -439,7 +439,7 @@ Emission, scattering theory, and condensed matter physics.
   the system remains in an instantaneous eigenstate without transitions. The adiabatic condition
   requires the rate of change to be much slower than the energy gap divided by $\hbar$.
   [Time-dependent perturbation
-  theory](/5-quantum-mechanics/12_time-dependent-perturbation-theory/) §12.5
+  theory](/5-quantum-mechanics/time-dependent-perturbation-theory/) §12.5
   exercises the theorem on the expanding square well and develops the Berry
   phase that rides on top of the dynamical phase.
 
@@ -505,7 +505,7 @@ when the potential is complex.
   reproduce the Born statistics for a single outcome, but the time step must
   shrink with $\sqrt{\mathrm{d}t}$ because of the quadratic variation, which is
   exactly the Itô correction on the [stochastic calculus
-  page](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/1_ito-integration-and-formula/).
+  page](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/ito-integration-and-formula/).
 - **Discontinuous Galerkin methods.** Error analysis for the Schrodinger
   equation remains active because the time propagator is skew-Hermitian and
   not energy-conserving at finite step, which matters for long-time
@@ -519,14 +519,14 @@ when the potential is complex.
 
 ## Interleaving problems
 
-Mix these with the [postulates](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/),
+Mix these with the [postulates](/5-quantum-mechanics/postulates-of-quantum-mechanics/),
 [Hamiltonian
-Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/), [Angular
-Momentum](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/),
+Mechanics](/1-classical-mechanics/hamiltonian-mechanics/), [Angular
+Momentum](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/),
 [Linear
-Algebra](https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces/)
+Algebra](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/)
 and [Measure
-Theory](https://mathematics.wyattau.com/10-measure-theory/7_l-p-spaces/).
+Theory](https://mathematics.wyattau.com/10-measure-theory/l-p-spaces/).
 
 1. (Postulates.) Starting only from "time evolution is unitary", prove that
    $U(t) = e^{-i\hat{H}t/\hbar}$, and show that $\hat{H}$ must be Hermitian.
@@ -556,9 +556,9 @@ Theory](https://mathematics.wyattau.com/10-measure-theory/7_l-p-spaces/).
 
 ## Cross-References
 
-- **[Postulates of Quantum Mechanics](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/)**: The postulates provide the mathematical framework for wave functions and the Schrodinger equation.
-- **[Operators and Observables](/5-quantum-mechanics/4_operators-and-observables/)**: Operators represent physical observables and act on wave functions to extract measurable quantities.
-- **[One-Dimensional Problems](/5-quantum-mechanics/5_one-dimensional-problems/)**: The infinite square well and other 1D problems illustrate the application of the Schrodinger equation.
+- **[Postulates of Quantum Mechanics](/5-quantum-mechanics/postulates-of-quantum-mechanics/)**: The postulates provide the mathematical framework for wave functions and the Schrodinger equation.
+- **[Operators and Observables](/5-quantum-mechanics/operators-and-observables/)**: Operators represent physical observables and act on wave functions to extract measurable quantities.
+- **[One-Dimensional Problems](/5-quantum-mechanics/one-dimensional-problems/)**: The infinite square well and other 1D problems illustrate the application of the Schrodinger equation.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -578,7 +578,7 @@ Plane waves $e^{ikx}$ are not normalisable over all space and cannot represent p
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

@@ -13,7 +13,7 @@ description: "Riemann integration: upper and lower sums, the integrability crite
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "6_riemann Integration", "url": "https://mathematics.wyattau.com/3-real-analysis/6_riemann-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "6_riemann Integration", "url": "https://mathematics.wyattau.com/3-real-analysis/riemann-integration"}]
 }
 </script>
 
@@ -30,7 +30,7 @@ Attempt these from memory *before* reading.
 
 Check your answers against the text. The Dirichlet question is the one that
 motivates everything in [measure
-theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/).
+theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/).
 
 ## Motivation: what does "area" mean, precisely?
 
@@ -47,7 +47,7 @@ out *which* functions are integrable turns out to be the interesting question.
 That question is answered by the Lebesgue criterion: a bounded function on
 $[a,b]$ is Riemann integrable exactly when its discontinuities form a set of
 measure zero. The criterion is the bridge to [measure
-theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/), and it
+theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/), and it
 explains the counterexamples on this page in one line.
 
 ### 6.1 Definition
@@ -405,8 +405,8 @@ agree only when the proper integral exists.
 ## Interleaving problems
 
 Mix these with material from [Sequences and
-Limits](/3-real-analysis/2_sequences-and-limits/), [Continuity](/3-real-analysis/4_continuity/)
-and [Measure Theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/).
+Limits](/3-real-analysis/sequences-and-limits/), [Continuity](/3-real-analysis/continuity/)
+and [Measure Theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/).
 
 1. (Sequences.) Show that $f(x) = x$ is integrable by computing the upper and
    lower sums for the uniform partition and taking the limit.
@@ -445,7 +445,7 @@ The Fundamental Theorem of Calculus reveals the deep connection between accumula
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "6_riemann Integration", "url": "https://mathematics.wyattau.com/3-real-analysis/6_riemann-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "6_riemann Integration", "url": "https://mathematics.wyattau.com/3-real-analysis/riemann-integration"}]
 }
 </script>
 
@@ -458,9 +458,9 @@ can change its value.
 
 ## Cross-References
 
-- **[Continuity](/3-real-analysis/4_continuity/)**: The Heine-Cantor theorem guarantees that continuous functions on closed bounded intervals are uniformly continuous, which is used to prove Riemann integrability.
-- **[Differentiability](/3-real-analysis/5_differentiability/)**: The fundamental theorem of calculus connects the Riemann integral with antiderivatives and differentiation.
-- **[Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)**: Lebesgue integration generalises Riemann integration and handles functions with more complex discontinuity patterns.
+- **[Continuity](/3-real-analysis/continuity/)**: The Heine-Cantor theorem guarantees that continuous functions on closed bounded intervals are uniformly continuous, which is used to prove Riemann integrability.
+- **[Differentiability](/3-real-analysis/differentiability/)**: The fundamental theorem of calculus connects the Riemann integral with antiderivatives and differentiation.
+- **[Lebesgue Integration](/10-measure-theory/lebesgue-integration/)**: Lebesgue integration generalises Riemann integration and handles functions with more complex discontinuity patterns.
 :::
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
@@ -470,7 +470,7 @@ can change its value.
 
 ## Related in this track
 
-- [Continuity](/3-real-analysis/4_continuity/)
-- [Differentiability](/3-real-analysis/5_differentiability/)
-- [Problem Set](/3-real-analysis/8_problem-set/)
-- [Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)
+- [Continuity](/3-real-analysis/continuity/)
+- [Differentiability](/3-real-analysis/differentiability/)
+- [Problem Set](/3-real-analysis/problem-set/)
+- [Sequences and Limits](/3-real-analysis/sequences-and-limits/)

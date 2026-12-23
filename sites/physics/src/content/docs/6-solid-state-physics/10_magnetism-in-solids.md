@@ -13,7 +13,7 @@ description: "- Weak, negative susceptibility (). Present in all materials. Aris
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "10_magnetism In Solids", "url": "https://physics.wyattau.com/6-solid-state-physics/10_magnetism-in-solids"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "10_magnetism In Solids", "url": "https://physics.wyattau.com/6-solid-state-physics/magnetism-in-solids"}]
 }
 </script>
 
@@ -267,10 +267,10 @@ Most materials are not ferromagnetic; they are diamagnetic, paramagnetic, antife
 
 ## Cross-References
 
-- **[Crystal Structures](/6-solid-state-physics/1_crystal-structures/)**: The crystal structure determines the magnetic ordering through exchange interactions and magnetic anisotropy.
-- **[Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)**: Magnons (spin waves) are the magnetic analogue of phonons, describing collective excitations of ordered spins.
-- **[Semiconductors](/6-solid-state-physics/6_semiconductors/)**: Diluted magnetic semiconductors and spintronics combine semiconductor physics with magnetic ordering.
-- **[Many-Body Physics in Solids](/6-solid-state-physics/14_many-body-physics-in-solids/)**: Exchange interactions and magnetic ordering arise from the many-body physics of interacting electrons.
+- **[Crystal Structures](/6-solid-state-physics/crystal-structures/)**: The crystal structure determines the magnetic ordering through exchange interactions and magnetic anisotropy.
+- **[Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)**: Magnons (spin waves) are the magnetic analogue of phonons, describing collective excitations of ordered spins.
+- **[Semiconductors](/6-solid-state-physics/semiconductors/)**: Diluted magnetic semiconductors and spintronics combine semiconductor physics with magnetic ordering.
+- **[Many-Body Physics in Solids](/6-solid-state-physics/many-body-physics-in-solids/)**: Exchange interactions and magnetic ordering arise from the many-body physics of interacting electrons.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
@@ -278,7 +278,7 @@ Most materials are not ferromagnetic; they are diamagnetic, paramagnetic, antife
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

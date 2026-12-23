@@ -50,19 +50,19 @@ sources:
 
 ## Contents
 
-1. [The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)
-2. [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)
-3. [Feynman Diagrams](/7-particle-physics-and-cosmology/3_feynman-diagrams/)
-4. [The Higgs Mechanism](/7-particle-physics-and-cosmology/4_the-higgs-mechanism/)
-5. [Group Theory in Particle Physics](/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics/)
-6. [Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/)
-7. [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
-8. [Neutrino Physics](/7-particle-physics-and-cosmology/8_neutrino-physics/)
-9. [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-10. [Problem Set](/7-particle-physics-and-cosmology/10_problem-set/)
-11. [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-12. [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-13. [Precision Tests of the Standard Model](/7-particle-physics-and-cosmology/13_precision-tests-of-the-standard-model/)
+1. [The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)
+2. [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)
+3. [Feynman Diagrams](/7-particle-physics-and-cosmology/feynman-diagrams/)
+4. [The Higgs Mechanism](/7-particle-physics-and-cosmology/the-higgs-mechanism/)
+5. [Group Theory in Particle Physics](/7-particle-physics-and-cosmology/group-theory-in-particle-physics/)
+6. [Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/)
+7. [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)
+8. [Neutrino Physics](/7-particle-physics-and-cosmology/neutrino-physics/)
+9. [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+10. [Problem Set](/7-particle-physics-and-cosmology/problem-set/)
+11. [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+12. [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+13. [Precision Tests of the Standard Model](/7-particle-physics-and-cosmology/precision-tests-of-the-standard-model/)
 
 ## Suggested reading order
 
@@ -70,21 +70,21 @@ The numbering interleaves model-building with cosmology; the order below
 keeps each chapter's context in place -- particles first, the universe
 second, the frontier last:
 
-1. [The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/) -- the inventory: quarks, leptons, gauge bosons, and the three quantum forces.
-2. [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/) -- the rulebook: which numbers are conserved, and the symmetries behind them.
-3. [Feynman Diagrams](/7-particle-physics-and-cosmology/3_feynman-diagrams/) -- the calculator: turning pictures into cross sections and decay rates.
-4. [Group Theory in Particle Physics](/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics/) -- the classification engine: why the particle zoo has its shape.
-5. [The Higgs Mechanism](/7-particle-physics-and-cosmology/4_the-higgs-mechanism/) -- where mass comes from in the electroweak theory, and what it does not explain.
-6. [Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/) -- renormalisation: why the force strengths depend on the energy you probe them at.
-7. [Problem Set](/7-particle-physics-and-cosmology/10_problem-set/) -- the checkpoint before the frontier and cosmology chapters.
-8. [Neutrino Physics](/7-particle-physics-and-cosmology/8_neutrino-physics/) -- the first crack in the minimal model: oscillations and mass.
-9. [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/) -- what the model cannot explain, and the main escape routes.
-10. [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/) -- the strong force and current questions at greater depth.
-11. [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/) -- the other half of the track: expansion, nucleosynthesis, and the microwave background.
-12. [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/) -- inflation and the dark sector.
-13. [Precision Tests of the Standard Model](/7-particle-physics-and-cosmology/13_precision-tests-of-the-standard-model/) -- how well the model actually works, and where the next anomaly would show.
+1. [The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/) -- the inventory: quarks, leptons, gauge bosons, and the three quantum forces.
+2. [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/) -- the rulebook: which numbers are conserved, and the symmetries behind them.
+3. [Feynman Diagrams](/7-particle-physics-and-cosmology/feynman-diagrams/) -- the calculator: turning pictures into cross sections and decay rates.
+4. [Group Theory in Particle Physics](/7-particle-physics-and-cosmology/group-theory-in-particle-physics/) -- the classification engine: why the particle zoo has its shape.
+5. [The Higgs Mechanism](/7-particle-physics-and-cosmology/the-higgs-mechanism/) -- where mass comes from in the electroweak theory, and what it does not explain.
+6. [Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/) -- renormalisation: why the force strengths depend on the energy you probe them at.
+7. [Problem Set](/7-particle-physics-and-cosmology/problem-set/) -- the checkpoint before the frontier and cosmology chapters.
+8. [Neutrino Physics](/7-particle-physics-and-cosmology/neutrino-physics/) -- the first crack in the minimal model: oscillations and mass.
+9. [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/) -- what the model cannot explain, and the main escape routes.
+10. [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/) -- the strong force and current questions at greater depth.
+11. [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/) -- the other half of the track: expansion, nucleosynthesis, and the microwave background.
+12. [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/) -- inflation and the dark sector.
+13. [Precision Tests of the Standard Model](/7-particle-physics-and-cosmology/precision-tests-of-the-standard-model/) -- how well the model actually works, and where the next anomaly would show.
 
-The [practice set](/7-particle-physics-and-cosmology/14_practice-particle-physics-cosmology/) is the spaced-repetition companion to the problem set.
+The [practice set](/7-particle-physics-and-cosmology/practice-particle-physics-cosmology/) is the spaced-repetition companion to the problem set.
 
 ## What you will be able to do
 

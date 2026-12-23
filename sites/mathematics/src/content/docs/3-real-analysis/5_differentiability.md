@@ -13,7 +13,7 @@ description: "Differentiability: the derivative as a linear approximation rather
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "5_differentiability", "url": "https://mathematics.wyattau.com/3-real-analysis/5_differentiability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "5_differentiability", "url": "https://mathematics.wyattau.com/3-real-analysis/differentiability"}]
 }
 </script>
 
@@ -371,8 +371,8 @@ more hypotheses -- and the mean value theorem supplies exactly that.
 ## Interleaving problems
 
 Mix these with material from [Sequences and
-Limits](/3-real-analysis/2_sequences-and-limits/), [Continuity](/3-real-analysis/4_continuity/)
-and [Riemann Integration](/3-real-analysis/6_riemann-integration/).
+Limits](/3-real-analysis/sequences-and-limits/), [Continuity](/3-real-analysis/continuity/)
+and [Riemann Integration](/3-real-analysis/riemann-integration/).
 
 1. (Limits.) Show $f(x) = |x|$ is not differentiable at $0$, by computing the
    left and right limits of the difference quotient.
@@ -456,21 +456,21 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "5_differentiability", "url": "https://mathematics.wyattau.com/3-real-analysis/5_differentiability"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "5_differentiability", "url": "https://mathematics.wyattau.com/3-real-analysis/differentiability"}]
 }
 </script>
 
 ## Cross-References
 
-- **[Continuity](/3-real-analysis/4_continuity/)**: Differentiability implies continuity, and the mean value theorem connects local derivative behaviour to global function properties.
-- **[Riemann Integration](/3-real-analysis/6_riemann-integration/)**: The fundamental theorem of calculus links differentiation and integration, with the Riemann integral defined via limits of Riemann sums.
-- **[Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)**: Lebesgue integration generalises the Riemann integral and handles a broader class of functions with discontinuities.
+- **[Continuity](/3-real-analysis/continuity/)**: Differentiability implies continuity, and the mean value theorem connects local derivative behaviour to global function properties.
+- **[Riemann Integration](/3-real-analysis/riemann-integration/)**: The fundamental theorem of calculus links differentiation and integration, with the Riemann integral defined via limits of Riemann sums.
+- **[Lebesgue Integration](/10-measure-theory/lebesgue-integration/)**: Lebesgue integration generalises the Riemann integral and handles a broader class of functions with discontinuities.
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Continuity](/3-real-analysis/4_continuity/)
-- [Problem Set](/3-real-analysis/8_problem-set/)
-- [Riemann Integration](/3-real-analysis/6_riemann-integration/)
-- [Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)
+- [Continuity](/3-real-analysis/continuity/)
+- [Problem Set](/3-real-analysis/problem-set/)
+- [Riemann Integration](/3-real-analysis/riemann-integration/)
+- [Sequences and Limits](/3-real-analysis/sequences-and-limits/)

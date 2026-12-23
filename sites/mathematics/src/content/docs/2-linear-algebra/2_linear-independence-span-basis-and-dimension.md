@@ -13,7 +13,7 @@ description: "Linear independence, span, basis and dimension: the Steinitz excha
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "2_linear Independence Span Basis And Dimension", "url": "https://mathematics.wyattau.com/2-linear-algebra/2_linear-independence-span-basis-and-dimension"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "2_linear Independence Span Basis And Dimension", "url": "https://mathematics.wyattau.com/2-linear-algebra/linear-independence-span-basis-and-dimension"}]
 }
 </script>
 
@@ -383,7 +383,7 @@ $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "2_linear Independence Span Basis And Dimension", "url": "https://mathematics.wyattau.com/2-linear-algebra/2_linear-independence-span-basis-and-dimension"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "2_linear Independence Span Basis And Dimension", "url": "https://mathematics.wyattau.com/2-linear-algebra/linear-independence-span-basis-and-dimension"}]
 }
 </script>
 
@@ -434,11 +434,11 @@ span 3, intersection 1.
 ## Interleaving problems
 
 Mix these with [Vectors and Vector
-Spaces](/2-linear-algebra/1_vectors-and-vector-spaces/), [Eigenvalues and
-Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/), [Systems of
-Linear Equations](/2-linear-algebra/4_systems-of-linear-equations/), [Measure
-Theory](/10-measure-theory/2_measures/) and [Representation
-Theory](/15-graduate-representation-theory/1_representation-theory-of-finite-groups/).
+Spaces](/2-linear-algebra/vectors-and-vector-spaces/), [Eigenvalues and
+Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), [Systems of
+Linear Equations](/2-linear-algebra/systems-of-linear-equations/), [Measure
+Theory](/10-measure-theory/measures/) and [Representation
+Theory](/15-graduate-representation-theory/representation-theory-of-finite-groups/).
 
 1. (Vectors.) Determine whether ${(1,1,0), (0,1,1), (1,0,1)}$ is independent
    in $\mathbb{R}^3$, and whether it spans. Then state the dimension of its
@@ -462,9 +462,9 @@ Theory](/15-graduate-representation-theory/1_representation-theory-of-finite-gro
 
 ## Cross-References
 
-- **[Vectors and Vector Spaces](/2-linear-algebra/1_vectors-and-vector-spaces/)**: Linear independence, span, and basis are fundamental properties of vector spaces.
-- **[Matrices](/2-linear-algebra/3_matrices/)**: The rank of a matrix equals the dimension of its column space, connecting matrix theory to basis theory.
-- **[Systems of Linear Equations](/2-linear-algebra/4_systems-of-linear-equations/)**: The solution space of a homogeneous system is a subspace whose dimension is determined by rank-nullity.
+- **[Vectors and Vector Spaces](/2-linear-algebra/vectors-and-vector-spaces/)**: Linear independence, span, and basis are fundamental properties of vector spaces.
+- **[Matrices](/2-linear-algebra/matrices/)**: The rank of a matrix equals the dimension of its column space, connecting matrix theory to basis theory.
+- **[Systems of Linear Equations](/2-linear-algebra/systems-of-linear-equations/)**: The solution space of a homogeneous system is a subspace whose dimension is determined by rank-nullity.
 :::
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
@@ -472,7 +472,7 @@ Theory](/15-graduate-representation-theory/1_representation-theory-of-finite-gro
 
 ## Related in this track
 
-- [Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)
-- [Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/)
-- [Matrices](/2-linear-algebra/3_matrices/)
-- [Problem Set](/2-linear-algebra/9_problem-set/)
+- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)
+- [Inner Product Spaces](/2-linear-algebra/inner-product-spaces/)
+- [Matrices](/2-linear-algebra/matrices/)
+- [Problem Set](/2-linear-algebra/problem-set/)

@@ -13,7 +13,7 @@ description: "Applications: comprehensive educational content notes with precise
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "7_applications", "url": "https://mathematics.wyattau.com/11-functional-analysis/7_applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "7_applications", "url": "https://mathematics.wyattau.com/11-functional-analysis/applications"}]
 }
 </script>
 
@@ -175,9 +175,9 @@ The **kernel** $k(x, y) = \langle k_x, k_y \rangle$ is a positive definite funct
 
 ## Cross-References
 
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)**: Provides the Lax-Milgram theorem and Hahn-Banach extension used to establish existence and uniqueness of weak solutions.
-- **[Compact Operators](/11-functional-analysis/5_compact-operators/)**: The Fredholm alternative for compact operators is applied to solve integral equations arising in physics.
-- **[Weak and Weak* Convergence](/11-functional-analysis/6_weak-and-weak-convergence/)**: Weak compactness is essential for extracting convergent subsequences in the calculus of variations and PDE theory.
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**: Provides the Lax-Milgram theorem and Hahn-Banach extension used to establish existence and uniqueness of weak solutions.
+- **[Compact Operators](/11-functional-analysis/compact-operators/)**: The Fredholm alternative for compact operators is applied to solve integral equations arising in physics.
+- **[Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/)**: Weak compactness is essential for extracting convergent subsequences in the calculus of variations and PDE theory.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -203,7 +203,7 @@ In the direct method of calculus of variations, one needs a minimizing sequence,
 
 ## Related in this track
 
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
-- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)
+- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)

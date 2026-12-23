@@ -14,7 +14,7 @@ description: "The is the splitting of atomic energy levels by an external electr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -149,7 +149,7 @@ $2P_{3/2}$ lies slightly higher.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -274,7 +274,7 @@ The first factor is a CG coefficient (containing all angular dependence) and the
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -367,7 +367,7 @@ theoretical justification for photoelectron spectroscopy interpretation.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -449,7 +449,7 @@ deuteron, $a_s \approx 5.4$ fm).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -555,7 +555,7 @@ due to the **Lamb shift** ($\sim 1$ GHz, arising from vacuum fluctuations).
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -634,7 +634,7 @@ For $d = 1\,\mu$m: $F/A \approx 1.3 \times 10^{-3}$ Pa. This force has been meas
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -721,7 +721,7 @@ because the quantum information is unusable without the classical bits.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -818,7 +818,7 @@ applications in optimisation, cryptanalysis, and amplitude amplification.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -862,7 +862,7 @@ applications in optimisation, cryptanalysis, and amplitude amplification.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -893,7 +893,7 @@ applications in optimisation, cryptanalysis, and amplitude amplification.
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/18_quantum-mechanics-ii"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "18_quantum Mechanics Ii", "url": "https://physics.wyattau.com/5-quantum-mechanics/quantum-mechanics-ii"}]
 }
 </script>
 
@@ -903,8 +903,8 @@ applications in optimisation, cryptanalysis, and amplitude amplification.
 
 | Topic                               | Link                                                                      |
 | ----------------------------------- | ------------------------------------------------------------------------- |
-| Quantum Mechanics I (Prerequisites) | [View](/5-quantum-mechanics/16_flashcards-quantum-mechanics/)                        |
-| Solid State Physics                 | [View](/6-solid-state-physics/17_practice-solid-state-physics/)                      |
+| Quantum Mechanics I (Prerequisites) | [View](/5-quantum-mechanics/flashcards-quantum-mechanics/)                        |
+| Solid State Physics                 | [View](/6-solid-state-physics/practice-solid-state-physics/)                      |
 | Particle Physics and Cosmology      | [View](https://alevel.wyattau.com/physics/nuclear-and-particle/particle-physics/)           |
 | Electromagnetism                    | [View](https://alevel.wyattau.com/physics/diagnostics/diag-electromagnetism-unification/)                         |
 | MIT 8.05 Quantum Physics II         | [View](https://ocw.mit.edu/courses/8-05-quantum-physics-ii-fall-2013/)    |
@@ -945,14 +945,14 @@ Perturbation theory is like adding small corrections to a solution you already k
 
 | Topic               | Link                                               |
 | ------------------- | -------------------------------------------------- |
-| Quantum Mechanics I | [View](/5-quantum-mechanics/16_flashcards-quantum-mechanics/) |
+| Quantum Mechanics I | [View](/5-quantum-mechanics/flashcards-quantum-mechanics/) |
 | Thermodynamics      | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)    |
 
 </div>
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

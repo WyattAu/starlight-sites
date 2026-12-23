@@ -12,7 +12,7 @@ description: "The calculus of variations: the fundamental lemma, the brachistoch
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "18 Calculus Of Variations", "url": "https://physics.wyattau.com/1-classical-mechanics/18_calculus-of-variations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "18 Calculus Of Variations", "url": "https://physics.wyattau.com/1-classical-mechanics/calculus-of-variations"}]
 }
 </script>
 
@@ -500,12 +500,12 @@ The trap on this block is reading stationarity as selection: the Euler-Lagrange 
 
 ## Cross-References
 
-- **[Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)**: Hamilton's principle is this chapter's machine applied to $L = T - V$; §3.2's Ponder on the lemma is retired here.
-- **[Noether's Theorem and Conservation Laws](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/)**: Every continuous symmetry of the action integrand is a conserved quantity.
-- **[Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)**: Lagrange multipliers for the catenary's fixed-length constraint.
+- **[Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)**: Hamilton's principle is this chapter's machine applied to $L = T - V$; §3.2's Ponder on the lemma is retired here.
+- **[Noether's Theorem and Conservation Laws](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/)**: Every continuous symmetry of the action integrand is a conserved quantity.
+- **[Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)**: Lagrange multipliers for the catenary's fixed-length constraint.
 
 ## Related in this track
 
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/)
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)

@@ -13,7 +13,7 @@ description: "Inner product spaces and Hilbert spaces with every structural theo
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "2_inner Product Spaces And Hilbert Spaces", "url": "https://mathematics.wyattau.com/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "2_inner Product Spaces And Hilbert Spaces", "url": "https://mathematics.wyattau.com/11-functional-analysis/inner-product-spaces-and-hilbert-spaces"}]
 }
 </script>
 
@@ -302,9 +302,9 @@ product.
 
 ## Cross-References
 
-- **[Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/)**: Provides the general framework of normed vector spaces that inner product spaces specialise with additional geometric structure.
-- **[Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)**: Develops the theory of continuous linear maps on Hilbert spaces, where the adjoint operator plays a central role.
-- **[Compact Operators](/11-functional-analysis/5_compact-operators/)**: Uses the spectral theorem for compact self-adjoint operators on Hilbert spaces to decompose operators via orthonormal bases.
+- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**: Provides the general framework of normed vector spaces that inner product spaces specialise with additional geometric structure.
+- **[Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)**: Develops the theory of continuous linear maps on Hilbert spaces, where the adjoint operator plays a central role.
+- **[Compact Operators](/11-functional-analysis/compact-operators/)**: Uses the spectral theorem for compact self-adjoint operators on Hilbert spaces to decompose operators via orthonormal bases.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -356,7 +356,7 @@ and $g$ is constant. Hence $M^\perp$ is the 1-dimensional space of constant func
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
+- [Applications](/11-functional-analysis/applications/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)

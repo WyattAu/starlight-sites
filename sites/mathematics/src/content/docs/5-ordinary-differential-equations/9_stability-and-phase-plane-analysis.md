@@ -13,7 +13,7 @@ description: "Stability and Phase Plane Analysis: comprehensive educational cont
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "9_stability And Phase Plane Analysis", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/9_stability-and-phase-plane-analysis"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "9_stability And Phase Plane Analysis", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/stability-and-phase-plane-analysis"}]
 }
 </script>
 
@@ -190,10 +190,10 @@ The phase plane is the coordinate space $(x, y)$, while the phase portrait is th
 
 ## Cross-References
 
-- **[Systems of ODEs](/5-ordinary-differential-equations/4_systems-of-odes/)**: The eigenvalue analysis of the Jacobian matrix used here is developed systematically in the systems of ODEs chapter.
-- **[Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)**: Stability analysis applies to the autonomous nonlinear systems classified in the introduction.
-- **[First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)**: Phase plane methods reduce systems to qualitative analysis when first-order methods like separation of variables are unavailable.
-- **[Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)**: The Jacobian matrix and its eigenvalues, computed using partial derivatives, determine local stability.
+- **[Systems of ODEs](/5-ordinary-differential-equations/systems-of-odes/)**: The eigenvalue analysis of the Jacobian matrix used here is developed systematically in the systems of ODEs chapter.
+- **[Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)**: Stability analysis applies to the autonomous nonlinear systems classified in the introduction.
+- **[First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)**: Phase plane methods reduce systems to qualitative analysis when first-order methods like separation of variables are unavailable.
+- **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: The Jacobian matrix and its eigenvalues, computed using partial derivatives, determine local stability.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -202,7 +202,7 @@ The phase plane is the coordinate space $(x, y)$, while the phase portrait is th
 
 ## Related in this track
 
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)

@@ -13,7 +13,7 @@ description: "In the classical (dilute) limit, both Fermi-Dirac and Bose-Einstei
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "7_classical Limit And The Maxwell Boltzmann Distribution", "url": "https://physics.wyattau.com/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "7_classical Limit And The Maxwell Boltzmann Distribution", "url": "https://physics.wyattau.com/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution"}]
 }
 </script>
 
@@ -240,7 +240,7 @@ The Maxwell-Boltzmann distribution fails when quantum effects become significant
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "7_classical Limit And The Maxwell Boltzmann Distribution", "url": "https://physics.wyattau.com/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "7_classical Limit And The Maxwell Boltzmann Distribution", "url": "https://physics.wyattau.com/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution"}]
 }
 </script>
 
@@ -298,9 +298,9 @@ is relative motion.
 
 ## Cross-References
 
-- **[Quantum Statistics in Detail](/2-thermal-physics/15_quantum-statistics-in-detail/)**: The Maxwell-Boltzmann distribution is the high-temperature limit of the Fermi-Dirac and Bose-Einstein distributions derived in this chapter.
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: The partition function approach to statistical mechanics reduces to the classical result when the thermal wavelength is small.
-- **[The Grand Canonical Ensemble](/2-thermal-physics/3_the-grand-canonical-ensemble/)**: The classical limit simplifies the grand partition function to recover the Maxwell-Boltzmann ideal gas.
+- **[Quantum Statistics in Detail](/2-thermal-physics/quantum-statistics-in-detail/)**: The Maxwell-Boltzmann distribution is the high-temperature limit of the Fermi-Dirac and Bose-Einstein distributions derived in this chapter.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The partition function approach to statistical mechanics reduces to the classical result when the thermal wavelength is small.
+- **[The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/)**: The classical limit simplifies the grand partition function to recover the Maxwell-Boltzmann ideal gas.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -309,7 +309,7 @@ is relative motion.
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
-- [Fluctuation-Dissipation Theorem](/2-thermal-physics/13_fluctuation-dissipation-theorem/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)
+- [Fluctuation-Dissipation Theorem](/2-thermal-physics/fluctuation-dissipation-theorem/)

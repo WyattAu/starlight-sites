@@ -12,7 +12,7 @@ description: "The separation hierarchy from T0 to T6, every implication proved: 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "8_separation Axioms", "url": "https://mathematics.wyattau.com/9-topology/8_separation-axioms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "8_separation Axioms", "url": "https://mathematics.wyattau.com/9-topology/separation-axioms"}]
 }
 </script>
 
@@ -411,9 +411,9 @@ A $T_1$ space need not be $T_2$. The cofinite topology on an infinite set is $T_
 
 ## Cross-References
 
-- **[Metric Spaces](/9-topology/7_metric-spaces/)**: Every metric space satisfies all separation axioms (T6), providing a concrete class of well-separated spaces.
-- **[Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)**: Separation axioms formalise how well points and closed sets can be separated by open sets.
-- **[Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/)**: Compact Hausdorff spaces are normal, which is essential for proving results about covering spaces and quotient maps.
+- **[Metric Spaces](/9-topology/metric-spaces/)**: Every metric space satisfies all separation axioms (T6), providing a concrete class of well-separated spaces.
+- **[Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)**: Separation axioms formalise how well points and closed sets can be separated by open sets.
+- **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)**: Compact Hausdorff spaces are normal, which is essential for proving results about covering spaces and quotient maps.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -422,7 +422,7 @@ A $T_1$ space need not be $T_2$. The cofinite topology on an infinite set is $T_
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)

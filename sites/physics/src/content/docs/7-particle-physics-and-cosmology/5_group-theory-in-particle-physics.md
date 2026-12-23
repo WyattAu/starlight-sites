@@ -13,7 +13,7 @@ description: "The strong interaction is governed by the gauge group . The eight 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "5_group Theory In Particle Physics", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "5_group Theory In Particle Physics", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/group-theory-in-particle-physics"}]
 }
 </script>
 
@@ -248,10 +248,10 @@ All observable hadrons are colour singlets (colour-neutral). This is a consequen
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: The gauge group SU(3) x SU(2) x U(1) organises the fundamental particles and their interactions.
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: Gauge invariance under the Standard Model group determines the conserved quantum numbers of particles.
-- **[The Higgs Mechanism](/7-particle-physics-and-cosmology/4_the-higgs-mechanism/)**: The electroweak symmetry breaking pattern is determined by the SU(2) x U(1) group structure.
-- **[Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/)**: The beta functions of the gauge couplings depend on the group-theoretic factors of SU(3), SU(2), and U(1).
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: The gauge group SU(3) x SU(2) x U(1) organises the fundamental particles and their interactions.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: Gauge invariance under the Standard Model group determines the conserved quantum numbers of particles.
+- **[The Higgs Mechanism](/7-particle-physics-and-cosmology/the-higgs-mechanism/)**: The electroweak symmetry breaking pattern is determined by the SU(2) x U(1) group structure.
+- **[Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/)**: The beta functions of the gauge couplings depend on the group-theoretic factors of SU(3), SU(2), and U(1).
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
@@ -259,7 +259,7 @@ All observable hadrons are colour singlets (colour-neutral). This is a consequen
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)

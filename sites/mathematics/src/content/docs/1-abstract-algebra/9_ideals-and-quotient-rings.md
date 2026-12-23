@@ -13,7 +13,7 @@ description: 'Ideals and Quotient Rings: comprehensive educational content notes
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "9_ideals And Quotient Rings", "url": "https://mathematics.wyattau.com/1-abstract-algebra/9_ideals-and-quotient-rings"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "9_ideals And Quotient Rings", "url": "https://mathematics.wyattau.com/1-abstract-algebra/ideals-and-quotient-rings"}]
 }
 </script>
 
@@ -159,16 +159,16 @@ Prime ideals are the ring-theoretic analogue of prime numbers: $I$ is prime if $
 
 ## Cross-References
 
-- **[Rings](/1-abstract-algebra/8_rings/)**: Rings provide the ambient structure in which ideals and quotient rings are defined.
-- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems/)**: The kernel of a ring homomorphism is always an ideal, enabling the ring isomorphism theorem.
-- **[Field Theory](/1-abstract-algebra/12_field-theory/)**: Quotienting a polynomial ring by an irreducible ideal produces a field extension.
+- **[Rings](/1-abstract-algebra/rings/)**: Rings provide the ambient structure in which ideals and quotient rings are defined.
+- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/homomorphisms-and-isomorphism-theorems/)**: The kernel of a ring homomorphism is always an ideal, enabling the ring isomorphism theorem.
+- **[Field Theory](/1-abstract-algebra/field-theory/)**: Quotienting a polynomial ring by an irreducible ideal produces a field extension.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

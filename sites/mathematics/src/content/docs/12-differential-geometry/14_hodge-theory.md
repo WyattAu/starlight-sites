@@ -11,7 +11,7 @@ description: "Hodge theory: the Laplacian on differential forms, the Hodge decom
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "14_hodge-theory", "url": "https://mathematics.wyattau.com/12-differential-geometry/14_hodge-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "14_hodge-theory", "url": "https://mathematics.wyattau.com/12-differential-geometry/hodge-theory"}]
 }
 </script>
 
@@ -26,7 +26,7 @@ That turns a topological invariant into a statement about analysis. The dimensio
 of $H^k_{\mathrm{dR}}(M)$ equals the dimension of the space of harmonic $k$-forms,
 which is the eigenspace of a self-adjoint elliptic operator at eigenvalue zero -
 and so everything proved about self-adjoint operators in
-[the fundamental theorems](/11-functional-analysis/4_the-fundamental-theorems/)
+[the fundamental theorems](/11-functional-analysis/the-fundamental-theorems/)
 applies to topology. This is the cleanest instance of a pattern that runs through
 all of geometry: to study topology, build an elliptic operator and compute its
 kernel.
@@ -80,7 +80,7 @@ $\langle d^*\alpha, d\alpha\rangle$ twice with opposite pairing, cancelling. The
 right side is a sum of squared norms. $\blacksquare$
 
 This is where self-adjointness earns its keep, and it is worth comparing with
-[Theorem 1 of the spectral theory page](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/):
+[Theorem 1 of the spectral theory page](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/):
 there, self-adjointness gave real spectrum; here it gives an orthogonal
 decomposition of the form space, which is what the theorem below needs. The
 estimate $\langle\Delta\alpha,\alpha\rangle = \|d\alpha\|^2 + \|d^*\alpha\|^2$
@@ -125,7 +125,7 @@ operator consists of smooth sections; is genuinely deep, and this page uses it
 as a black box. Flagging that is part of stating what has been proved: the
 algebra of the decomposition is elementary, and the regularity theorem is not.
 That theorem is proved in
-**[Elliptic Regularity](/12-differential-geometry/16_elliptic-regularity/)** -
+**[Elliptic Regularity](/12-differential-geometry/elliptic-regularity/)** -
 Weyl's lemma and the difference-quotient interior regularity for Poisson's
 equation.
 
@@ -192,7 +192,7 @@ depends on the metric and $b_k$ does not.
 
 **The circle.** $\mathcal{H}^0 = $ constants, $\mathcal{H}^1 = $ multiples of
 $dx$. So $b_0 = b_1 = 1$, matching $S^1$'s two invariants from
-[algebraic topology](/9-topology/9_introduction-to-algebraic-topology/): one
+[algebraic topology](/9-topology/introduction-to-algebraic-topology/): one
 connected component, one hole.
 
 **The sphere $S^2$.** $\mathcal{H}^0$ and $\mathcal{H}^2$ are one-dimensional
@@ -200,7 +200,7 @@ connected component, one hole.
 $S^2$ has no tunnels. The vanishing is the analytic shadow of simple
 connectedness, and it is the same statement as
 $H^1_{\mathrm{dR}}(S^2) = 0$ from the Mayer–Vietoris computation on
-[the topology page](/9-topology/9_introduction-to-algebraic-topology/).
+[the topology page](/9-topology/introduction-to-algebraic-topology/).
 
 ## 5. What Hodge theory does not do
 
@@ -242,17 +242,17 @@ theory is the repair, and it is a genuinely different subject.
 
 ## Cross-References
 
-- **[De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)**; the quotient that Hodge theory picks representatives for.
-- **[Differential Forms](/12-differential-geometry/4_differential-forms/)**; the exterior derivative and the Hodge star.
-- **[Riemannian Geometry](/12-differential-geometry/5_riemannian-geometry/)**; the metric inducing $*$ and $d^*$.
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)**; self-adjointness and the orthogonal decomposition used in §2.
-- **[Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/)**; $b_k$, Poincaré duality, and the Mayer–Vietoris computation of $H^*(S^2)$ recovered analytically in §4.
-- **[The Gauss–Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/)**; $\chi = \sum(-1)^k \dim\mathcal{H}^k$, the alternating sum of kernel dimensions.
+- **[De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)**; the quotient that Hodge theory picks representatives for.
+- **[Differential Forms](/12-differential-geometry/differential-forms/)**; the exterior derivative and the Hodge star.
+- **[Riemannian Geometry](/12-differential-geometry/riemannian-geometry/)**; the metric inducing $*$ and $d^*$.
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**; self-adjointness and the orthogonal decomposition used in §2.
+- **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)**; $b_k$, Poincaré duality, and the Mayer–Vietoris computation of $H^*(S^2)$ recovered analytically in §4.
+- **[The Gauss–Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)**; $\chi = \sum(-1)^k \dim\mathcal{H}^k$, the alternating sum of kernel dimensions.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/); the same self-adjoint operator theory, with the harmonic oscillator as the model example.
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

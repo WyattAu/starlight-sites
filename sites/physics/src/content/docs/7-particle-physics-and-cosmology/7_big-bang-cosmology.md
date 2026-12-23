@@ -13,7 +13,7 @@ description: "The dynamics of a homogeneous, isotropic universe are described by
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "7_big Bang Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/7_big-bang-cosmology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "7_big Bang Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/big-bang-cosmology"}]
 }
 </script>
 
@@ -561,10 +561,10 @@ A universe with no boundary can be finite or infinite. For example, a closed uni
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: Particle physics determines the conditions during Big Bang nucleosynthesis and the electroweak phase transition.
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: Baryon number conservation and its possible violation are essential for understanding the matter-antimatter asymmetry.
-- **[Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/)**: The running of coupling constants affects the physics of the early universe and primordial nucleosynthesis.
-- **[Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)**: Dark matter halos, the Sachs-Wolfe effect, and topological defects extend the basic cosmological framework.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: Particle physics determines the conditions during Big Bang nucleosynthesis and the electroweak phase transition.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: Baryon number conservation and its possible violation are essential for understanding the matter-antimatter asymmetry.
+- **[Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/)**: The running of coupling constants affects the physics of the early universe and primordial nucleosynthesis.
+- **[Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)**: Dark matter halos, the Sachs-Wolfe effect, and topological defects extend the basic cosmological framework.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -572,7 +572,7 @@ A universe with no boundary can be finite or infinite. For example, a closed uni
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)

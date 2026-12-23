@@ -11,7 +11,7 @@ description: "Baire category, Hahn-Banach, the open mapping theorem, the closed 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "4_the Fundamental Theorems", "url": "https://mathematics.wyattau.com/11-functional-analysis/4_the-fundamental-theorems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "4_the Fundamental Theorems", "url": "https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems"}]
 }
 </script>
 
@@ -158,7 +158,7 @@ $f \leq \|\cdot\|$ on $M$ and $\|f\| = 1$; extend. $\blacksquare$
 **Consequence.** $X^*$ separates points, so ${0}$ is the only vector annihilated
 by every $\varphi \in X^*$. Equivalently, the canonical embedding
 $J : X \to X^{**}$, $Jx(\varphi) = \varphi(x)$, is injective. Recall from
-[Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
+[Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
 that $J$ is an isometry, so it is also a homeomorphism onto its image. For a
 Hilbert space $J$ is *onto* -- that is the Riesz representation theorem. For a
 general Banach space it is onto only for **reflexive** spaces, and the Hahn-Banach
@@ -369,7 +369,7 @@ $\sup_\alpha |\langle T_\alpha x, y\rangle| < \infty$ for all $x, y$ implies
 $\sup_\alpha \|T_\alpha\| < \infty$. Weak convergence is weaker than norm
 convergence at the level of sequences, but for *families* the two notions of
 boundedness coincide on a Banach domain. That contrast is the content of
-[Weak and Weak* Convergence](/11-functional-analysis/6_weak-and-weak-convergence/).
+[Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/).
 
 **Higher derivatives are unbounded, and nowhere-differentiable functions are
 generic.** Let $D^n : C^1[0,1] \to C[0,1]$, $D^n f = f^{(n)}$. With the norm
@@ -516,17 +516,17 @@ complement at all.
 
 ## Cross-References
 
-- **[Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/)** -- completeness, and the fact that finite-dimensional spaces are automatically complete.
-- **[Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)** -- $\mathcal{B}(X,Y)$, operator norm, and the unbounded operators these theorems exclude.
-- **[Compact Operators](/11-functional-analysis/5_compact-operators/)** -- the Fredholm alternative, which uses the bounded inverse theorem.
-- **[Weak and Weak* Convergence](/11-functional-analysis/6_weak-and-weak-convergence/)** -- Banach-Alaoglu, a weak*-compactness statement, and the weak/norm boundedness contrast from uniform boundedness.
-- **[Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)** -- Cauchy sequences and completeness.
-- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems/)** -- quotients, which is what $X/M$ in Problem 8 is.
+- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)** -- completeness, and the fact that finite-dimensional spaces are automatically complete.
+- **[Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)** -- $\mathcal{B}(X,Y)$, operator norm, and the unbounded operators these theorems exclude.
+- **[Compact Operators](/11-functional-analysis/compact-operators/)** -- the Fredholm alternative, which uses the bounded inverse theorem.
+- **[Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/)** -- Banach-Alaoglu, a weak*-compactness statement, and the weak/norm boundedness contrast from uniform boundedness.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)** -- Cauchy sequences and completeness.
+- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/homomorphisms-and-isomorphism-theorems/)** -- quotients, which is what $X/M$ in Problem 8 is.
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
+- [Applications](/11-functional-analysis/applications/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)

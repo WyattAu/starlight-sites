@@ -13,7 +13,7 @@ description: 'A converges if the sequence of partial sums Comprehensive educatio
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "3_series", "url": "https://mathematics.wyattau.com/3-real-analysis/3_series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "3_series", "url": "https://mathematics.wyattau.com/3-real-analysis/series"}]
 }
 </script>
 
@@ -334,10 +334,10 @@ The Riemann rearrangement theorem states that any conditionally convergent serie
 
 ## Cross-References
 
-- **[Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)**: Series convergence is defined through the convergence of partial sums, which are sequences studied in the preceding chapter.
-- **[Sequences and Series of Functions](/3-real-analysis/7_sequences-and-series-of-functions/)**: The convergence tests for numerical series extend to function series through the Weierstrass M-test and uniform convergence.
-- **[Complex Numbers Review](/6-complex-analysis/1_complex-numbers-review/)**: Complex series and power series in the complex plane extend the convergence theory to two dimensions.
-- **[Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)**: Fourier series are infinite series of trigonometric functions whose convergence depends on the tests developed in this chapter.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: Series convergence is defined through the convergence of partial sums, which are sequences studied in the preceding chapter.
+- **[Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/)**: The convergence tests for numerical series extend to function series through the Weierstrass M-test and uniform convergence.
+- **[Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)**: Complex series and power series in the complex plane extend the convergence theory to two dimensions.
+- **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Fourier series are infinite series of trigonometric functions whose convergence depends on the tests developed in this chapter.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
@@ -345,7 +345,7 @@ The Riemann rearrangement theorem states that any conditionally convergent serie
 
 ## Related in this track
 
-- [Continuity](/3-real-analysis/4_continuity/)
-- [Differentiability](/3-real-analysis/5_differentiability/)
-- [Problem Set](/3-real-analysis/8_problem-set/)
-- [Riemann Integration](/3-real-analysis/6_riemann-integration/)
+- [Continuity](/3-real-analysis/continuity/)
+- [Differentiability](/3-real-analysis/differentiability/)
+- [Problem Set](/3-real-analysis/problem-set/)
+- [Riemann Integration](/3-real-analysis/riemann-integration/)

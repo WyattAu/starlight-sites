@@ -13,7 +13,7 @@ description: "Using the Gell-Mann--Nishijima formula, determine the electric cha
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "10_problem Set", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/10_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "10_problem Set", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/problem-set"}]
 }
 </script>
 
@@ -154,10 +154,10 @@ Particle physics seeks the fundamental building blocks of matter and the forces 
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: Problems involving quark content, particle identification, and the CKM matrix draw directly on the particle taxonomy and gauge symmetry structure.
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: Many problems require checking conservation of charge, baryon number, and strangeness using the Gell-Mann-Nishijima formula.
-- **[Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)**: Cosmology problems on dark matter halos, the CMB, and the Hubble constant connect to the Friedmann equations and observational cosmology.
-- **[Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/)**: Problems on the QCD running coupling and unification require understanding beta functions and the renormalisation group.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: Problems involving quark content, particle identification, and the CKM matrix draw directly on the particle taxonomy and gauge symmetry structure.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: Many problems require checking conservation of charge, baryon number, and strangeness using the Gell-Mann-Nishijima formula.
+- **[Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)**: Cosmology problems on dark matter halos, the CMB, and the Hubble constant connect to the Friedmann equations and observational cosmology.
+- **[Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/)**: Problems on the QCD running coupling and unification require understanding beta functions and the renormalisation group.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -172,7 +172,7 @@ Particle physics seeks the fundamental building blocks of matter and the forces 
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)

@@ -13,7 +13,7 @@ description: "A is an equation involving an unknown function and its derivatives
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "1_introduction And Classification", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/1_introduction-and-classification"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "1_introduction And Classification", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/introduction-and-classification"}]
 }
 </script>
 
@@ -152,17 +152,17 @@ Differential equations describe how things change. An ODE relates a function to 
 
 ## Cross-References
 
-- **[First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)**: First-order equations are the building blocks for understanding higher-order ODEs and their classification.
-- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/3_second-order-linear-odes/)**: The harmonic oscillator and other second-order examples illustrate the classification scheme introduced here.
-- **[Introduction to Partial Differential Equations](/5-ordinary-differential-equations/8_introduction-to-partial-differential-equations/)**: The heat, wave, and Laplace equations are canonical PDEs that extend the ODE framework to multiple variables.
-- **[Stability and Phase Plane Analysis](/5-ordinary-differential-equations/9_stability-and-phase-plane-analysis/)**: Classifying ODEs by linearity and homogeneity determines which stability analysis techniques apply.
+- **[First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)**: First-order equations are the building blocks for understanding higher-order ODEs and their classification.
+- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: The harmonic oscillator and other second-order examples illustrate the classification scheme introduced here.
+- **[Introduction to Partial Differential Equations](/5-ordinary-differential-equations/introduction-to-partial-differential-equations/)**: The heat, wave, and Laplace equations are canonical PDEs that extend the ODE framework to multiple variables.
+- **[Stability and Phase Plane Analysis](/5-ordinary-differential-equations/stability-and-phase-plane-analysis/)**: Classifying ODEs by linearity and homogeneity determines which stability analysis techniques apply.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)
-- [Introduction to Partial Differential Equations](/5-ordinary-differential-equations/8_introduction-to-partial-differential-equations/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/)
+- [Introduction to Partial Differential Equations](/5-ordinary-differential-equations/introduction-to-partial-differential-equations/)

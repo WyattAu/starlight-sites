@@ -13,7 +13,7 @@ description: "A is a set together with a binary operation satisfying: Comprehens
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "1_groups", "url": "https://mathematics.wyattau.com/1-abstract-algebra/1_groups"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "1_groups", "url": "https://mathematics.wyattau.com/1-abstract-algebra/groups"}]
 }
 </script>
 
@@ -253,16 +253,16 @@ $n$ And for each divisor There is exactly one such subgroup.
 
 ## Cross-References
 
-- **[Subgroups](/1-abstract-algebra/2_subgroups/)**: Subgroups are subsets of a group that inherit the group structure.
-- **[Lagrange's Theorem](/1-abstract-algebra/3_lagrange-s-theorem/)**: Lagrange's theorem constrains the order of subgroups based on the order of the group.
-- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems/)**: Homomorphisms preserve group structure and lead to the isomorphism theorems.
+- **[Subgroups](/1-abstract-algebra/subgroups/)**: Subgroups are subsets of a group that inherit the group structure.
+- **[Lagrange's Theorem](/1-abstract-algebra/lagrange-s-theorem/)**: Lagrange's theorem constrains the order of subgroups based on the order of the group.
+- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/homomorphisms-and-isomorphism-theorems/)**: Homomorphisms preserve group structure and lead to the isomorphism theorems.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

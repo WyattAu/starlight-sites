@@ -13,7 +13,7 @@ description: "When an electron adiabatically traverses a closed loop in -space, 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "13_topological Insulators And Semimetals", "url": "https://physics.wyattau.com/6-solid-state-physics/13_topological-insulators-and-semimetals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "13_topological Insulators And Semimetals", "url": "https://physics.wyattau.com/6-solid-state-physics/topological-insulators-and-semimetals"}]
 }
 </script>
 
@@ -156,9 +156,9 @@ of the $2m$-th Kramers pair at TRIM point $\Lambda_i$. A product of $-1$ indicat
 
 ## Cross-References
 
-- **[Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/)**: Provides the band theory foundation from which topological invariants are computed, including Berry phase and band inversions.
-- **[Superconductivity](/6-solid-state-physics/7_superconductivity/)**: Proximity-induced superconductivity at the interface with a topological insulator can host Majorana zero modes for topological quantum computation.
-- **[Transport Properties](/6-solid-state-physics/8_transport-properties/)**: The quantized conductance of topological edge states and the chiral anomaly in Weyl semimetals are transport phenomena beyond the Drude model.
+- **[Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/)**: Provides the band theory foundation from which topological invariants are computed, including Berry phase and band inversions.
+- **[Superconductivity](/6-solid-state-physics/superconductivity/)**: Proximity-induced superconductivity at the interface with a topological insulator can host Majorana zero modes for topological quantum computation.
+- **[Transport Properties](/6-solid-state-physics/transport-properties/)**: The quantized conductance of topological edge states and the chiral anomaly in Weyl semimetals are transport phenomena beyond the Drude model.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -171,7 +171,7 @@ Topological insulators are materials that are insulating in the bulk but conduct
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

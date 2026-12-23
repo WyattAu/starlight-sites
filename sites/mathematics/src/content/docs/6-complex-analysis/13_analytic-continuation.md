@@ -13,7 +13,7 @@ description: 'If is analytic on and is analytic on with Comprehensive educationa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "13_analytic Continuation", "url": "https://mathematics.wyattau.com/6-complex-analysis/13_analytic-continuation"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "13_analytic Continuation", "url": "https://mathematics.wyattau.com/6-complex-analysis/analytic-continuation"}]
 }
 </script>
 
@@ -226,9 +226,9 @@ When analytically continuing a function to a larger domain, new singularities ma
 
 ## Cross-References
 
-- **[Taylor and Laurent Series](/6-complex-analysis/7_taylor-and-laurent-series/)**: Power series provide local representations that can be analytically continued to larger domains.
-- **[Liouville's Theorem](/6-complex-analysis/11_liouville-s-theorem-and-the-maximum-modulus-principle/)**: Liouville's theorem characterizes entire functions and is used in proving uniqueness of analytic continuation.
-- **[Complex Functions and Analyticity](/6-complex-analysis/2_complex-functions-and-analyticity/)**: Analyticity is the essential property that enables continuation beyond the original domain.
+- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: Power series provide local representations that can be analytically continued to larger domains.
+- **[Liouville's Theorem](/6-complex-analysis/liouville-s-theorem-and-the-maximum-modulus-principle/)**: Liouville's theorem characterizes entire functions and is used in proving uniqueness of analytic continuation.
+- **[Complex Functions and Analyticity](/6-complex-analysis/complex-functions-and-analyticity/)**: Analyticity is the essential property that enables continuation beyond the original domain.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
@@ -237,7 +237,7 @@ When analytically continuing a function to a larger domain, new singularities ma
 
 ## Related in this track
 
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
-- [Cauchy's Theorem](/6-complex-analysis/5_cauchy-s-theorem/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)
+- [Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/)

@@ -79,7 +79,7 @@ revision and drill practice.
 
 - **[Probability](https://alevel.wyattau.com/maths/statistics/03-probability/)** -- Sample spaces, events, conditional probability,
   addition and multiplication rules, and probability distributions
-- **[Dispersion](https://physics.wyattau.com/4-optics-and-waves/11_dispersion/)** -- Range, interquartile range, variance, standard
+- **[Dispersion](https://physics.wyattau.com/4-optics-and-waves/dispersion/)** -- Range, interquartile range, variance, standard
   deviation, and box-and-whisker plots
 - **[Combinatorics](/maths/compulsory/13_permutations-and-combinations/)** -- Permutations,
   combinations, counting principles, binomial theorem, and probability applications

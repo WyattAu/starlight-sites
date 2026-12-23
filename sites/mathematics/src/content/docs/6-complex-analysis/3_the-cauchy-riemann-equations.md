@@ -13,7 +13,7 @@ description: "The Cauchy-Riemann Equations: comprehensive educational content no
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "3_the Cauchy Riemann Equations", "url": "https://mathematics.wyattau.com/6-complex-analysis/3_the-cauchy-riemann-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "3_the Cauchy Riemann Equations", "url": "https://mathematics.wyattau.com/6-complex-analysis/the-cauchy-riemann-equations"}]
 }
 </script>
 
@@ -187,16 +187,16 @@ The Cauchy-Riemann equations are the complex analogue of requiring a function to
 
 ## Cross-References
 
-- **[Complex Functions and Analyticity](/6-complex-analysis/2_complex-functions-and-analyticity/)**: Analytic functions satisfy the Cauchy-Riemann equations and are infinitely differentiable.
-- **[Complex Integration](/6-complex-analysis/4_complex-integration/)**: Cauchy's integral theorem relies on the Cauchy-Riemann equations for its proof.
-- **[Taylor and Laurent Series](/6-complex-analysis/7_taylor-and-laurent-series/)**: Analytic functions can be represented as power series, which follows from the Cauchy-Riemann equations.
+- **[Complex Functions and Analyticity](/6-complex-analysis/complex-functions-and-analyticity/)**: Analytic functions satisfy the Cauchy-Riemann equations and are infinitely differentiable.
+- **[Complex Integration](/6-complex-analysis/complex-integration/)**: Cauchy's integral theorem relies on the Cauchy-Riemann equations for its proof.
+- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: Analytic functions can be represented as power series, which follows from the Cauchy-Riemann equations.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

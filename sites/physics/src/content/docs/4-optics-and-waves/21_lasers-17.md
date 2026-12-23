@@ -13,7 +13,7 @@ description: "Lasers: comprehensive educational content notes with precise defin
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "21_lasers 17", "url": "https://physics.wyattau.com/4-optics-and-waves/21_lasers-17"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "21_lasers 17", "url": "https://physics.wyattau.com/4-optics-and-waves/lasers-17"}]
 }
 </script>
 
@@ -130,9 +130,9 @@ Lasers produce coherent light through stimulated emission, where an incoming pho
 
 ## Cross-References
 
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/) -- The coherence properties of laser light (temporal and spatial) are central to interferometry and holography applications.
-- [Fourier Optics](/4-optics-and-waves/19_fourier-optics-15/) -- Gaussian beam optics and the Abbe limit relate laser beam quality to diffraction-limited resolution.
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) -- The wave equation and Poynting vector provide the electromagnetic foundation for laser cavity mode analysis.
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/) -- The coherence properties of laser light (temporal and spatial) are central to interferometry and holography applications.
+- [Fourier Optics](/4-optics-and-waves/fourier-optics-15/) -- Gaussian beam optics and the Abbe limit relate laser beam quality to diffraction-limited resolution.
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) -- The wave equation and Poynting vector provide the electromagnetic foundation for laser cavity mode analysis.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
@@ -203,7 +203,7 @@ $\mathcal{R} = \lambda/\delta\lambda = 500/0.0089 \approx 56\,000$.
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

@@ -13,7 +13,7 @@ description: "A system with degrees of freedom can be described by Comprehensive
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "2_generalised Coordinates And Constraints", "url": "https://physics.wyattau.com/1-classical-mechanics/2_generalised-coordinates-and-constraints"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "2_generalised Coordinates And Constraints", "url": "https://physics.wyattau.com/1-classical-mechanics/generalised-coordinates-and-constraints"}]
 }
 </script>
 
@@ -258,15 +258,15 @@ surface (the sphere) is two-dimensional. **4.** Because d'Alembert's principle e
 
 ## Cross-References
 
-- **[Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)**: The Lagrangian formulation uses generalised coordinates to eliminate constraint forces.
-- **[Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)**: The Hamiltonian formalism extends Lagrangian mechanics to phase space representations.
+- **[Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)**: The Lagrangian formulation uses generalised coordinates to eliminate constraint forces.
+- **[Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)**: The Hamiltonian formalism extends Lagrangian mechanics to phase space representations.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
-- [Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)
+- [Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)

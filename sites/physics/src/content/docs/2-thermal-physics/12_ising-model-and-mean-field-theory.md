@@ -13,7 +13,7 @@ description: "The Ising model is the simplest model of interacting spins on a la
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "12_ising Model And Mean Field Theory", "url": "https://physics.wyattau.com/2-thermal-physics/12_ising-model-and-mean-field-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "12_ising Model And Mean Field Theory", "url": "https://physics.wyattau.com/2-thermal-physics/ising-model-and-mean-field-theory"}]
 }
 </script>
 
@@ -305,9 +305,9 @@ classical values.
 
 ## Cross-References
 
-- [Thermodynamic Response Functions](/2-thermal-physics/17_thermodynamic-response-functions/) -- The susceptibility and specific heat divergences near $T_c$ are examples of the response functions analysed in that chapter.
-- [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/) -- The fluctuation-dissipation theorem connects the susceptibility divergence to spin fluctuations near criticality.
-- [The Debye Model of Solids](/2-thermal-physics/16_the-debye-model-of-solids/) -- The lattice dynamics and phonon spectrum of solids provide the microscopic foundation for understanding spin-phonon coupling in magnetic materials.
+- [Thermodynamic Response Functions](/2-thermal-physics/thermodynamic-response-functions/) -- The susceptibility and specific heat divergences near $T_c$ are examples of the response functions analysed in that chapter.
+- [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/) -- The fluctuation-dissipation theorem connects the susceptibility divergence to spin fluctuations near criticality.
+- [The Debye Model of Solids](/2-thermal-physics/the-debye-model-of-solids/) -- The lattice dynamics and phonon spectrum of solids provide the microscopic foundation for understanding spin-phonon coupling in magnetic materials.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -315,7 +315,7 @@ classical values.
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

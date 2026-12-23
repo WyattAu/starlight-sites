@@ -13,7 +13,7 @@ description: 'Normal Subgroups and Quotient Groups: comprehensive educational co
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "4_normal Subgroups And Quotient Groups", "url": "https://mathematics.wyattau.com/1-abstract-algebra/4_normal-subgroups-and-quotient-groups"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "4_normal Subgroups And Quotient Groups", "url": "https://mathematics.wyattau.com/1-abstract-algebra/normal-subgroups-and-quotient-groups"}]
 }
 </script>
 
@@ -157,16 +157,16 @@ The quotient group $G/N$ collapses all elements of $N$ to the identity, creating
 
 ## Cross-References
 
-- **[Lagrange's Theorem](/1-abstract-algebra/3_lagrange-s-theorem/)**: Lagrange's theorem constrains the index of a normal subgroup and the order of the quotient group.
-- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems/)**: The first isomorphism theorem shows that every quotient group arises from a homomorphism.
-- **[Groups](/1-abstract-algebra/1_groups/)**: The group axioms underpin the construction of normal subgroups and quotient groups.
+- **[Lagrange's Theorem](/1-abstract-algebra/lagrange-s-theorem/)**: Lagrange's theorem constrains the index of a normal subgroup and the order of the quotient group.
+- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/homomorphisms-and-isomorphism-theorems/)**: The first isomorphism theorem shows that every quotient group arises from a homomorphism.
+- **[Groups](/1-abstract-algebra/groups/)**: The group axioms underpin the construction of normal subgroups and quotient groups.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

@@ -13,7 +13,7 @@ description: 'An optical fibre consists of a core (refractive index ) surrounded
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "12_optical Fibres", "url": "https://physics.wyattau.com/4-optics-and-waves/12_optical-fibres"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "12_optical Fibres", "url": "https://physics.wyattau.com/4-optics-and-waves/optical-fibres"}]
 }
 </script>
 
@@ -163,9 +163,9 @@ The value $2.405$ is the first zero of $J_0$, which determines the cutoff of the
 
 ## Cross-References
 
-- **[Geometric Optics](/4-optics-and-waves/6_geometric-optics/)**: Total internal reflection and the critical angle derived in geometric optics are the guiding mechanism for light in optical fibres.
-- **[Dispersion](/4-optics-and-waves/11_dispersion/)**: Material and waveguide dispersion limit the data rate in fibre communication by broadening optical pulses.
-- **[Electromagnetic Waves](/4-optics-and-waves/2_electromagnetic-waves/)**: The wave equation and boundary conditions for electromagnetic fields in cylindrical waveguides determine the fibre modes.
+- **[Geometric Optics](/4-optics-and-waves/geometric-optics/)**: Total internal reflection and the critical angle derived in geometric optics are the guiding mechanism for light in optical fibres.
+- **[Dispersion](/4-optics-and-waves/dispersion/)**: Material and waveguide dispersion limit the data rate in fibre communication by broadening optical pulses.
+- **[Electromagnetic Waves](/4-optics-and-waves/electromagnetic-waves/)**: The wave equation and boundary conditions for electromagnetic fields in cylindrical waveguides determine the fibre modes.
 
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
 
@@ -175,7 +175,7 @@ Optical fibers guide light through total internal reflection, trapping it in a c
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

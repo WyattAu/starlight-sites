@@ -13,7 +13,7 @@ description: "Scattering theory: partial wave analysis, phase shifts and the sca
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "13_scattering Theory", "url": "https://physics.wyattau.com/5-quantum-mechanics/13_scattering-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "13_scattering Theory", "url": "https://physics.wyattau.com/5-quantum-mechanics/scattering-theory"}]
 }
 </script>
 
@@ -370,13 +370,13 @@ it is long-ranged, and the amplitude has to be treated separately.
 ## Interleaving problems
 
 Mix these with [one-dimensional
-problems](/5-quantum-mechanics/5_one-dimensional-problems/), [angular
-momentum](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/),
+problems](/5-quantum-mechanics/one-dimensional-problems/), [angular
+momentum](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/),
 [approximation
-methods](/5-quantum-mechanics/8_approximation-methods/), [Symplectic Structure
-and KAM Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/)
+methods](/5-quantum-mechanics/approximation-methods/), [Symplectic Structure
+and KAM Theory](/1-classical-mechanics/symplectic-structure-and-kam-theory/)
 and [Ordinary Differential
-Equations](https://mathematics.wyattau.com/5-ordinary-differential-equations/1_introduction-and-classification/).
+Equations](https://mathematics.wyattau.com/5-ordinary-differential-equations/introduction-and-classification/).
 
 1. (Angular momentum.) Derive the partial wave expansion by expanding a plane
    wave in spherical harmonics and identifying each $l$ term as an incoming and
@@ -401,9 +401,9 @@ Equations](https://mathematics.wyattau.com/5-ordinary-differential-equations/1_i
 
 ## Cross-References
 
-- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for scattering theory and partial wave analysis.
-- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)**: Angular momentum theory provides the partial wave expansion for scattering amplitudes.
-- **[Time-Dependent Perturbation Theory](/5-quantum-mechanics/12_time-dependent-perturbation-theory/)**: Fermi's Golden Rule from time-dependent perturbation theory underlies transition rates in scattering.
+- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: The Schrodinger equation provides the foundation for scattering theory and partial wave analysis.
+- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)**: Angular momentum theory provides the partial wave expansion for scattering amplitudes.
+- **[Time-Dependent Perturbation Theory](/5-quantum-mechanics/time-dependent-perturbation-theory/)**: Fermi's Golden Rule from time-dependent perturbation theory underlies transition rates in scattering.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -412,7 +412,7 @@ Equations](https://mathematics.wyattau.com/5-ordinary-differential-equations/1_i
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

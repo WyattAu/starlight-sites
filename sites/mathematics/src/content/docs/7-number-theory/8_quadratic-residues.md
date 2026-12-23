@@ -94,9 +94,9 @@ Euler: $(-1)^{(p-1)/2} = 1$ iff $p \equiv 1 \pmod 4$.
 
 ## See Also
 
-- [Primitive Roots and Discrete Logarithms](/7-number-theory/7_primitive-roots-and-discrete-logarithms/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Pell's Equation and Diophantine Equations](/7-number-theory/9_sums-of-squares-and-pells-equation/)
+- [Primitive Roots and Discrete Logarithms](/7-number-theory/primitive-roots-and-discrete-logarithms/)
+- [Congruences](/7-number-theory/congruences/)
+- [Pell's Equation and Diophantine Equations](/7-number-theory/sums-of-squares-and-pells-equation/)
 
 ### 8.x A Counting Check
 
@@ -125,7 +125,7 @@ Mod 11 the QRs are ${1, 3, 4, 5, 9}$ and mod 13 they are ${1, 3, 4, 9, 10, 12}$;
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)

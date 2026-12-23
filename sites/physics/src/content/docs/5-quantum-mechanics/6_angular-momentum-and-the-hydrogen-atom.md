@@ -13,7 +13,7 @@ description: "Angular momentum and the hydrogen atom: the angular momentum opera
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "6_angular Momentum And The Hydrogen Atom", "url": "https://physics.wyattau.com/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "6_angular Momentum And The Hydrogen Atom", "url": "https://physics.wyattau.com/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom"}]
 }
 </script>
 
@@ -420,12 +420,12 @@ hydrogen spectrum clean enough to be the standard first example.
 
 ## Interleaving problems
 
-Mix these with the [postulates](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/),
-[operators](/5-quantum-mechanics/4_operators-and-observables/), [one-dimensional
-problems](/5-quantum-mechanics/5_one-dimensional-problems/), [Symplectic
-Structure and KAM Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/),
-[Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/5_eigenvalues-and-eigenvectors/)
-and [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/).
+Mix these with the [postulates](/5-quantum-mechanics/postulates-of-quantum-mechanics/),
+[operators](/5-quantum-mechanics/operators-and-observables/), [one-dimensional
+problems](/5-quantum-mechanics/one-dimensional-problems/), [Symplectic
+Structure and KAM Theory](/1-classical-mechanics/symplectic-structure-and-kam-theory/),
+[Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/eigenvalues-and-eigenvectors/)
+and [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/).
 
 1. (Operators.) Compute $[L_x, L_y]$ from
    $\hat{\mathbf{L}} = \hat{\mathbf{r}} \times \hat{\mathbf{p}}$ using only
@@ -455,9 +455,9 @@ and [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/).
 
 ## Cross-References
 
-- **[Operators and Observables](/5-quantum-mechanics/4_operators-and-observables/)**: Operators represent physical observables and their commutation relations determine the structure of angular momentum.
-- **[Spin](/5-quantum-mechanics/7_spin/)**: Spin is an intrinsic angular momentum that extends the orbital angular momentum formalism.
-- **[Scattering Theory](/5-quantum-mechanics/13_scattering-theory/)**: Scattering theory applies angular momentum techniques to analyze particle collisions.
+- **[Operators and Observables](/5-quantum-mechanics/operators-and-observables/)**: Operators represent physical observables and their commutation relations determine the structure of angular momentum.
+- **[Spin](/5-quantum-mechanics/spin/)**: Spin is an intrinsic angular momentum that extends the orbital angular momentum formalism.
+- **[Scattering Theory](/5-quantum-mechanics/scattering-theory/)**: Scattering theory applies angular momentum techniques to analyze particle collisions.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -582,7 +582,7 @@ once.
 This is the quantum half of Noether's theorem. The classical track proves
 that every continuous symmetry of the action yields a conserved quantity
 ([Noether's
-theorem](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/));
+theorem](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/));
 here the conserved quantity is revealed as the *generator* of the symmetry.
 Translations carry momentum, rotations carry angular momentum, time
 translations carry energy, and Galilean boosts carry the uniform motion of
@@ -838,7 +838,7 @@ The trap is reading the triplet-singlet ordering off classical magnetostatics: t
 
 ## Related in this track
 
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
-- [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/10_identical-particles-and-exchange-symmetry/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)
+- [Identical Particles and Exchange Symmetry](/5-quantum-mechanics/identical-particles-and-exchange-symmetry/)

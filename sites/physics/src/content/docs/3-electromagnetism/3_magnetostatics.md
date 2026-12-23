@@ -13,7 +13,7 @@ description: "The magnetic field due to a steady current in a wire element : Com
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "3_magnetostatics", "url": "https://physics.wyattau.com/3-electromagnetism/3_magnetostatics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "3_magnetostatics", "url": "https://physics.wyattau.com/3-electromagnetism/magnetostatics"}]
 }
 </script>
 
@@ -353,16 +353,16 @@ In linear magnetic materials, $\mathbf{B} = \mu \mathbf{H}$, so they are paralle
 
 ## Cross-References
 
-- **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: Magnetostatics is the time-independent limit of Maxwell's equations, where Faraday's law and the displacement current vanish.
-- **[Electrodynamics](/3-electromagnetism/4_electrodynamics/)**: Electrodynamics extends magnetostatics to include time-varying fields and induction effects.
-- **[Solid State Physics: Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/)**: Magnetic properties of materials arise from electron band structure and exchange interactions.
+- **[Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)**: Magnetostatics is the time-independent limit of Maxwell's equations, where Faraday's law and the displacement current vanish.
+- **[Electrodynamics](/3-electromagnetism/electrodynamics/)**: Electrodynamics extends magnetostatics to include time-varying fields and induction effects.
+- **[Solid State Physics: Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/)**: Magnetic properties of materials arise from electron band structure and exchange interactions.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-- [Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electrodynamics](/3-electromagnetism/electrodynamics/)
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+- [Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)

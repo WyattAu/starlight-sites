@@ -50,22 +50,22 @@ sources:
 
 ## Contents
 
-1. [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
-2. [Reciprocal Lattice](/6-solid-state-physics/2_reciprocal-lattice/)
-3. [Diffraction](/6-solid-state-physics/3_diffraction/)
-4. [Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)
-5. [Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/)
-6. [Semiconductors](/6-solid-state-physics/6_semiconductors/)
-7. [Superconductivity](/6-solid-state-physics/7_superconductivity/)
-8. [Transport Properties](/6-solid-state-physics/8_transport-properties/)
-9. [Defects in Crystals](/6-solid-state-physics/9_defects-in-crystals/)
-10. [Magnetism in Solids](/6-solid-state-physics/10_magnetism-in-solids/)
-11. [Problem Set](/6-solid-state-physics/11_problem-set/)
-12. [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-13. [Topological Insulators and Semimetals](/6-solid-state-physics/13_topological-insulators-and-semimetals/)
-14. [Many-Body Physics in Solids](/6-solid-state-physics/14_many-body-physics-in-solids/)
-15. [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-16. [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
+1. [Crystal Structures](/6-solid-state-physics/crystal-structures/)
+2. [Reciprocal Lattice](/6-solid-state-physics/reciprocal-lattice/)
+3. [Diffraction](/6-solid-state-physics/diffraction/)
+4. [Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)
+5. [Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/)
+6. [Semiconductors](/6-solid-state-physics/semiconductors/)
+7. [Superconductivity](/6-solid-state-physics/superconductivity/)
+8. [Transport Properties](/6-solid-state-physics/transport-properties/)
+9. [Defects in Crystals](/6-solid-state-physics/defects-in-crystals/)
+10. [Magnetism in Solids](/6-solid-state-physics/magnetism-in-solids/)
+11. [Problem Set](/6-solid-state-physics/problem-set/)
+12. [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+13. [Topological Insulators and Semimetals](/6-solid-state-physics/topological-insulators-and-semimetals/)
+14. [Many-Body Physics in Solids](/6-solid-state-physics/many-body-physics-in-solids/)
+15. [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+16. [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
 
 ## Suggested reading order
 
@@ -73,24 +73,24 @@ This track is one of the few whose numbering is its teaching order --
 crystal geometry first, then quantum statistics applied to it, then the
 collective states. Read it straight through, knowing why each stop exists:
 
-1. [Crystal Structures](/6-solid-state-physics/1_crystal-structures/) -- the periodic stage on which everything else happens: lattices and unit cells.
-2. [Reciprocal Lattice](/6-solid-state-physics/2_reciprocal-lattice/) -- the Fourier twin of the lattice: where diffraction peaks and band structure live.
-3. [Diffraction](/6-solid-state-physics/3_diffraction/) -- how crystals are actually seen: Bragg's law falling out of the reciprocal lattice.
-4. [Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/) -- quantised sound: dispersion relations and the heat-capacity story.
-5. [Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/) -- Bloch's theorem and bands: the metal-insulator distinction explained.
-6. [Semiconductors](/6-solid-state-physics/6_semiconductors/) -- doped silicon: the small gap made to work.
-7. [Superconductivity](/6-solid-state-physics/7_superconductivity/) -- the zero-resistance state: BCS pairing and the Meissner effect.
-8. [Transport Properties](/6-solid-state-physics/8_transport-properties/) -- how electrons and phonons carry charge and heat, and how scattering limits them.
-9. [Defects in Crystals](/6-solid-state-physics/9_defects-in-crystals/) -- real crystals are imperfect, and the imperfections do the interesting work.
-10. [Magnetism in Solids](/6-solid-state-physics/10_magnetism-in-solids/) -- exchange and order: track 2's Ising physics living inside a material.
-11. [Problem Set](/6-solid-state-physics/11_problem-set/) -- the checkpoint: the ten chapters above are the working core of the subject.
-12. [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/) -- beyond BCS: unconventional pairing.
-13. [Topological Insulators and Semimetals](/6-solid-state-physics/13_topological-insulators-and-semimetals/) -- band theory's modern sequel: topology protecting surface states.
-14. [Many-Body Physics in Solids](/6-solid-state-physics/14_many-body-physics-in-solids/) -- where the one-electron picture breaks and what replaces it.
-15. [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/) -- the device-relevant quantum physics at greater depth.
-16. [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/) -- the argument carried through to device structures.
+1. [Crystal Structures](/6-solid-state-physics/crystal-structures/) -- the periodic stage on which everything else happens: lattices and unit cells.
+2. [Reciprocal Lattice](/6-solid-state-physics/reciprocal-lattice/) -- the Fourier twin of the lattice: where diffraction peaks and band structure live.
+3. [Diffraction](/6-solid-state-physics/diffraction/) -- how crystals are actually seen: Bragg's law falling out of the reciprocal lattice.
+4. [Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/) -- quantised sound: dispersion relations and the heat-capacity story.
+5. [Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/) -- Bloch's theorem and bands: the metal-insulator distinction explained.
+6. [Semiconductors](/6-solid-state-physics/semiconductors/) -- doped silicon: the small gap made to work.
+7. [Superconductivity](/6-solid-state-physics/superconductivity/) -- the zero-resistance state: BCS pairing and the Meissner effect.
+8. [Transport Properties](/6-solid-state-physics/transport-properties/) -- how electrons and phonons carry charge and heat, and how scattering limits them.
+9. [Defects in Crystals](/6-solid-state-physics/defects-in-crystals/) -- real crystals are imperfect, and the imperfections do the interesting work.
+10. [Magnetism in Solids](/6-solid-state-physics/magnetism-in-solids/) -- exchange and order: track 2's Ising physics living inside a material.
+11. [Problem Set](/6-solid-state-physics/problem-set/) -- the checkpoint: the ten chapters above are the working core of the subject.
+12. [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/) -- beyond BCS: unconventional pairing.
+13. [Topological Insulators and Semimetals](/6-solid-state-physics/topological-insulators-and-semimetals/) -- band theory's modern sequel: topology protecting surface states.
+14. [Many-Body Physics in Solids](/6-solid-state-physics/many-body-physics-in-solids/) -- where the one-electron picture breaks and what replaces it.
+15. [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/) -- the device-relevant quantum physics at greater depth.
+16. [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/) -- the argument carried through to device structures.
 
-The [practice set](/6-solid-state-physics/17_practice-solid-state-physics/) is the spaced-repetition companion to the problem set.
+The [practice set](/6-solid-state-physics/practice-solid-state-physics/) is the spaced-repetition companion to the problem set.
 
 ## What you will be able to do
 

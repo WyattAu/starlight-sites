@@ -13,7 +13,7 @@ description: "The laws of electromagnetism are inherently relativistic. In fact,
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "7_special Relativity And Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism/7_special-relativity-and-electromagnetism"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "7_special Relativity And Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism/special-relativity-and-electromagnetism"}]
 }
 </script>
 
@@ -258,9 +258,9 @@ Special relativity and electromagnetism are two aspects of the same theory. Elec
 
 ## Cross-References
 
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) -- The wave equation and Poynting vector analysis provide the non-relativistic foundation for the covariant field theory developed here.
-- [Potentials and Gauge Transformations](/3-electromagnetism/6_potentials-and-gauge-transformations/) -- The Lorenz gauge condition $\partial_\mu A^\mu = 0$ is the four-vector form of the gauge choice introduced in the potentials chapter.
-- [Radiation from Accelerating Charges](/3-electromagnetism/10_radiation-from-accelerating-charges/) -- The relativistic Larmor formula and Liénard-Wiechert fields extend the dipole radiation analysis to moving charges.
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) -- The wave equation and Poynting vector analysis provide the non-relativistic foundation for the covariant field theory developed here.
+- [Potentials and Gauge Transformations](/3-electromagnetism/potentials-and-gauge-transformations/) -- The Lorenz gauge condition $\partial_\mu A^\mu = 0$ is the four-vector form of the gauge choice introduced in the potentials chapter.
+- [Radiation from Accelerating Charges](/3-electromagnetism/radiation-from-accelerating-charges/) -- The relativistic Larmor formula and Liénard-Wiechert fields extend the dipole radiation analysis to moving charges.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -268,7 +268,7 @@ Special relativity and electromagnetism are two aspects of the same theory. Elec
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-- [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electrodynamics](/3-electromagnetism/electrodynamics/)
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+- [Magnetostatics](/3-electromagnetism/magnetostatics/)

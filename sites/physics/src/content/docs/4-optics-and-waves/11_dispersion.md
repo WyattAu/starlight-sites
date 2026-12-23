@@ -13,7 +13,7 @@ description: 'The refractive index varies with frequency: Comprehensive educatio
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "11_dispersion", "url": "https://physics.wyattau.com/4-optics-and-waves/11_dispersion"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "11_dispersion", "url": "https://physics.wyattau.com/4-optics-and-waves/dispersion"}]
 }
 </script>
 
@@ -195,9 +195,9 @@ The Abbe number $V_d = (n_d - 1)/(n_F - n_C)$ measures how much a material dispe
 
 ## Cross-References
 
-- **[Electromagnetic Waves](/4-optics-and-waves/2_electromagnetic-waves/)**: The dispersion relation $\omega = ck$ in vacuum is modified in dispersive media where the refractive index depends on frequency.
-- **[Optical Fibres](/4-optics-and-waves/12_optical-fibres/)**: Material and waveguide dispersion broaden pulses in fibre communication, limiting the bit rate and requiring dispersion compensation.
-- **[Geometric Optics](/4-optics-and-waves/6_geometric-optics/)**: Chromatic aberration in lenses arises from wavelength-dependent refraction, requiring achromatic doublets for correction.
+- **[Electromagnetic Waves](/4-optics-and-waves/electromagnetic-waves/)**: The dispersion relation $\omega = ck$ in vacuum is modified in dispersive media where the refractive index depends on frequency.
+- **[Optical Fibres](/4-optics-and-waves/optical-fibres/)**: Material and waveguide dispersion broaden pulses in fibre communication, limiting the bit rate and requiring dispersion compensation.
+- **[Geometric Optics](/4-optics-and-waves/geometric-optics/)**: Chromatic aberration in lenses arises from wavelength-dependent refraction, requiring achromatic doublets for correction.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -209,7 +209,7 @@ Dispersion occurs when different frequencies of light travel at different speeds
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

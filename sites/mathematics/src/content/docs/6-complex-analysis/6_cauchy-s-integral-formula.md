@@ -13,7 +13,7 @@ description: "If is analytic on a connected domain Containing a simple closed po
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "6_cauchy S Integral Formula", "url": "https://mathematics.wyattau.com/6-complex-analysis/6_cauchy-s-integral-formula"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "6_cauchy S Integral Formula", "url": "https://mathematics.wyattau.com/6-complex-analysis/cauchy-s-integral-formula"}]
 }
 </script>
 
@@ -163,16 +163,16 @@ Cauchy's integral formula says the value of an analytic function inside a contou
 
 ## Cross-References
 
-- **[Cauchy's Theorem](/6-complex-analysis/5_cauchy-s-theorem/)**: Cauchy's theorem provides the foundation for the integral formula by establishing path independence.
-- **[Taylor and Laurent Series](/6-complex-analysis/7_taylor-and-laurent-series/)**: The integral formula leads to power series representations of analytic functions.
-- **[Liouville's Theorem](/6-complex-analysis/11_liouville-s-theorem-and-the-maximum-modulus-principle/)**: Liouville's theorem follows from Cauchy's estimates and characterizes bounded entire functions.
+- **[Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/)**: Cauchy's theorem provides the foundation for the integral formula by establishing path independence.
+- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: The integral formula leads to power series representations of analytic functions.
+- **[Liouville's Theorem](/6-complex-analysis/liouville-s-theorem-and-the-maximum-modulus-principle/)**: Liouville's theorem follows from Cauchy's estimates and characterizes bounded entire functions.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Theorem](/6-complex-analysis/5_cauchy-s-theorem/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/)

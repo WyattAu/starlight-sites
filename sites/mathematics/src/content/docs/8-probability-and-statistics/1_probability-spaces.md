@@ -225,8 +225,8 @@ theory) where pairwise independence holds and the theorems genuinely fail.
 ## Interleaving problems
 
 Mix these with material from [Measure
-Theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/) and
-[Limit Theorems](/8-probability-and-statistics/4_limit-theorems/).
+Theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/) and
+[Limit Theorems](/8-probability-and-statistics/limit-theorems/).
 
 1. Show that if $\mathcal{F}$ is a sigma-algebra then it is closed under
    countable intersections.
@@ -243,16 +243,16 @@ Theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/) and
 
 ## See Also
 
-- [Random Variables](/8-probability-and-statistics/2_random-variables/) -
+- [Random Variables](/8-probability-and-statistics/random-variables/) -
   measurable functions between probability spaces
-- [Limit Theorems](/8-probability-and-statistics/4_limit-theorems/); where
+- [Limit Theorems](/8-probability-and-statistics/limit-theorems/); where
   countable additivity pays off
-- [Sigma-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/): the measure-theoretic version of this page
+- [Sigma-Algebras and Measurable Spaces](/10-measure-theory/sigma-algebras-and-measurable-spaces/): the measure-theoretic version of this page
 - [How to Use These Notes](/how-to-use/); the method
 
 ## Related in this track
 
-- [Estimation and Hypothesis Testing](/8-probability-and-statistics/7_estimation-and-hypothesis-testing/)
-- [Joint Distributions and Independence](/8-probability-and-statistics/3_joint-distributions-and-independence/)
-- [Limit Theorems](/8-probability-and-statistics/4_limit-theorems/)
-- [Probability and Statistics](/8-probability-and-statistics/6_probability-and-statistics/)
+- [Estimation and Hypothesis Testing](/8-probability-and-statistics/estimation-and-hypothesis-testing/)
+- [Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/)
+- [Limit Theorems](/8-probability-and-statistics/limit-theorems/)
+- [Probability and Statistics](/8-probability-and-statistics/probability-and-statistics/)

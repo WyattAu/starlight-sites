@@ -13,7 +13,7 @@ tags:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "8 Probability And Statistics", "url": "https://mathematics.wyattau.com/8-probability-and-statistics"}, {"name": "2_random Variables", "url": "https://mathematics.wyattau.com/8-probability-and-statistics/2_random-variables"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "8 Probability And Statistics", "url": "https://mathematics.wyattau.com/8-probability-and-statistics"}, {"name": "2_random Variables", "url": "https://mathematics.wyattau.com/8-probability-and-statistics/random-variables"}]
 }
 </script>
 
@@ -50,7 +50,7 @@ preimages of Borel sets must be events. That single requirement is the whole
 definition, and it is not technicality for its own sake -- it is what stops you
 asking probability questions about sets that cannot be measured (recall the
 Vitali set from [Probability
-Spaces](/8-probability-and-statistics/1_probability-spaces/)).
+Spaces](/8-probability-and-statistics/probability-spaces/)).
 
 **Why this matters for what follows.** Everything on this page -- distribution
 functions, densities, moments -- is a statement about the *pushforward* of $P$
@@ -269,9 +269,9 @@ $\mathrm{Var}(aX + b) = a^2 \mathrm{Var}(X)$, not $a \mathrm{Var}(X) + b$. The v
 
 ## Cross-References
 
-- **[Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)**: Probability spaces provide the foundational framework for defining random variables and their distributions.
-- **[Joint Distributions and Independence](/8-probability-and-statistics/3_joint-distributions-and-independence/)**: Joint distributions describe the behavior of multiple random variables simultaneously.
-- **[Limit Theorems](/8-probability-and-statistics/4_limit-theorems/)**: The central limit theorem shows that sums of random variables converge to normal distributions.
+- **[Probability Spaces](/8-probability-and-statistics/probability-spaces/)**: Probability spaces provide the foundational framework for defining random variables and their distributions.
+- **[Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/)**: Joint distributions describe the behavior of multiple random variables simultaneously.
+- **[Limit Theorems](/8-probability-and-statistics/limit-theorems/)**: The central limit theorem shows that sums of random variables converge to normal distributions.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -282,7 +282,7 @@ $\mathrm{Var}(aX + b) = a^2 \mathrm{Var}(X)$, not $a \mathrm{Var}(X) + b$. The v
 
 ## Related in this track
 
-- [Estimation and Hypothesis Testing](/8-probability-and-statistics/7_estimation-and-hypothesis-testing/)
-- [Joint Distributions and Independence](/8-probability-and-statistics/3_joint-distributions-and-independence/)
-- [Limit Theorems](/8-probability-and-statistics/4_limit-theorems/)
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)
+- [Estimation and Hypothesis Testing](/8-probability-and-statistics/estimation-and-hypothesis-testing/)
+- [Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/)
+- [Limit Theorems](/8-probability-and-statistics/limit-theorems/)
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/)

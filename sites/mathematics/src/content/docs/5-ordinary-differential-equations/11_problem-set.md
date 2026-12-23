@@ -13,7 +13,7 @@ description: "Classify the ODE by order, linearity, and homogeneity. Comprehensi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "11_problem Set", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/11_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "11_problem Set", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/problem-set"}]
 }
 </script>
 
@@ -530,12 +530,12 @@ Ordinary differential equations describe how quantities evolve, and each method 
 ## See Also
 
 - [Differential Equations](./)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
 
 ## Related in this track
 
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)

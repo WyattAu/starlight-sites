@@ -13,7 +13,7 @@ description: "When a 2D electron gas (2DEG) is placed in a strong perpendicular 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "16_advanced Semiconductor Physics Continued", "url": "https://physics.wyattau.com/6-solid-state-physics/16_advanced-semiconductor-physics-continued"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "16_advanced Semiconductor Physics Continued", "url": "https://physics.wyattau.com/6-solid-state-physics/advanced-semiconductor-physics-continued"}]
 }
 </script>
 
@@ -198,8 +198,8 @@ The quantum Hall effect reveals that in a strong magnetic field at low temperatu
 
 | Topic                           | Site        | Link                                                                                       |
 | ------------------------------- | ----------- | ------------------------------------------------------------------------------------------ |
-| Solid State Physics (Overview)  | WyattsNotes | [View](/6-solid-state-physics/17_practice-solid-state-physics/)                                       |
-| Quantum Mechanics               | WyattsNotes | [View](/5-quantum-mechanics/16_flashcards-quantum-mechanics/)                                         |
+| Solid State Physics (Overview)  | WyattsNotes | [View](/6-solid-state-physics/practice-solid-state-physics/)                                       |
+| Quantum Mechanics               | WyattsNotes | [View](/5-quantum-mechanics/flashcards-quantum-mechanics/)                                         |
 | Thermal Physics                 | WyattsNotes | [View](https://ib.wyattau.com/physics/flashcards-thermal-physics/)                                           |
 
 </div>
@@ -216,7 +216,7 @@ provides the crystal structure context.
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
-- [Defects in Crystals](/6-solid-state-physics/9_defects-in-crystals/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)
+- [Defects in Crystals](/6-solid-state-physics/defects-in-crystals/)

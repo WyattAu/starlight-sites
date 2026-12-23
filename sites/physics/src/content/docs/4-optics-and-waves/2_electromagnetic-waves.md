@@ -13,7 +13,7 @@ description: "From Maxwell' s equations, the following properties hold for plane
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "2_electromagnetic Waves", "url": "https://physics.wyattau.com/4-optics-and-waves/2_electromagnetic-waves"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "2_electromagnetic Waves", "url": "https://physics.wyattau.com/4-optics-and-waves/electromagnetic-waves"}]
 }
 </script>
 
@@ -302,9 +302,9 @@ m$^{-1}$.
 
 ## Cross-References
 
-- **[Diffraction](/4-optics-and-waves/4_diffraction/)**: Applies the wave nature of electromagnetic radiation to explain bending through apertures, building on the plane wave solutions derived here.
-- **[Polarization](/4-optics-and-waves/5_polarization/)**: Explores the vector nature of the electric field, including linear, circular, and elliptical polarisation states.
-- **[Geometric Optics](/4-optics-and-waves/6_geometric-optics/)**: Takes the high-frequency limit of electromagnetic wave propagation, reducing wave equations to ray tracing.
+- **[Diffraction](/4-optics-and-waves/diffraction/)**: Applies the wave nature of electromagnetic radiation to explain bending through apertures, building on the plane wave solutions derived here.
+- **[Polarization](/4-optics-and-waves/polarization/)**: Explores the vector nature of the electric field, including linear, circular, and elliptical polarisation states.
+- **[Geometric Optics](/4-optics-and-waves/geometric-optics/)**: Takes the high-frequency limit of electromagnetic wave propagation, reducing wave equations to ray tracing.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -329,7 +329,7 @@ The relation $E = cB$ is in SI units, where $E$ is in V/m and $B$ is in tesla. T
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

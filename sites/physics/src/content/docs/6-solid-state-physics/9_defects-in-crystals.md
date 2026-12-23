@@ -13,7 +13,7 @@ description: "- Missing atom at a lattice site. - Extra atom between lattice sit
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "9_defects In Crystals", "url": "https://physics.wyattau.com/6-solid-state-physics/9_defects-in-crystals"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "9_defects In Crystals", "url": "https://physics.wyattau.com/6-solid-state-physics/defects-in-crystals"}]
 }
 </script>
 
@@ -182,9 +182,9 @@ MX is $n_S = N e^{-E_S/(2k_B T)}$, where $E_S$ is the energy to create a cation-
 
 ## Cross-References
 
-- **[Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/)**: Defects introduce localized states within the band gap and modify the electronic structure, affecting conductivity and optical properties.
-- **[Transport Properties](/6-solid-state-physics/8_transport-properties/)**: Defects contribute to electron scattering and residual resistivity, entering Matthiessen's rule as the temperature-independent component.
-- **[Superconductivity](/6-solid-state-physics/7_superconductivity/)**: Defects can pin Abrikosov vortices in Type II superconductors, enhancing the critical current density.
+- **[Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/)**: Defects introduce localized states within the band gap and modify the electronic structure, affecting conductivity and optical properties.
+- **[Transport Properties](/6-solid-state-physics/transport-properties/)**: Defects contribute to electron scattering and residual resistivity, entering Matthiessen's rule as the temperature-independent component.
+- **[Superconductivity](/6-solid-state-physics/superconductivity/)**: Defects can pin Abrikosov vortices in Type II superconductors, enhancing the critical current density.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -212,7 +212,7 @@ The Burgers vector $\mathbf{b}$ describes the magnitude and direction of the lat
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

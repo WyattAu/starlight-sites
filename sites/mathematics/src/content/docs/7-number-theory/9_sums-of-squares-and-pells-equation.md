@@ -103,9 +103,9 @@ the form $4^a(8b + 7)$.
 
 ## See Also
 
-- [Congruences](/7-number-theory/3_congruences/)
-- [Quadratic Residues](/7-number-theory/8_quadratic-residues/)
-- [The Distribution of Primes](/7-number-theory/10_distribution-of-primes/)
+- [Congruences](/7-number-theory/congruences/)
+- [Quadratic Residues](/7-number-theory/quadratic-residues/)
+- [The Distribution of Primes](/7-number-theory/distribution-of-primes/)
 
 $$
 x_k + y_k \sqrt{D} = (x_1 + y_1 \sqrt{D})^k
@@ -122,7 +122,7 @@ For $D = 5$: $\sqrt5 = [2; \overline{4}]$, period 1 (odd), so $(9, 4)$ solves $x
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)

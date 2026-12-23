@@ -64,7 +64,7 @@ $$
 $$
 
 This is the algorithmic heart of Pell's equation
-([Pell's Equation and Sums of Squares](/7-number-theory/9_sums-of-squares-and-pells-equation/)):
+([Pell's Equation and Sums of Squares](/7-number-theory/sums-of-squares-and-pells-equation/)):
 period length parity decides solvability of $x^2 - Dy^2 = \pm 1$, and convergents at period
 boundaries are the solutions.
 
@@ -106,9 +106,9 @@ identity $p_3 q_2 - p_2 q_3 = (-1)^3$.
 
 ## See Also
 
-- [Pell's Equation and Sums of Squares](/7-number-theory/9_sums-of-squares-and-pells-equation/)
-- [The Distribution of Primes](/7-number-theory/10_distribution-of-primes/)
-- [Primitive Roots and Discrete Logarithms](/7-number-theory/7_primitive-roots-and-discrete-logarithms/)
+- [Pell's Equation and Sums of Squares](/7-number-theory/sums-of-squares-and-pells-equation/)
+- [The Distribution of Primes](/7-number-theory/distribution-of-primes/)
+- [Primitive Roots and Discrete Logarithms](/7-number-theory/primitive-roots-and-discrete-logarithms/)
 
 $$
 \left| \alpha - \frac{p_k}{q_k} \right| < \frac{1}{q_k q_{k+1}} \leq \frac{1}{q_k^2}
@@ -126,7 +126,7 @@ long.
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
-- [Fermat, Euler and Wilson Theorems](/7-number-theory/4_fermat-euler-and-wilson-theorems/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)
+- [Fermat, Euler and Wilson Theorems](/7-number-theory/fermat-euler-and-wilson-theorems/)

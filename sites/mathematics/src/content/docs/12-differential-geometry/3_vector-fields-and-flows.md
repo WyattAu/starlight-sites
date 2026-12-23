@@ -13,7 +13,7 @@ description: "Vector fields and flows built on the ODE theorems: maximal integra
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "3_vector Fields And Flows", "url": "https://mathematics.wyattau.com/12-differential-geometry/3_vector-fields-and-flows"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "3_vector Fields And Flows", "url": "https://mathematics.wyattau.com/12-differential-geometry/vector-fields-and-flows"}]
 }
 </script>
 
@@ -309,10 +309,10 @@ The coordinate formula $[X, Y]^i = X^j \partial_j Y^i - Y^j \partial_j X^i$ requ
 
 ## Cross-References
 
-- [Geodesics](/12-differential-geometry/6_geodesics/) -- Geodesics are integral curves of specific vector fields on the tangent bundle, connecting the flow theory here to metric geometry.
-- [Differential Geometry Summary](/12-differential-geometry/10_summary/) -- The summary consolidates the key operators (Lie derivative, exterior derivative) introduced in this chapter.
-- [Group Actions](/1-abstract-algebra/6_group-actions/) -- Lie groups act on manifolds by diffeomorphisms, generalising the group action framework to continuous symmetry.
-- [Key Theorems in Functional Analysis](/11-functional-analysis/9_summary-of-key-theorems/) -- The Hahn-Banach and spectral theorems provide the functional-analytic foundations for studying infinite-dimensional spaces of vector fields.
+- [Geodesics](/12-differential-geometry/geodesics/) -- Geodesics are integral curves of specific vector fields on the tangent bundle, connecting the flow theory here to metric geometry.
+- [Differential Geometry Summary](/12-differential-geometry/summary/) -- The summary consolidates the key operators (Lie derivative, exterior derivative) introduced in this chapter.
+- [Group Actions](/1-abstract-algebra/group-actions/) -- Lie groups act on manifolds by diffeomorphisms, generalising the group action framework to continuous symmetry.
+- [Key Theorems in Functional Analysis](/11-functional-analysis/summary-of-key-theorems/) -- The Hahn-Banach and spectral theorems provide the functional-analytic foundations for studying infinite-dimensional spaces of vector fields.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -321,7 +321,7 @@ The coordinate formula $[X, Y]^i = X^j \partial_j Y^i - Y^j \partial_j X^i$ requ
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

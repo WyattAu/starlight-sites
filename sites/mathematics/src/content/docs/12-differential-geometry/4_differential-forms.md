@@ -13,7 +13,7 @@ description: "The space of -covectors at is , the space of alternating -linear m
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "4_differential Forms", "url": "https://mathematics.wyattau.com/12-differential-geometry/4_differential-forms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "4_differential Forms", "url": "https://mathematics.wyattau.com/12-differential-geometry/differential-forms"}]
 }
 </script>
 
@@ -181,7 +181,7 @@ d(f^*\omega) = f^*(dg) \wedge f^*dy^{i_1} \wedge \cdots = f^*(dg \wedge dy^{i_1}
 $$
 
 Naturality is what makes cohomology functorial; the proof on
-[the de Rham page](/12-differential-geometry/13_de-rham-cohomology/) uses exactly
+[the de Rham page](/12-differential-geometry/de-rham-cohomology/) uses exactly
 this; and it is why the pullback is the *right* map between form spaces: it
 commutes with the operator the cohomology is built from.
 
@@ -336,9 +336,9 @@ The identity $d^2 = 0$ becomes $\nabla \times (\nabla f) = 0$ and $\nabla \cdot 
 
 ## Cross-References
 
-- **[Smooth Manifolds](/12-differential-geometry/1_smooth-manifolds/)**: Differential forms are defined on smooth manifolds and require the smooth structure for their construction.
-- **[Riemannian Geometry](/12-differential-geometry/5_riemannian-geometry/)**: The Hodge star operator on differential forms uses the Riemannian metric to relate $k$-forms to $(n-k)$-forms.
-- **[Curvature](/12-differential-geometry/7_curvature/)**: The curvature tensor can be expressed using differential forms and the exterior derivative.
+- **[Smooth Manifolds](/12-differential-geometry/smooth-manifolds/)**: Differential forms are defined on smooth manifolds and require the smooth structure for their construction.
+- **[Riemannian Geometry](/12-differential-geometry/riemannian-geometry/)**: The Hodge star operator on differential forms uses the Riemannian metric to relate $k$-forms to $(n-k)$-forms.
+- **[Curvature](/12-differential-geometry/curvature/)**: The curvature tensor can be expressed using differential forms and the exterior derivative.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -347,7 +347,7 @@ The identity $d^2 = 0$ becomes $\nabla \times (\nabla f) = 0$ and $\nabla \cdot 
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Elliptic Regularity](/12-differential-geometry/16_elliptic-regularity/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Elliptic Regularity](/12-differential-geometry/elliptic-regularity/)

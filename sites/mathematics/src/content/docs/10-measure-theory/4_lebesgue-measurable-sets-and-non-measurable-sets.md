@@ -13,7 +13,7 @@ description: "Lebesgue measurable sets from Caratheodory's criterion up: Borel r
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "4_lebesgue Measurable Sets And Non Measurable Sets", "url": "https://mathematics.wyattau.com/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "4_lebesgue Measurable Sets And Non Measurable Sets", "url": "https://mathematics.wyattau.com/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets"}]
 }
 </script>
 
@@ -304,9 +304,9 @@ $n$, $m(C) \leq \lim_{n\to\infty} (2/3)^n = 0$. $\blacksquare$
 
 ## Cross-References
 
-- **[Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)**: Provides the construction of Lebesgue measure via outer measures and the Caratheodory criterion used throughout this file.
-- **[Measurable Functions](/10-measure-theory/5_measurable-functions/)**: Defines functions that are compatible with the measurable set structure, forming the basis for Lebesgue integration.
-- **[Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/)**: Uses the decomposition of measures into absolutely continuous and singular parts, concepts rooted in the measurability theory here.
+- **[Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)**: Provides the construction of Lebesgue measure via outer measures and the Caratheodory criterion used throughout this file.
+- **[Measurable Functions](/10-measure-theory/measurable-functions/)**: Defines functions that are compatible with the measurable set structure, forming the basis for Lebesgue integration.
+- **[Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/radon-nikodym-derivative-and-lebesgue-decomposition/)**: Uses the decomposition of measures into absolutely continuous and singular parts, concepts rooted in the measurability theory here.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -332,7 +332,7 @@ Outer measure $m^*$ is subadditive ($m^*(\bigcup A_n) \leq \sum m^*(A_n)$) but n
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)

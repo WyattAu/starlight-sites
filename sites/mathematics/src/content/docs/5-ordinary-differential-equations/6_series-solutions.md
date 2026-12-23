@@ -13,7 +13,7 @@ description: "For an ODE where and are analytic near Substitute the Power series
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "6_series Solutions", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/6_series-solutions"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "6_series Solutions", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/series-solutions"}]
 }
 </script>
 
@@ -188,17 +188,17 @@ Bessel functions of the first kind $J_\nu(x)$ are analytic at $x = 0$, while Bes
 
 ## Cross-References
 
-- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/3_second-order-linear-odes/)**: The power series method extends the characteristic equation approach to variable-coefficient ODEs.
-- **[Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)**: Bessel functions arise logically when solving PDEs in cylindrical coordinates via separation of variables.
-- **[Laplace Transforms](/5-ordinary-differential-equations/5_laplace-transforms/)**: The Laplace transform provides an alternative to series methods for solving ODEs with initial conditions.
-- **[Complex Numbers Review](/6-complex-analysis/1_complex-numbers-review/)**: The Frobenius method involves analysing singularities in the complex plane to determine convergence of series solutions.
+- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: The power series method extends the characteristic equation approach to variable-coefficient ODEs.
+- **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Bessel functions arise logically when solving PDEs in cylindrical coordinates via separation of variables.
+- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform provides an alternative to series methods for solving ODEs with initial conditions.
+- **[Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)**: The Frobenius method involves analysing singularities in the complex plane to determine convergence of series solutions.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)

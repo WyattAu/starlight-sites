@@ -14,7 +14,7 @@ description: "Study notes for Summary of Key Theorems | Mathematics with worked 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "9_summary Of Key Theorems", "url": "https://mathematics.wyattau.com/11-functional-analysis/9_summary-of-key-theorems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "9_summary Of Key Theorems", "url": "https://mathematics.wyattau.com/11-functional-analysis/summary-of-key-theorems"}]
 }
 </script>
 
@@ -219,10 +219,10 @@ operators (Spectral).
 
 ## Cross-References
 
-- [Historical Context of Functional Analysis](/11-functional-analysis/8_historical-context/) -- The historical development of Hilbert spaces and operator theory provides context for the theorems summarised here.
-- [Differential Geometry Summary](/12-differential-geometry/10_summary/) -- The Hodge star operator and de Rham cohomology use the inner-product structure of Hilbert spaces.
-- [Electromagnetic Waves](https://physics.wyattau.com/3-electromagnetism/5_electromagnetic-waves/) -- The spectral theorem underpins the mode decomposition of electromagnetic fields in cavities and waveguides.
-- [Ising Model and Mean-Field Theory](https://physics.wyattau.com/2-thermal-physics/12_ising-model-and-mean-field-theory/) -- Transfer matrix methods use operator theory to compute partition functions in statistical mechanics.
+- [Historical Context of Functional Analysis](/11-functional-analysis/historical-context/) -- The historical development of Hilbert spaces and operator theory provides context for the theorems summarised here.
+- [Differential Geometry Summary](/12-differential-geometry/summary/) -- The Hodge star operator and de Rham cohomology use the inner-product structure of Hilbert spaces.
+- [Electromagnetic Waves](https://physics.wyattau.com/3-electromagnetism/electromagnetic-waves/) -- The spectral theorem underpins the mode decomposition of electromagnetic fields in cavities and waveguides.
+- [Ising Model and Mean-Field Theory](https://physics.wyattau.com/2-thermal-physics/ising-model-and-mean-field-theory/) -- Transfer matrix methods use operator theory to compute partition functions in statistical mechanics.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -238,7 +238,7 @@ operators (Spectral).
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
+- [Applications](/11-functional-analysis/applications/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)

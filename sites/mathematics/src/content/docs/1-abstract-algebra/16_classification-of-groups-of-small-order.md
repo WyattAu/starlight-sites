@@ -13,7 +13,7 @@ description: 'The following table summarizes the classification of groups of sma
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "16_classification Of Groups Of Small Order", "url": "https://mathematics.wyattau.com/1-abstract-algebra/16_classification-of-groups-of-small-order"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "16_classification Of Groups Of Small Order", "url": "https://mathematics.wyattau.com/1-abstract-algebra/classification-of-groups-of-small-order"}]
 }
 </script>
 
@@ -141,16 +141,16 @@ Beyond order 12, the classification continues to grow in complexity:
 
 ## Cross-References
 
-- [The Sylow Theorems](/1-abstract-algebra/7_the-sylow-theorems/) -- Sylow counting arguments are the primary tool for determining the number of groups of each order.
-- [Group Actions](/1-abstract-algebra/6_group-actions/) -- Conjugacy class analysis and semidirect product constructions rely on the group action framework.
-- [Lagrange's Theorem](/1-abstract-algebra/3_lagrange-s-theorem/) -- Lagrange's theorem constrains possible subgroup orders, which is essential for the classification arguments.
+- [The Sylow Theorems](/1-abstract-algebra/the-sylow-theorems/) -- Sylow counting arguments are the primary tool for determining the number of groups of each order.
+- [Group Actions](/1-abstract-algebra/group-actions/) -- Conjugacy class analysis and semidirect product constructions rely on the group action framework.
+- [Lagrange's Theorem](/1-abstract-algebra/lagrange-s-theorem/) -- Lagrange's theorem constrains possible subgroup orders, which is essential for the classification arguments.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
-- [Field Theory](/1-abstract-algebra/12_field-theory/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)
+- [Field Theory](/1-abstract-algebra/field-theory/)

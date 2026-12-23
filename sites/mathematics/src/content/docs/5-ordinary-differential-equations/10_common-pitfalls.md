@@ -13,7 +13,7 @@ description: "Overlaps with the homogeneous solution. For Guessing fails Because
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "10_common Pitfalls", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/10_common-pitfalls"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "10_common Pitfalls", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/common-pitfalls"}]
 }
 </script>
 
@@ -173,10 +173,10 @@ Differential equations are the language of change. Every pitfall in this file re
 
 ## Cross-References
 
-- **[First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)**: Many pitfalls in higher-order ODEs stem from misunderstanding first-order techniques like separation of variables and integrating factors.
-- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/3_second-order-linear-odes/)**: The characteristic equation method and undetermined coefficients are frequent sources of error when overlap with the homogeneous solution occurs.
-- **[Stability and Phase Plane Analysis](/5-ordinary-differential-equations/9_stability-and-phase-plane-analysis/)**: Non-hyperbolic critical points and incorrect linearisation are common mistakes in stability analysis.
-- **[Series Solutions](/5-ordinary-differential-equations/6_series-solutions/)**: Confusing ordinary and regular singular points leads to incorrect application of the Frobenius method.
+- **[First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)**: Many pitfalls in higher-order ODEs stem from misunderstanding first-order techniques like separation of variables and integrating factors.
+- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: The characteristic equation method and undetermined coefficients are frequent sources of error when overlap with the homogeneous solution occurs.
+- **[Stability and Phase Plane Analysis](/5-ordinary-differential-equations/stability-and-phase-plane-analysis/)**: Non-hyperbolic critical points and incorrect linearisation are common mistakes in stability analysis.
+- **[Series Solutions](/5-ordinary-differential-equations/series-solutions/)**: Confusing ordinary and regular singular points leads to incorrect application of the Frobenius method.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -185,7 +185,7 @@ Differential equations are the language of change. Every pitfall in this file re
 
 ## Related in this track
 
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
-- [Introduction to Partial Differential Equations](/5-ordinary-differential-equations/8_introduction-to-partial-differential-equations/)
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)
+- [Introduction to Partial Differential Equations](/5-ordinary-differential-equations/introduction-to-partial-differential-equations/)

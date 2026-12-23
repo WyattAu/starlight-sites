@@ -56,31 +56,31 @@ A smooth manifold is a topological space that locally resembles Euclidean space 
 
 ## Contents
 
-1. [Smooth Manifolds](/12-differential-geometry/1_smooth-manifolds/)
-2. [Tangent Spaces and Tangent Bundles](/12-differential-geometry/2_tangent-spaces-and-tangent-bundles/)
-3. [Vector Fields and Flows](/12-differential-geometry/3_vector-fields-and-flows/)
-4. [Differential Forms](/12-differential-geometry/4_differential-forms/)
-5. [Riemannian Geometry](/12-differential-geometry/5_riemannian-geometry/)
-6. [Geodesics](/12-differential-geometry/6_geodesics/)
-7. [Curvature](/12-differential-geometry/7_curvature/)
-8. [The Gauss-Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/)
-9. [Applications](/12-differential-geometry/9_applications/)
-10. [Summary](/12-differential-geometry/10_summary/)
+1. [Smooth Manifolds](/12-differential-geometry/smooth-manifolds/)
+2. [Tangent Spaces and Tangent Bundles](/12-differential-geometry/tangent-spaces-and-tangent-bundles/)
+3. [Vector Fields and Flows](/12-differential-geometry/vector-fields-and-flows/)
+4. [Differential Forms](/12-differential-geometry/differential-forms/)
+5. [Riemannian Geometry](/12-differential-geometry/riemannian-geometry/)
+6. [Geodesics](/12-differential-geometry/geodesics/)
+7. [Curvature](/12-differential-geometry/curvature/)
+8. [The Gauss-Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)
+9. [Applications](/12-differential-geometry/applications/)
+10. [Summary](/12-differential-geometry/summary/)
 
 ### Extensions: forms meet topology
 
 Two graduate-level pages extend the track into algebraic topology, and both
 depend only on items 4 and 5 above.
 
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/); closed
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/); closed
   forms modulo exact forms. The exterior derivative satisfies $d^2 = 0$, so
   Stokes' theorem has a converse-shaped consequence: on a manifold with holes,
   some closed forms are not exact, and the obstruction is the topology.
-- [Hodge Theory](/12-differential-geometry/14_hodge-theory/); every de Rham
+- [Hodge Theory](/12-differential-geometry/hodge-theory/); every de Rham
   class has a unique harmonic representative, so the Betti numbers are the
   dimensions of kernels of an elliptic operator and topology becomes computable
   by PDE.
-- [Kähler Manifolds and Calabi–Yau](/12-differential-geometry/15_kahler-manifolds-and-calabi-yau/) -
+- [Kähler Manifolds and Calabi–Yau](/12-differential-geometry/kahler-manifolds-and-calabi-yau/) -
   where complex structure, metric and symplectic form agree; the Hodge numbers
   $h^{p,q}$ appear, and Yau's theorem produces Ricci-flat metrics, the
   Calabi–Yau condition.

@@ -13,7 +13,7 @@ description: "Quantum Statistics in Detail: comprehensive educational content no
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "15_quantum Statistics In Detail", "url": "https://physics.wyattau.com/2-thermal-physics/15_quantum-statistics-in-detail"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "15_quantum Statistics In Detail", "url": "https://physics.wyattau.com/2-thermal-physics/quantum-statistics-in-detail"}]
 }
 </script>
 
@@ -321,9 +321,9 @@ Nobel 1983.)
 
 ## Cross-References
 
-- **[Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)**: The Maxwell-Boltzmann distribution emerges as the high-temperature limit of both quantum distributions derived here.
-- **[Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)**: BEC is the macroscopic occupation of the ground state predicted by Bose-Einstein statistics at low temperatures.
-- **[Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)**: The Fermi-Dirac distribution is applied to electrons in metals, giving the linear specific heat and Fermi surface.
+- **[Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)**: The Maxwell-Boltzmann distribution emerges as the high-temperature limit of both quantum distributions derived here.
+- **[Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)**: BEC is the macroscopic occupation of the ground state predicted by Bose-Einstein statistics at low temperatures.
+- **[Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)**: The Fermi-Dirac distribution is applied to electrons in metals, giving the linear specific heat and Fermi surface.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -332,7 +332,7 @@ Nobel 1983.)
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

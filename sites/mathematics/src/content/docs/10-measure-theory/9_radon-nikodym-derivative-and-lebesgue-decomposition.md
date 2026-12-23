@@ -13,7 +13,7 @@ description: "A measure is with respect to (written ) if Comprehensive education
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "9_radon Nikodym Derivative And Lebesgue Decomposition", "url": "https://mathematics.wyattau.com/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "9_radon Nikodym Derivative And Lebesgue Decomposition", "url": "https://mathematics.wyattau.com/10-measure-theory/radon-nikodym-derivative-and-lebesgue-decomposition"}]
 }
 </script>
 
@@ -248,9 +248,9 @@ $\nu = m + \delta_0$ with $m \ll m$ and $\delta_0 \perp m$. $\blacksquare$
 
 ## Cross-References
 
-- **[Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)**: Constructs the Lebesgue measure that serves as the reference measure for the Radon-Nikodym derivative.
-- **[Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)**: Establishes the $\sigma$-algebra of measurable sets needed for the decomposition of measures.
-- **[Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)**: Product measures and integration techniques used in applications of the Radon-Nikodym derivative.
+- **[Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)**: Constructs the Lebesgue measure that serves as the reference measure for the Radon-Nikodym derivative.
+- **[Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)**: Establishes the $\sigma$-algebra of measurable sets needed for the decomposition of measures.
+- **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**: Product measures and integration techniques used in applications of the Radon-Nikodym derivative.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -276,7 +276,7 @@ The function $f = d\nu/d\mu$ is determined $\mu$-almost everywhere, not pointwis
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)

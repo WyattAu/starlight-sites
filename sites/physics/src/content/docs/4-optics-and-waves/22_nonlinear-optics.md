@@ -13,7 +13,7 @@ description: "When the electric field is strong (e.g., laser), the polarisation 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "22_nonlinear Optics", "url": "https://physics.wyattau.com/4-optics-and-waves/22_nonlinear-optics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "22_nonlinear Optics", "url": "https://physics.wyattau.com/4-optics-and-waves/nonlinear-optics"}]
 }
 </script>
 
@@ -159,9 +159,9 @@ Linear optics assumes the medium's response is proportional to the applied field
 
 ## Cross-References
 
-- [Lasers](/4-optics-and-waves/9_lasers/) -- High-intensity laser light is the primary driver of nonlinear optical effects; mode-locked lasers produce the peak powers needed for SHG and Kerr lensing.
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/) -- Phase matching in nonlinear crystals requires coherence between the fundamental and harmonic fields.
-- [Fourier Optics](/4-optics-and-waves/19_fourier-optics-15/) -- Spatial filtering and beam propagation in nonlinear media use the Fourier transform relationship between near and far fields.
+- [Lasers](/4-optics-and-waves/lasers/) -- High-intensity laser light is the primary driver of nonlinear optical effects; mode-locked lasers produce the peak powers needed for SHG and Kerr lensing.
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/) -- Phase matching in nonlinear crystals requires coherence between the fundamental and harmonic fields.
+- [Fourier Optics](/4-optics-and-waves/fourier-optics-15/) -- Spatial filtering and beam propagation in nonlinear media use the Fourier transform relationship between near and far fields.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -170,7 +170,7 @@ Linear optics assumes the medium's response is proportional to the applied field
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

@@ -12,7 +12,7 @@ description: 'Metric Spaces: comprehensive educational content notes with precis
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "7_metric Spaces", "url": "https://mathematics.wyattau.com/9-topology/7_metric-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "7_metric Spaces", "url": "https://mathematics.wyattau.com/9-topology/metric-spaces"}]
 }
 </script>
 
@@ -173,10 +173,10 @@ The Banach fixed-point theorem requires $d(f(x), f(y)) \leq c \cdot d(x, y)$ for
 
 ## Cross-References
 
-- **[Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)**: The metric topology induces open and closed sets whose properties are studied using closure and interior operations.
-- **[Separation Axioms](/9-topology/8_separation-axioms/)**: Every metric space is Hausdorff and normal, placing it high in the separation axiom hierarchy.
-- **[Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)**: Convergence of sequences in metric spaces generalises the real-number convergence studied in analysis.
-- **[Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/)**: Completeness and compactness of metric spaces are prerequisites for understanding covering spaces and fundamental groups.
+- **[Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)**: The metric topology induces open and closed sets whose properties are studied using closure and interior operations.
+- **[Separation Axioms](/9-topology/separation-axioms/)**: Every metric space is Hausdorff and normal, placing it high in the separation axiom hierarchy.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: Convergence of sequences in metric spaces generalises the real-number convergence studied in analysis.
+- **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)**: Completeness and compactness of metric spaces are prerequisites for understanding covering spaces and fundamental groups.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -185,7 +185,7 @@ The Banach fixed-point theorem requires $d(f(x), f(y)) \leq c \cdot d(x, y)$ for
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)

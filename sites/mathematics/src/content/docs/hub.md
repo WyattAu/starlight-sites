@@ -148,27 +148,27 @@ Abstract algebra studies algebraic structures, groups, rings, fields, and their 
 
 ### Core Topics
 
-- [Groups](/1-abstract-algebra/1_groups/), definition, examples, and basic properties
-- [Subgroups](/1-abstract-algebra/2_subgroups/), criteria for subgroups and lattice of subgroups
-- [Lagrange's Theorem](/1-abstract-algebra/3_lagrange-s-theorem/), the order of a subgroup divides the order of the group
-- [Normal Subgroups and Quotient Groups](/1-abstract-algebra/4_normal-subgroups-and-quotient-groups/), when subgroups are "invisible" to the group structure
-- [Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems/), the structural maps between groups
-- [Group Actions](/1-abstract-algebra/6_group-actions/), how groups act on sets: orbits, stabilisers, and Burnside's lemma
-- [The Sylow Theorems](/1-abstract-algebra/7_the-sylow-theorems/), existence and conjugacy of p-subgroups
-- [Rings](/1-abstract-algebra/8_rings/), ring axioms, ideals, and ring homomorphisms
-- [Ideals and Quotient Rings](/1-abstract-algebra/9_ideals-and-quotient-rings/), building new rings from old
-- [Polynomial Rings](/1-abstract-algebra/10_polynomial-rings/), Euclidean algorithm and factorisation
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/), the hierarchy of ring types
-- [Field Theory](/1-abstract-algebra/12_field-theory/), field extensions and algebraic numbers
-- [Galois Theory Fundamentals](/1-abstract-algebra/13_galois-theory-fundamentals/), the connection between field extensions and group theory
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
+- [Groups](/1-abstract-algebra/groups/), definition, examples, and basic properties
+- [Subgroups](/1-abstract-algebra/subgroups/), criteria for subgroups and lattice of subgroups
+- [Lagrange's Theorem](/1-abstract-algebra/lagrange-s-theorem/), the order of a subgroup divides the order of the group
+- [Normal Subgroups and Quotient Groups](/1-abstract-algebra/normal-subgroups-and-quotient-groups/), when subgroups are "invisible" to the group structure
+- [Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/homomorphisms-and-isomorphism-theorems/), the structural maps between groups
+- [Group Actions](/1-abstract-algebra/group-actions/), how groups act on sets: orbits, stabilisers, and Burnside's lemma
+- [The Sylow Theorems](/1-abstract-algebra/the-sylow-theorems/), existence and conjugacy of p-subgroups
+- [Rings](/1-abstract-algebra/rings/), ring axioms, ideals, and ring homomorphisms
+- [Ideals and Quotient Rings](/1-abstract-algebra/ideals-and-quotient-rings/), building new rings from old
+- [Polynomial Rings](/1-abstract-algebra/polynomial-rings/), Euclidean algorithm and factorisation
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/), the hierarchy of ring types
+- [Field Theory](/1-abstract-algebra/field-theory/), field extensions and algebraic numbers
+- [Galois Theory Fundamentals](/1-abstract-algebra/galois-theory-fundamentals/), the connection between field extensions and group theory
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
 
 ### Problem Set and Review
 
-- [Worked Examples](/1-abstract-algebra/15_worked-examples/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Problem Set](/1-abstract-algebra/18_problem-set/)
-- [Summary of Key Results](/1-abstract-algebra/19_summary-of-key-results/)
+- [Worked Examples](/1-abstract-algebra/worked-examples/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Problem Set](/1-abstract-algebra/problem-set/)
+- [Summary of Key Results](/1-abstract-algebra/summary-of-key-results/)
 
 ---
 
@@ -178,17 +178,17 @@ Linear algebra is the most widely applied area of mathematics. It handles vector
 
 ### Core Topics
 
-- [Vectors and Vector Spaces](/2-linear-algebra/1_vectors-and-vector-spaces/), axioms, examples, and subspaces
-- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/), the fundamental structural concepts
-- [Matrices](/2-linear-algebra/3_matrices/), matrix operations, inverse, and rank
-- [Systems of Linear Equations](/2-linear-algebra/4_systems-of-linear-equations/), Gaussian elimination and row echelon form
-- [Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/), diagonalisation and the characteristic polynomial
-- [Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/), orthogonality, Gram-Schmidt, and projections
-- [Singular Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/), the most important factorisation in applied mathematics
+- [Vectors and Vector Spaces](/2-linear-algebra/vectors-and-vector-spaces/), axioms, examples, and subspaces
+- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/), the fundamental structural concepts
+- [Matrices](/2-linear-algebra/matrices/), matrix operations, inverse, and rank
+- [Systems of Linear Equations](/2-linear-algebra/systems-of-linear-equations/), Gaussian elimination and row echelon form
+- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), diagonalisation and the characteristic polynomial
+- [Inner Product Spaces](/2-linear-algebra/inner-product-spaces/), orthogonality, Gram-Schmidt, and projections
+- [Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/), the most important factorisation in applied mathematics
 
 ### Problem Set
 
-- [Problem Set](/2-linear-algebra/9_problem-set/)
+- [Problem Set](/2-linear-algebra/problem-set/)
 
 ---
 
@@ -198,17 +198,17 @@ Real analysis provides the rigorous foundation for calculus. The ε-δ framework
 
 ### Core Topics
 
-- [The Real Number System](/3-real-analysis/1_the-real-number-system/), completeness, Archimedean property, and density of rationals
-- [Sequences and Limits](/3-real-analysis/2_sequences-and-limits/), convergence, bounded sequences, and monotone convergence
-- [Series](/3-real-analysis/3_series/), convergence tests, absolute vs conditional convergence, and rearrangements
-- [Continuity](/3-real-analysis/4_continuity/), ε-δ definition, uniform continuity, and the intermediate value theorem
-- [Differentiability](/3-real-analysis/5_differentiability/), the derivative as a limit, mean value theorem, and L'Hôpital's rule
-- [Riemann Integration](/3-real-analysis/6_riemann-integration/), Riemann sums, integrability conditions, and the fundamental theorem
-- [Sequences and Series of Functions](/3-real-analysis/7_sequences-and-series-of-functions/), pointwise vs uniform convergence, power series, and Weierstrass M-test
+- [The Real Number System](/3-real-analysis/the-real-number-system/), completeness, Archimedean property, and density of rationals
+- [Sequences and Limits](/3-real-analysis/sequences-and-limits/), convergence, bounded sequences, and monotone convergence
+- [Series](/3-real-analysis/series/), convergence tests, absolute vs conditional convergence, and rearrangements
+- [Continuity](/3-real-analysis/continuity/), ε-δ definition, uniform continuity, and the intermediate value theorem
+- [Differentiability](/3-real-analysis/differentiability/), the derivative as a limit, mean value theorem, and L'Hôpital's rule
+- [Riemann Integration](/3-real-analysis/riemann-integration/), Riemann sums, integrability conditions, and the fundamental theorem
+- [Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/), pointwise vs uniform convergence, power series, and Weierstrass M-test
 
 ### Problem Set
 
-- [Problem Set](/3-real-analysis/8_problem-set/)
+- [Problem Set](/3-real-analysis/problem-set/)
 
 ---
 
@@ -218,15 +218,15 @@ Multivariable calculus extends single-variable calculus to functions of several 
 
 ### Core Topics
 
-- [Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/), gradients, directional derivatives, and the chain rule
-- [Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/), double and triple integrals, change of variables, and Jacobians
-- [Vector Calculus](/4-multivariable-calculus/3_vector-calculus/), gradient, divergence, curl, and their identities
-- [Optimisation](/4-multivariable-calculus/4_optimization/), critical points, Hessian matrix, and Lagrange multipliers
-- [Curves and Surfaces](/4-multivariable-calculus/5_curves-and-surfaces/), parameterised curves, tangent spaces, and surface integrals
+- [Partial Derivatives](/4-multivariable-calculus/partial-derivatives/), gradients, directional derivatives, and the chain rule
+- [Multiple Integrals](/4-multivariable-calculus/multiple-integrals/), double and triple integrals, change of variables, and Jacobians
+- [Vector Calculus](/4-multivariable-calculus/vector-calculus/), gradient, divergence, curl, and their identities
+- [Optimisation](/4-multivariable-calculus/optimization/), critical points, Hessian matrix, and Lagrange multipliers
+- [Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/), parameterised curves, tangent spaces, and surface integrals
 
 ### Problem Set
 
-- [Problem Set](/4-multivariable-calculus/6_problem-set/)
+- [Problem Set](/4-multivariable-calculus/problem-set/)
 
 ---
 
@@ -236,14 +236,14 @@ ODEs describe how quantities change in relation to each other, the language of d
 
 ### Core Topics
 
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/), order, linearity, and initial/boundary value problems
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/), separable, exact, and integrating factor methods
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/), order, linearity, and initial/boundary value problems
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/), separable, exact, and integrating factor methods
 - Higher-Order Linear ODEs, characteristic equation, undetermined coefficients, and variation of parameters
-- [Laplace Transforms](/5-ordinary-differential-equations/5_laplace-transforms/), transforming ODEs into algebraic equations
-- [Series Solutions](/5-ordinary-differential-equations/6_series-solutions/), power series methods and Frobenius method
-- [Fourier Series](/5-ordinary-differential-equations/7_fourier-series/), representing periodic functions as sums of sines and cosines
-- [Introduction to PDEs](/5-ordinary-differential-equations/8_introduction-to-partial-differential-equations/), heat equation, wave equation, and Laplace's equation
-- [Stability and Phase Plane Analysis](/5-ordinary-differential-equations/9_stability-and-phase-plane-analysis/), equilibrium points, linearisation, and bifurcations
+- [Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/), transforming ODEs into algebraic equations
+- [Series Solutions](/5-ordinary-differential-equations/series-solutions/), power series methods and Frobenius method
+- [Fourier Series](/5-ordinary-differential-equations/fourier-series/), representing periodic functions as sums of sines and cosines
+- [Introduction to PDEs](/5-ordinary-differential-equations/introduction-to-partial-differential-equations/), heat equation, wave equation, and Laplace's equation
+- [Stability and Phase Plane Analysis](/5-ordinary-differential-equations/stability-and-phase-plane-analysis/), equilibrium points, linearisation, and bifurcations
 
 ---
 
@@ -253,24 +253,24 @@ Complex analysis studies functions of a complex variable. The central result, di
 
 ### Core Topics
 
-- [Complex Numbers Review](/6-complex-analysis/1_complex-numbers-review/), algebra, geometry, and polar form
-- [Complex Functions and Analyticity](/6-complex-analysis/2_complex-functions-and-analyticity/), the Cauchy-Riemann equations and analytic functions
-- [The Cauchy-Riemann Equations](/6-complex-analysis/3_the-cauchy-riemann-equations/), necessary and sufficient conditions for analyticity
-- [Complex Integration](/6-complex-analysis/4_complex-integration/), contour integrals and path independence
-- [Cauchy's Theorem](/6-complex-analysis/5_cauchy-s-theorem/), the central result: the integral of an analytic function over a closed contour is zero
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/), recovering function values from boundary integrals
-- [Taylor and Laurent Series](/6-complex-analysis/7_taylor-and-laurent-series/), series expansions of analytic functions
-- [Singularities and Residue Theory](/6-complex-analysis/8_singularities-and-residue-theory/), classifying singularities and computing residues
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/), evaluating real integrals using complex methods
-- [Conformal Mappings](/6-complex-analysis/10_conformal-mappings/), angle-preserving maps and their applications
-- [Liouville's Theorem and the Maximum Modulus Principle](/6-complex-analysis/11_liouville-s-theorem-and-the-maximum-modulus-principle/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
+- [Complex Numbers Review](/6-complex-analysis/complex-numbers-review/), algebra, geometry, and polar form
+- [Complex Functions and Analyticity](/6-complex-analysis/complex-functions-and-analyticity/), the Cauchy-Riemann equations and analytic functions
+- [The Cauchy-Riemann Equations](/6-complex-analysis/the-cauchy-riemann-equations/), necessary and sufficient conditions for analyticity
+- [Complex Integration](/6-complex-analysis/complex-integration/), contour integrals and path independence
+- [Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/), the central result: the integral of an analytic function over a closed contour is zero
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/), recovering function values from boundary integrals
+- [Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/), series expansions of analytic functions
+- [Singularities and Residue Theory](/6-complex-analysis/singularities-and-residue-theory/), classifying singularities and computing residues
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/), evaluating real integrals using complex methods
+- [Conformal Mappings](/6-complex-analysis/conformal-mappings/), angle-preserving maps and their applications
+- [Liouville's Theorem and the Maximum Modulus Principle](/6-complex-analysis/liouville-s-theorem-and-the-maximum-modulus-principle/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
 
 ### Problem Set and Review
 
-- [Common Pitfalls](/6-complex-analysis/14_common-pitfalls/)
-- [Problem Set](/6-complex-analysis/15_problem-set/)
+- [Common Pitfalls](/6-complex-analysis/common-pitfalls/)
+- [Problem Set](/6-complex-analysis/problem-set/)
 
 ---
 
@@ -289,12 +289,12 @@ practice, spacing, and the rigour ladder.
 
 | Module | Subject | Builds on | Tier |
 | ------ | ------- | --------- | ---- |
-| [Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/) | Functional Analysis | Banach and Hilbert spaces, measure theory, real analysis | A |
-| [Stochastic Calculus: Ito Integration](/14-graduate-stochastic-analysis/1_ito-integration-and-formula/) | Probability | Probability spaces, measure theory, real analysis, functional analysis | R |
-| [Stochastic PDEs and Regularity Structures](/14-graduate-stochastic-analysis/2_stochastic-pdes-and-regularity-structures/) | Stochastic Analysis | Itô integration, measure theory, functional analysis | R |
-| [Posterior Asymptotics and Bernstein-von Mises](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/) | Statistics | Probability, measure theory, point estimation | R |
-| [Representation Theory of Finite Groups](/15-graduate-representation-theory/1_representation-theory-of-finite-groups/) | Algebra | Group theory, linear algebra | A-R |
-| [Ricci Flow and Geometrisation](/16-graduate-geometry/1_ricci-flow-and-geometrisation/) | Geometry | Riemannian geometry, curvature, geodesics, PDE | R |
+| [Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/) | Functional Analysis | Banach and Hilbert spaces, measure theory, real analysis | A |
+| [Stochastic Calculus: Ito Integration](/14-graduate-stochastic-analysis/ito-integration-and-formula/) | Probability | Probability spaces, measure theory, real analysis, functional analysis | R |
+| [Stochastic PDEs and Regularity Structures](/14-graduate-stochastic-analysis/stochastic-pdes-and-regularity-structures/) | Stochastic Analysis | Itô integration, measure theory, functional analysis | R |
+| [Posterior Asymptotics and Bernstein-von Mises](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/) | Statistics | Probability, measure theory, point estimation | R |
+| [Representation Theory of Finite Groups](/15-graduate-representation-theory/representation-theory-of-finite-groups/) | Algebra | Group theory, linear algebra | A-R |
+| [Ricci Flow and Geometrisation](/16-graduate-geometry/ricci-flow-and-geometrisation/) | Geometry | Riemannian geometry, curvature, geodesics, PDE | R |
 
 </div>
 
@@ -318,13 +318,13 @@ Probability theory provides the mathematical framework for uncertainty. Starting
 
 ### Core Topics
 
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/), sample spaces, events, and the axioms of probability
-- [Random Variables](/8-probability-and-statistics/2_random-variables/), discrete and continuous random variables, PMFs, PDFs, and CDFs
-- [Joint Distributions and Independence](/8-probability-and-statistics/3_joint-distributions-and-independence/), marginal and conditional distributions, covariance, and correlation
-- [Limit Theorems](/8-probability-and-statistics/4_limit-theorems/), law of large numbers and central limit theorem
-- [Transformations and Convolutions](/8-probability-and-statistics/5_transformations-and-convolutions/), changing variables and adding random variables
-- [Probability and Statistics](/8-probability-and-statistics/6_probability-and-statistics/), the combined probability and statistics reference
-- [Estimation and Hypothesis Testing](/8-probability-and-statistics/7_estimation-and-hypothesis-testing/), maximum likelihood, the Cramer-Rao bound, the Neyman-Pearson lemma, p-values and the standard tests
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/), sample spaces, events, and the axioms of probability
+- [Random Variables](/8-probability-and-statistics/random-variables/), discrete and continuous random variables, PMFs, PDFs, and CDFs
+- [Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/), marginal and conditional distributions, covariance, and correlation
+- [Limit Theorems](/8-probability-and-statistics/limit-theorems/), law of large numbers and central limit theorem
+- [Transformations and Convolutions](/8-probability-and-statistics/transformations-and-convolutions/), changing variables and adding random variables
+- [Probability and Statistics](/8-probability-and-statistics/probability-and-statistics/), the combined probability and statistics reference
+- [Estimation and Hypothesis Testing](/8-probability-and-statistics/estimation-and-hypothesis-testing/), maximum likelihood, the Cramer-Rao bound, the Neyman-Pearson lemma, p-values and the standard tests
 
 ---
 
@@ -334,20 +334,20 @@ Topology generalises continuity and convergence beyond metric spaces. It studies
 
 ### Core Topics
 
-- [Introduction to Topology](/9-topology/1_introduction-to-topology/), motivation, examples, and topological equivalence
-- [Topological Spaces](/9-topology/2_topological-spaces/), open sets, bases, and subbases
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Continuity and Homeomorphisms](/9-topology/4_continuity-and-homeomorphisms/), the topological notion of continuity
-- [Compactness](/9-topology/5_compactness/), the topological analogue of finiteness
-- [Connectedness](/9-topology/6_connectedness/), path-connected and simply connected spaces
-- [Metric Spaces](/9-topology/7_metric-spaces/), metrics as a special case of topology
-- [Separation Axioms](/9-topology/8_separation-axioms/), T₀, T₁, T₂, and Hausdorff spaces
-- [Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/), fundamental group and homotopy
+- [Introduction to Topology](/9-topology/introduction-to-topology/), motivation, examples, and topological equivalence
+- [Topological Spaces](/9-topology/topological-spaces/), open sets, bases, and subbases
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/), the topological notion of continuity
+- [Compactness](/9-topology/compactness/), the topological analogue of finiteness
+- [Connectedness](/9-topology/connectedness/), path-connected and simply connected spaces
+- [Metric Spaces](/9-topology/metric-spaces/), metrics as a special case of topology
+- [Separation Axioms](/9-topology/separation-axioms/), T₀, T₁, T₂, and Hausdorff spaces
+- [Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/), fundamental group and homotopy
 
 ### Review
 
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Summary](/9-topology/11_summary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Summary](/9-topology/summary/)
 
 ---
 
@@ -357,19 +357,19 @@ Measure theory extends integration beyond the Riemann integral. The Lebesgue int
 
 ### Core Topics
 
-- [σ-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/), the collection of "measurable" sets
-- [Measures](/10-measure-theory/2_measures/), measure functions and their properties
-- [Lebesgue Outer Measure and Carathéodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/), constructing the Lebesgue measure
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/), sets that cannot be measured
-- [Measurable Functions](/10-measure-theory/5_measurable-functions/), the measurability analogue of continuity
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/), building integrals with measure theory
-- [Lᵖ Spaces](/10-measure-theory/7_l-p-spaces/), function spaces with norm structure
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/), computing multi-dimensional integrals
-- [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/)
+- [σ-Algebras and Measurable Spaces](/10-measure-theory/sigma-algebras-and-measurable-spaces/), the collection of "measurable" sets
+- [Measures](/10-measure-theory/measures/), measure functions and their properties
+- [Lebesgue Outer Measure and Carathéodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/), constructing the Lebesgue measure
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/), sets that cannot be measured
+- [Measurable Functions](/10-measure-theory/measurable-functions/), the measurability analogue of continuity
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/), building integrals with measure theory
+- [Lᵖ Spaces](/10-measure-theory/l-p-spaces/), function spaces with norm structure
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/), computing multi-dimensional integrals
+- [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/radon-nikodym-derivative-and-lebesgue-decomposition/)
 
 ### Review
 
-- [Summary of Key Results](/10-measure-theory/10_summary-of-key-results/)
+- [Summary of Key Results](/10-measure-theory/summary-of-key-results/)
 
 ---
 
@@ -379,18 +379,18 @@ Functional analysis extends linear algebra to infinite-dimensional vector spaces
 
 ### Core Topics
 
-- [Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/), completeness and examples
-- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/), orthogonality in infinite dimensions
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/), continuous linear maps between Banach spaces
-- [The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/), Hahn-Banach, open mapping, and closed graph theorems
-- [Compact Operators](/11-functional-analysis/5_compact-operators/), the infinite-dimensional analogue of matrices with finite rank
-- [Weak and Weak Convergence](/11-functional-analysis/6_weak-and-weak-convergence/), convergence in weaker topologies
-- [Applications](/11-functional-analysis/7_applications/), quantum mechanics, PDE theory, and optimisation
+- [Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/), completeness and examples
+- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/), orthogonality in infinite dimensions
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/), continuous linear maps between Banach spaces
+- [The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/), Hahn-Banach, open mapping, and closed graph theorems
+- [Compact Operators](/11-functional-analysis/compact-operators/), the infinite-dimensional analogue of matrices with finite rank
+- [Weak and Weak Convergence](/11-functional-analysis/weak-and-weak-convergence/), convergence in weaker topologies
+- [Applications](/11-functional-analysis/applications/), quantum mechanics, PDE theory, and optimisation
 
 ### Review
 
-- [Historical Context](/11-functional-analysis/8_historical-context/)
-- [Summary of Key Theorems](/11-functional-analysis/9_summary-of-key-theorems/)
+- [Historical Context](/11-functional-analysis/historical-context/)
+- [Summary of Key Theorems](/11-functional-analysis/summary-of-key-theorems/)
 
 ---
 
@@ -400,19 +400,19 @@ Differential geometry studies smooth manifolds and geometric structures on them,
 
 ### Core Topics
 
-- [Smooth Manifolds](/12-differential-geometry/1_smooth-manifolds/), charts, atlases, and smooth structures
-- [Tangent Spaces and Tangent Bundles](/12-differential-geometry/2_tangent-spaces-and-tangent-bundles/), the linear approximation to a manifold
-- [Vector Fields and Flows](/12-differential-geometry/3_vector-fields-and-flows/), integral curves and the exponential map
-- [Differential Forms](/12-differential-geometry/4_differential-forms/), exterior algebra and integration on manifolds
-- [Riemannian Geometry](/12-differential-geometry/5_riemannian-geometry/), metrics, distance, and angle measurement
-- [Geodesics](/12-differential-geometry/6_geodesics/), the straightest paths on curved surfaces
-- [Curvature](/12-differential-geometry/7_curvature/), Riemann curvature tensor, Ricci curvature, and scalar curvature
-- [The Gauss-Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/), connecting topology and geometry
+- [Smooth Manifolds](/12-differential-geometry/smooth-manifolds/), charts, atlases, and smooth structures
+- [Tangent Spaces and Tangent Bundles](/12-differential-geometry/tangent-spaces-and-tangent-bundles/), the linear approximation to a manifold
+- [Vector Fields and Flows](/12-differential-geometry/vector-fields-and-flows/), integral curves and the exponential map
+- [Differential Forms](/12-differential-geometry/differential-forms/), exterior algebra and integration on manifolds
+- [Riemannian Geometry](/12-differential-geometry/riemannian-geometry/), metrics, distance, and angle measurement
+- [Geodesics](/12-differential-geometry/geodesics/), the straightest paths on curved surfaces
+- [Curvature](/12-differential-geometry/curvature/), Riemann curvature tensor, Ricci curvature, and scalar curvature
+- [The Gauss-Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/), connecting topology and geometry
 
 ### Review
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Summary](/12-differential-geometry/10_summary/)
+- [Applications](/12-differential-geometry/applications/)
+- [Summary](/12-differential-geometry/summary/)
 
 ---
 

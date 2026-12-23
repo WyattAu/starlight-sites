@@ -13,7 +13,7 @@ description: "Functional analysis emerged in the early twentieth century from th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "8_historical Context", "url": "https://mathematics.wyattau.com/11-functional-analysis/8_historical-context"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "8_historical Context", "url": "https://mathematics.wyattau.com/11-functional-analysis/historical-context"}]
 }
 </script>
 
@@ -160,10 +160,10 @@ Functional analysis developed from concrete problems in integral equations, quan
 
 ## Cross-References
 
-- [Summary of Key Theorems](/11-functional-analysis/9_summary-of-key-theorems/) -- The Hahn-Banach, open mapping, and spectral theorems formalised the foundational results discussed in this historical overview.
-- [Lagrange's Theorem](/1-abstract-algebra/3_lagrange-s-theorem/) -- Group-theoretic foundations underpin the representation theory that functional analysis later extended to infinite dimensions.
-- [Lasers](https://physics.wyattau.com/4-optics-and-waves/9_lasers/) -- Quantum optics and laser physics rely on Hilbert space formalism and spectral theory developed by von Neumann and others discussed here.
-- [Special Relativity and Electromagnetism](https://physics.wyattau.com/3-electromagnetism/7_special-relativity-and-electromagnetism/) -- The Lorentz group and its representations are studied using the functional-analytic framework described in this chapter.
+- [Summary of Key Theorems](/11-functional-analysis/summary-of-key-theorems/) -- The Hahn-Banach, open mapping, and spectral theorems formalised the foundational results discussed in this historical overview.
+- [Lagrange's Theorem](/1-abstract-algebra/lagrange-s-theorem/) -- Group-theoretic foundations underpin the representation theory that functional analysis later extended to infinite dimensions.
+- [Lasers](https://physics.wyattau.com/4-optics-and-waves/lasers/) -- Quantum optics and laser physics rely on Hilbert space formalism and spectral theory developed by von Neumann and others discussed here.
+- [Special Relativity and Electromagnetism](https://physics.wyattau.com/3-electromagnetism/special-relativity-and-electromagnetism/) -- The Lorentz group and its representations are studied using the functional-analytic framework described in this chapter.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -174,7 +174,7 @@ Functional analysis developed from concrete problems in integral equations, quan
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)
+- [Applications](/11-functional-analysis/applications/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)

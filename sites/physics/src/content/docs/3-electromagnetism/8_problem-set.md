@@ -13,7 +13,7 @@ description: "Starting from Maxwell' s equations in differential form, derive th
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "8_problem Set", "url": "https://physics.wyattau.com/3-electromagnetism/8_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "8_problem Set", "url": "https://physics.wyattau.com/3-electromagnetism/problem-set"}]
 }
 </script>
 
@@ -644,9 +644,9 @@ Maxwell's equations are the four laws that govern all classical electromagnetic 
 
 ## Cross-References
 
-- **[Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)**: Every problem in this set originates from or feeds back into the four Maxwell equations in differential form.
-- **[Electrodynamics](/3-electromagnetism/4_electrodynamics/)**: The continuity equation and displacement current derivations require the time-dependent field equations from electrodynamics.
-- **[Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)**: Wave propagation problems in this set build directly on the wave equation derived from Maxwell's equations.
+- **[Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)**: Every problem in this set originates from or feeds back into the four Maxwell equations in differential form.
+- **[Electrodynamics](/3-electromagnetism/electrodynamics/)**: The continuity equation and displacement current derivations require the time-dependent field equations from electrodynamics.
+- **[Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)**: Wave propagation problems in this set build directly on the wave equation derived from Maxwell's equations.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -662,7 +662,7 @@ Maxwell's equations are the four laws that govern all classical electromagnetic 
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-- [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-- [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electrodynamics](/3-electromagnetism/electrodynamics/)
+- [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+- [Magnetostatics](/3-electromagnetism/magnetostatics/)

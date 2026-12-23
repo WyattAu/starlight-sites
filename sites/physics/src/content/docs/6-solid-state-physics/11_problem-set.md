@@ -13,7 +13,7 @@ description: 'Calculate the packing fraction of the simple cubic lattice. Compar
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "11_problem Set", "url": "https://physics.wyattau.com/6-solid-state-physics/11_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "11_problem Set", "url": "https://physics.wyattau.com/6-solid-state-physics/problem-set"}]
 }
 </script>
 
@@ -161,10 +161,10 @@ Solid-state physics studies how atoms arranged in crystals give rise to electron
 
 ## Cross-References
 
-- **[Crystal Structures](/6-solid-state-physics/1_crystal-structures/)**: Problems on lattice types, Miller indices, and packing fractions draw directly on the crystal structure classification.
-- **[Reciprocal Lattice](/6-solid-state-physics/2_reciprocal-lattice/)**: Diffraction problems require computing reciprocal lattice vectors and Brillouin zones.
-- **[Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)**: Problems on specific heat, phonon dispersion, and thermal conductivity use the phonon framework.
-- **[Semiconductors](/6-solid-state-physics/6_semiconductors/)**: Problems on carrier concentration, Fermi level, and conductivity require the semiconductor physics developed in this chapter.
+- **[Crystal Structures](/6-solid-state-physics/crystal-structures/)**: Problems on lattice types, Miller indices, and packing fractions draw directly on the crystal structure classification.
+- **[Reciprocal Lattice](/6-solid-state-physics/reciprocal-lattice/)**: Diffraction problems require computing reciprocal lattice vectors and Brillouin zones.
+- **[Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)**: Problems on specific heat, phonon dispersion, and thermal conductivity use the phonon framework.
+- **[Semiconductors](/6-solid-state-physics/semiconductors/)**: Problems on carrier concentration, Fermi level, and conductivity require the semiconductor physics developed in this chapter.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -181,7 +181,7 @@ Solid-state physics studies how atoms arranged in crystals give rise to electron
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

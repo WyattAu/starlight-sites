@@ -17,7 +17,7 @@ import Citations from '@components/Citations.astro'
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "21_thermodynamics And Statistical Mechanics", "url": "https://physics.wyattau.com/2-thermal-physics/21_thermodynamics-and-statistical-mechanics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "21_thermodynamics And Statistical Mechanics", "url": "https://physics.wyattau.com/2-thermal-physics/thermodynamics-and-statistical-mechanics"}]
 }
 </script>
 
@@ -3773,12 +3773,12 @@ fluctuation theorems and of numerical work on finite systems.
 ## Interleaving problems
 
 Mix these with material from [Lagrangian
-Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/),
-[Microcanonical Ensemble](/2-thermal-physics/14_microcanonical-ensemble/),
+Mechanics](/1-classical-mechanics/lagrangian-mechanics/),
+[Microcanonical Ensemble](/2-thermal-physics/microcanonical-ensemble/),
 [Stochastic
-Calculus](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/1_ito-integration-and-formula/)
+Calculus](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/ito-integration-and-formula/)
 and [Spectral
-Theory](https://mathematics.wyattau.com/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/).
+Theory](https://mathematics.wyattau.com/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/).
 
 1. (Microcanonical.) Show that the equipartition theorem gives
    $\langle K \rangle = \tfrac{d}{2}Nk_BT$ for $d$ degrees of freedom, and
@@ -3822,12 +3822,12 @@ Theory](https://mathematics.wyattau.com/12-graduate-analysis/1_spectral-theory-o
 ## See Also
 
 - [Thermal Physics](./)
-- [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/19_irreversible-thermodynamics-and-fluctuations/)
-- [Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)
+- [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/)
+- [Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

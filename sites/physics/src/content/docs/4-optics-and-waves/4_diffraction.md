@@ -13,7 +13,7 @@ description: "Every point on a wavefront acts as a source of secondary spherical
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "4_diffraction", "url": "https://physics.wyattau.com/4-optics-and-waves/4_diffraction"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "4_diffraction", "url": "https://physics.wyattau.com/4-optics-and-waves/diffraction"}]
 }
 </script>
 
@@ -307,9 +307,9 @@ Diffraction arises because every point on a wavefront acts as a new source of sp
 
 ## Cross-References
 
-- **[Fourier Optics](/4-optics-and-waves/7_fourier-optics/)**: Formalises the Fourier transform relationship between aperture functions and far-field diffraction patterns introduced in the Fraunhofer limit.
-- **[Coherence](/4-optics-and-waves/8_coherence/)**: The visibility and formation of diffraction fringes depend on the temporal and spatial coherence of the source.
-- **[Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/)**: Determines the amplitude and phase of reflected and transmitted waves at boundaries, affecting diffraction from layered structures.
+- **[Fourier Optics](/4-optics-and-waves/fourier-optics/)**: Formalises the Fourier transform relationship between aperture functions and far-field diffraction patterns introduced in the Fraunhofer limit.
+- **[Coherence](/4-optics-and-waves/coherence/)**: The visibility and formation of diffraction fringes depend on the temporal and spatial coherence of the source.
+- **[Fresnel Equations](/4-optics-and-waves/fresnel-equations/)**: Determines the amplitude and phase of reflected and transmitted waves at boundaries, affecting diffraction from layered structures.
 
 ## Common Mistakes
 
@@ -327,7 +327,7 @@ Diffraction is the bending of waves around obstacles and through openings, arisi
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

@@ -102,7 +102,7 @@ executing.
 ## Cross-References
 
 - **[Measure Theory](https://mathematics.wyattau.com/10-measure-theory/)**; σ-algebras, the Carathéodory extension and $L^p$ spaces, assumed from page 1.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the frequentist–Bayes bridge, proved on the mathematics site and used in page 5.
-- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/4_the-fundamental-theorems/)**; Hilbert space geometry behind least squares and the kernel trick.
-- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/10_sobolev-spaces/)**; the regularity machinery behind nonparametric posterior contraction.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the frequentist–Bayes bridge, proved on the mathematics site and used in page 5.
+- **[The Fundamental Theorems](https://mathematics.wyattau.com/11-functional-analysis/the-fundamental-theorems/)**; Hilbert space geometry behind least squares and the kernel trick.
+- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/sobolev-spaces/)**; the regularity machinery behind nonparametric posterior contraction.
 - [Statistical Learning](/statistical-learning/)

@@ -13,7 +13,7 @@ description: "Calculate the Fermi energy and Fermi temperature for sodium. Given
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "9_problem Set", "url": "https://physics.wyattau.com/2-thermal-physics/9_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "9_problem Set", "url": "https://physics.wyattau.com/2-thermal-physics/problem-set"}]
 }
 </script>
 
@@ -261,9 +261,9 @@ Thermal physics connects the microscopic world of individual particles to the ma
 
 ## Cross-References
 
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: The Fermi energy and partition function calculations in this problem set apply the canonical ensemble methods from this chapter.
-- **[Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)**: The Fermi energy problems are direct applications of the finite-temperature electron gas theory.
-- **[Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)**: The high-temperature limit of quantum statistics recovers the classical ideal gas results tested in several problems.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The Fermi energy and partition function calculations in this problem set apply the canonical ensemble methods from this chapter.
+- **[Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)**: The Fermi energy problems are direct applications of the finite-temperature electron gas theory.
+- **[Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)**: The high-temperature limit of quantum statistics recovers the classical ideal gas results tested in several problems.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -280,7 +280,7 @@ Thermal physics connects the microscopic world of individual particles to the ma
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

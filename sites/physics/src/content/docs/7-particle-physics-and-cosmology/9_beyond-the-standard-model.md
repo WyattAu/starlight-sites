@@ -13,7 +13,7 @@ description: "Supersymmetry relates fermions and bosons: every SM particle has a
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "9_beyond The Standard Model", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/9_beyond-the-standard-model"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "9_beyond The Standard Model", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/beyond-the-standard-model"}]
 }
 </script>
 
@@ -200,10 +200,10 @@ String theory is one approach to quantum gravity, but there are other approaches
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: The hierarchy problem and gauge coupling unification are motivations for extending the Standard Model.
-- **[The Higgs Mechanism](/7-particle-physics-and-cosmology/4_the-higgs-mechanism/)**: Supersymmetry solves the hierarchy problem by cancelling quadratic divergences in the Higgs mass.
-- **[Running Coupling Constants](/7-particle-physics-and-cosmology/6_running-coupling-constants/)**: Gauge coupling unification requires new physics beyond the Standard Model, such as supersymmetry.
-- **[Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)**: Dark matter candidates and inflation models are extensions to the cosmological framework motivated by BSM physics.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: The hierarchy problem and gauge coupling unification are motivations for extending the Standard Model.
+- **[The Higgs Mechanism](/7-particle-physics-and-cosmology/the-higgs-mechanism/)**: Supersymmetry solves the hierarchy problem by cancelling quadratic divergences in the Higgs mass.
+- **[Running Coupling Constants](/7-particle-physics-and-cosmology/running-coupling-constants/)**: Gauge coupling unification requires new physics beyond the Standard Model, such as supersymmetry.
+- **[Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)**: Dark matter candidates and inflation models are extensions to the cosmological framework motivated by BSM physics.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -211,7 +211,7 @@ String theory is one approach to quantum gravity, but there are other approaches
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
-- [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)
+- [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)

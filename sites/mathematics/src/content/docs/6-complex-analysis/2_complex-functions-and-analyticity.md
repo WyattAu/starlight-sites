@@ -13,7 +13,7 @@ description: "Complex Functions and Analyticity: comprehensive educational conte
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "2_complex Functions And Analyticity", "url": "https://mathematics.wyattau.com/6-complex-analysis/2_complex-functions-and-analyticity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "2_complex Functions And Analyticity", "url": "https://mathematics.wyattau.com/6-complex-analysis/complex-functions-and-analyticity"}]
 }
 </script>
 
@@ -184,16 +184,16 @@ A complex function maps the plane to the plane, but requiring differentiability 
 
 ## Cross-References
 
-- **[Complex Numbers Review](/6-complex-analysis/1_complex-numbers-review/)**: Complex arithmetic and polar form provide the foundation for understanding complex functions.
-- **[Cauchy-Riemann Equations](/6-complex-analysis/3_the-cauchy-riemann-equations/)**: The Cauchy-Riemann equations are necessary and sufficient conditions for analyticity.
-- **[Complex Integration](/6-complex-analysis/4_complex-integration/)**: Integration of analytic functions leads to powerful results like Cauchy's integral theorem.
+- **[Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)**: Complex arithmetic and polar form provide the foundation for understanding complex functions.
+- **[Cauchy-Riemann Equations](/6-complex-analysis/the-cauchy-riemann-equations/)**: The Cauchy-Riemann equations are necessary and sufficient conditions for analyticity.
+- **[Complex Integration](/6-complex-analysis/complex-integration/)**: Integration of analytic functions leads to powerful results like Cauchy's integral theorem.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

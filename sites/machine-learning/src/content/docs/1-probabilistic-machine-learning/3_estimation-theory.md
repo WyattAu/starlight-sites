@@ -315,8 +315,8 @@ executed.
 
 - **[Statistical Decision Theory](/1-probabilistic-machine-learning/2_statistical-decision-theory/)**; the risk framework judging these estimators, and admissibility.
 - **[Measure-Theoretic Probability](/1-probabilistic-machine-learning/1_measure-theoretic-probability/)**; the CLT and Slutsky used in the asymptotics.
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the same LAN machinery, in the Bayesian setting.
-- **[Hodge Theory](https://mathematics.wyattau.com/12-differential-geometry/14_hodge-theory/)**; the other consumer of elliptic regularity; the pattern "kernel of an operator" recurs.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the same LAN machinery, in the Bayesian setting.
+- **[Hodge Theory](https://mathematics.wyattau.com/12-differential-geometry/hodge-theory/)**; the other consumer of elliptic regularity; the pattern "kernel of an operator" recurs.
 - **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; the ELBO bound of §4, made the objective.
 
 ## Related in this track

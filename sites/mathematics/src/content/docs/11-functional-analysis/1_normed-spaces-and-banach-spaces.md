@@ -13,7 +13,7 @@ description: "Normed and Banach spaces from the axioms up: completeness of the s
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "1_normed Spaces And Banach Spaces", "url": "https://mathematics.wyattau.com/11-functional-analysis/1_normed-spaces-and-banach-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "1_normed Spaces And Banach Spaces", "url": "https://mathematics.wyattau.com/11-functional-analysis/normed-spaces-and-banach-spaces"}]
 }
 </script>
 
@@ -575,9 +575,9 @@ $(\ell^p)^{**} \cong \ell^p$ via the natural embedding.
 
 ## Cross-References
 
-- **[$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)**: Provides concrete examples of Banach spaces that are fundamental throughout analysis, with the completeness result proved here.
-- **[Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)**: Specialises the normed space theory to spaces where the norm comes from an inner product, enabling orthogonal projections.
-- **[Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)**: Develops the theory of continuous linear maps between normed spaces, building on the dual space concept.
+- **[$L^p$ Spaces](/10-measure-theory/l-p-spaces/)**: Provides concrete examples of Banach spaces that are fundamental throughout analysis, with the completeness result proved here.
+- **[Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)**: Specialises the normed space theory to spaces where the norm comes from an inner product, enabling orthogonal projections.
+- **[Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)**: Develops the theory of continuous linear maps between normed spaces, building on the dual space concept.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -601,7 +601,7 @@ The space of continuous functions with the $L^1$-norm is not a Banach space beca
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
+- [Applications](/11-functional-analysis/applications/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)

@@ -13,7 +13,7 @@ description: "Continuity in real analysis: the epsilon-delta definition and why 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "4_continuity", "url": "https://mathematics.wyattau.com/3-real-analysis/4_continuity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "4_continuity", "url": "https://mathematics.wyattau.com/3-real-analysis/continuity"}]
 }
 </script>
 
@@ -362,7 +362,7 @@ $x_0$ has either $t(x) = 0$ (irrational) or $t(x) = 1/q < \varepsilon$.
 That argument uses compactness twice, and it is the reason the function works on
 a bounded interval. It is also the reason Thomae's function is Riemann
 integrable with integral zero -- a fact that becomes the Lebesgue criterion in
-[measure theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/).
+[measure theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/).
 
 Weierstrass' function is why "continuous" does not license "has a gradient" in
 any downstream argument. Every theorem about differentiable functions needs
@@ -371,9 +371,9 @@ differentiability as a hypothesis, and this is the example that forces it.
 ## Interleaving problems
 
 Mix these with material from [Sequences and
-Limits](/3-real-analysis/2_sequences-and-limits/), [Measure
-Theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/) and
-[Probability Spaces](/8-probability-and-statistics/1_probability-spaces/).
+Limits](/3-real-analysis/sequences-and-limits/), [Measure
+Theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/) and
+[Probability Spaces](/8-probability-and-statistics/probability-spaces/).
 
 1. (Sequences.) Show $D(x)$ is discontinuous everywhere using the sequential
    criterion, taking $x_n \to x$ rational and $y_n \to x$ irrational.
@@ -415,21 +415,21 @@ Theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/) and
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "4_continuity", "url": "https://mathematics.wyattau.com/3-real-analysis/4_continuity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "3 Real Analysis", "url": "https://mathematics.wyattau.com/3-real-analysis"}, {"name": "4_continuity", "url": "https://mathematics.wyattau.com/3-real-analysis/continuity"}]
 }
 </script>
 
 ## Cross-References
 
-- **[Differentiability](/3-real-analysis/5_differentiability/)**: Differentiability implies continuity, but the converse is false; the relationship between these concepts is explored via the mean value theorem.
-- **[Riemann Integration](/3-real-analysis/6_riemann-integration/)**: Continuous functions on closed intervals are Riemann integrable, and the Heine-Cantor theorem guarantees uniform continuity on compact domains.
-- **[Sigma-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/)**: Continuity is defined in terms of open sets, which generate the Borel sigma-algebra used in measure theory.
+- **[Differentiability](/3-real-analysis/differentiability/)**: Differentiability implies continuity, but the converse is false; the relationship between these concepts is explored via the mean value theorem.
+- **[Riemann Integration](/3-real-analysis/riemann-integration/)**: Continuous functions on closed intervals are Riemann integrable, and the Heine-Cantor theorem guarantees uniform continuity on compact domains.
+- **[Sigma-Algebras and Measurable Spaces](/10-measure-theory/sigma-algebras-and-measurable-spaces/)**: Continuity is defined in terms of open sets, which generate the Borel sigma-algebra used in measure theory.
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Differentiability](/3-real-analysis/5_differentiability/)
-- [Problem Set](/3-real-analysis/8_problem-set/)
-- [Riemann Integration](/3-real-analysis/6_riemann-integration/)
-- [Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)
+- [Differentiability](/3-real-analysis/differentiability/)
+- [Problem Set](/3-real-analysis/problem-set/)
+- [Riemann Integration](/3-real-analysis/riemann-integration/)
+- [Sequences and Limits](/3-real-analysis/sequences-and-limits/)

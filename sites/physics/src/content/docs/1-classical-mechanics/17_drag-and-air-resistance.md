@@ -17,7 +17,7 @@ sources:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "17_drag And Air Resistance", "url": "https://physics.wyattau.com/1-classical-mechanics/17_drag-and-air-resistance"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "17_drag And Air Resistance", "url": "https://physics.wyattau.com/1-classical-mechanics/drag-and-air-resistance"}]
 }
 </script>
 
@@ -545,9 +545,9 @@ nothing about which material is stiffer.
 
 ## Cross-References
 
-- **[Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/)**: The modelling loop invoked here (propose, state the domain of validity, measure, revise) is introduced with Newton's second law in the course's opening chapter.
-- **[Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/)**: Terminal velocity is an attracting fixed point in velocity space, the same equilibrium-and-stability language used there for potentials.
-- **[Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/)**: The coupled quadratic-drag equations are a concrete nonlinear system where fixed-point language and numerical integration pay off.
+- **[Newtonian Mechanics Review](/1-classical-mechanics/newtonian-mechanics-review/)**: The modelling loop invoked here (propose, state the domain of validity, measure, revise) is introduced with Newton's second law in the course's opening chapter.
+- **[Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/)**: Terminal velocity is an attracting fixed point in velocity space, the same equilibrium-and-stability language used there for potentials.
+- **[Nonlinear Dynamics and Chaos](/1-classical-mechanics/nonlinear-dynamics-and-chaos/)**: The coupled quadratic-drag equations are a concrete nonlinear system where fixed-point language and numerical integration pay off.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Vector Calculus](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -555,7 +555,7 @@ nothing about which material is stiffer.
 
 ## Related in this track
 
-- [Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/)
-- [Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/)
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/)
+- [Newtonian Mechanics Review](/1-classical-mechanics/newtonian-mechanics-review/)
+- [Nonlinear Dynamics and Chaos](/1-classical-mechanics/nonlinear-dynamics-and-chaos/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/)

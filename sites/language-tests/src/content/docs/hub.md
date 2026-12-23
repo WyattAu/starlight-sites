@@ -226,7 +226,7 @@ Writing is often the most challenging skill to improve because it requires pract
 - [Essay Structure](https://sat.wyattau.com/writing/essay/) -- introduction, body paragraphs, and conclusion
 - Task Response -- answering the question fully and staying on topic
 - [Grammar and Accuracy](https://sat.wyattau.com/reading/grammar/) -- common errors, sentence variety, and punctuation
-- [Coherence and Cohesion](https://physics.wyattau.com/4-optics-and-waves/15_coherence-theory/) -- linking ideas logically with discourse markers
+- [Coherence and Cohesion](https://physics.wyattau.com/4-optics-and-waves/coherence-theory/) -- linking ideas logically with discourse markers
 - Academic Writing Style -- formal register, hedging, and paraphrasing
 - [Graph and Chart Description](https://alevel.wyattau.com/computer-science/data-structures/05-graphs/) -- describing data for IELTS Academic Task 1
 

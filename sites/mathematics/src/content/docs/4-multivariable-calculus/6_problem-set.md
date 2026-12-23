@@ -13,7 +13,7 @@ description: "UNIVERSITY Mathematics notes: Problem Set. Comprehensive study mat
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "6_problem Set", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/6_problem-set"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "6_problem Set", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/problem-set"}]
 }
 </script>
 
@@ -686,7 +686,7 @@ $\blacksquare$
 
 ## Related in this track
 
-- [Curves and Surfaces](/4-multivariable-calculus/5_curves-and-surfaces/)
-- [Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)
-- [Optimization](/4-multivariable-calculus/4_optimization/)
-- [Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)
+- [Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/)
+- [Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)
+- [Optimization](/4-multivariable-calculus/optimization/)
+- [Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)

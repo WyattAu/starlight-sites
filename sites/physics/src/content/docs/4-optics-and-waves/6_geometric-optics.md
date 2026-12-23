@@ -13,7 +13,7 @@ description: "The angle of incidence equals the angle of reflection: (both measu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "6_geometric Optics", "url": "https://physics.wyattau.com/4-optics-and-waves/6_geometric-optics"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "6_geometric Optics", "url": "https://physics.wyattau.com/4-optics-and-waves/geometric-optics"}]
 }
 </script>
 
@@ -190,9 +190,9 @@ The negative sign indicates the image is inverted.
 
 ## Cross-References
 
-- **[Electromagnetic Waves](/4-optics-and-waves/2_electromagnetic-waves/)**: Derives the wave equations and boundary conditions from which Snell's law and the Fresnel equations emerge in the high-frequency limit.
-- **[Fresnel Equations](/4-optics-and-waves/10_fresnel-equations/)**: Provides the amplitude reflection and transmission coefficients that govern the intensity of reflected and refracted rays.
-- **[Optical Fibres](/4-optics-and-waves/12_optical-fibres/)**: Applies total internal reflection to guide light in fibre cores, a direct application of the ray optics developed here.
+- **[Electromagnetic Waves](/4-optics-and-waves/electromagnetic-waves/)**: Derives the wave equations and boundary conditions from which Snell's law and the Fresnel equations emerge in the high-frequency limit.
+- **[Fresnel Equations](/4-optics-and-waves/fresnel-equations/)**: Provides the amplitude reflection and transmission coefficients that govern the intensity of reflected and refracted rays.
+- **[Optical Fibres](/4-optics-and-waves/optical-fibres/)**: Applies total internal reflection to guide light in fibre cores, a direct application of the ray optics developed here.
 
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
 
@@ -213,7 +213,7 @@ Total internal reflection occurs only when light travels from a denser medium to
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

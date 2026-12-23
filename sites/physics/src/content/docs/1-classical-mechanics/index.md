@@ -57,19 +57,19 @@ graph TD
 
 ## Contents
 
-1. [Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/)
-2. [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-3. [Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)
-4. [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-5. [Noether's Theorem and Conservation Laws](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/)
-6. [Central Force Problems](/1-classical-mechanics/6_central-force-problems/)
-7. [Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/)
-8. [Rigid Body Dynamics](/1-classical-mechanics/8_rigid-body-dynamics/)
-9. [Problem Set](/1-classical-mechanics/9_problem-set/)
-10. [Rigid Body Dynamics: Advanced Topics](/1-classical-mechanics/10_rigid-body-dynamics-advanced-topics/)
-11. [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
-12. [Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/)
-13. [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
+1. [Newtonian Mechanics Review](/1-classical-mechanics/newtonian-mechanics-review/)
+2. [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+3. [Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)
+4. [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+5. [Noether's Theorem and Conservation Laws](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/)
+6. [Central Force Problems](/1-classical-mechanics/central-force-problems/)
+7. [Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/)
+8. [Rigid Body Dynamics](/1-classical-mechanics/rigid-body-dynamics/)
+9. [Problem Set](/1-classical-mechanics/problem-set/)
+10. [Rigid Body Dynamics: Advanced Topics](/1-classical-mechanics/rigid-body-dynamics-advanced-topics/)
+11. [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)
+12. [Nonlinear Dynamics and Chaos](/1-classical-mechanics/nonlinear-dynamics-and-chaos/)
+13. [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
 
 ## Suggested reading order
 
@@ -77,24 +77,24 @@ The contents above are a catalogue, not a teaching order: the enrichment
 chapters on variational calculus and drag sit at the end of the numbering
 but belong at specific points in the sequence. Read in this order:
 
-1. [Newtonian Mechanics Review](/1-classical-mechanics/1_newtonian-mechanics-review/) -- retunes forces, energy, and momentum into the vector language every later chapter assumes.
-2. [Calculus of Variations](/1-classical-mechanics/18_calculus-of-variations/) -- the mathematics behind the least-action principle: what it means to differentiate a functional.
-3. [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/) -- how to choose coordinates so constraints vanish from the problem instead of complicating it.
-4. [Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/) -- the central method of the track: write the Lagrangian, apply Euler-Lagrange, read off the motion.
-5. [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/) -- the same mechanics in phase space; the formulation quantum mechanics and statistical mechanics inherit directly.
-6. [Noether's Theorem and Conservation Laws](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/) -- the organising insight of the whole site: every continuous symmetry yields a conserved quantity.
-7. [Central Force Problems](/1-classical-mechanics/6_central-force-problems/) -- Kepler orbits and scattering: the conservation laws put to work on real problems.
-8. [Small Oscillations and Normal Modes](/1-classical-mechanics/7_small-oscillations-and-normal-modes/) -- linearisation about equilibrium, and the normal-mode idea that returns in tracks 5 and 6.
-9. [Rigid Body Dynamics](/1-classical-mechanics/8_rigid-body-dynamics/) -- rotations done properly: the inertia tensor and Euler's equations.
-10. [Problem Set](/1-classical-mechanics/9_problem-set/) -- the checkpoint: the chapters below assume the core is yours, so attempt these first.
-11. [Rigid Body Dynamics: Advanced Topics](/1-classical-mechanics/10_rigid-body-dynamics-advanced-topics/) -- tops, Euler angles, and the subtleties of rotation at depth.
-12. [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/) -- canonical transformations and Hamilton-Jacobi theory: the classical end of the bridge to quantum mechanics.
-13. [Symplectic Structure and KAM Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/) -- the geometry underneath Hamiltonian mechanics, and why nearly-integrable systems stay stable.
-14. [Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/) -- where linearisation fails: fixed points, limit cycles, and sensitivity to initial conditions.
-15. [Drag and Air Resistance](/1-classical-mechanics/17_drag-and-air-resistance/) -- the non-conservative reality: quadratic drag, terminal velocity, and what friction does to the energy ledger.
-16. [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/) -- the Lagrangian method promoted from particles to fields: the on-ramp to electromagnetism and the Standard Model.
+1. [Newtonian Mechanics Review](/1-classical-mechanics/newtonian-mechanics-review/) -- retunes forces, energy, and momentum into the vector language every later chapter assumes.
+2. [Calculus of Variations](/1-classical-mechanics/calculus-of-variations/) -- the mathematics behind the least-action principle: what it means to differentiate a functional.
+3. [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/) -- how to choose coordinates so constraints vanish from the problem instead of complicating it.
+4. [Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/) -- the central method of the track: write the Lagrangian, apply Euler-Lagrange, read off the motion.
+5. [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/) -- the same mechanics in phase space; the formulation quantum mechanics and statistical mechanics inherit directly.
+6. [Noether's Theorem and Conservation Laws](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/) -- the organising insight of the whole site: every continuous symmetry yields a conserved quantity.
+7. [Central Force Problems](/1-classical-mechanics/central-force-problems/) -- Kepler orbits and scattering: the conservation laws put to work on real problems.
+8. [Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/) -- linearisation about equilibrium, and the normal-mode idea that returns in tracks 5 and 6.
+9. [Rigid Body Dynamics](/1-classical-mechanics/rigid-body-dynamics/) -- rotations done properly: the inertia tensor and Euler's equations.
+10. [Problem Set](/1-classical-mechanics/problem-set/) -- the checkpoint: the chapters below assume the core is yours, so attempt these first.
+11. [Rigid Body Dynamics: Advanced Topics](/1-classical-mechanics/rigid-body-dynamics-advanced-topics/) -- tops, Euler angles, and the subtleties of rotation at depth.
+12. [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/) -- canonical transformations and Hamilton-Jacobi theory: the classical end of the bridge to quantum mechanics.
+13. [Symplectic Structure and KAM Theory](/1-classical-mechanics/symplectic-structure-and-kam-theory/) -- the geometry underneath Hamiltonian mechanics, and why nearly-integrable systems stay stable.
+14. [Nonlinear Dynamics and Chaos](/1-classical-mechanics/nonlinear-dynamics-and-chaos/) -- where linearisation fails: fixed points, limit cycles, and sensitivity to initial conditions.
+15. [Drag and Air Resistance](/1-classical-mechanics/drag-and-air-resistance/) -- the non-conservative reality: quadratic drag, terminal velocity, and what friction does to the energy ledger.
+16. [Classical Field Theory](/1-classical-mechanics/classical-field-theory/) -- the Lagrangian method promoted from particles to fields: the on-ramp to electromagnetism and the Standard Model.
 
-The [flashcard deck](/1-classical-mechanics/14_flashcards-classical-mechanics/) and [practice set](/1-classical-mechanics/15_practice-classical-mechanics/) pair with the problem set for spaced-repetition retention.
+The [flashcard deck](/1-classical-mechanics/flashcards-classical-mechanics/) and [practice set](/1-classical-mechanics/practice-classical-mechanics/) pair with the problem set for spaced-repetition retention.
 
 ## What you will be able to do
 

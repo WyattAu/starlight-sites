@@ -13,7 +13,7 @@ description: "Show that has no normal subgroup of order 8. Comprehensive educati
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "15_worked Examples", "url": "https://mathematics.wyattau.com/1-abstract-algebra/15_worked-examples"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "15_worked Examples", "url": "https://mathematics.wyattau.com/1-abstract-algebra/worked-examples"}]
 }
 </script>
 
@@ -152,14 +152,14 @@ These are the only two possibilities, so there are exactly two groups of order $
 
 ## Cross-References
 
-- [Group Actions](/1-abstract-algebra/6_group-actions/) -- The orbit-stabilizer theorem and Burnside's lemma used in the worked examples are developed in this chapter.
-- [The Sylow Theorems](/1-abstract-algebra/7_the-sylow-theorems/) -- Sylow theory is the primary tool for the group classification arguments in several worked examples.
-- [Polynomial Rings](/1-abstract-algebra/10_polynomial-rings/) -- The ring-theoretic examples rely on irreducibility criteria and Euclidean division developed in this chapter.
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/) -- The chain of implications between ring types underpins the factorisation arguments in the worked examples.
+- [Group Actions](/1-abstract-algebra/group-actions/) -- The orbit-stabilizer theorem and Burnside's lemma used in the worked examples are developed in this chapter.
+- [The Sylow Theorems](/1-abstract-algebra/the-sylow-theorems/) -- Sylow theory is the primary tool for the group classification arguments in several worked examples.
+- [Polynomial Rings](/1-abstract-algebra/polynomial-rings/) -- The ring-theoretic examples rely on irreducibility criteria and Euclidean division developed in this chapter.
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/) -- The chain of implications between ring types underpins the factorisation arguments in the worked examples.
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

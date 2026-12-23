@@ -143,7 +143,7 @@ tags: [glossary]
 - [Thermodynamics Examples](https://alevel.wyattau.com/chemistry/thermodynamics/)
 - [Electromagnetism Guide](https://alevel.wyattau.com/physics/diagnostics/diag-electromagnetism-unification/)
 - [Quantum Physics Overview](https://alevel.wyattau.com/physics/nuclear-physics/03-quantum-physics/)
-- [Relativity Introduction](/3-electromagnetism/12_special-relativity-and-electromagnetism-12/)
+- [Relativity Introduction](/3-electromagnetism/special-relativity-and-electromagnetism-12/)
 
 ## Detailed Content
 

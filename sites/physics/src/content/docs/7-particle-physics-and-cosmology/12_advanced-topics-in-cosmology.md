@@ -13,7 +13,7 @@ description: "The describes the temperature anisotropy of the CMB caused by grav
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "12_advanced Topics In Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "12_advanced Topics In Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/advanced-topics-in-cosmology"}]
 }
 </script>
 
@@ -337,17 +337,17 @@ The Sachs-Wolfe effect is gravitational redshift in action: photons climbing out
 
 ## Cross-References
 
-- **[Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)**: The Friedmann equations and CMB physics provide the framework for understanding the Sachs-Wolfe effect and primordial nucleosynthesis.
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: Topological defects from symmetry breaking and the neutrino sector connect particle physics to cosmological observations.
-- **[Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)**: Dark matter candidates and inflation models are motivated by questions beyond the Standard Model.
-- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)**: The matter-antimatter asymmetry requires CP violation beyond the Standard Model, connecting to Sakharov conditions.
+- **[Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)**: The Friedmann equations and CMB physics provide the framework for understanding the Sachs-Wolfe effect and primordial nucleosynthesis.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: Topological defects from symmetry breaking and the neutrino sector connect particle physics to cosmological observations.
+- **[Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)**: Dark matter candidates and inflation models are motivated by questions beyond the Standard Model.
+- **[Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)**: The matter-antimatter asymmetry requires CP violation beyond the Standard Model, connecting to Sakharov conditions.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
-- [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)
+- [Conservation Laws and Symmetries](/7-particle-physics-and-cosmology/conservation-laws-and-symmetries/)

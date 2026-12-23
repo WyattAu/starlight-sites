@@ -13,7 +13,7 @@ description: "Spin: the spin operators, the Pauli matrices and their properties,
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "7_spin", "url": "https://physics.wyattau.com/5-quantum-mechanics/7_spin"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "7_spin", "url": "https://physics.wyattau.com/5-quantum-mechanics/spin"}]
 }
 </script>
 
@@ -386,13 +386,13 @@ derives it, and the derivation needs relativity.
 
 ## Interleaving problems
 
-Mix these with the [postulates](/5-quantum-mechanics/2_postulates-of-quantum-mechanics/),
+Mix these with the [postulates](/5-quantum-mechanics/postulates-of-quantum-mechanics/),
 [angular
-momentum](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/),
-[operators](/5-quantum-mechanics/4_operators-and-observables/), [Linear
-Algebra](https://mathematics.wyattau.com/2-linear-algebra/1_vectors-and-vector-spaces/)
+momentum](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/),
+[operators](/5-quantum-mechanics/operators-and-observables/), [Linear
+Algebra](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/)
 and [Symplectic Structure and KAM
-Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/).
+Theory](/1-classical-mechanics/symplectic-structure-and-kam-theory/).
 
 1. (Linear algebra.) Derive the Pauli matrices from
    $[\sigma_i, \sigma_j] = 2i\epsilon_{ijk}\sigma_k$, together with Hermiticity,
@@ -418,9 +418,9 @@ Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/).
 
 ## Cross-References
 
-- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)**: Orbital angular momentum provides the foundation for understanding spin as an intrinsic angular momentum.
-- **[Operators and Observables](/5-quantum-mechanics/4_operators-and-observables/)**: Operators represent physical observables and their commutation relations determine spin algebra.
-- **[Identical Particles and Exchange Symmetry](/5-quantum-mechanics/10_identical-particles-and-exchange-symmetry/)**: Spin statistics connect spin to particle exchange symmetry and quantum statistics.
+- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)**: Orbital angular momentum provides the foundation for understanding spin as an intrinsic angular momentum.
+- **[Operators and Observables](/5-quantum-mechanics/operators-and-observables/)**: Operators represent physical observables and their commutation relations determine spin algebra.
+- **[Identical Particles and Exchange Symmetry](/5-quantum-mechanics/identical-particles-and-exchange-symmetry/)**: Spin statistics connect spin to particle exchange symmetry and quantum statistics.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -429,7 +429,7 @@ Theory](/1-classical-mechanics/16_symplectic-structure-and-kam-theory/).
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

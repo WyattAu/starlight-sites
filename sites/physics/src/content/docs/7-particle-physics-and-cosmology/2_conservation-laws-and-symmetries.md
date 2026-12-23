@@ -13,7 +13,7 @@ description: "The following are conserved in all known interactions: Comprehensi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "2_conservation Laws And Symmetries", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/2_conservation-laws-and-symmetries"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "2_conservation Laws And Symmetries", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/conservation-laws-and-symmetries"}]
 }
 </script>
 
@@ -207,10 +207,10 @@ Noether's theorem relates continuous symmetries to conserved quantities. Discret
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: The conservation laws arise from the gauge symmetry structure of the Standard Model and determine which particle decays are allowed.
-- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics/)**: Noether's theorem connects continuous symmetries to conserved quantities, and the gauge group structure determines the conservation laws.
-- **[The Higgs Mechanism](/7-particle-physics-and-cosmology/4_the-higgs-mechanism/)**: Spontaneous symmetry breaking gives mass to gauge bosons while preserving the underlying gauge invariance.
-- **[Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)**: CP violation in the quark and lepton sectors is a manifestation of the symmetry properties studied here.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: The conservation laws arise from the gauge symmetry structure of the Standard Model and determine which particle decays are allowed.
+- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/group-theory-in-particle-physics/)**: Noether's theorem connects continuous symmetries to conserved quantities, and the gauge group structure determines the conservation laws.
+- **[The Higgs Mechanism](/7-particle-physics-and-cosmology/the-higgs-mechanism/)**: Spontaneous symmetry breaking gives mass to gauge bosons while preserving the underlying gauge invariance.
+- **[Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)**: CP violation in the quark and lepton sectors is a manifestation of the symmetry properties studied here.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -219,7 +219,7 @@ Noether's theorem relates continuous symmetries to conserved quantities. Discret
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)

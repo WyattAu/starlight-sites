@@ -13,7 +13,7 @@ description: "Taylor and Laurent Series: comprehensive educational content notes
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "7_taylor And Laurent Series", "url": "https://mathematics.wyattau.com/6-complex-analysis/7_taylor-and-laurent-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "7_taylor And Laurent Series", "url": "https://mathematics.wyattau.com/6-complex-analysis/taylor-and-laurent-series"}]
 }
 </script>
 
@@ -190,16 +190,16 @@ Every analytic function can be expanded as a power series, like a polynomial of 
 
 ## Cross-References
 
-- **[Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)**: The integral formula provides the coefficients for Taylor and Laurent series expansions.
-- **[Singularities and Residue Theory](/6-complex-analysis/8_singularities-and-residue-theory/)**: Laurent series reveal the structure of singularities and enable residue computation.
-- **[Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)**: Laurent series can extend functions beyond their original domain through analytic continuation.
+- **[Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)**: The integral formula provides the coefficients for Taylor and Laurent series expansions.
+- **[Singularities and Residue Theory](/6-complex-analysis/singularities-and-residue-theory/)**: Laurent series reveal the structure of singularities and enable residue computation.
+- **[Analytic Continuation](/6-complex-analysis/analytic-continuation/)**: Laurent series can extend functions beyond their original domain through analytic continuation.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

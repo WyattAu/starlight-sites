@@ -90,7 +90,7 @@ $n$ divides each term separately.
 
 This exercise is not busywork; the result is exactly what makes modular arithmetic
 well-defined, and it is the proof you'll need in
-[Congruences](/7-number-theory/3_congruences/).
+[Congruences](/7-number-theory/congruences/).
 
 ### 0.3 The Division Algorithm: More Than Long Division
 
@@ -186,7 +186,7 @@ a gcd; it proves a structural theorem about the integers.
 **A consequence you'll need later.** $\gcd(a, b) = 1$ (coprimality) is equivalent to the
 existence of $x, y$ with $ax + by = 1$. This is the definition of a **unimodular row**, and it is
 the reason modular inverses exist (when $\gcd(a, n) = 1$, the inverse of $a$ mod $n$ is the
-Bézout coefficient $x$). See [Congruences](/7-number-theory/3_congruences/).
+Bézout coefficient $x$). See [Congruences](/7-number-theory/congruences/).
 
 **Euclid's lemma** falls out immediately: if $a \mid bc$ and $\gcd(a, b) = 1$, write
 $1 = ax + by$, multiply by $c$: $c = acx + bcy$. Since $a \mid acx$ and $a \mid bcy$ (because
@@ -284,16 +284,16 @@ the skyscraper. The next page builds the tower.
 
 ## See Also
 
-- [Congruences](/7-number-theory/3_congruences/); the division algorithm gives you residue
+- [Congruences](/7-number-theory/congruences/); the division algorithm gives you residue
   classes; the next page builds arithmetic on them
-- [Primes and the FTA](/7-number-theory/2_primes-and-the-fundamental-theorem-of-arithmetic/) -
+- [Primes and the FTA](/7-number-theory/primes-and-the-fundamental-theorem-of-arithmetic/) -
   Euclid's lemma is the key to unique factorisation
-- [Number Theory and Cryptography](/7-number-theory/12_number-theory-and-cryptography/); where
+- [Number Theory and Cryptography](/7-number-theory/number-theory-and-cryptography/); where
   the extended Euclidean algorithm meets RSA key generation
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Fermat, Euler and Wilson Theorems](/7-number-theory/4_fermat-euler-and-wilson-theorems/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Fermat, Euler and Wilson Theorems](/7-number-theory/fermat-euler-and-wilson-theorems/)

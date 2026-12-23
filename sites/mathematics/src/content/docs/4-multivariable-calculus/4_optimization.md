@@ -13,7 +13,7 @@ description: "If has a local extremum at an interior point Comprehensive educati
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "4_optimization", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/4_optimization"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "4 Multivariable Calculus", "url": "https://mathematics.wyattau.com/4-multivariable-calculus"}, {"name": "4_optimization", "url": "https://mathematics.wyattau.com/4-multivariable-calculus/optimization"}]
 }
 </script>
 
@@ -280,10 +280,10 @@ Optimization asks: what is the best I can do under constraints? In unconstrained
 
 ## Cross-References
 
-- **[Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)**: The gradient and Hessian matrices used in optimisation are constructed from first and second partial derivatives.
-- **[Vector Calculus](/4-multivariable-calculus/3_vector-calculus/)**: Lagrange multipliers use the geometric relationship between gradients and tangent spaces, which is formalised in the study of conservative fields.
-- **[Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)**: The extreme value theorem and convergence of iterative optimisation methods rely on completeness and compactness from real analysis.
-- **[Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)**: Computing volumes and moments over constraint surfaces uses the multiple integration techniques developed in this chapter.
+- **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: The gradient and Hessian matrices used in optimisation are constructed from first and second partial derivatives.
+- **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: Lagrange multipliers use the geometric relationship between gradients and tangent spaces, which is formalised in the study of conservative fields.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: The extreme value theorem and convergence of iterative optimisation methods rely on completeness and compactness from real analysis.
+- **[Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)**: Computing volumes and moments over constraint surfaces uses the multiple integration techniques developed in this chapter.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
@@ -291,7 +291,7 @@ Optimization asks: what is the best I can do under constraints? In unconstrained
 
 ## Related in this track
 
-- [Curves and Surfaces](/4-multivariable-calculus/5_curves-and-surfaces/)
-- [Multiple Integrals](/4-multivariable-calculus/2_multiple-integrals/)
-- [Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)
-- [Problem Set](/4-multivariable-calculus/6_problem-set/)
+- [Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/)
+- [Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)
+- [Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)
+- [Problem Set](/4-multivariable-calculus/problem-set/)

@@ -13,7 +13,7 @@ description: 'Curvature: comprehensive educational content notes with precise de
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "7_curvature", "url": "https://mathematics.wyattau.com/12-differential-geometry/7_curvature"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "7_curvature", "url": "https://mathematics.wyattau.com/12-differential-geometry/curvature"}]
 }
 </script>
 
@@ -197,9 +197,9 @@ Einstein with $\mathrm{Ric} = (n-1)\kappa\, g$.
 
 ## Cross-References
 
-- **[Tangent Spaces and Tangent Bundles](/12-differential-geometry/2_tangent-spaces-and-tangent-bundles/)**: Defines the tangent bundle and connections on which the Riemann curvature tensor is built.
-- **[The Gauss-Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/)**: Connects the total Gaussian curvature of a surface to its Euler characteristic, a deep link between local geometry and global topology.
-- **[Applications](/12-differential-geometry/9_applications/)**: Applies curvature concepts to general relativity, gauge theory, and minimal surfaces.
+- **[Tangent Spaces and Tangent Bundles](/12-differential-geometry/tangent-spaces-and-tangent-bundles/)**: Defines the tangent bundle and connections on which the Riemann curvature tensor is built.
+- **[The Gauss-Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)**: Connects the total Gaussian curvature of a surface to its Euler characteristic, a deep link between local geometry and global topology.
+- **[Applications](/12-differential-geometry/applications/)**: Applies curvature concepts to general relativity, gauge theory, and minimal surfaces.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -225,7 +225,7 @@ Scalar curvature is the trace of the Ricci tensor and is a single number at each
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
-- [Elliptic Regularity](/12-differential-geometry/16_elliptic-regularity/)
+- [Applications](/12-differential-geometry/applications/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)
+- [Elliptic Regularity](/12-differential-geometry/elliptic-regularity/)

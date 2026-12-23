@@ -12,7 +12,7 @@ description: "Continuity via preimages, with all equivalent characterisations pr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "4_continuity And Homeomorphisms", "url": "https://mathematics.wyattau.com/9-topology/4_continuity-and-homeomorphisms"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "4_continuity And Homeomorphisms", "url": "https://mathematics.wyattau.com/9-topology/continuity-and-homeomorphisms"}]
 }
 </script>
 
@@ -261,13 +261,13 @@ The pasting lemma requires that the two pieces agree on their intersection and t
 
 ## Cross-References
 
-- **[Topological Spaces](/9-topology/2_topological-spaces/)**: Topological spaces provide the foundation for defining continuity and homeomorphisms.
-- **[Compactness](/9-topology/5_compactness/)**: Compactness is preserved by continuous functions and characterizes spaces where extreme value theorem holds.
-- **[Connectedness](/9-topology/6_connectedness/)**: Connectedness is a topological invariant preserved by homeomorphisms and continuous images.
+- **[Topological Spaces](/9-topology/topological-spaces/)**: Topological spaces provide the foundation for defining continuity and homeomorphisms.
+- **[Compactness](/9-topology/compactness/)**: Compactness is preserved by continuous functions and characterizes spaces where extreme value theorem holds.
+- **[Connectedness](/9-topology/connectedness/)**: Connectedness is a topological invariant preserved by homeomorphisms and continuous images.
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)

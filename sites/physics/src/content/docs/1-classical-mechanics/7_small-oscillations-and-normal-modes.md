@@ -13,7 +13,7 @@ description: "At a stable equilibrium, has a local minimum. Expanding around equ
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "7_small Oscillations And Normal Modes", "url": "https://physics.wyattau.com/1-classical-mechanics/7_small-oscillations-and-normal-modes"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "7_small Oscillations And Normal Modes", "url": "https://physics.wyattau.com/1-classical-mechanics/small-oscillations-and-normal-modes"}]
 }
 </script>
 
@@ -271,9 +271,9 @@ synchronising on a shared beam, reported as the odd sympathy in
 
 ## Cross-References
 
-- **[Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)**: The Lagrangian formulation provides the foundation for analyzing small oscillations and normal modes.
-- **[Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)**: The Hamiltonian formalism gives the total energy and phase space representation of normal mode oscillations.
-- **[Rigid Body Dynamics](/1-classical-mechanics/8_rigid-body-dynamics/)**: Rigid body rotations exhibit normal modes that describe small oscillations about equilibrium orientations.
+- **[Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)**: The Lagrangian formulation provides the foundation for analyzing small oscillations and normal modes.
+- **[Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)**: The Hamiltonian formalism gives the total energy and phase space representation of normal mode oscillations.
+- **[Rigid Body Dynamics](/1-classical-mechanics/rigid-body-dynamics/)**: Rigid body rotations exhibit normal modes that describe small oscillations about equilibrium orientations.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -281,7 +281,7 @@ synchronising on a shared beam, reported as the odd sympathy in
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)

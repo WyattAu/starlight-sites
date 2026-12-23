@@ -316,18 +316,18 @@ ergodic; common in statistical mechanics reasoning; is unjustified.
 
 ## See Also
 
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/) -
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/) -
   the Tier-U treatment this builds on
-- [Noether's Theorem and Conservation Laws](/1-classical-mechanics/5_noether-s-theorem-and-conservation-laws/): symmetries and integrals of motion
-- [Nonlinear Dynamics and Chaos](/1-classical-mechanics/12_nonlinear-dynamics-and-chaos/): the dissipative counterpart
+- [Noether's Theorem and Conservation Laws](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/): symmetries and integrals of motion
+- [Nonlinear Dynamics and Chaos](/1-classical-mechanics/nonlinear-dynamics-and-chaos/): the dissipative counterpart
 - [How to Use These Notes](https://mathematics.wyattau.com/how-to-use/); the method
 
 ## Related in this track
 
-- [Classical Field Theory](/1-classical-mechanics/13_classical-field-theory/)
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
+- [Classical Field Theory](/1-classical-mechanics/classical-field-theory/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)
 
 :::note[Quick check]
 

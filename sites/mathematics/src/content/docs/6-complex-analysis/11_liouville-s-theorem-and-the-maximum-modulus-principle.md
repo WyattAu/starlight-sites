@@ -13,7 +13,7 @@ description: 'Every bounded entire function is constant. Comprehensive education
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "11_liouville S Theorem And The Maximum Modulus Principle", "url": "https://mathematics.wyattau.com/6-complex-analysis/11_liouville-s-theorem-and-the-maximum-modulus-principle"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "11_liouville S Theorem And The Maximum Modulus Principle", "url": "https://mathematics.wyattau.com/6-complex-analysis/liouville-s-theorem-and-the-maximum-modulus-principle"}]
 }
 </script>
 
@@ -185,16 +185,16 @@ Liouville's theorem states that bounded entire functions must be constant, which
 
 ## Cross-References
 
-- **[Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)**: Cauchy's estimates provide the quantitative foundation for Liouville's theorem.
-- **[Taylor and Laurent Series](/6-complex-analysis/7_taylor-and-laurent-series/)**: Power series representations reveal the local behavior of analytic functions near singularities.
-- **[Conformal Mappings](/6-complex-analysis/10_conformal-mappings/)**: The Riemann mapping theorem uses maximum modulus principles to establish conformal equivalences.
+- **[Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)**: Cauchy's estimates provide the quantitative foundation for Liouville's theorem.
+- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: Power series representations reveal the local behavior of analytic functions near singularities.
+- **[Conformal Mappings](/6-complex-analysis/conformal-mappings/)**: The Riemann mapping theorem uses maximum modulus principles to establish conformal equivalences.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

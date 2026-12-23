@@ -101,9 +101,9 @@ congruence.
 
 ## See Also
 
-- [Congruences](/7-number-theory/3_congruences/)
-- [Fermat, Euler and Wilson Theorems](/7-number-theory/4_fermat-euler-and-wilson-theorems/)
-- [Number Theory and Cryptography](/7-number-theory/12_number-theory-and-cryptography/)
+- [Congruences](/7-number-theory/congruences/)
+- [Fermat, Euler and Wilson Theorems](/7-number-theory/fermat-euler-and-wilson-theorems/)
+- [Number Theory and Cryptography](/7-number-theory/number-theory-and-cryptography/)
 
 ### 5.x A Non-Coprime System Example
 
@@ -125,7 +125,7 @@ Alternatively solve by substitution: from $x = 2 + 3k$ into $x \equiv 3 \pmod 5$
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)

@@ -13,7 +13,7 @@ description: "Matrices: operations, transpose, inverses, determinants and their 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "3_matrices", "url": "https://mathematics.wyattau.com/2-linear-algebra/3_matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "3_matrices", "url": "https://mathematics.wyattau.com/2-linear-algebra/matrices"}]
 }
 </script>
 
@@ -427,7 +427,7 @@ factor of 57. $\blacksquare$
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "3_matrices", "url": "https://mathematics.wyattau.com/2-linear-algebra/3_matrices"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "2 Linear Algebra", "url": "https://mathematics.wyattau.com/2-linear-algebra"}, {"name": "3_matrices", "url": "https://mathematics.wyattau.com/2-linear-algebra/matrices"}]
 }
 </script>
 
@@ -478,12 +478,12 @@ cleanest refutation.
 ## Interleaving problems
 
 Mix these with [Eigenvalues and
-Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/), [Systems of
-Linear Equations](/2-linear-algebra/4_systems-of-linear-equations/), [Vectors
-and Vector Spaces](/2-linear-algebra/1_vectors-and-vector-spaces/), [Singular
-Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/) and
+Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), [Systems of
+Linear Equations](/2-linear-algebra/systems-of-linear-equations/), [Vectors
+and Vector Spaces](/2-linear-algebra/vectors-and-vector-spaces/), [Singular
+Value Decomposition](/2-linear-algebra/singular-value-decomposition/) and
 [Linear Independence, Span, Basis and
-Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/).
+Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/).
 
 1. (Operations.) Show that matrix multiplication is associative by thinking of
    matrices as maps, rather than by expanding indices.
@@ -504,9 +504,9 @@ Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/).
 
 ## Cross-References
 
-- **[Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)**: Eigenvalues are the roots of the characteristic polynomial defined via determinants.
-- **[Systems of Linear Equations](/2-linear-algebra/4_systems-of-linear-equations/)**: Gaussian elimination transforms matrices into row echelon form to solve linear systems.
-- **[Singular Value Decomposition](/2-linear-algebra/8_singular-value-decomposition/)**: The SVD factorises any matrix using its singular values, generalising the eigendecomposition.
+- **[Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)**: Eigenvalues are the roots of the characteristic polynomial defined via determinants.
+- **[Systems of Linear Equations](/2-linear-algebra/systems-of-linear-equations/)**: Gaussian elimination transforms matrices into row echelon form to solve linear systems.
+- **[Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/)**: The SVD factorises any matrix using its singular values, generalising the eigendecomposition.
 :::
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
@@ -514,7 +514,7 @@ Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/).
 
 ## Related in this track
 
-- [Eigenvalues and Eigenvectors](/2-linear-algebra/5_eigenvalues-and-eigenvectors/)
-- [Inner Product Spaces](/2-linear-algebra/7_inner-product-spaces/)
-- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/2_linear-independence-span-basis-and-dimension/)
-- [Problem Set](/2-linear-algebra/9_problem-set/)
+- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)
+- [Inner Product Spaces](/2-linear-algebra/inner-product-spaces/)
+- [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)
+- [Problem Set](/2-linear-algebra/problem-set/)

@@ -57,19 +57,19 @@ graph TD
 
 ## Contents
 
-1. [Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)
-2. [Electrostatics](/3-electromagnetism/2_electrostatics/)
-3. [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
-4. [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-5. [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/)
-6. [Potentials and Gauge Transformations](/3-electromagnetism/6_potentials-and-gauge-transformations/)
-7. [Special Relativity and Electromagnetism](/3-electromagnetism/7_special-relativity-and-electromagnetism/)
-8. [Problem Set](/3-electromagnetism/8_problem-set/)
-9. [Waveguides and Cavities](/3-electromagnetism/9_waveguides-and-cavities/)
-10. [Radiation from Accelerating Charges](/3-electromagnetism/10_radiation-from-accelerating-charges/)
-11. [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-12. [Special Relativity and Electromagnetism](/3-electromagnetism/12_special-relativity-and-electromagnetism-12/)
-13. [Plasma Physics: Brief Overview](/3-electromagnetism/13_plasma-physics-brief-overview/)
+1. [Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)
+2. [Electrostatics](/3-electromagnetism/electrostatics/)
+3. [Magnetostatics](/3-electromagnetism/magnetostatics/)
+4. [Electrodynamics](/3-electromagnetism/electrodynamics/)
+5. [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/)
+6. [Potentials and Gauge Transformations](/3-electromagnetism/potentials-and-gauge-transformations/)
+7. [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism/)
+8. [Problem Set](/3-electromagnetism/problem-set/)
+9. [Waveguides and Cavities](/3-electromagnetism/waveguides-and-cavities/)
+10. [Radiation from Accelerating Charges](/3-electromagnetism/radiation-from-accelerating-charges/)
+11. [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+12. [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism-12/)
+13. [Plasma Physics: Brief Overview](/3-electromagnetism/plasma-physics-brief-overview/)
 
 ## Suggested reading order
 
@@ -77,22 +77,22 @@ The numbering here can be read in order, but chapter 0 is mandatory
 first -- everything past it consumes its integral theorems. The order
 below is the one that keeps each chapter's context in place:
 
-1. [Vector Analysis](/3-electromagnetism/0_vector-analysis/) -- the whole toolkit (gradient, divergence, curl, and the integral theorems) built before any physics, from scratch.
-2. [Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/) -- the map of the territory: the four equations and what each one claims.
-3. [Electrostatics](/3-electromagnetism/2_electrostatics/) -- Gauss's law and potentials: solving for fields when charges stand still.
-4. [Magnetostatics](/3-electromagnetism/3_magnetostatics/) -- steady currents: Biot-Savart and Ampere, and the duality with electrostatics.
-5. [Electrodynamics](/3-electromagnetism/4_electrodynamics/) -- Faraday's law and the displacement current: fields becoming sources of each other.
-6. [Electromagnetic Waves](/3-electromagnetism/5_electromagnetic-waves/) -- light derived: the wave equation falls out of the four equations.
-7. [Potentials and Gauge Transformations](/3-electromagnetism/6_potentials-and-gauge-transformations/) -- the freedom inside the potentials: the seed of every modern gauge theory.
-8. [Special Relativity and Electromagnetism](/3-electromagnetism/7_special-relativity-and-electromagnetism/) -- the unification: electricity and magnetism as one field seen from different frames.
-9. [Problem Set](/3-electromagnetism/8_problem-set/) -- the checkpoint before the applications.
-10. [Waveguides and Cavities](/3-electromagnetism/9_waveguides-and-cavities/) -- boundary conditions in metal: how microwaves are confined and shaped.
-11. [Radiation from Accelerating Charges](/3-electromagnetism/10_radiation-from-accelerating-charges/) -- where radiation comes from: the Larmor formula and antenna intuition.
-12. [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/) -- the analytical machinery pushed to greater depth.
-13. [Special Relativity and Electromagnetism](/3-electromagnetism/12_special-relativity-and-electromagnetism-12/) -- a second, deeper pass at the same subject: the field tensor and the covariant formulation.
-14. [Plasma Physics: Brief Overview](/3-electromagnetism/13_plasma-physics-brief-overview/) -- many charges at once: collective behaviour.
+1. [Vector Analysis](/3-electromagnetism/vector-analysis/) -- the whole toolkit (gradient, divergence, curl, and the integral theorems) built before any physics, from scratch.
+2. [Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/) -- the map of the territory: the four equations and what each one claims.
+3. [Electrostatics](/3-electromagnetism/electrostatics/) -- Gauss's law and potentials: solving for fields when charges stand still.
+4. [Magnetostatics](/3-electromagnetism/magnetostatics/) -- steady currents: Biot-Savart and Ampere, and the duality with electrostatics.
+5. [Electrodynamics](/3-electromagnetism/electrodynamics/) -- Faraday's law and the displacement current: fields becoming sources of each other.
+6. [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) -- light derived: the wave equation falls out of the four equations.
+7. [Potentials and Gauge Transformations](/3-electromagnetism/potentials-and-gauge-transformations/) -- the freedom inside the potentials: the seed of every modern gauge theory.
+8. [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism/) -- the unification: electricity and magnetism as one field seen from different frames.
+9. [Problem Set](/3-electromagnetism/problem-set/) -- the checkpoint before the applications.
+10. [Waveguides and Cavities](/3-electromagnetism/waveguides-and-cavities/) -- boundary conditions in metal: how microwaves are confined and shaped.
+11. [Radiation from Accelerating Charges](/3-electromagnetism/radiation-from-accelerating-charges/) -- where radiation comes from: the Larmor formula and antenna intuition.
+12. [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/) -- the analytical machinery pushed to greater depth.
+13. [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism-12/) -- a second, deeper pass at the same subject: the field tensor and the covariant formulation.
+14. [Plasma Physics: Brief Overview](/3-electromagnetism/plasma-physics-brief-overview/) -- many charges at once: collective behaviour.
 
-The [flashcard deck](/3-electromagnetism/14_flashcards-electromagnetism/) and [practice set](/3-electromagnetism/15_practice-electromagnetism/) pair with the problem set for spaced-repetition retention.
+The [flashcard deck](/3-electromagnetism/flashcards-electromagnetism/) and [practice set](/3-electromagnetism/practice-electromagnetism/) pair with the problem set for spaced-repetition retention.
 
 ## What you will be able to do
 
@@ -115,7 +115,7 @@ University-level electromagnetism notes covering Maxwell's equations, electrodyn
 
 ## Prerequisites
 
-Bring multivariable calculus and ordinary differential equations; the vector calculus itself is built from scratch in the track's [opening chapter](/3-electromagnetism/0_vector-analysis/), so no prior vector calculus is assumed.
+Bring multivariable calculus and ordinary differential equations; the vector calculus itself is built from scratch in the track's [opening chapter](/3-electromagnetism/vector-analysis/), so no prior vector calculus is assumed.
 
 - Vector calculus (divergence, curl, line integrals)
 - Differential equations (ordinary and partial)

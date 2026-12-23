@@ -13,7 +13,7 @@ description: 'If is meromorphic inside and on a simple closed contour . Comprehe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "12_argument Principle And Rouch S Theorem", "url": "https://mathematics.wyattau.com/6-complex-analysis/12_argument-principle-and-rouch-s-theorem"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "12_argument Principle And Rouch S Theorem", "url": "https://mathematics.wyattau.com/6-complex-analysis/argument-principle-and-rouch-s-theorem"}]
 }
 </script>
 
@@ -178,9 +178,9 @@ The argument principle counts zeros and poles of a function by tracking how much
 
 ## Cross-References
 
-- **[Singularities and Residue Theory](/6-complex-analysis/8_singularities-and-residue-theory/)**: The residue theorem provides the computational foundation for the argument principle.
-- **[Liouville's Theorem](/6-complex-analysis/11_liouville-s-theorem-and-the-maximum-modulus-principle/)**: Liouville's theorem characterizes bounded entire functions and is used to prove the fundamental theorem of algebra.
-- **[Conformal Mappings](/6-complex-analysis/10_conformal-mappings/)**: The argument principle helps count zeros and poles in conformal mapping problems.
+- **[Singularities and Residue Theory](/6-complex-analysis/singularities-and-residue-theory/)**: The residue theorem provides the computational foundation for the argument principle.
+- **[Liouville's Theorem](/6-complex-analysis/liouville-s-theorem-and-the-maximum-modulus-principle/)**: Liouville's theorem characterizes bounded entire functions and is used to prove the fundamental theorem of algebra.
+- **[Conformal Mappings](/6-complex-analysis/conformal-mappings/)**: The argument principle helps count zeros and poles in conformal mapping problems.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -189,7 +189,7 @@ The argument principle counts zeros and poles of a function by tracking how much
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
-- [Cauchy's Theorem](/6-complex-analysis/5_cauchy-s-theorem/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)
+- [Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/)

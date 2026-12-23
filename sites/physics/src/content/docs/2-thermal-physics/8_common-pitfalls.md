@@ -13,7 +13,7 @@ description: "- The microcanonical ensemble describes an isolated system with fi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "8_common Pitfalls", "url": "https://physics.wyattau.com/2-thermal-physics/8_common-pitfalls"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "8_common Pitfalls", "url": "https://physics.wyattau.com/2-thermal-physics/common-pitfalls"}]
 }
 </script>
 
@@ -172,9 +172,9 @@ Thermodynamic pitfalls arise from confusing mathematical formalism with physical
 
 ## Cross-References
 
-- **[The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/)**: The ensemble distinctions and entropy arguments reviewed here rest on the foundational laws covered in this chapter.
-- **[Statistical Mechanics](/2-thermal-physics/2_statistical-mechanics/)**: The correct use of ensembles and the $1/N!$ factor are clarified through the partition function formalism.
-- **[Phase Transitions](/2-thermal-physics/10_phase-transitions/)**: The first-order versus continuous distinction is developed quantitatively in the phase transitions chapter.
+- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The ensemble distinctions and entropy arguments reviewed here rest on the foundational laws covered in this chapter.
+- **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The correct use of ensembles and the $1/N!$ factor are clarified through the partition function formalism.
+- **[Phase Transitions](/2-thermal-physics/phase-transitions/)**: The first-order versus continuous distinction is developed quantitatively in the phase transitions chapter.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -183,7 +183,7 @@ Thermodynamic pitfalls arise from confusing mathematical formalism with physical
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
-- [Fluctuation-Dissipation Theorem](/2-thermal-physics/13_fluctuation-dissipation-theorem/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)
+- [Fluctuation-Dissipation Theorem](/2-thermal-physics/fluctuation-dissipation-theorem/)

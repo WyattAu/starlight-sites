@@ -293,9 +293,9 @@ intact.
 ## Interleaving problems
 
 Mix these with material from [Probability
-Spaces](/8-probability-and-statistics/1_probability-spaces/), [Random
-Variables](/8-probability-and-statistics/2_random-variables/) and [Measure
-Theory](/10-measure-theory/2_measures/).
+Spaces](/8-probability-and-statistics/probability-spaces/), [Random
+Variables](/8-probability-and-statistics/random-variables/) and [Measure
+Theory](/10-measure-theory/measures/).
 
 1. (Probability spaces.) Show Chebyshev's inequality from Markov's inequality,
    applied to $(X - \mu)^2$.
@@ -313,18 +313,18 @@ Theory](/10-measure-theory/2_measures/).
 
 ## See Also
 
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/) -
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/) -
   the axioms, and why countable additivity is needed for these theorems
-- [Random Variables](/8-probability-and-statistics/2_random-variables/) -
+- [Random Variables](/8-probability-and-statistics/random-variables/) -
   characteristic functions and distributions
-- [Measure Theory](/10-measure-theory/2_measures/); the Lebesgue integral
+- [Measure Theory](/10-measure-theory/measures/); the Lebesgue integral
   behind expectation
-- [Posterior Asymptotics](/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/): where these ideas go at research level
+- [Posterior Asymptotics](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/): where these ideas go at research level
 - [How to Use These Notes](/how-to-use/); the method
 
 ## Related in this track
 
-- [Estimation and Hypothesis Testing](/8-probability-and-statistics/7_estimation-and-hypothesis-testing/)
-- [Joint Distributions and Independence](/8-probability-and-statistics/3_joint-distributions-and-independence/)
-- [Probability Spaces](/8-probability-and-statistics/1_probability-spaces/)
-- [Probability and Statistics](/8-probability-and-statistics/6_probability-and-statistics/)
+- [Estimation and Hypothesis Testing](/8-probability-and-statistics/estimation-and-hypothesis-testing/)
+- [Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/)
+- [Probability Spaces](/8-probability-and-statistics/probability-spaces/)
+- [Probability and Statistics](/8-probability-and-statistics/probability-and-statistics/)

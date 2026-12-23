@@ -13,7 +13,7 @@ description: "Complex Numbers Review: comprehensive educational content notes wi
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "1_complex Numbers Review", "url": "https://mathematics.wyattau.com/6-complex-analysis/1_complex-numbers-review"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "1_complex Numbers Review", "url": "https://mathematics.wyattau.com/6-complex-analysis/complex-numbers-review"}]
 }
 </script>
 
@@ -263,10 +263,10 @@ The argument $\arg(z)$ is multi-valued: if $\theta$ is an argument, then so is $
 
 ## Cross-References
 
-- **[Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)**: The epsilon-delta definition of limits extends logically to complex sequences and the topology of the complex plane.
-- **[Partial Derivatives](/4-multivariable-calculus/1_partial-derivatives/)**: Complex differentiability relates to the Cauchy-Riemann equations, which involve partial derivatives of real and imaginary parts.
-- **[Fourier Series](/5-ordinary-differential-equations/7_fourier-series/)**: Euler's formula connects complex exponentials to trigonometric functions used in Fourier analysis.
-- **[Laplace Transforms](/5-ordinary-differential-equations/5_laplace-transforms/)**: The Laplace transform extends to complex analysis through the Bromwich integral and residue calculus.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: The epsilon-delta definition of limits extends logically to complex sequences and the topology of the complex plane.
+- **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: Complex differentiability relates to the Cauchy-Riemann equations, which involve partial derivatives of real and imaginary parts.
+- **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Euler's formula connects complex exponentials to trigonometric functions used in Fourier analysis.
+- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform extends to complex analysis through the Bromwich integral and residue calculus.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -275,7 +275,7 @@ The argument $\arg(z)$ is multi-valued: if $\theta$ is an argument, then so is $
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

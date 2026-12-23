@@ -11,7 +11,7 @@ description: "Fundamental groups, van Kampen, singular and simplicial homology, 
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "9_introduction To Algebraic Topology", "url": "https://mathematics.wyattau.com/9-topology/9_introduction-to-algebraic-topology"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "9 Topology", "url": "https://mathematics.wyattau.com/9-topology"}, {"name": "9_introduction To Algebraic Topology", "url": "https://mathematics.wyattau.com/9-topology/introduction-to-algebraic-topology"}]
 }
 </script>
 
@@ -499,13 +499,13 @@ of surfaces is indexed by a single integer.
 
 ## Cross-References
 
-- **[Metric Spaces](/9-topology/7_metric-spaces/)** -- the metric structure
+- **[Metric Spaces](/9-topology/metric-spaces/)** -- the metric structure
   underpins the continuity and convergence used throughout.
-- **[Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)** -- open and closed sets are what make covering spaces and CW-complexes well defined.
-- **[Compactness](/9-topology/5_compactness/)** -- every finite CW-complex is compact, which is what makes the Euler characteristic a homotopy invariant.
-- **[Separation Axioms](/9-topology/8_separation-axioms/)** -- the hypotheses of the lifting theorem and van Kampen.
-- **[Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)** -- convergence is the analytic shadow of continuity.
-- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems/)** -- the quotient by a normal subgroup is the same construction that makes $H_k$ and $\pi_1/[\pi_1,\pi_1]$ well defined.
+- **[Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)** -- open and closed sets are what make covering spaces and CW-complexes well defined.
+- **[Compactness](/9-topology/compactness/)** -- every finite CW-complex is compact, which is what makes the Euler characteristic a homotopy invariant.
+- **[Separation Axioms](/9-topology/separation-axioms/)** -- the hypotheses of the lifting theorem and van Kampen.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)** -- convergence is the analytic shadow of continuity.
+- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/homomorphisms-and-isomorphism-theorems/)** -- the quotient by a normal subgroup is the same construction that makes $H_k$ and $\pi_1/[\pi_1,\pi_1]$ well defined.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/) --
   symmetry groups, which is what the fundamental group of a configuration space
   is made of.
@@ -513,7 +513,7 @@ of surfaces is indexed by a single integer.
 
 ## Related in this track
 
-- [Closed Sets, Closure, Interior, and Boundary](/9-topology/3_closed-sets-closure-interior-and-boundary/)
-- [Common Pitfalls](/9-topology/10_common-pitfalls/)
-- [Compactness](/9-topology/5_compactness/)
-- [Connectedness](/9-topology/6_connectedness/)
+- [Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)
+- [Common Pitfalls](/9-topology/common-pitfalls/)
+- [Compactness](/9-topology/compactness/)
+- [Connectedness](/9-topology/connectedness/)

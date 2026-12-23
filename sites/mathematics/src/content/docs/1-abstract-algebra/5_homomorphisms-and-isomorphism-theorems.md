@@ -13,7 +13,7 @@ description: "Study notes for Homomorphisms and Isomorphism Theorems with worked
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "5_homomorphisms And Isomorphism Theorems", "url": "https://mathematics.wyattau.com/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "5_homomorphisms And Isomorphism Theorems", "url": "https://mathematics.wyattau.com/1-abstract-algebra/homomorphisms-and-isomorphism-theorems"}]
 }
 </script>
 
@@ -320,13 +320,13 @@ The first isomorphism theorem requires $\ker(\phi) \trianglelefteq G$, which is 
 
 ## Cross-References
 
-- **[Groups](/1-abstract-algebra/1_groups/)**: Groups are the structures that homomorphisms map between while preserving the group operation.
-- **[Normal Subgroups and Quotient Groups](/1-abstract-algebra/4_normal-subgroups-and-quotient-groups/)**: The kernel of every homomorphism is a normal subgroup, enabling quotient constructions.
-- **[Rings](/1-abstract-algebra/8_rings/)**: Ring homomorphisms extend the concept of structure-preserving maps to rings.
+- **[Groups](/1-abstract-algebra/groups/)**: Groups are the structures that homomorphisms map between while preserving the group operation.
+- **[Normal Subgroups and Quotient Groups](/1-abstract-algebra/normal-subgroups-and-quotient-groups/)**: The kernel of every homomorphism is a normal subgroup, enabling quotient constructions.
+- **[Rings](/1-abstract-algebra/rings/)**: Ring homomorphisms extend the concept of structure-preserving maps to rings.
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

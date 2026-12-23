@@ -13,7 +13,7 @@ description: "There are several equivalent definitions of the tangent space at :
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "2_tangent Spaces And Tangent Bundles", "url": "https://mathematics.wyattau.com/12-differential-geometry/2_tangent-spaces-and-tangent-bundles"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "2_tangent Spaces And Tangent Bundles", "url": "https://mathematics.wyattau.com/12-differential-geometry/tangent-spaces-and-tangent-bundles"}]
 }
 </script>
 
@@ -165,9 +165,9 @@ $p$-$v$-plane. Thus $T_p S^2 \cong p^\perp$. $\blacksquare$
 
 ## Cross-References
 
-- **[Curvature](/12-differential-geometry/7_curvature/)**: Uses the tangent bundle and connections to define the Riemann curvature tensor, measuring how parallel transport rotates vectors.
-- **[The Gauss-Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/)**: Relates the integral of Gaussian curvature over a surface to its Euler characteristic, a topological invariant of the tangent bundle.
-- **[Applications](/12-differential-geometry/9_applications/)**: Uses tangent spaces and vector fields to model geodesics as a rule relativity and configuration spaces in robotics.
+- **[Curvature](/12-differential-geometry/curvature/)**: Uses the tangent bundle and connections to define the Riemann curvature tensor, measuring how parallel transport rotates vectors.
+- **[The Gauss-Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)**: Relates the integral of Gaussian curvature over a surface to its Euler characteristic, a topological invariant of the tangent bundle.
+- **[Applications](/12-differential-geometry/applications/)**: Uses tangent spaces and vector fields to model geodesics as a rule relativity and configuration spaces in robotics.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -199,7 +199,7 @@ The tangent space at a point on a manifold is the collection of all possible vel
 
 ## Related in this track
 
-- [Applications](/12-differential-geometry/9_applications/)
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
+- [Applications](/12-differential-geometry/applications/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)

@@ -13,7 +13,7 @@ description: "as a rule relativity, the metric on a 4-dimensional manifold encod
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "9_applications", "url": "https://mathematics.wyattau.com/12-differential-geometry/9_applications"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "12 Differential Geometry", "url": "https://mathematics.wyattau.com/12-differential-geometry"}, {"name": "9_applications", "url": "https://mathematics.wyattau.com/12-differential-geometry/applications"}]
 }
 </script>
 
@@ -162,9 +162,9 @@ uses Calabi-Yau manifolds, and manifold learning algorithms exploit geometry for
 
 ## Cross-References
 
-- **[Curvature](/12-differential-geometry/7_curvature/)**: Defines the Riemann curvature tensor and Ricci curvature used in Einstein field equations and gauge theory.
-- **[The Gauss-Bonnet Theorem](/12-differential-geometry/8_the-gauss-bonnet-theorem/)**: Relates total Gaussian curvature to the Euler characteristic, explaining cartographic constraints and serving as a prototype for index theorems.
-- **[Tangent Spaces and Tangent Bundles](/12-differential-geometry/2_tangent-spaces-and-tangent-bundles/)**: Provides the tangent bundle and connection theory needed to formulate geodesics as a rule relativity and gauge fields.
+- **[Curvature](/12-differential-geometry/curvature/)**: Defines the Riemann curvature tensor and Ricci curvature used in Einstein field equations and gauge theory.
+- **[The Gauss-Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)**: Relates total Gaussian curvature to the Euler characteristic, explaining cartographic constraints and serving as a prototype for index theorems.
+- **[Tangent Spaces and Tangent Bundles](/12-differential-geometry/tangent-spaces-and-tangent-bundles/)**: Provides the tangent bundle and connection theory needed to formulate geodesics as a rule relativity and gauge fields.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -186,7 +186,7 @@ The theorem $\int_M K\, dA = 2\pi\chi(M)$ requires $M$ to be compact. Students s
 
 ## Related in this track
 
-- [Curvature](/12-differential-geometry/7_curvature/)
-- [De Rham Cohomology](/12-differential-geometry/13_de-rham-cohomology/)
-- [Differential Forms](/12-differential-geometry/4_differential-forms/)
-- [Elliptic Regularity](/12-differential-geometry/16_elliptic-regularity/)
+- [Curvature](/12-differential-geometry/curvature/)
+- [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)
+- [Differential Forms](/12-differential-geometry/differential-forms/)
+- [Elliptic Regularity](/12-differential-geometry/elliptic-regularity/)

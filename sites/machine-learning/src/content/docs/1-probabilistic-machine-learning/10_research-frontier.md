@@ -48,7 +48,7 @@ nobody has a complete account of why.
 
 The finite-dimensional theory says the posterior contracts at rate
 $n^{-1/2}$; the Bernstein–von Mises theorem of the
-[mathematics site](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/).
+[mathematics site](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/).
 In infinite dimensions the rate depends on the prior's smoothness relative to
 the truth's, and the failure modes are sharp.
 
@@ -185,9 +185,9 @@ nuisance functions without contaminating the causal parameter).
 
 ## Cross-References
 
-- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/1_posterior-asymptotics-and-bernstein-von-mises/)**; the finite-dimensional result whose infinite-dimensional failure opens §1.
+- **[Posterior Asymptotics and the Bernstein–von Mises Theorem](https://mathematics.wyattau.com/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/)**; the finite-dimensional result whose infinite-dimensional failure opens §1.
 - **[Statistical Learning Theory](/1-probabilistic-machine-learning/7_statistical-learning-theory/)**; the capacity theory the deep-learning problem stress-tests.
-- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/10_sobolev-spaces/)**; the smoothness scale in which contraction rates are stated.
+- **[Sobolev Spaces](https://mathematics.wyattau.com/11-functional-analysis/sobolev-spaces/)**; the smoothness scale in which contraction rates are stated.
 - **[Hypothesis Testing](/1-probabilistic-machine-learning/4_hypothesis-testing/)**; the permutation argument, of which conformal validity is a corollary.
 - **[Variational Inference](/1-probabilistic-machine-learning/6_variational-inference/)**; scalable approximate inference, the enabling technology for nonparametric Bayes.
 

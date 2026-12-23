@@ -529,7 +529,7 @@ Solid-state chemistry explores how atoms pack together in crystalline materials 
 | Atomic Structure         | WyattsNotes | [View](/3-inorganic-chemistry/atomic-structure-and-periodicity/)    |
 | Coordination Chemistry   | WyattsNotes | [View](/3-inorganic-chemistry/coordination-chemistry/)             |
 | Statistical Mechanics    | WyattsNotes | [View](/1-physical-chemistry/statistical-mechanics/)              |
-| Solid-State Physics      | WyattsNotes | [View](https://physics.wyattau.com/6-solid-state-physics/17_practice-solid-state-physics/)                  |
+| Solid-State Physics      | WyattsNotes | [View](https://physics.wyattau.com/6-solid-state-physics/practice-solid-state-physics/)                  |
 | Solid-State Chemistry, MIT 3.091 | MIT OCW | [View](https://ocw.mit.edu/courses/3-091-introduction-to-solid-state-chemistry-fall-2018/) |
 
 </div>

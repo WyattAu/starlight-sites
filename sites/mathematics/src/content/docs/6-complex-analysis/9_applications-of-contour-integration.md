@@ -13,7 +13,7 @@ description: "Contour integration is a powerful tool for evaluating definite int
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "9_applications Of Contour Integration", "url": "https://mathematics.wyattau.com/6-complex-analysis/9_applications-of-contour-integration"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "9_applications Of Contour Integration", "url": "https://mathematics.wyattau.com/6-complex-analysis/applications-of-contour-integration"}]
 }
 </script>
 
@@ -188,16 +188,16 @@ Contour integration exploits the fact that analytic functions have path-independ
 
 ## Cross-References
 
-- **[Singularities and Residue Theory](/6-complex-analysis/8_singularities-and-residue-theory/)**: The residue theorem provides the computational tool for evaluating contour integrals.
-- **[Complex Integration](/6-complex-analysis/4_complex-integration/)**: Contour integration techniques form the foundation for evaluating real integrals.
-- **[Conformal Mappings](/6-complex-analysis/10_conformal-mappings/)**: Conformal mappings can transform difficult integrals into simpler ones that are easier to evaluate.
+- **[Singularities and Residue Theory](/6-complex-analysis/singularities-and-residue-theory/)**: The residue theorem provides the computational tool for evaluating contour integrals.
+- **[Complex Integration](/6-complex-analysis/complex-integration/)**: Contour integration techniques form the foundation for evaluating real integrals.
+- **[Conformal Mappings](/6-complex-analysis/conformal-mappings/)**: Conformal mappings can transform difficult integrals into simpler ones that are easier to evaluate.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
-- [Cauchy's Theorem](/6-complex-analysis/5_cauchy-s-theorem/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)
+- [Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/)

@@ -13,7 +13,7 @@ description: "Time-dependent perturbation theory: first-order transition amplitu
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "12_time Dependent Perturbation Theory", "url": "https://physics.wyattau.com/5-quantum-mechanics/12_time-dependent-perturbation-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "5 Quantum Mechanics", "url": "https://physics.wyattau.com/5-quantum-mechanics"}, {"name": "12_time Dependent Perturbation Theory", "url": "https://physics.wyattau.com/5-quantum-mechanics/time-dependent-perturbation-theory"}]
 }
 </script>
 
@@ -277,7 +277,7 @@ trapped ions the oscillation is watched directly: fluorescence from the
 excited state traces $P(t)$ as a decaying oscillation once spontaneous
 emission is added, damped Rabi flopping, and the steady state it settles
 into is what limits optical pumping efficiency. Qubit gates (§8 of
-[quantum mechanics II](/5-quantum-mechanics/18_quantum-mechanics-ii/)) are
+[quantum mechanics II](/5-quantum-mechanics/quantum-mechanics-ii/)) are
 calibrated $\pi$ pulses, and their leading error is simply the detuning
 error of the ceiling factor.
 
@@ -390,7 +390,7 @@ $n$, the quantum version of the gas expansion a refrigerator exploits.
 
 **The conserved action.** The classical adiabatic invariant
 ([§10.4 in Hamiltonian
-mechanics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/))
+mechanics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/))
 is the action $J = \oint p\,dx$. The box makes it computable: a level-$n$
 particle has $p_n = n\pi\hbar/w$, and the round trip spans $2w$, so
 
@@ -637,12 +637,12 @@ oscillation is the physics.
 ## Interleaving problems
 
 Mix these with [approximation
-methods](/5-quantum-mechanics/8_approximation-methods/), [angular
-momentum](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/),
-[operators](/5-quantum-mechanics/4_operators-and-observables/), [Series and
-Limits](https://mathematics.wyattau.com/3-real-analysis/3_series/) and
+methods](/5-quantum-mechanics/approximation-methods/), [angular
+momentum](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/),
+[operators](/5-quantum-mechanics/operators-and-observables/), [Series and
+Limits](https://mathematics.wyattau.com/3-real-analysis/series/) and
 [Thermodynamics and Statistical
-Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/).
+Mechanics](/2-thermal-physics/thermodynamics-and-statistical-mechanics/).
 
 1. (Series and limits.) Show that
    $\left|\frac{\sin(\omega t/2)}{\omega/2}\right|^2 \to 2\pi t\,\delta(\omega)$
@@ -669,9 +669,9 @@ Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/).
 
 ## Cross-References
 
-- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/3_wave-functions-and-the-schrodinger-equation/)**: Time-dependent perturbation theory builds on the Schrodinger equation for time evolution.
-- **[Operators and Observables](/5-quantum-mechanics/4_operators-and-observables/)**: Matrix elements of operators determine transition rates and selection rules.
-- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)**: Angular momentum theory provides the selection rules for electric dipole transitions.
+- **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: Time-dependent perturbation theory builds on the Schrodinger equation for time evolution.
+- **[Operators and Observables](/5-quantum-mechanics/operators-and-observables/)**: Matrix elements of operators determine transition rates and selection rules.
+- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)**: Angular momentum theory provides the selection rules for electric dipole transitions.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -680,7 +680,7 @@ Mechanics](/2-thermal-physics/21_thermodynamics-and-statistical-mechanics/).
 
 ## Related in this track
 
-- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/6_angular-momentum-and-the-hydrogen-atom/)
-- [Approximation Methods](/5-quantum-mechanics/8_approximation-methods/)
-- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/15_density-functional-theory-conceptual-overview/)
-- [Historical Motivation](/5-quantum-mechanics/1_historical-motivation/)
+- [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)
+- [Approximation Methods](/5-quantum-mechanics/approximation-methods/)
+- [Density Functional Theory: Conceptual Overview](/5-quantum-mechanics/density-functional-theory-conceptual-overview/)
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/)

@@ -13,7 +13,7 @@ description: 'The strong coupling depends on the energy scale : Comprehensive ed
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "6_running Coupling Constants", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/6_running-coupling-constants"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "7 Particle Physics And Cosmology", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology"}, {"name": "6_running Coupling Constants", "url": "https://physics.wyattau.com/7-particle-physics-and-cosmology/running-coupling-constants"}]
 }
 </script>
 
@@ -177,10 +177,10 @@ Coupling constants are not truly constant: they change with energy scale through
 
 ## Cross-References
 
-- **[The Standard Model](/7-particle-physics-and-cosmology/1_the-standard-model/)**: The three gauge couplings of the Standard Model run with energy according to the renormalisation group equations.
-- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/5_group-theory-in-particle-physics/)**: The beta function coefficients depend on the group-theoretic factors of SU(3), SU(2), and U(1).
-- **[Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)**: Gauge coupling unification requires new physics such as supersymmetry to bring the three couplings to convergence.
-- **[Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)**: Deep inelastic scattering and the DGLAP equations measure the running of the strong coupling constant.
+- **[The Standard Model](/7-particle-physics-and-cosmology/the-standard-model/)**: The three gauge couplings of the Standard Model run with energy according to the renormalisation group equations.
+- **[Group Theory in Particle Physics](/7-particle-physics-and-cosmology/group-theory-in-particle-physics/)**: The beta function coefficients depend on the group-theoretic factors of SU(3), SU(2), and U(1).
+- **[Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)**: Gauge coupling unification requires new physics such as supersymmetry to bring the three couplings to convergence.
+- **[Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)**: Deep inelastic scattering and the DGLAP equations measure the running of the strong coupling constant.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -188,7 +188,7 @@ Coupling constants are not truly constant: they change with energy scale through
 
 ## Related in this track
 
-- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/12_advanced-topics-in-cosmology/)
-- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/11_advanced-topics-in-particle-physics/)
-- [Beyond the Standard Model](/7-particle-physics-and-cosmology/9_beyond-the-standard-model/)
-- [Big Bang Cosmology](/7-particle-physics-and-cosmology/7_big-bang-cosmology/)
+- [Advanced Topics in Cosmology](/7-particle-physics-and-cosmology/advanced-topics-in-cosmology/)
+- [Advanced Topics in Particle Physics](/7-particle-physics-and-cosmology/advanced-topics-in-particle-physics/)
+- [Beyond the Standard Model](/7-particle-physics-and-cosmology/beyond-the-standard-model/)
+- [Big Bang Cosmology](/7-particle-physics-and-cosmology/big-bang-cosmology/)

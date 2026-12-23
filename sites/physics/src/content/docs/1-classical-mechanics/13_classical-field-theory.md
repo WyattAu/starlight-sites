@@ -18,7 +18,7 @@ sources:
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "13_classical Field Theory", "url": "https://physics.wyattau.com/1-classical-mechanics/13_classical-field-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "1 Classical Mechanics", "url": "https://physics.wyattau.com/1-classical-mechanics"}, {"name": "13_classical Field Theory", "url": "https://physics.wyattau.com/1-classical-mechanics/classical-field-theory"}]
 }
 </script>
 
@@ -208,9 +208,9 @@ Classical field theory extends mechanics from particles to continuous media. A f
 
 | Topic                          | Site        | Link                                                                      |
 | ------------------------------ | ----------- | ------------------------------------------------------------------------- |
-| Classical Mechanics (Overview) | WyattsNotes | [View](/1-classical-mechanics/14_flashcards-classical-mechanics/)                      |
+| Classical Mechanics (Overview) | WyattsNotes | [View](/1-classical-mechanics/flashcards-classical-mechanics/)                      |
 | Electromagnetism               | WyattsNotes | [View](https://alevel.wyattau.com/physics/diagnostics/diag-electromagnetism-unification/)                         |
-| Quantum Mechanics              | WyattsNotes | [View](/5-quantum-mechanics/16_flashcards-quantum-mechanics/)                        |
+| Quantum Mechanics              | WyattsNotes | [View](/5-quantum-mechanics/flashcards-quantum-mechanics/)                        |
 | Classical Mechanics, MIT 8.01 | MIT OCW     | [View](https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/) |
 
 </div>
@@ -221,10 +221,10 @@ Classical field theory extends mechanics from particles to continuous media. A f
 
 ## Related in this track
 
-- [Generalised Coordinates and Constraints](/1-classical-mechanics/2_generalised-coordinates-and-constraints/)
-- [Hamiltonian Mechanics](/1-classical-mechanics/4_hamiltonian-mechanics/)
-- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/11_hamiltonian-mechanics-advanced-topics/)
-- [Lagrangian Mechanics](/1-classical-mechanics/3_lagrangian-mechanics/)
+- [Generalised Coordinates and Constraints](/1-classical-mechanics/generalised-coordinates-and-constraints/)
+- [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)
+- [Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)
+- [Lagrangian Mechanics](/1-classical-mechanics/lagrangian-mechanics/)
 
 :::note[Quick check]
 

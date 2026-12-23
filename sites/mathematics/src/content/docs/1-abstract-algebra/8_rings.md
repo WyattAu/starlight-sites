@@ -13,7 +13,7 @@ description: 'A is a set with two binary operations satisfying: Comprehensive ed
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "8_rings", "url": "https://mathematics.wyattau.com/1-abstract-algebra/8_rings"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "8_rings", "url": "https://mathematics.wyattau.com/1-abstract-algebra/rings"}]
 }
 </script>
 
@@ -186,9 +186,9 @@ The definition of a ring does not require a multiplicative identity $1$. Some au
 
 ## Cross-References
 
-- **[Ideals and Quotient Rings](/1-abstract-algebra/9_ideals-and-quotient-rings/)**: Ideals are the ring-theoretic analogue of normal subgroups and enable quotient ring constructions.
-- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/5_homomorphisms-and-isomorphism-theorems/)**: Ring homomorphisms preserve both addition and multiplication, generalising group homomorphisms.
-- **[Field Theory](/1-abstract-algebra/12_field-theory/)**: Fields are commutative rings in which every nonzero element has a multiplicative inverse.
+- **[Ideals and Quotient Rings](/1-abstract-algebra/ideals-and-quotient-rings/)**: Ideals are the ring-theoretic analogue of normal subgroups and enable quotient ring constructions.
+- **[Homomorphisms and Isomorphism Theorems](/1-abstract-algebra/homomorphisms-and-isomorphism-theorems/)**: Ring homomorphisms preserve both addition and multiplication, generalising group homomorphisms.
+- **[Field Theory](/1-abstract-algebra/field-theory/)**: Fields are commutative rings in which every nonzero element has a multiplicative inverse.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -199,7 +199,7 @@ The definition of a ring does not require a multiplicative identity $1$. Some au
 
 ## Related in this track
 
-- [Additional Results](/1-abstract-algebra/14_additional-results/)
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
+- [Additional Results](/1-abstract-algebra/additional-results/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)

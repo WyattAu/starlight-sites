@@ -14,7 +14,7 @@ description: "Study notes for Summary of Key Results | Mathematics with worked e
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "10_summary Of Key Results", "url": "https://mathematics.wyattau.com/10-measure-theory/10_summary-of-key-results"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "10_summary Of Key Results", "url": "https://mathematics.wyattau.com/10-measure-theory/summary-of-key-results"}]
 }
 </script>
 
@@ -188,9 +188,9 @@ the Radon-Nikodym theorem connects measures via densities.
 
 ## Cross-References
 
-- **[Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)**: The foundational construction of Lebesgue measure upon which all these results depend.
-- **[Measurable Functions](/10-measure-theory/5_measurable-functions/)**: Defines the function classes to which the convergence theorems and inequalities apply.
-- **[$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)**: Provides the Banach space framework where Hölder and Minkowski inequalities govern the geometry.
+- **[Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)**: The foundational construction of Lebesgue measure upon which all these results depend.
+- **[Measurable Functions](/10-measure-theory/measurable-functions/)**: Defines the function classes to which the convergence theorems and inequalities apply.
+- **[$L^p$ Spaces](/10-measure-theory/l-p-spaces/)**: Provides the Banach space framework where Hölder and Minkowski inequalities govern the geometry.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -208,7 +208,7 @@ the Radon-Nikodym theorem connects measures via densities.
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)

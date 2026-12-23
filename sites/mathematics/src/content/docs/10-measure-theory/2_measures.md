@@ -13,7 +13,7 @@ description: 'Measures: comprehensive educational content notes with precise def
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "2_measures", "url": "https://mathematics.wyattau.com/10-measure-theory/2_measures"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "2_measures", "url": "https://mathematics.wyattau.com/10-measure-theory/measures"}]
 }
 </script>
 
@@ -183,9 +183,9 @@ A collection of sets closed under finite unions and complements is an algebra, n
 
 ## Cross-References
 
-- **[Sigma-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/)**: Measures are defined on sigma-algebras, which determine which subsets of a space can be measured.
-- **[Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)**: The Lebesgue integral is defined using measures and is essential for the convergence theorems of integration theory.
-- **[Riemann Integration](/3-real-analysis/6_riemann-integration/)**: Lebesgue's criterion characterises Riemann integrability in terms of the measure of the discontinuity set.
+- **[Sigma-Algebras and Measurable Spaces](/10-measure-theory/sigma-algebras-and-measurable-spaces/)**: Measures are defined on sigma-algebras, which determine which subsets of a space can be measured.
+- **[Lebesgue Integration](/10-measure-theory/lebesgue-integration/)**: The Lebesgue integral is defined using measures and is essential for the convergence theorems of integration theory.
+- **[Riemann Integration](/3-real-analysis/riemann-integration/)**: Lebesgue's criterion characterises Riemann integrability in terms of the measure of the discontinuity set.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -196,7 +196,7 @@ A collection of sets closed under finite unions and complements is an algebra, n
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)

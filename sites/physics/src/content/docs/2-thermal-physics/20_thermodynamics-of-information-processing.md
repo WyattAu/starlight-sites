@@ -13,7 +13,7 @@ description: "The minimum energy dissipation per irreversible bit operation depe
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "20_thermodynamics Of Information Processing", "url": "https://physics.wyattau.com/2-thermal-physics/20_thermodynamics-of-information-processing"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "2 Thermal Physics", "url": "https://physics.wyattau.com/2-thermal-physics"}, {"name": "20_thermodynamics Of Information Processing", "url": "https://physics.wyattau.com/2-thermal-physics/thermodynamics-of-information-processing"}]
 }
 </script>
 
@@ -298,12 +298,12 @@ case cannot beat Landauer because erasure is not negotiable.
 ## See Also
 
 - [Thermal Physics](./)
-- [The Laws of Thermodynamics](/2-thermal-physics/1_the-laws-of-thermodynamics/)
-- [Phase Transitions](/2-thermal-physics/10_phase-transitions/)
+- [The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)
+- [Phase Transitions](/2-thermal-physics/phase-transitions/)
 
 ## Related in this track
 
-- [Bose-Einstein Condensation](/2-thermal-physics/5_bose-einstein-condensation/)
-- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/7_classical-limit-and-the-maxwell-boltzmann-distribution/)
-- [Common Pitfalls](/2-thermal-physics/8_common-pitfalls/)
-- [Fermi Gas at Finite Temperature](/2-thermal-physics/4_fermi-gas-at-finite-temperature/)
+- [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/)
+- [Classical Limit and the Maxwell-Boltzmann Distribution](/2-thermal-physics/classical-limit-and-the-maxwell-boltzmann-distribution/)
+- [Common Pitfalls](/2-thermal-physics/common-pitfalls/)
+- [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/)

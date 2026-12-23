@@ -13,7 +13,7 @@ description: "Fourier Series: comprehensive educational content notes with preci
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "7_fourier Series", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/7_fourier-series"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "5 Ordinary Differential Equations", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations"}, {"name": "7_fourier Series", "url": "https://mathematics.wyattau.com/5-ordinary-differential-equations/fourier-series"}]
 }
 </script>
 
@@ -182,10 +182,10 @@ $\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}$. $\blacksquare$
 
 ## Cross-References
 
-- **[Laplace Transforms](/5-ordinary-differential-equations/5_laplace-transforms/)**: Both Fourier and Laplace transforms decompose functions into frequency components, but Fourier series handle periodic functions while Laplace handles transient signals.
-- **[Introduction to Partial Differential Equations](/5-ordinary-differential-equations/8_introduction-to-partial-differential-equations/)**: Fourier series are the essential tool for solving the heat and wave equations by separation of variables.
-- **[Sequences and Series of Functions](/3-real-analysis/7_sequences-and-series-of-functions/)**: Convergence of Fourier series relies on uniform convergence theory and the Weierstrass M-test.
-- **[Complex Numbers Review](/6-complex-analysis/1_complex-numbers-review/)**: Euler's formula converts between real and complex forms of the Fourier series.
+- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: Both Fourier and Laplace transforms decompose functions into frequency components, but Fourier series handle periodic functions while Laplace handles transient signals.
+- **[Introduction to Partial Differential Equations](/5-ordinary-differential-equations/introduction-to-partial-differential-equations/)**: Fourier series are the essential tool for solving the heat and wave equations by separation of variables.
+- **[Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/)**: Convergence of Fourier series relies on uniform convergence theory and the Weierstrass M-test.
+- **[Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)**: Euler's formula converts between real and complex forms of the Fourier series.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -194,7 +194,7 @@ $\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}$. $\blacksquare$
 
 ## Related in this track
 
-- [Common Pitfalls](/5-ordinary-differential-equations/10_common-pitfalls/)
-- [First-Order ODEs](/5-ordinary-differential-equations/2_first-order-odes/)
-- [Introduction and Classification](/5-ordinary-differential-equations/1_introduction-and-classification/)
-- [Introduction to Partial Differential Equations](/5-ordinary-differential-equations/8_introduction-to-partial-differential-equations/)
+- [Common Pitfalls](/5-ordinary-differential-equations/common-pitfalls/)
+- [First-Order ODEs](/5-ordinary-differential-equations/first-order-odes/)
+- [Introduction and Classification](/5-ordinary-differential-equations/introduction-and-classification/)
+- [Introduction to Partial Differential Equations](/5-ordinary-differential-equations/introduction-to-partial-differential-equations/)

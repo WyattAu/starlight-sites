@@ -93,7 +93,7 @@ using $c_1^a = g^{ka} = A^k$. Security rests on the Diffie–Hellman problem.
 - Repeated squaring computes $m^e \bmod n$ in $O(\log e)$ multiplications; the reason large
   exponents are feasible.
 - $\gcd(e, \varphi(n)) = 1$ guarantees $d$ exists (multiplicative inverse modulo $\varphi(n)$,
-  extended Euclid; see [Congruences](/7-number-theory/3_congruences/)).
+  extended Euclid; see [Congruences](/7-number-theory/congruences/)).
 - Decryption works for **all** $m$ (not just coprime ones) when $n = pq$: check $m^{ed} \equiv m$
   mod $p$ and mod $q$ separately, then CRT.
 
@@ -109,9 +109,9 @@ using $c_1^a = g^{ka} = A^k$. Security rests on the Diffie–Hellman problem.
 
 ## See Also
 
-- [Fermat, Euler and Wilson Theorems](/7-number-theory/4_fermat-euler-and-wilson-theorems/)
-- [Primitive Roots and Discrete Logarithms](/7-number-theory/7_primitive-roots-and-discrete-logarithms/)
-- [Linear Congruences and the Chinese Remainder Theorem](/7-number-theory/5_linear-congruences-and-the-chinese-remainder-theorem/)
+- [Fermat, Euler and Wilson Theorems](/7-number-theory/fermat-euler-and-wilson-theorems/)
+- [Primitive Roots and Discrete Logarithms](/7-number-theory/primitive-roots-and-discrete-logarithms/)
+- [Linear Congruences and the Chinese Remainder Theorem](/7-number-theory/linear-congruences-and-the-chinese-remainder-theorem/)
 
 $$
 m^{ed} \equiv m \pmod n \quad \text{whenever } ed \equiv 1 \pmod{\varphi(n)}
@@ -128,7 +128,7 @@ is a single gcd.
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Congruences](/7-number-theory/3_congruences/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Congruences](/7-number-theory/congruences/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)

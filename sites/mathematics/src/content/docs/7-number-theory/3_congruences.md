@@ -53,7 +53,7 @@ The residue classes form a commutative ring with identity $[1]$ under class addi
 multiplication. A class $[a]$ is **invertible** (a unit) precisely when $\gcd(a, n) = 1$, in which
 case the extended Euclidean algorithm gives $ax + ny = 1$, so $ax \equiv 1 \pmod n$; the inverse is
 the class of $x \bmod n$. The units form a group of order $\varphi(n)$; see
-[Arithmetic Functions](/7-number-theory/6_arithmetic-functions/).
+[Arithmetic Functions](/7-number-theory/arithmetic-functions/).
 
 When $n = p$ is prime, every nonzero class is invertible, so $\mathbb{Z}/p\mathbb{Z}$ is a **field**.
 
@@ -98,9 +98,9 @@ Squares mod 4 are 0 and 1, so a sum of two squares is $0, 1$ or $2 \pmod 4$; nev
 
 ## See Also
 
-- [Fermat, Euler and Wilson Theorems](/7-number-theory/4_fermat-euler-and-wilson-theorems/)
-- [Linear Congruences and the Chinese Remainder Theorem](/7-number-theory/5_linear-congruences-and-the-chinese-remainder-theorem/)
-- [Number Theory and Cryptography](/7-number-theory/12_number-theory-and-cryptography/)
+- [Fermat, Euler and Wilson Theorems](/7-number-theory/fermat-euler-and-wilson-theorems/)
+- [Linear Congruences and the Chinese Remainder Theorem](/7-number-theory/linear-congruences-and-the-chinese-remainder-theorem/)
+- [Number Theory and Cryptography](/7-number-theory/number-theory-and-cryptography/)
 
 ### 3.x A Supply-and-Demand Check
 
@@ -128,7 +128,7 @@ Now $11^2 = 121 \equiv 4$, $11^4 \equiv 16 \equiv 3$, $11^8 \equiv 9$, and $11^9
 
 ## Related in this track
 
-- [Arithmetic Functions](/7-number-theory/6_arithmetic-functions/)
-- [Continued Fractions](/7-number-theory/11_continued-fractions/)
-- [Divisibility and the Euclidean Algorithm](/7-number-theory/1_divisibility-and-euclidean-algorithm/)
-- [Fermat, Euler and Wilson Theorems](/7-number-theory/4_fermat-euler-and-wilson-theorems/)
+- [Arithmetic Functions](/7-number-theory/arithmetic-functions/)
+- [Continued Fractions](/7-number-theory/continued-fractions/)
+- [Divisibility and the Euclidean Algorithm](/7-number-theory/divisibility-and-euclidean-algorithm/)
+- [Fermat, Euler and Wilson Theorems](/7-number-theory/fermat-euler-and-wilson-theorems/)

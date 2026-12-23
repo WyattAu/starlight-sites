@@ -50,34 +50,34 @@ sources:
 
 ## Contents
 
-1. [Sigma-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/)
-2. [Measures](/10-measure-theory/2_measures/)
-3. [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)
-4. [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
-5. [Measurable Functions](/10-measure-theory/5_measurable-functions/)
-6. [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-7. [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-8. [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/)
-9. [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/)
-10. [Summary of Key Results](/10-measure-theory/10_summary-of-key-results/)
+1. [Sigma-Algebras and Measurable Spaces](/10-measure-theory/sigma-algebras-and-measurable-spaces/)
+2. [Measures](/10-measure-theory/measures/)
+3. [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)
+4. [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)
+5. [Measurable Functions](/10-measure-theory/measurable-functions/)
+6. [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+7. [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+8. [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)
+9. [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/radon-nikodym-derivative-and-lebesgue-decomposition/)
+10. [Summary of Key Results](/10-measure-theory/summary-of-key-results/)
 
 ## Suggested reading order
 
 The track is dependency-ordered, so read the chapters in number order;
 these are the reasons each stage is there:
 
-1. [Sigma-Algebras and Measurable Spaces](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/) -- deciding which sets can be measured before measuring anything: complements and countable unions.
-2. [Measures](/10-measure-theory/2_measures/) -- the axioms of size, and their immediate consequences: continuity from below and above.
-3. [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/) -- the construction: outer measure, the Caratheodory condition, and extension from intervals to a vast class of sets.
-4. [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/) -- the boundary of the theory: the Vitali construction shows why not everything can be measured.
-5. [Measurable Functions](/10-measure-theory/5_measurable-functions/) -- the class of functions the integral can handle, closed under the operations analysis needs.
-6. [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/) -- the payoff chapter: the integral, and the convergence theorems that let limits pass through it.
-7. [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/) -- integration turned into geometry: norms, completeness, and the duals functional analysis lives on.
-8. [Fubini and Tonelli Theorems](/10-measure-theory/8_fubini-and-tonelli-theorems/) -- when an iterated integral equals a double integral, and why each hypothesis is doing work.
-9. [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/) -- comparing measures: densities, and the birthplace of conditional expectation.
-10. [Summary of Key Results](/10-measure-theory/10_summary-of-key-results/) -- the whole track on one page: use it as the retrieval checklist.
+1. [Sigma-Algebras and Measurable Spaces](/10-measure-theory/sigma-algebras-and-measurable-spaces/) -- deciding which sets can be measured before measuring anything: complements and countable unions.
+2. [Measures](/10-measure-theory/measures/) -- the axioms of size, and their immediate consequences: continuity from below and above.
+3. [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/) -- the construction: outer measure, the Caratheodory condition, and extension from intervals to a vast class of sets.
+4. [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/) -- the boundary of the theory: the Vitali construction shows why not everything can be measured.
+5. [Measurable Functions](/10-measure-theory/measurable-functions/) -- the class of functions the integral can handle, closed under the operations analysis needs.
+6. [Lebesgue Integration](/10-measure-theory/lebesgue-integration/) -- the payoff chapter: the integral, and the convergence theorems that let limits pass through it.
+7. [$L^p$ Spaces](/10-measure-theory/l-p-spaces/) -- integration turned into geometry: norms, completeness, and the duals functional analysis lives on.
+8. [Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/) -- when an iterated integral equals a double integral, and why each hypothesis is doing work.
+9. [Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/radon-nikodym-derivative-and-lebesgue-decomposition/) -- comparing measures: densities, and the birthplace of conditional expectation.
+10. [Summary of Key Results](/10-measure-theory/summary-of-key-results/) -- the whole track on one page: use it as the retrieval checklist.
 
-Pair the track with the [flashcards](/10-measure-theory/11_flashcards-measure-theory/) and the [practice set](/10-measure-theory/12_practice-measure-theory/) for spaced-repetition retention.
+Pair the track with the [flashcards](/10-measure-theory/flashcards-measure-theory/) and the [practice set](/10-measure-theory/practice-measure-theory/) for spaced-repetition retention.
 
 ## What you will be able to do
 

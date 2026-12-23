@@ -50,15 +50,15 @@ sources:
 
 ## Contents
 
-1. [Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/)
-2. [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/2_inner-product-spaces-and-hilbert-spaces/)
-3. [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-4. [The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)
-5. [Compact Operators](/11-functional-analysis/5_compact-operators/)
-6. [Weak and Weak\* Convergence](/11-functional-analysis/6_weak-and-weak-convergence/)
-7. [Applications](/11-functional-analysis/7_applications/)
-8. [Historical Context](/11-functional-analysis/8_historical-context/)
-9. [Summary of Key Theorems](/11-functional-analysis/9_summary-of-key-theorems/)
+1. [Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)
+2. [Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)
+3. [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+4. [The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)
+5. [Compact Operators](/11-functional-analysis/compact-operators/)
+6. [Weak and Weak\* Convergence](/11-functional-analysis/weak-and-weak-convergence/)
+7. [Applications](/11-functional-analysis/applications/)
+8. [Historical Context](/11-functional-analysis/historical-context/)
+9. [Summary of Key Theorems](/11-functional-analysis/summary-of-key-theorems/)
 
 ## Overview
 

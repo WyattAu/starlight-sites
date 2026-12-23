@@ -13,7 +13,7 @@ description: "Let and be -finite measure spaces. The is Comprehensive educationa
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "8_fubini And Tonelli Theorems", "url": "https://mathematics.wyattau.com/10-measure-theory/8_fubini-and-tonelli-theorems"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "10 Measure Theory", "url": "https://mathematics.wyattau.com/10-measure-theory"}, {"name": "8_fubini And Tonelli Theorems", "url": "https://mathematics.wyattau.com/10-measure-theory/fubini-and-tonelli-theorems"}]
 }
 </script>
 
@@ -170,9 +170,9 @@ and integration when differentiating under the integral to compute moments.
 
 ## Cross-References
 
-- **[Measurable Functions](/10-measure-theory/5_measurable-functions/)**: Provides the measurability framework for functions on product spaces required by Fubini and Tonelli theorems.
-- **[$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)**: The integrability conditions in Fubini's theorem connect to the $L^1$ norm and the broader theory of function spaces.
-- **[Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/9_radon-nikodym-derivative-and-lebesgue-decomposition/)**: Uses the measure-theoretic foundations that make product measures and iterated integrals well-defined.
+- **[Measurable Functions](/10-measure-theory/measurable-functions/)**: Provides the measurability framework for functions on product spaces required by Fubini and Tonelli theorems.
+- **[$L^p$ Spaces](/10-measure-theory/l-p-spaces/)**: The integrability conditions in Fubini's theorem connect to the $L^1$ norm and the broader theory of function spaces.
+- **[Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/radon-nikodym-derivative-and-lebesgue-decomposition/)**: Uses the measure-theoretic foundations that make product measures and iterated integrals well-defined.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -200,7 +200,7 @@ The Fubini and Tonelli theorems justify the interchange of the order of integrat
 
 ## Related in this track
 
-- [$L^p$ Spaces](/10-measure-theory/7_l-p-spaces/)
-- [Lebesgue Integration](/10-measure-theory/6_lebesgue-integration/)
-- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/4_lebesgue-measurable-sets-and-non-measurable-sets/)
-- [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/3_lebesgue-outer-measure-and-caratheodory-extension/)
+- [$L^p$ Spaces](/10-measure-theory/l-p-spaces/)
+- [Lebesgue Integration](/10-measure-theory/lebesgue-integration/)
+- [Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)
+- [Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)

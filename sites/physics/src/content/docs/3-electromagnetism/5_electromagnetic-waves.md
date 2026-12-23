@@ -13,7 +13,7 @@ description: "In free space (, ), take the curl of Faraday' s law: Comprehensive
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "5_electromagnetic Waves", "url": "https://physics.wyattau.com/3-electromagnetism/5_electromagnetic-waves"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "3 Electromagnetism", "url": "https://physics.wyattau.com/3-electromagnetism"}, {"name": "5_electromagnetic Waves", "url": "https://physics.wyattau.com/3-electromagnetism/electromagnetic-waves"}]
 }
 </script>
 
@@ -508,10 +508,10 @@ The Poynting vector $\mathbf{S} = \mathbf{E} \times \mathbf{B}/\mu_0$ gives the 
 
 ## Cross-References
 
-- [Potentials and Gauge Transformations](/3-electromagnetism/6_potentials-and-gauge-transformations/) -- The scalar and vector potentials simplify the derivation of radiation fields from accelerated charges.
-- [Special Relativity and Electromagnetism](/3-electromagnetism/7_special-relativity-and-electromagnetism/) -- The relativistic invariance of Maxwell's equations shows that EM waves propagate at $c$ in all frames.
-- [Radiation from Accelerating Charges](/3-electromagnetism/10_radiation-from-accelerating-charges/) -- The Larmor formula and dipole radiation patterns extend the plane-wave analysis to realistic sources.
-- [Lasers](/4-optics-and-waves/9_lasers/) -- Laser cavity modes are solutions of the wave equation with boundary conditions, connecting EM wave theory to laser physics.
+- [Potentials and Gauge Transformations](/3-electromagnetism/potentials-and-gauge-transformations/) -- The scalar and vector potentials simplify the derivation of radiation fields from accelerated charges.
+- [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism/) -- The relativistic invariance of Maxwell's equations shows that EM waves propagate at $c$ in all frames.
+- [Radiation from Accelerating Charges](/3-electromagnetism/radiation-from-accelerating-charges/) -- The Larmor formula and dipole radiation patterns extend the plane-wave analysis to realistic sources.
+- [Lasers](/4-optics-and-waves/lasers/) -- Laser cavity modes are solutions of the wave equation with boundary conditions, connecting EM wave theory to laser physics.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 - [Vector Calculus](https://mathematics.wyattau.com/docs/vector-calculus)
@@ -519,7 +519,7 @@ The Poynting vector $\mathbf{S} = \mathbf{E} \times \mathbf{B}/\mu_0$ gives the 
 
 ## Related in this track
 
-- [Advanced Electrodynamics](/3-electromagnetism/11_advanced-electrodynamics/)
-- [Electrodynamics](/3-electromagnetism/4_electrodynamics/)
-- [Magnetostatics](/3-electromagnetism/3_magnetostatics/)
-- [Maxwell's Equations](/3-electromagnetism/1_maxwell-s-equations/)
+- [Advanced Electrodynamics](/3-electromagnetism/advanced-electrodynamics/)
+- [Electrodynamics](/3-electromagnetism/electrodynamics/)
+- [Magnetostatics](/3-electromagnetism/magnetostatics/)
+- [Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)

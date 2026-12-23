@@ -13,7 +13,7 @@ description: "Let be an isolated singularity of (i.e., is analytic in a puncture
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "8_singularities And Residue Theory", "url": "https://mathematics.wyattau.com/6-complex-analysis/8_singularities-and-residue-theory"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "8_singularities And Residue Theory", "url": "https://mathematics.wyattau.com/6-complex-analysis/singularities-and-residue-theory"}]
 }
 </script>
 
@@ -193,16 +193,16 @@ The residue at a pole of order $m$ is given by $\mathrm{Res}(f, z_0) = \frac{1}{
 
 ## Cross-References
 
-- **[Taylor and Laurent Series](/6-complex-analysis/7_taylor-and-laurent-series/)**: Laurent series reveal the structure of singularities and provide the coefficients for residue computation.
-- **[Cauchy's Theorem](/6-complex-analysis/5_cauchy-s-theorem/)**: Cauchy's theorem for multiply connected domains leads to the residue theorem.
-- **[Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)**: The residue theorem is applied to evaluate real integrals and solve physics problems.
+- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: Laurent series reveal the structure of singularities and provide the coefficients for residue computation.
+- **[Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/)**: Cauchy's theorem for multiply connected domains leads to the residue theorem.
+- **[Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)**: The residue theorem is applied to evaluate real integrals and solve physics problems.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

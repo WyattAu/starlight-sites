@@ -64,30 +64,30 @@ with integration and differentiation.
 
 ## Contents
 
-1. [The Real Number System](/3-real-analysis/1_the-real-number-system/)
-2. [Sequences and Limits](/3-real-analysis/2_sequences-and-limits/)
-3. [Series](/3-real-analysis/3_series/)
-4. [Continuity](/3-real-analysis/4_continuity/)
-5. [Differentiability](/3-real-analysis/5_differentiability/)
-6. [Riemann Integration](/3-real-analysis/6_riemann-integration/)
-7. [Sequences and Series of Functions](/3-real-analysis/7_sequences-and-series-of-functions/)
-8. [Problem Set](/3-real-analysis/8_problem-set/)
+1. [The Real Number System](/3-real-analysis/the-real-number-system/)
+2. [Sequences and Limits](/3-real-analysis/sequences-and-limits/)
+3. [Series](/3-real-analysis/series/)
+4. [Continuity](/3-real-analysis/continuity/)
+5. [Differentiability](/3-real-analysis/differentiability/)
+6. [Riemann Integration](/3-real-analysis/riemann-integration/)
+7. [Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/)
+8. [Problem Set](/3-real-analysis/problem-set/)
 
 ## Suggested reading order
 
 The chapters are already in dependency order; what follows is the reason
 each is there, so you know what each step is buying you:
 
-1. [The Real Number System](/3-real-analysis/1_the-real-number-system/) -- completeness first, because every later theorem secretly leans on it: suprema, the Archimedean property, the density of the rationals.
-2. [Sequences and Limits](/3-real-analysis/2_sequences-and-limits/) -- the epsilon-N language, and the two workhorse theorems: monotone convergence and Bolzano-Weierstrass.
-3. [Series](/3-real-analysis/3_series/) -- convergence tests, absolute versus conditional convergence, and why rearranging a series can change its sum.
-4. [Continuity](/3-real-analysis/4_continuity/) -- epsilon-delta promoted to functions: the intermediate and extreme value theorems proved from completeness.
-5. [Differentiability](/3-real-analysis/5_differentiability/) -- the mean value theorem and its family: the bridge from local to global statements.
-6. [Riemann Integration](/3-real-analysis/6_riemann-integration/) -- the integral as a limit of sums, and the fundamental theorem of calculus actually proved.
-7. [Sequences and Series of Functions](/3-real-analysis/7_sequences-and-series-of-functions/) -- uniform convergence: the exact condition under which limits commute with differentiation and integration, and what breaks without it.
-8. [Problem Set](/3-real-analysis/8_problem-set/) -- the proof rep: this track is learned by writing arguments, not by reading them.
+1. [The Real Number System](/3-real-analysis/the-real-number-system/) -- completeness first, because every later theorem secretly leans on it: suprema, the Archimedean property, the density of the rationals.
+2. [Sequences and Limits](/3-real-analysis/sequences-and-limits/) -- the epsilon-N language, and the two workhorse theorems: monotone convergence and Bolzano-Weierstrass.
+3. [Series](/3-real-analysis/series/) -- convergence tests, absolute versus conditional convergence, and why rearranging a series can change its sum.
+4. [Continuity](/3-real-analysis/continuity/) -- epsilon-delta promoted to functions: the intermediate and extreme value theorems proved from completeness.
+5. [Differentiability](/3-real-analysis/differentiability/) -- the mean value theorem and its family: the bridge from local to global statements.
+6. [Riemann Integration](/3-real-analysis/riemann-integration/) -- the integral as a limit of sums, and the fundamental theorem of calculus actually proved.
+7. [Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/) -- uniform convergence: the exact condition under which limits commute with differentiation and integration, and what breaks without it.
+8. [Problem Set](/3-real-analysis/problem-set/) -- the proof rep: this track is learned by writing arguments, not by reading them.
 
-Pair the track with the [flashcards](/3-real-analysis/9_flashcards-real-analysis/) and the [practice set](/3-real-analysis/10_practice-real-analysis/) for spaced-repetition retention.
+Pair the track with the [flashcards](/3-real-analysis/flashcards-real-analysis/) and the [practice set](/3-real-analysis/practice-real-analysis/) for spaced-repetition retention.
 
 ## What you will be able to do
 

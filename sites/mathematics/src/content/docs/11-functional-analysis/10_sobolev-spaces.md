@@ -11,7 +11,7 @@ description: "Sobolev spaces: weak derivatives, completeness, the Poincare inequ
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "10_sobolev-spaces", "url": "https://mathematics.wyattau.com/11-functional-analysis/10_sobolev-spaces"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "11 Functional Analysis", "url": "https://mathematics.wyattau.com/11-functional-analysis"}, {"name": "10_sobolev-spaces", "url": "https://mathematics.wyattau.com/11-functional-analysis/sobolev-spaces"}]
 }
 </script>
 
@@ -31,7 +31,7 @@ The reason PDE theory lives here is that PDEs are equations in derivatives, and
 the natural objects on which derivatives behave well are these spaces. Weak
 formulations turn differential equations into variational ones, the Lax–Milgram
 theorem; [proved in the fundamental theorems
-page](/11-functional-analysis/4_the-fundamental-theorems/); gives existence and
+page](/11-functional-analysis/the-fundamental-theorems/); gives existence and
 uniqueness, and elliptic regularity then promotes weak solutions to classical
 ones. Sobolev spaces are the language in which that promotion is stated.
 
@@ -135,7 +135,7 @@ Poincaré fails on unbounded domains for the same reason, and its repair there
 requires a weight or a spectral gap.
 
 Poincaré is the Poincaré inequality of
-[the spectral theory of the Laplacian](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/):
+[the spectral theory of the Laplacian](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/):
 applied to $-\Delta$ with Dirichlet conditions, it says the first eigenvalue
 $\lambda_1 \geq C_\Omega^{-2} > 0$, which is why the Laplacian's spectrum is
 discrete and why solutions of the heat equation decay.
@@ -188,7 +188,7 @@ $q < \infty$ and *not* into $L^\infty$. The standard counterexample family is
 $u_\epsilon(x) = \log\log(|x|^{-1})$ truncated near $0$, whose $H^1$ norm stays
 bounded while its supremum tends to infinity. That borderline is exactly where
 $\Phi^4_2$'s renormalisation lives, as in
-[the stochastic PDE page](/14-graduate-stochastic-analysis/2_stochastic-pdes-and-regularity-structures/):
+[the stochastic PDE page](/14-graduate-stochastic-analysis/stochastic-pdes-and-regularity-structures/):
 the critical dimension is the one where the embedding into $L^\infty$ fails.
 
 ## 4. Rellich–Kondrachov: where compactness comes from
@@ -235,7 +235,7 @@ The pipeline that solves a PDE is now complete:
    holds pointwise and $u$ is a classical solution.
 
 Each arrow is a theorem; none is optional. Step 3 is the **elliptic regularity**
-that the [Hodge theory page](/12-differential-geometry/14_hodge-theory/) uses as
+that the [Hodge theory page](/12-differential-geometry/hodge-theory/) uses as
 a black box to put smooth representatives on de Rham classes, and step 4's
 threshold $m > n/2 + j$ for $C^j$ regularity is the Sobolev embedding theorem
 again, with $n$ the dimension.
@@ -264,16 +264,16 @@ again, with $n$ the dimension.
 
 ## Cross-References
 
-- **[The Fundamental Theorems](/11-functional-analysis/4_the-fundamental-theorems/)**; Lax–Milgram, the source of weak solutions, and the PDE applications section.
-- **[Normed Spaces and Banach Spaces](/11-functional-analysis/1_normed-spaces-and-banach-spaces/)**; completeness, which is Theorem 1 above in the abstract.
-- **[Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/1_spectral-theory-of-self-adjoint-operators/)**; the Dirichlet Laplacian, whose discrete spectrum Poincaré initiates.
-- **[Hodge Theory](/12-differential-geometry/14_hodge-theory/)**; elliptic regularity as the black box, and harmonic forms as the kernel of $\Delta$.
-- **[Stochastic PDEs and Regularity Structures](/14-graduate-stochastic-analysis/2_stochastic-pdes-and-regularity-structures/)**; the critical dimension where the $H^1 \to L^\infty$ embedding fails.
-- **[Applications of Differential Geometry](/12-differential-geometry/9_applications/)**; where Sobolev spaces enter geometric PDE.
+- **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**; Lax–Milgram, the source of weak solutions, and the PDE applications section.
+- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**; completeness, which is Theorem 1 above in the abstract.
+- **[Spectral Theory of Self-Adjoint Operators](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/)**; the Dirichlet Laplacian, whose discrete spectrum Poincaré initiates.
+- **[Hodge Theory](/12-differential-geometry/hodge-theory/)**; elliptic regularity as the black box, and harmonic forms as the kernel of $\Delta$.
+- **[Stochastic PDEs and Regularity Structures](/14-graduate-stochastic-analysis/stochastic-pdes-and-regularity-structures/)**; the critical dimension where the $H^1 \to L^\infty$ embedding fails.
+- **[Applications of Differential Geometry](/12-differential-geometry/applications/)**; where Sobolev spaces enter geometric PDE.
 
 ## Related in this track
 
-- [Applications](/11-functional-analysis/7_applications/)
-- [Bounded Linear Operators](/11-functional-analysis/3_bounded-linear-operators/)
-- [Compact Operators](/11-functional-analysis/5_compact-operators/)
-- [Historical Context](/11-functional-analysis/8_historical-context/)
+- [Applications](/11-functional-analysis/applications/)
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
+- [Compact Operators](/11-functional-analysis/compact-operators/)
+- [Historical Context](/11-functional-analysis/historical-context/)

@@ -13,7 +13,7 @@ description: "An analytic function is at if . A conformal Mapping preserves angl
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "10_conformal Mappings", "url": "https://mathematics.wyattau.com/6-complex-analysis/10_conformal-mappings"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "6 Complex Analysis", "url": "https://mathematics.wyattau.com/6-complex-analysis"}, {"name": "10_conformal Mappings", "url": "https://mathematics.wyattau.com/6-complex-analysis/conformal-mappings"}]
 }
 </script>
 
@@ -318,9 +318,9 @@ The cross-ratio $(z_1, z_2, z_3, z_4)$ is invariant under Möbius transformation
 
 ## Cross-References
 
-- **[Complex Functions and Analyticity](/6-complex-analysis/2_complex-functions-and-analyticity/)**: Analytic functions with non-zero derivatives provide the foundation for conformal mappings.
-- **[Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)**: Conformal mappings transform difficult integrals into simpler ones that are easier to evaluate.
-- **[Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)**: The argument principle counts zeros and poles using the change in argument along contours.
+- **[Complex Functions and Analyticity](/6-complex-analysis/complex-functions-and-analyticity/)**: Analytic functions with non-zero derivatives provide the foundation for conformal mappings.
+- **[Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)**: Conformal mappings transform difficult integrals into simpler ones that are easier to evaluate.
+- **[Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)**: The argument principle counts zeros and poles using the change in argument along contours.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)
@@ -329,7 +329,7 @@ The cross-ratio $(z_1, z_2, z_3, z_4)$ is invariant under Möbius transformation
 
 ## Related in this track
 
-- [Analytic Continuation](/6-complex-analysis/13_analytic-continuation/)
-- [Applications of Contour Integration](/6-complex-analysis/9_applications-of-contour-integration/)
-- [Argument Principle and Rouché's Theorem](/6-complex-analysis/12_argument-principle-and-rouch-s-theorem/)
-- [Cauchy's Integral Formula](/6-complex-analysis/6_cauchy-s-integral-formula/)
+- [Analytic Continuation](/6-complex-analysis/analytic-continuation/)
+- [Applications of Contour Integration](/6-complex-analysis/applications-of-contour-integration/)
+- [Argument Principle and Rouché's Theorem](/6-complex-analysis/argument-principle-and-rouch-s-theorem/)
+- [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)

@@ -13,7 +13,7 @@ description: "The Ginzburg--Landau (GL) theory provides a phenomenological descr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "12_advanced Topics In Superconductivity", "url": "https://physics.wyattau.com/6-solid-state-physics/12_advanced-topics-in-superconductivity"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "12_advanced Topics In Superconductivity", "url": "https://physics.wyattau.com/6-solid-state-physics/advanced-topics-in-superconductivity"}]
 }
 </script>
 
@@ -222,9 +222,9 @@ critical current density $J_c$ (determined by vortex pinning) is the key enginee
 
 ## Cross-References
 
-- **[Superconductivity](/6-solid-state-physics/7_superconductivity/)**: Provides the basic BCS theory and phenomenology that the Ginzburg-Landau theory generalises near the critical temperature.
-- **[Electronic Band Structure](/6-solid-state-physics/5_electronic-band-structure/)**: The density of states at the Fermi level and the Fermi velocity enter the BCS expressions for the coherence length and penetration depth.
-- **[Topological Insulators and Semimetals](/6-solid-state-physics/13_topological-insulators-and-semimetals/)**: Majorana zero modes at the interface of a superconductor and a topological insulator provide a platform for topological quantum computing.
+- **[Superconductivity](/6-solid-state-physics/superconductivity/)**: Provides the basic BCS theory and phenomenology that the Ginzburg-Landau theory generalises near the critical temperature.
+- **[Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/)**: The density of states at the Fermi level and the Fermi velocity enter the BCS expressions for the coherence length and penetration depth.
+- **[Topological Insulators and Semimetals](/6-solid-state-physics/topological-insulators-and-semimetals/)**: Majorana zero modes at the interface of a superconductor and a topological insulator provide a platform for topological quantum computing.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -254,7 +254,7 @@ Superconductivity is the complete disappearance of electrical resistance below a
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
-- [Defects in Crystals](/6-solid-state-physics/9_defects-in-crystals/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)
+- [Defects in Crystals](/6-solid-state-physics/defects-in-crystals/)

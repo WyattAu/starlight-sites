@@ -13,7 +13,7 @@ description: "When light strikes a planar interface between media with refractiv
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "10_fresnel Equations", "url": "https://physics.wyattau.com/4-optics-and-waves/10_fresnel-equations"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "4 Optics And Waves", "url": "https://physics.wyattau.com/4-optics-and-waves"}, {"name": "10_fresnel Equations", "url": "https://physics.wyattau.com/4-optics-and-waves/fresnel-equations"}]
 }
 </script>
 
@@ -226,9 +226,9 @@ Energy conservation $R + T = 1$ holds for lossless dielectric interfaces. In abs
 
 ## Cross-References
 
-- **[Electromagnetic Waves](/4-optics-and-waves/2_electromagnetic-waves/)**: Derives the boundary conditions for electromagnetic fields at interfaces from which the Fresnel equations follow.
-- **[Polarization](/4-optics-and-waves/5_polarization/)**: The s- and p-polarisation decomposition used in the Fresnel equations is the basis for Brewster angle polarisation and wave plate theory.
-- **[Geometric Optics](/4-optics-and-waves/6_geometric-optics/)**: Takes the ray limit of Fresnel reflection and refraction, yielding Snell's law and the thin lens equation.
+- **[Electromagnetic Waves](/4-optics-and-waves/electromagnetic-waves/)**: Derives the boundary conditions for electromagnetic fields at interfaces from which the Fresnel equations follow.
+- **[Polarization](/4-optics-and-waves/polarization/)**: The s- and p-polarisation decomposition used in the Fresnel equations is the basis for Brewster angle polarisation and wave plate theory.
+- **[Geometric Optics](/4-optics-and-waves/geometric-optics/)**: Takes the ray limit of Fresnel reflection and refraction, yielding Snell's law and the thin lens equation.
 
 **Mistake 3: Forgetting that the phase shift on reflection depends on the refractive index ordering**
 For external reflection ($n_1 < n_2$), $r_s < 0$ at all angles, meaning the reflected wave undergoes a $\pi$ phase shift. For internal reflection ($n_1 > n_2$), $r_s > 0$ at normal incidence with no phase shift. Students frequently apply the wrong phase convention, which matters for thin-film interference calculations.
@@ -242,7 +242,7 @@ Fresnel equations describe how light splits at an interface between two media. A
 
 ## Related in this track
 
-- [Coherence](/4-optics-and-waves/8_coherence/)
-- [Coherence Theory](/4-optics-and-waves/15_coherence-theory/)
-- [Coherence Theory](/4-optics-and-waves/20_coherence-theory-16/)
-- [Common Pitfalls](/4-optics-and-waves/18_common-pitfalls/)
+- [Coherence](/4-optics-and-waves/coherence/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory/)
+- [Coherence Theory](/4-optics-and-waves/coherence-theory-16/)
+- [Common Pitfalls](/4-optics-and-waves/common-pitfalls/)

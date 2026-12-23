@@ -13,7 +13,7 @@ description: "A crystal is defined by a (infinite array of points with translati
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "1_crystal Structures", "url": "https://physics.wyattau.com/6-solid-state-physics/1_crystal-structures"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "1_crystal Structures", "url": "https://physics.wyattau.com/6-solid-state-physics/crystal-structures"}]
 }
 </script>
 
@@ -281,16 +281,16 @@ Real crystals contain defects (point defects, dislocations, grain boundaries) th
 
 ## Cross-References
 
-- **[Reciprocal Lattice](/6-solid-state-physics/2_reciprocal-lattice/)**: The reciprocal lattice is constructed from the real-space lattice vectors and is essential for understanding diffraction and electronic band structure.
-- **[Diffraction](/6-solid-state-physics/3_diffraction/)**: X-ray and electron diffraction probe crystal structure through Bragg's law and the Laue condition.
-- **[Lattice Vibrations and Phonons](/6-solid-state-physics/4_lattice-vibrations-and-phonons/)**: The phonon dispersion relations depend on the lattice geometry and interatomic forces.
-- **[Semiconductors](/6-solid-state-physics/6_semiconductors/)**: The crystal structure determines the band structure and electronic properties of semiconductors.
+- **[Reciprocal Lattice](/6-solid-state-physics/reciprocal-lattice/)**: The reciprocal lattice is constructed from the real-space lattice vectors and is essential for understanding diffraction and electronic band structure.
+- **[Diffraction](/6-solid-state-physics/diffraction/)**: X-ray and electron diffraction probe crystal structure through Bragg's law and the Laue condition.
+- **[Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/)**: The phonon dispersion relations depend on the lattice geometry and interatomic forces.
+- **[Semiconductors](/6-solid-state-physics/semiconductors/)**: The crystal structure determines the band structure and electronic properties of semiconductors.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Defects in Crystals](/6-solid-state-physics/9_defects-in-crystals/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Defects in Crystals](/6-solid-state-physics/defects-in-crystals/)

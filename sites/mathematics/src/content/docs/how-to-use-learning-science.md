@@ -214,7 +214,7 @@ worked examples at the right depth; but the effort must come from you.
 
 - **[Before You Begin](/before-you-begin/)**; the content baseline this page's techniques are designed to consolidate.
 - **[Terms of Art](/terms-of-art/)**; the vocabulary, whose acquisition follows the same retrieval-practice principles.
-- **[Introduction to Algebraic Topology](/9-topology/9_introduction-to-algebraic-topology/)**; recall prompts at the top of every page.
+- **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)**; recall prompts at the top of every page.
 - **[Measure Theory](/10-measure-theory/)**; worked examples on every page, interleaved with the theory.
 - Roediger & Karpicke (2006); Cepeda et al. (2006); Rohrer & Taylor (2007);
   Sweller & Cooper (1985); Dunlosky et al. (2013); the primary sources for

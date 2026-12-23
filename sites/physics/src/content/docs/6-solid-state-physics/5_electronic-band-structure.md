@@ -13,7 +13,7 @@ description: "Study notes for Electronic Band Structure with worked examples, pr
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "5_electronic Band Structure", "url": "https://physics.wyattau.com/6-solid-state-physics/5_electronic-band-structure"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "physics", "url": "https://physics.wyattau.com"}, {"name": "6 Solid State Physics", "url": "https://physics.wyattau.com/6-solid-state-physics"}, {"name": "5_electronic Band Structure", "url": "https://physics.wyattau.com/6-solid-state-physics/electronic-band-structure"}]
 }
 </script>
 
@@ -426,9 +426,9 @@ Band structure is like a highway system for electrons. In free space, electrons 
 
 ## Cross-References
 
-- **[Transport Properties](/6-solid-state-physics/8_transport-properties/)**: Uses the band structure and Fermi surface to explain electrical and thermal conductivity via the Drude and Boltzmann models.
-- **[Superconductivity](/6-solid-state-physics/7_superconductivity/)**: Cooper pairing and the superconducting gap arise from the electronic structure at the Fermi surface.
-- **[Topological Insulators and Semimetals](/6-solid-state-physics/13_topological-insulators-and-semimetals/)**: Extends band theory to include topological invariants that classify insulating and semimetallic phases.
+- **[Transport Properties](/6-solid-state-physics/transport-properties/)**: Uses the band structure and Fermi surface to explain electrical and thermal conductivity via the Drude and Boltzmann models.
+- **[Superconductivity](/6-solid-state-physics/superconductivity/)**: Cooper pairing and the superconducting gap arise from the electronic structure at the Fermi surface.
+- **[Topological Insulators and Semimetals](/6-solid-state-physics/topological-insulators-and-semimetals/)**: Extends band theory to include topological invariants that classify insulating and semimetallic phases.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -453,7 +453,7 @@ The effective mass $m^*$ describes how an electron responds to external fields i
 
 ## Related in this track
 
-- [Advanced Semiconductor Physics](/6-solid-state-physics/15_advanced-semiconductor-physics/)
-- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/16_advanced-semiconductor-physics-continued/)
-- [Advanced Topics in Superconductivity](/6-solid-state-physics/12_advanced-topics-in-superconductivity/)
-- [Crystal Structures](/6-solid-state-physics/1_crystal-structures/)
+- [Advanced Semiconductor Physics](/6-solid-state-physics/advanced-semiconductor-physics/)
+- [Advanced Semiconductor Physics (Continued)](/6-solid-state-physics/advanced-semiconductor-physics-continued/)
+- [Advanced Topics in Superconductivity](/6-solid-state-physics/advanced-topics-in-superconductivity/)
+- [Crystal Structures](/6-solid-state-physics/crystal-structures/)

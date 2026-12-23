@@ -165,11 +165,11 @@ makes them possible.
 
 ## See Also
 
-- [Real Analysis](/3-real-analysis/1_the-real-number-system/); the first
+- [Real Analysis](/3-real-analysis/the-real-number-system/); the first
   rigour ladder in practice
-- [Measure Theory](/10-measure-theory/1_sigma-algebras-and-measurable-spaces/) -
+- [Measure Theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/) -
   where the undergraduate treatment is rebuilt on better foundations
-- [Functional Analysis](/11-functional-analysis/1_normed-spaces-and-banach-spaces/): the advanced tier
+- [Functional Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/): the advanced tier
 
 ## Related in this track
 

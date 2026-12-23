@@ -13,7 +13,7 @@ description: "If is a prime dividing Then has an element of Order . Comprehensiv
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
-  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "14_additional Results", "url": "https://mathematics.wyattau.com/1-abstract-algebra/14_additional-results"}]
+  "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "mathematics", "url": "https://mathematics.wyattau.com"}, {"name": "1 Abstract Algebra", "url": "https://mathematics.wyattau.com/1-abstract-algebra"}, {"name": "14_additional Results", "url": "https://mathematics.wyattau.com/1-abstract-algebra/additional-results"}]
 }
 </script>
 
@@ -139,7 +139,7 @@ Taking all products, the six abelian groups of order 72 are:
 
 ## Cross-References
 
-- **[Galois Theory Fundamentals](/1-abstract-algebra/13_galois-theory-fundamentals/)**: Uses group-theoretic results such as solvability and the structure of symmetric groups to determine which polynomials are solvable by radicals.
+- **[Galois Theory Fundamentals](/1-abstract-algebra/galois-theory-fundamentals/)**: Uses group-theoretic results such as solvability and the structure of symmetric groups to determine which polynomials are solvable by radicals.
 
 ## Intuition
 
@@ -155,7 +155,7 @@ Cauchy's theorem tells us that primes leave fingerprints in group structure: if 
 
 ## Related in this track
 
-- [Classification of Groups of Small Order](/1-abstract-algebra/16_classification-of-groups-of-small-order/)
-- [Common Pitfalls](/1-abstract-algebra/17_common-pitfalls/)
-- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/11_euclidean-domains-pids-and-ufds/)
-- [Field Theory](/1-abstract-algebra/12_field-theory/)
+- [Classification of Groups of Small Order](/1-abstract-algebra/classification-of-groups-of-small-order/)
+- [Common Pitfalls](/1-abstract-algebra/common-pitfalls/)
+- [Euclidean Domains, PIDs, and UFDs](/1-abstract-algebra/euclidean-domains-pids-and-ufds/)
+- [Field Theory](/1-abstract-algebra/field-theory/)
