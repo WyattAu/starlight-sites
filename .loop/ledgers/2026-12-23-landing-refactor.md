@@ -23,8 +23,9 @@ Append-only. Status table first; evidence pointers below; resume block at the en
 | astro 8 prep | DONE committed | 72852e464: docs/astro-8-prep.md + roadmap day-entry |
 | Track landing pages + hub data layer deep refactor (components, reading-path data) | QUEUED | next session; the route manifest + hub coverage are its safety rails |
 | Deploy verdict on 0e93abc0d | FAILED at the gate, nothing shipped | frontmatter YAML: the fractional title's unquoted colon (run 51245120148; canary/rollout/smoke all skipped). Fixed + contract bumped to v2.1 |
-| Per-track index enrichment (physics x7, maths spine) | AGENT RUNNING | ses_d5ee2e402ffe7zm1444E0jg2dk; commit + push after it reports |
-| Deploy verdict on the title fix push | PENDING | the rerun carries the first live smoke-urls exercise |
+| Per-track index enrichment (physics x7, maths spine) | DONE committed | 2af1805d6: 10 files, 330 lines, 299 links resolve, frontmatter clean; 12-graduate-analysis skipped (no index file exists) |
+| Deploy verdict on 2af1805d6 | DONE GREEN | run 51247338596: gate -> canary (2) -> rollout (44) -> smoke-urls -> mark-good, all success; smoke: 229 URLs, 0 hard fail, 0 inconclusive |
+| New content URLs live-verified | DONE | econometrics x3, fractional chapter, attenuation x2 all 200 post-deploy |
 | URL-shortening migration (17) | QUEUED dedicated session | rewrites every cross-ref + redirect map; blocked until the manifest gate is proven in CI for a cycle |
 | Performance-track 3 practice-deck conversions | HELD by design | waits on the Jan 1 crawl pair (crawlkit compare) |
 | zh cadence / Stage A / RUM token | BLOCKED user decisions | user to decide; RUM needs CLOUDFLARE_ANALYTICS_TOKEN |
