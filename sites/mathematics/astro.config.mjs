@@ -134,6 +134,36 @@ export default defineConfig({
           collapsed: true,
         },
         {
+          label: 'Graduate Analysis',
+          items: [{ autogenerate: { directory: '12-graduate-analysis' } }],
+          collapsed: true,
+        },
+        {
+          label: 'Graduate Statistics',
+          items: [{ autogenerate: { directory: '13-graduate-statistics' } }],
+          collapsed: true,
+        },
+        {
+          label: 'Graduate Stochastic Analysis',
+          items: [{ autogenerate: { directory: '14-graduate-stochastic-analysis' } }],
+          collapsed: true,
+        },
+        {
+          label: 'Graduate Representation Theory',
+          items: [{ autogenerate: { directory: '15-graduate-representation-theory' } }],
+          collapsed: true,
+        },
+        {
+          label: 'Graduate Geometry',
+          items: [{ autogenerate: { directory: '16-graduate-geometry' } }],
+          collapsed: true,
+        },
+        {
+          label: 'Core Course',
+          items: [{ autogenerate: { directory: '17-core-course' } }],
+          collapsed: true,
+        },
+        {
           label: 'Differential Geometry',
           items: [{ autogenerate: { directory: '12-differential-geometry' } }],
           collapsed: true,
