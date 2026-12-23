@@ -75,7 +75,7 @@ function routesOf(repoRoot, site) {
   const siteDir = path.join(repoRoot, 'sites', site)
   const routes = new Set(['/'])
   const docs = path.join(siteDir, 'src', 'content', 'docs')
-  const walkMd = (dir) => {
+  const walkMd = dir => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
       if (e.name === 'zh') continue // translations share the English route map
       const p = path.join(dir, e.name)
@@ -88,7 +88,7 @@ function routesOf(repoRoot, site) {
   }
   if (fs.existsSync(docs)) walkMd(docs)
   const pagesDir = path.join(siteDir, 'src', 'pages')
-  const walkPages = (dir) => {
+  const walkPages = dir => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
       const p = path.join(dir, e.name)
       if (e.isDirectory()) walkPages(p)
