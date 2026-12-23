@@ -1,6 +1,7 @@
 # Contract: Gap-Ladder Closure
 
-Version 2 (2026-12-20). Verified across the Rudin S/M clusters, the Schroeder
+Version 2.1 (2026-12-23: the frontmatter-YAML check added to the verification
+set). Version 2 (2026-12-20). Verified across the Rudin S/M clusters, the Schroeder
 gaps (electrochemistry, Einstein solid, osmosis), the Griffiths QM gaps
 (symmetries, Rabi, adiabatic/Berry, hyperfine, Feynman-Hellmann), the
 Griffiths E&M residuals, and the Taylor/E&M small sweeps.
@@ -46,7 +47,14 @@ python3 scripts/check-katex.py             # 0 hard findings
 node scripts/lint-asides.js                # 0 violations
 node --max-old-space-size=1024 scripts/fix-display-math.mjs --check  # 0
 em-dash grep on your files                 # 0
+node scripts/lint-frontmatter-yaml.js OR a YAML parse of your files' frontmatter  # 0 (v2.1: quote titles containing ": ")
 ```
+
+The frontmatter check is v2.1 (2026-12-23): a recovered agent file shipped an
+unquoted colon in `title:` -- invisible to every other gate until the deploy
+pipeline's frontmatter gate and astro sync both failed on it (deploy run
+51245120148). Frontmatter YAML is part of the ladder contract's surface
+because every ladder-bearing file carries it.
 
 Failures in OTHER agents' files are not yours; yours must be clean.
 

@@ -29,6 +29,7 @@ verification run before the version bumps.
 | --- | --- | --- | --- |
 | 2026-12-20 | gap-ladder-contract v2 | The six-rule gate v1.4 made blocking; .mdx aside shape pinned | Rudin S/M, Schroeder, Griffiths dispatches |
 | 2026-12-23 | gap-ladder-contract v2 (new-track variant) | First verified use in NEW-FILE mode: a new site track (econometrics/finance), new site sections (attenuation), a new standalone chapter (fractional calculus). Confirms the contract's verification set covers new-file dispatches unchanged | econometrics + attenuation + fractional dispatches (2026-12-23) |
+| 2026-12-23 | gap-ladder-contract v2.1 | PATCH: the frontmatter-YAML check added to the verification set after the unquoted-colon title escaped every gate and failed the deploy (run 51245120148). Same output shape, one more check | the fractional-calculus fix commit |
 
 ## The contracts
 
