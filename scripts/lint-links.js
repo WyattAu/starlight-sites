@@ -10,6 +10,7 @@
 
 const fs = require('node:fs')
 const path = require('node:path')
+const routesLib = require('./lib/routes.cjs')
 
 const SITES_DIR = path.join(__dirname, '..', 'sites')
 
@@ -86,13 +87,27 @@ function resolveLinkTarget(normalizedLink, siteId, fromFile) {
  * @param {string} targetPath - Candidate path (no extension).
  * @returns {boolean}
  */
-function targetExists(targetPath) {
+function targetExists(targetPath, siteId) {
   for (const ext of TARGET_EXTENSIONS) {
     if (fs.existsSync(targetPath + ext)) return true
   }
   // A directory with the exact name is a valid target: its index page
   // would be served.
   if (fs.existsSync(targetPath) && fs.statSync(targetPath).isDirectory()) return true
+  // Shortened-slug sites (scripts/lib/routes.cjs): the link uses the
+  // published slug but the file on disk keeps its numeric prefix. Match a
+  // prefixed sibling whose stripped name equals the link's last segment.
+  if (siteId && routesLib.isSlugShortened(siteId)) {
+    const dir = path.dirname(targetPath)
+    const last = path.basename(targetPath)
+    if (fs.existsSync(dir)) {
+      for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+        if (!entry.isFile() || !/\.(md|mdx)$/.test(entry.name)) continue
+        const base = entry.name.replace(/\.(md|mdx)$/, '')
+        if (routesLib.stripSlugPrefix(base) === last) return true
+      }
+    }
+  }
   return false
 }
 
@@ -116,7 +131,7 @@ function checkFile(filePath, siteId) {
     const normalizedLink = normalizeLink(link)
     const targetPath = resolveLinkTarget(normalizedLink, siteId, filePath)
 
-    if (!targetExists(targetPath)) {
+    if (!targetExists(targetPath, siteId)) {
       issues.push({
         file: relativePath,
         link,
