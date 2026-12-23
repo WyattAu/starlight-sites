@@ -157,8 +157,8 @@ jobs:
       - name: No-emoji lint
         run: node scripts/lint-no-emoji.js
 
-      - name: Biome lint and format check (pinned to the bun.lock version)
-        run: bunx @biomejs/biome@2.5.0 check .
+      - name: Biome lint and format check (pinned, matching ci.yml and the lockfile)
+        run: bunx @biomejs/biome@2.5.15 check .
 
       - name: Aside directive lint
         if: steps.areas.outputs.content == 'true'
