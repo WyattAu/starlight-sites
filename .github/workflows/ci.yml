@@ -97,6 +97,9 @@ jobs:
         continue-on-error: true
         run: node scripts/hub-coverage.mjs
 
+      - name: Route manifest gate (route removals block; additions noted)
+        run: node scripts/route-manifest.mjs --check
+
       - name: Boilerplate fingerprint (advisory -- de-boilerplating worklist)
         continue-on-error: true
         run: node scripts/lint-boilerplate.js
