@@ -26,8 +26,8 @@ the working method.
 | Ch 6 symmetries: translation operator + the conservation-from-commutator chain assembled | **closed** - 6_angular-momentum §6.8 (2026-12-20) |
 | Ch 10: adiabatic theorem exercised + Berry phase | **closed** - 12_time-dependent-perturbation-theory §12.5 (2026-12-20) |
 | Ch 9: Rabi formula derived (the weak-drive limit of the Golden Rule) | **closed** - 12_time-dependent-perturbation-theory §12.4 (2026-12-20) |
-| Hyperfine / 21-cm line | **closed** — 6_angular-momentum §6.9 (2026-12-20) |
-| Feynman-Hellmann theorem | **closed** — 5_one-dimensional-problems §5.3.3 (2026-12-20) |
+| Hyperfine / 21-cm line | **closed** -- 6_angular-momentum §6.9 (2026-12-20) |
+| Feynman-Hellmann theorem | **closed** -- 5_one-dimensional-problems §5.3.3 (2026-12-20) |
 
 ## Schroeder, Thermal Physics : `schroeder-thermal-mapping.md` (30/33 = 91%)
 
@@ -51,7 +51,7 @@ The remaining partials after the S-effort closures (2026-12-21):
 
 | Gap | Where | Effort |
 | --- | --- | --- |
-| The three S-effort rows (9.7/9.10 bounded partials, 10.17-10.20 tilings, 11.16-11.17 orthogonality) | **closed** — 2026-12-21 (Stage G block 5, 3E §1.4, Stage I §7) |
+| The three S-effort rows (9.7/9.10 bounded partials, 10.17-10.20 tilings, 11.16-11.17 orthogonality) | **closed** -- 2026-12-21 (Stage G block 5, 3E §1.4, Stage I §7) |
 | 10.29-10.32: Gram identity, Green identities, Möbius | 3D blocks 2-3, 6 | M |
 | 11.3-11.15 cluster: a.e. FTC, Fubini caution, measurability | Stage I blocks 2-5 | M |
 ## Spivak, Calculus on Manifolds : `spivak-exercise-mapping.md`

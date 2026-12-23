@@ -155,9 +155,15 @@ jobs:
         # Blocking since the Astro 6 upgrade resolved the accepted Astro 5.x
         # CVEs (ADR-006, superseded). New vulnerabilities now fail CI; the
         # weekly audit.yml workflow still files triage issues for context.
-        # --audit-level moderate: the parse5 low-severity DoS (the trusted
-        # build input) is the documented accept; moderate+ still block.
-        run: bun audit --audit-level moderate
+        # --audit-level moderate: moderate+ block.
+        # GHSA-wp8c-jm64-5g84 (parse5 low-surrogate DoS, HIGH): the only
+        # patched release (8.1.1) breaks the astro markdown pipeline on real
+        # content -- deploy 51024205089 failed across content-sync jobs.
+        # parse5 here parses first-party build-time input (the fleet's own
+        # gated markdown), not attacker-controlled HTML, so the accept is
+        # documented rather than shipped. Remove the ignore when parse5
+        # publishes a release that is both patched and renders.
+        run: bun audit --audit-level moderate --ignore=GHSA-wp8c-jm64-5g84
 
       - name: TypeScript typecheck (shared/)
         run: bun run typecheck

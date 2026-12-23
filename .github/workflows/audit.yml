@@ -30,10 +30,13 @@ jobs:
 
       - name: Run bun audit
         # Capture the full report; the issue step below surfaces new advisories.
+        # The parse5 GHSA is accepted in ci.yml (comment there for the full
+        # rationale) -- mirror the ignore so the weekly triage stays
+        # signal-clean.
         id: audit
         run: |
           set +e
-          bun audit > /tmp/audit.txt 2>&1
+          bun audit --ignore=GHSA-wp8c-jm64-5g84 > /tmp/audit.txt 2>&1
           echo "exitcode=$?" >> "$GITHUB_OUTPUT"
           cat /tmp/audit.txt
 
