@@ -1,6 +1,6 @@
 ---
 date: 2026-12-23T00:00:00+01:00
-title: Fractional Calculus: Derivatives and Integrals of Non-Integer Order
+title: "Fractional Calculus: Derivatives and Integrals of Non-Integer Order"
 tags:
   - University Maths
 description: "Fractional calculus: the Riemann-Liouville fractional integral built on the Gamma function, the Riemann-Liouville versus Caputo derivative and why Caputo's initial conditions are the physical ones, the Laplace-transform route through the Mittag-Leffler function, the fractional relaxation equation worked in full, and the fractional Brownian motion connection that carries the theory into stochastic analysis."
