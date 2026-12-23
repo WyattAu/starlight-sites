@@ -100,6 +100,22 @@ monthly crawl pair shows what conversion did to physics practice pages
   promote to --fail-strict.
 - astro 8 prep (2026-12-23): docs/astro-8-prep.md -- watch triggers, the
   proxy-site trial plan, and the parse5 lesson applied forward.
+- URL-shortening migration COMPLETE (2026-12-23): all 27 content sites
+  publish unprefixed file slugs (`01_intro.md` -> `/intro/`; dir prefixes
+  stay by design). ~1352 routes, ~12600 links rewritten site-aware by
+  scripts/shorten-slugs.mjs; 2536 redirect lines validated by the blocking
+  lint-redirects gate; one shared URL rule in scripts/lib/routes.cjs
+  consumed by every URL gate + llms; deployed green (run 51266499961),
+  old URLs 301 both slash forms. Five latent defects surfaced and were
+  fixed at root (lint-links shortening, the biome 2.5.0/2.5.15 gate split,
+  Starlight's index-id semantics, the docs-root empty id, the changed-areas
+  SIGPIPE). Stripping DIR prefixes too is a separate, later decision.
+- Hub/track-card component refactor: QUEUED as a fresh-session task. The
+  prerequisites are in place (hub coverage at 0 uncovered, route manifest
+  as data, the splash Card/CardGrid pattern in the flagship index pages).
+  Design decisions to make first: the component API, the generated hub-data
+  schema (estate.data envelope), and whether hubs become .mdx progressively
+  (one flagship site first).
 - zh translation cadence: DECISION PENDING (translate-on-ship vs lag).
 - Stage A logic depth: DECISION PENDING (deepen vs mark divergent).
 
