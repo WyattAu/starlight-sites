@@ -81,7 +81,14 @@ function compare(aPath, bPath, opts = {}) {
   // from the CI artifacts without a local rebuild.
   if (opts.diffOut && opts.srcA && opts.srcB && (changed.length || added.length)) {
     fs.mkdirSync(opts.diffOut, { recursive: true })
-    for (const rel of [...changed, ...added].slice(0, 5)) {
+    // Non-HTML first: the asset pairs (CSS chunk hashes) carry the variance
+    // signal that HTML pairs only reference.
+    const ordered = [
+      ...changed.filter(c => !c.endsWith('.html')),
+      ...changed.filter(c => c.endsWith('.html')),
+      ...added,
+    ]
+    for (const rel of ordered.slice(0, 8)) {
       for (const [src, suffix] of [
         [opts.srcA, 'build1'],
         [opts.srcB, 'build2'],
